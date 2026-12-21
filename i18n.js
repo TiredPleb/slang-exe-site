@@ -126,7 +126,10 @@ window.I18N = {
     "vid.p": "A 40-second tour: browsing, translating, the daily word, the quiz and a live lookup.",
     "vid.label": "Slang.exe demo video",
     "try.open": "Open it full screen",
-    "stats.total": "Phrases"
+    "stats.total": "Phrases",
+    "tab.try": "Try it!",
+    "tab.demo": "Demo",
+    "tips.label": "Things to try"
   },
   "es-ES": {
     "meta.title": "Slang.exe — El slang inglés, descifrado",
@@ -254,7 +257,10 @@ window.I18N = {
     "vid.p": "Un recorrido de 40 segundos: explorar, traducir, la palabra del día, el quiz y una búsqueda en directo.",
     "vid.label": "Vídeo de demostración de Slang.exe",
     "try.open": "Ábrela a pantalla completa",
-    "stats.total": "Expresiones"
+    "stats.total": "Expresiones",
+    "tab.try": "Pruébalo!",
+    "tab.demo": "Demo",
+    "tips.label": "Cosas que probar"
   },
   "es-MX": {
     "meta.title": "Slang.exe — El slang inglés, descifrado",
@@ -382,7 +388,10 @@ window.I18N = {
     "vid.p": "Un recorrido de 40 segundos: explorar, traducir, la palabra del día, el quiz y una búsqueda en tiempo real.",
     "vid.label": "Video de demostración de Slang.exe",
     "try.open": "Ábrela en pantalla completa",
-    "stats.total": "Expresiones"
+    "stats.total": "Expresiones",
+    "tab.try": "Pruébalo!",
+    "tab.demo": "Demo",
+    "tips.label": "Cosas para probar"
   },
   "pt-BR": {
     "meta.title": "Slang.exe — Gírias em inglês, decifradas",
@@ -510,7 +519,10 @@ window.I18N = {
     "vid.p": "Um tour de 40 segundos: navegar, traduzir, a palavra do dia, o quiz e uma busca em tempo real.",
     "vid.label": "Vídeo de demonstração do Slang.exe",
     "try.open": "Abrir em tela cheia",
-    "stats.total": "Expressões"
+    "stats.total": "Expressões",
+    "tab.try": "Experimente!",
+    "tab.demo": "Demo",
+    "tips.label": "Coisas para testar"
   },
   "pt-PT": {
     "meta.title": "Slang.exe — O calão em inglês, decifrado",
@@ -638,7 +650,10 @@ window.I18N = {
     "vid.p": "Uma visita de 40 segundos: explorar, traduzir, a palavra do dia, o quiz e uma pesquisa em tempo real.",
     "vid.label": "Vídeo de demonstração do Slang.exe",
     "try.open": "Abrir em ecrã inteiro",
-    "stats.total": "Expressões"
+    "stats.total": "Expressões",
+    "tab.try": "Experimenta!",
+    "tab.demo": "Demo",
+    "tips.label": "Coisas para experimentar"
   },
   "fr": {
     "meta.title": "Slang.exe — L'argot anglais, décodé",
@@ -766,7 +781,10 @@ window.I18N = {
     "vid.p": "Une visite de 40 secondes : parcourir, traduire, le mot du jour, le quiz et une recherche en direct.",
     "vid.label": "Vidéo de démonstration de Slang.exe",
     "try.open": "Ouvrir en plein écran",
-    "stats.total": "Expressions"
+    "stats.total": "Expressions",
+    "tab.try": "Essayer!",
+    "tab.demo": "Démo",
+    "tips.label": "À essayer"
   },
   "de": {
     "meta.title": "Slang.exe — Englischer Slang, entschlüsselt",
@@ -894,7 +912,10 @@ window.I18N = {
     "vid.p": "Eine 40-Sekunden-Tour: Stöbern, Übersetzen, das Wort des Tages, das Quiz und eine Live-Suche.",
     "vid.label": "Demovideo von Slang.exe",
     "try.open": "Im Vollbild öffnen",
-    "stats.total": "Ausdrücke"
+    "stats.total": "Ausdrücke",
+    "tab.try": "Ausprobieren!",
+    "tab.demo": "Demo",
+    "tips.label": "Probier mal"
   },
   "it": {
     "meta.title": "Slang.exe — Lo slang inglese, decifrato",
@@ -1022,7 +1043,10 @@ window.I18N = {
     "vid.p": "Un tour di 40 secondi: sfogliare, tradurre, la parola del giorno, il quiz e una ricerca in tempo reale.",
     "vid.label": "Video dimostrativo di Slang.exe",
     "try.open": "Apri a schermo intero",
-    "stats.total": "Espressioni"
+    "stats.total": "Espressioni",
+    "tab.try": "Provalo!",
+    "tab.demo": "Demo",
+    "tips.label": "Cose da provare"
   },
   "nl": {
     "meta.title": "Slang.exe — Engelse slang, ontcijferd",
@@ -1150,7 +1174,10 @@ window.I18N = {
     "vid.p": "Een rondleiding van 40 seconden: bladeren, vertalen, het woord van de dag, de quiz en live opzoeken.",
     "vid.label": "Demovideo van Slang.exe",
     "try.open": "Op volledig scherm openen",
-    "stats.total": "Uitdrukkingen"
+    "stats.total": "Uitdrukkingen",
+    "tab.try": "Probeer het!",
+    "tab.demo": "Demo",
+    "tips.label": "Probeer dit"
   },
   "sv": {
     "meta.title": "Slang.exe — Slang, avkodad",
@@ -1278,7 +1305,10 @@ window.I18N = {
     "vid.p": "En rundtur på 40 sekunder: bläddra, översätta, dagens ord, quizet och en direktsökning.",
     "vid.label": "Demovideo för Slang.exe",
     "try.open": "Öppna i helskärm",
-    "stats.total": "Uttryck"
+    "stats.total": "Uttryck",
+    "tab.try": "Testa!",
+    "tab.demo": "Demo",
+    "tips.label": "Saker att testa"
   },
   "pl": {
     "meta.title": "Slang.exe — Slang bez tajemnic",
@@ -1406,7 +1436,10 @@ window.I18N = {
     "vid.p": "40-sekundowa wycieczka: przeglądanie, tłumaczenie, słowo dnia, quiz i wyszukiwanie na żywo.",
     "vid.label": "Film demonstracyjny Slang.exe",
     "try.open": "Otwórz na pełnym ekranie",
-    "stats.total": "Wyrażenia"
+    "stats.total": "Wyrażenia",
+    "tab.try": "Wypróbuj!",
+    "tab.demo": "Demo",
+    "tips.label": "Co wypróbować"
   },
   "tr": {
     "meta.title": "Slang.exe — Argo, çözüldü",
@@ -1534,7 +1567,10 @@ window.I18N = {
     "vid.p": "40 saniyelik bir tur: göz atma, çeviri, günün kelimesi, test ve canlı arama.",
     "vid.label": "Slang.exe tanıtım videosu",
     "try.open": "Tam ekran aç",
-    "stats.total": "İfade"
+    "stats.total": "İfade",
+    "tab.try": "Dene!",
+    "tab.demo": "Demo",
+    "tips.label": "Bunları dene"
   },
   "el": {
     "meta.title": "Slang.exe — Η αργκό, αποκωδικοποιημένη",
@@ -1662,7 +1698,10 @@ window.I18N = {
     "vid.p": "Μια περιήγηση 40 δευτερολέπτων: περιήγηση, μετάφραση, η λέξη της ημέρας, το κουίζ και μια ζωντανή αναζήτηση.",
     "vid.label": "Βίντεο επίδειξης του Slang.exe",
     "try.open": "Άνοιγμα σε πλήρη οθόνη",
-    "stats.total": "Εκφράσεις"
+    "stats.total": "Εκφράσεις",
+    "tab.try": "Δοκίμασέ το!",
+    "tab.demo": "Επίδειξη",
+    "tips.label": "Δοκίμασε"
   },
   "uk": {
     "meta.title": "Slang.exe — Сленг, розшифровано",
@@ -1790,7 +1829,10 @@ window.I18N = {
     "vid.p": "40-секундний огляд: перегляд, переклад, слово дня, вікторина і пошук наживо.",
     "vid.label": "Демо-відео Slang.exe",
     "try.open": "Відкрити на весь екран",
-    "stats.total": "Вирази"
+    "stats.total": "Вирази",
+    "tab.try": "Спробувати!",
+    "tab.demo": "Демо",
+    "tips.label": "Що спробувати"
   },
   "ja": {
     "meta.title": "Slang.exe — スラングを、わかりやすく",
@@ -1918,7 +1960,10 @@ window.I18N = {
     "vid.p": "40秒のツアー：一覧、翻訳、今日の単語、クイズ、そしてリアルタイム検索。",
     "vid.label": "Slang.exe のデモ動画",
     "try.open": "全画面で開く",
-    "stats.total": "フレーズ"
+    "stats.total": "フレーズ",
+    "tab.try": "試してみる",
+    "tab.demo": "デモ",
+    "tips.label": "試してみよう"
   },
   "ko": {
     "meta.title": "Slang.exe — 슬랭, 쉽게 풀다",
@@ -2046,7 +2091,10 @@ window.I18N = {
     "vid.p": "40초 둘러보기: 목록 보기, 번역, 오늘의 단어, 퀴즈, 실시간 검색까지.",
     "vid.label": "Slang.exe 데모 영상",
     "try.open": "전체 화면으로 열기",
-    "stats.total": "표현"
+    "stats.total": "표현",
+    "tab.try": "체험하기!",
+    "tab.demo": "데모",
+    "tips.label": "해 볼 만한 것"
   },
   "zh-CN": {
     "meta.title": "Slang.exe — 俚语，一看就懂",
@@ -2174,6 +2222,9 @@ window.I18N = {
     "vid.p": "40 秒快速浏览：浏览词条、翻译、每日一词、测验和实时查询。",
     "vid.label": "Slang.exe 演示视频",
     "try.open": "全屏打开",
-    "stats.total": "个短语"
+    "stats.total": "个短语",
+    "tab.try": "试一试!",
+    "tab.demo": "演示",
+    "tips.label": "试试这些"
   }
 };

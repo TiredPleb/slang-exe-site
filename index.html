@@ -135,19 +135,6 @@
   .stat b { font-size: 26px; line-height: 1; display: flex; align-items: center; gap: 8px; }
   .stat span { font-size: 13px; color: var(--ink-2); }
 
-  /* Phone preview */
-  .preview { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: start; }
-  @media (max-width: 560px) { .preview { grid-template-columns: 1fr; justify-items: center; } }
-  .phone { width: 290px; border: 1px solid var(--ink); background: #111; padding: 10px; border-radius: 30px; box-shadow: 6px 6px 0 rgba(5,5,5,.45); }
-  .phone .screen { border-radius: 21px; overflow: hidden; aspect-ratio: 540 / 1137; background: var(--chrome); position: relative; }
-  .phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: opacity .25s; }
-  .tabs { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-  @media (max-width: 560px) { .tabs { flex-direction: row; flex-wrap: wrap; justify-content: center; } }
-  .tabs .btn { justify-content: flex-start; width: 100%; }
-  @media (max-width: 560px) { .tabs .btn { width: auto; } }
-  .caption { margin-top: 10px; padding: 12px 14px; font-size: 14px; min-height: 84px; }
-  .caption b { display: block; font-size: 12px; font-family: var(--mono); color: var(--brick); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 2px; }
-
   /* Sections */
   section.block { padding: 34px 0; }
   section, #top { scroll-margin-top: 56px; }
@@ -251,27 +238,54 @@
   footer .start { font-weight: 800; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; }
   footer .clock { margin-left: auto; padding: 8px 12px; font-family: var(--mono); }
   footer a { color: var(--ink); }
-  /* Compact hero + showcase */
-  .hero { padding: 18px 0 24px; }
+  /* Compact hero + app window */
+  html, body { overflow-x: clip; }
+  .hero { padding: 16px 0 24px; }
   .hero-pane { padding: 16px 22px; }
-  .hero h1 { font-size: clamp(32px, 6vw, 54px); margin: 0 0 10px; }
-  .hero .lede { font-size: 16px; margin: 0 0 14px; }
-  .stats { grid-template-columns: repeat(5, auto); justify-content: start; gap: 6px; }
-  @media (max-width: 620px) { .stats { grid-template-columns: repeat(3, auto); } }
-  .stat { padding: 6px 10px; flex-direction: row; align-items: center; gap: 8px; }
+  .hero h1 { font-size: clamp(34px, 6vw, 54px); margin: 0 0 8px; }
+  .hero .lede { font-size: 16px; margin: 0 0 12px; max-width: 44em; }
+  .stats { display: flex; flex-wrap: wrap; gap: 6px; }
+  .stat { padding: 6px 10px; flex-direction: row; align-items: center; gap: 7px; }
   .stat b { font-size: 18px; gap: 6px; }
   .stat b svg { width: 20px; height: 15px; }
   .stat span { font-size: 12px; }
   .stat.total { background: var(--gold); }
   .stat.total span { color: var(--ink); font-weight: 700; }
-  .showcase { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 340px); justify-content: center; gap: 28px; margin-top: 22px; align-items: start; }
-  @media (max-width: 800px) { .showcase { grid-template-columns: 1fr; } }
-  .showcase .vid { margin: 0; }
-  h2.mini { font-size: 22px; margin: 0 0 8px; color: var(--light); text-shadow: 2px 2px 0 var(--ink); text-align: center; }
-  .showcase .note { color: #EAF2F5; max-width: 400px; margin-inline: auto; }
-  .showcase .note a { color: #fff; font-weight: 600; }
-  .appframe iframe { height: min(720px, 78vh); }
-  .brand.btn { margin-right: auto; }
+  .showcase { margin: 16px auto 0; max-width: 560px; }
+  .apptabs { display: flex; gap: 6px; padding: 6px; border-bottom: 1px solid var(--ink); }
+  .apptabs .btn { flex: 1; padding: 10px 12px; min-height: 42px; }
+  .apptabs .btn[aria-selected="true"] { background: var(--tram); color: var(--light); }
+  .panel { padding: 8px; }
+  .appframe { max-width: none; padding: 0; border: 1px solid var(--ink); }
+  .appframe iframe { height: min(760px, 76vh); }
+  .tips { margin-top: 8px; padding: 10px 12px; }
+  .tips-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+  .tips-head b { font: 700 12px var(--mono); color: var(--brick); text-transform: uppercase; letter-spacing: .06em; }
+  .tips-nav { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; }
+  .tips-nav .btn { min-height: 30px; padding: 4px 9px; font-size: 11px; }
+  #tip { margin: 0; font-size: 14px; color: var(--ink-2); min-height: 3em; }
+  #tip strong { color: var(--ink); }
+  .panel .note { margin: 8px 4px 2px; color: var(--ink-2); }
+  .panel .note a { color: var(--tram); font-weight: 600; }
+  .panel .vid { max-width: 340px; margin: 0 auto; }
+  .brand.btn { margin-right: auto; padding: 8px 10px; }
+  @media (max-width: 860px) { .topbar nav a.tablink { display: inline-flex; } }
+  @media (max-width: 600px) {
+    .wrap { width: calc(100% - 16px); }
+    .hero { padding: 8px 0 16px; }
+    .hero-pane { padding: 12px 14px; }
+    .hero .lede { font-size: 15px; }
+    .stat { padding: 5px 8px; }
+    section.block { padding: 18px 0; }
+    .sec-head h2 { font-size: 28px; }
+    .sec-head p { font-size: 15px; }
+    .pane { padding: 14px; }
+    .panel { padding: 6px; }
+    .topbar .wrap { gap: 6px; }
+    .topbar nav { gap: 4px; flex-wrap: nowrap; }
+    .topbar nav a.tablink { padding: 8px 10px; font-size: 13px; }
+    .langpick select { max-width: 92px; font-size: 13px; }
+  }
 </style>
 </head>
 <body>
@@ -282,7 +296,8 @@
     <a class="brand btn" href="https://www.tiredpleb.com" title="TiredPleb"><svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" class="shrink-0 inline-block "><rect x="0" y="1" width="16" height="14" fill="#050505"></rect><rect x="1" y="5" width="14" height="9" fill="#D3C4B0"></rect><rect x="1" y="2" width="14" height="3" fill="#C81414"></rect><rect x="12" y="2" width="2" height="2" fill="#DEC02A"></rect><rect x="3" y="7" width="3" height="5" fill="#1D4F7A"></rect><rect x="4" y="8" width="1" height="3" fill="#DEC02A"></rect><rect x="7" y="7" width="6" height="1" fill="#050505"></rect><rect x="7" y="9" width="5" height="1" fill="#5C6064"></rect><rect x="7" y="11" width="4" height="1" fill="#923F2A"></rect></svg> <span class="name">Slang.exe</span></a>
     <nav aria-label="Features" data-i18n-attr="aria-label=nav.features">
       <a class="btn" href="#features" data-i18n="nav.features">Features</a>
-      <a class="btn" href="#try" data-i18n="nav.try">Try it</a>
+      <a class="btn tablink" href="#try" data-i18n="tab.try">Try it!</a>
+      <a class="btn tablink" href="#demo" data-i18n="tab.demo">Demo</a>
       <a class="btn" href="#privacy" data-i18n="nav.privacy">Privacy</a>
       <label class="langpick btn">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
@@ -311,18 +326,24 @@
           </div>
         </div>
       </div>
-    <div class="showcase">
-      <div id="try">
-        <h2 class="mini" data-i18n="try.h2">Try the real app</h2>
-        <div class="appframe outset">
-        <iframe src="app/" title="Slang.exe" loading="lazy" allow="autoplay"></iframe>
+    <div class="window showcase" id="app">
+      <div class="titlebar"><svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" class="shrink-0 inline-block "><rect x="0" y="1" width="16" height="14" fill="#050505"></rect><rect x="1" y="5" width="14" height="9" fill="#D3C4B0"></rect><rect x="1" y="2" width="14" height="3" fill="#C81414"></rect><rect x="12" y="2" width="2" height="2" fill="#DEC02A"></rect><rect x="3" y="7" width="3" height="5" fill="#1D4F7A"></rect><rect x="4" y="8" width="1" height="3" fill="#DEC02A"></rect><rect x="7" y="7" width="6" height="1" fill="#050505"></rect><rect x="7" y="9" width="5" height="1" fill="#5C6064"></rect><rect x="7" y="11" width="4" height="1" fill="#923F2A"></rect></svg> <span>Slang.exe</span><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span></div>
+      <div class="apptabs outset" role="tablist" aria-label="Slang.exe">
+        <button class="btn" type="button" role="tab" id="tab-try" aria-controls="try" aria-selected="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 4l12 8-12 8z"/></svg><span data-i18n="tab.try">Try it!</span></button>
+        <button class="btn" type="button" role="tab" id="tab-demo" aria-controls="demo" aria-selected="false" tabindex="-1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 9h18M3 15h18M8 5v4M16 5v4M8 15v4M16 15v4"/></svg><span data-i18n="tab.demo">Demo</span></button>
       </div>
+      <div class="panel" id="try" role="tabpanel" aria-labelledby="tab-try">
+        <div class="appframe"><iframe src="app/" title="Slang.exe" loading="lazy" allow="autoplay"></iframe></div>
+        <div class="tips inset" aria-live="polite">
+          <div class="tips-head"><b data-i18n="tips.label">Things to try</b><span class="tips-nav"><button class="btn small" type="button" id="tip-prev" aria-label="Previous">&#9664;</button><span id="tip-n" class="mono">1/7</span><button class="btn small" type="button" id="tip-next" aria-label="Next">&#9654;</button></span></div>
+          <p id="tip"><strong></strong> <span></span></p>
+        </div>
         <p class="note"><span data-i18n="try.note">Studio voices play where they're ready; otherwise your browser reads the word aloud. Saved words stay in this browser.</span> <a href="app/" target="_blank" rel="noopener" data-i18n="try.open">Open it full screen</a> ↗</p>
       </div>
-      <figure class="window vid" id="demo">
-        <div class="titlebar" data-i18n="vid.h2">See it in action</div>
-        <div class="inset"><video src="demo.mp4" poster="demo-poster.jpg" controls playsinline preload="none" width="720" height="1280" data-i18n-attr="aria-label=vid.label" aria-label="Slang.exe demo video"></video></div>
-      </figure>
+      <div class="panel" id="demo" role="tabpanel" aria-labelledby="tab-demo" hidden>
+        <div class="vid"><video src="demo.mp4" poster="demo-poster.jpg" controls playsinline preload="none" width="720" height="1280" data-i18n-attr="aria-label=vid.label" aria-label="Slang.exe demo video"></video></div>
+        <p class="note" data-i18n="vid.p">A 40-second tour: browsing, translating, the daily word, the quiz and a live lookup.</p>
+      </div>
     </div>
   </div>
   </section>
@@ -343,20 +364,6 @@
         <article class="window feature"><div class="titlebar">daily.exe</div><div class="pane inset"><h3 data-i18n="f6.h">Word of the day</h3><p data-i18n="f6.p">A fresh pick every day, from every region or just the one you're learning. Shuffle if you want another.</p></div></article>
         <article class="window feature"><div class="titlebar">quiz.exe</div><div class="pane inset"><h3 data-i18n="f7.h">Quiz yourself</h3><p data-i18n="f7.p">Six to ten rounds on easy, medium or hard. Match the meaning, name the polite equivalent, guess from an audio clue or fill in the blank.</p></div></article>
         <article class="window feature"><div class="titlebar">saved.exe</div><div class="pane inset"><h3 data-i18n="f8.h">Save words, add notes</h3><p data-i18n="f8.p">Bookmark entries and jot down your own sentences. Everything stays on your phone.</p></div></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="screens">
-    <div class="wrap">
-      <div class="preview" aria-label="App preview" data-i18n-attr="aria-label=preview.aria">
-        <div>
-          <div class="phone"><div class="screen"><img id="shot" src="shots/entry.jpg" alt="The blimey entry, showing its IPA, respelling, accent buttons, definition and examples" width="540" height="1137" /></div></div>
-        </div>
-        <div>
-          <div class="tabs" role="tablist" id="tabs" aria-label="App screens" data-i18n-attr="aria-label=tabs.aria"></div>
-          <div class="caption inset" id="caption" aria-live="polite"></div>
-        </div>
       </div>
     </div>
   </section>
@@ -489,42 +496,47 @@ function applyLang(next, save) {
     if (lang === 'en') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang);
     history.replaceState(null, '', u);
   }
-  renderTabs(); showScreen(current);
+  showTip(current);
 }
 
-/* Phone preview */
-const SCREENS = ['entry', 'browse', 'translate', 'chat', 'daily', 'quiz', 'lookup'];
-const tabs = document.getElementById('tabs');
-const shot = document.getElementById('shot');
-const caption = document.getElementById('caption');
-let current = 0, userPicked = false;
-function renderTabs() {
-  tabs.innerHTML = '';
-  SCREENS.forEach((id, i) => {
-    const b = document.createElement('button');
-    b.className = 'btn small'; b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = t('scr.' + id + '.label');
-    b.addEventListener('click', () => { userPicked = true; showScreen(i); });
-    tabs.appendChild(b);
+/* App tabs */
+const TABS = { try: document.getElementById('tab-try'), demo: document.getElementById('tab-demo') };
+const video = document.querySelector('#demo video');
+function selectTab(name, focus) {
+  Object.entries(TABS).forEach(([k, b]) => {
+    const on = k === name;
+    b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    document.getElementById(k).hidden = !on;
   });
+  document.querySelectorAll('.tablink').forEach((a) => a.classList.toggle('sel', a.getAttribute('href') === '#' + name));
+  if (name !== 'demo' && video) video.pause();
+  if (focus) TABS[name].focus();
 }
-function showScreen(i, focus) {
-  current = i;
-  const id = SCREENS[i];
-  shot.src = 'shots/' + id + '.jpg';
-  shot.alt = t('scr.' + id + '.alt');
-  caption.innerHTML = '';
-  const b = document.createElement('b'); b.textContent = t('scr.' + id + '.title');
-  caption.append(b, document.createTextNode(t('scr.' + id + '.text')));
-  [...tabs.children].forEach((el, j) => { el.setAttribute('aria-selected', j === i); el.tabIndex = j === i ? 0 : -1; el.classList.toggle('sel', j === i); });
-  if (focus) tabs.children[i].focus();
-}
-tabs.addEventListener('keydown', (e) => {
-  const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-  if (d) { e.preventDefault(); userPicked = true; showScreen((current + d + SCREENS.length) % SCREENS.length, true); }
+Object.entries(TABS).forEach(([k, b]) => b.addEventListener('click', () => selectTab(k)));
+document.querySelector('.apptabs').addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); selectTab(TABS.try.tabIndex === 0 ? 'demo' : 'try', true); }
 });
-SCREENS.forEach((id) => { const im = new Image(); im.src = 'shots/' + id + '.jpg'; });
+document.querySelectorAll('a[href="#try"], a[href="#demo"]').forEach((a) => a.addEventListener('click', (e) => {
+  e.preventDefault(); const name = a.getAttribute('href').slice(1);
+  selectTab(name); document.getElementById('app').scrollIntoView({ behavior: 'smooth' });
+  history.replaceState(null, '', location.search + '#' + name);
+}));
+if (location.hash === '#demo' || location.hash === '#try') selectTab(location.hash.slice(1));
+
+/* Things to try (cycles under the live app) */
+const TIPS = ['browse', 'entry', 'translate', 'chat', 'daily', 'quiz', 'lookup'];
+let current = 0, userPicked = false;
+function showTip(i) {
+  current = (i + TIPS.length) % TIPS.length;
+  const id = TIPS[current], tip = document.getElementById('tip');
+  tip.querySelector('strong').textContent = t('scr.' + id + '.title') + '.';
+  tip.querySelector('span').textContent = t('scr.' + id + '.text');
+  document.getElementById('tip-n').textContent = (current + 1) + '/' + TIPS.length;
+}
+document.getElementById('tip-prev').addEventListener('click', () => { userPicked = true; showTip(current - 1); });
+document.getElementById('tip-next').addEventListener('click', () => { userPicked = true; showTip(current + 1); });
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  setInterval(() => { if (!userPicked && !document.hidden) showScreen((current + 1) % SCREENS.length); }, 4500);
+  setInterval(() => { if (!userPicked && !document.hidden) showTip(current + 1); }, 6000);
 }
 
 /* Language switching */
