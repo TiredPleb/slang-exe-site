@@ -288,6 +288,17 @@
     .topbar nav { gap: 4px; flex-wrap: nowrap; }
     .langpick select { max-width: 92px; font-size: 13px; }
   }
+  /* Live app: render at a real phone width, scale to fit */
+  .appframe { position: relative; overflow: hidden; background: #3A7D96; }
+  .appframe iframe { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+  .svh-probe { position: fixed; top: 0; left: 0; width: 0; height: 100vh; height: 100svh; visibility: hidden; pointer-events: none; }
+  @media (max-width: 600px) {
+    .showcase { margin-left: -8px; margin-right: -8px; border-left: 0; border-right: 0; box-shadow: none; }
+    #try.panel { padding: 0; }
+    .appframe { border-left: 0; border-right: 0; }
+    #try .tips { margin: 8px 8px 0; }
+    #try .note { margin: 8px 10px 6px; }
+  }
 </style>
 </head>
 <body>
@@ -295,7 +306,7 @@
 
 <header class="topbar outset">
   <div class="wrap">
-    <a class="brand btn" href="https://tiredpleb.com" title="TiredPleb"><img src="tiredpleb-icon.png" width="24" height="24" alt="" style="width:24px;height:24px;image-rendering:pixelated;image-rendering:crisp-edges;flex:none;" /> <span class="name">Slang.exe</span></a>
+    <a class="brand btn" href="https://tiredpleb.com" title="TiredPleb"><img src="tiredpleb-icon.png" width="24" height="24" alt="" style="width:24px;height:24px;flex:none;" /> <span class="name">Slang.exe</span></a>
     <nav aria-label="Features" data-i18n-attr="aria-label=nav.features">
       <a class="btn" href="#features" data-i18n="nav.features">Features</a>
       <a class="btn" href="#privacy" data-i18n="nav.privacy">Privacy</a>
@@ -309,6 +320,7 @@
 </header>
 
 <main id="main">
+  <div class="svh-probe" aria-hidden="true"></div>
   <section class="hero" id="top">
     <div class="wrap">
       <div class="window">
@@ -529,6 +541,32 @@ document.getElementById('tip-next').addEventListener('click', () => { userPicked
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   setInterval(() => { if (!userPicked && !document.hidden) showTip(current + 1); }, 6000);
 }
+
+/* Live app: lay it out like a phone (412px wide) and scale it to the space available */
+(() => {
+  const box = document.querySelector('#try .appframe');
+  const frame = box && box.querySelector('iframe');
+  if (!frame) return;
+  const PHONE_W = 412, probe = document.querySelector('.svh-probe'), bar = document.querySelector('.topbar');
+  let lastW = 0, lastH = 0;
+  function fit() {
+    const w = box.clientWidth; if (!w) return;
+    const vh = probe.offsetHeight || window.innerHeight;
+    const mobile = matchMedia('(max-width: 600px)').matches;
+    const h = Math.round(mobile ? vh - bar.offsetHeight - 4 : Math.min(760, vh * 0.78));
+    if (w === lastW && Math.abs(h - lastH) < 2) return;
+    lastW = w; lastH = h;
+    const vw = Math.max(PHONE_W, w), scale = w / vw;
+    frame.style.width = vw + 'px';
+    frame.style.height = Math.ceil(h / scale) + 'px';
+    frame.style.transform = scale < 1 ? 'scale(' + scale + ')' : 'none';
+    box.style.height = h + 'px';
+  }
+  new ResizeObserver(fit).observe(box);
+  addEventListener('resize', fit);
+  addEventListener('orientationchange', () => setTimeout(fit, 200));
+  fit();
+})();
 
 /* Language switching */
 document.getElementById('lang').addEventListener('change', (ev) => applyLang(ev.target.value, true));
