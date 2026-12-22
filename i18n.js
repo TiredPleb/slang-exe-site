@@ -130,7 +130,8 @@ window.I18N = {
     "tab.try": "Try it!",
     "tab.demo": "Demo",
     "tips.label": "Things to try",
-    "dl.count": "{n} downloads"
+    "dl.count": "{n} downloads",
+    "dl.sizenote": "(includes all audio, works offline)"
   },
   "es-ES": {
     "meta.title": "Slang.exe — El slang inglés, descifrado",
@@ -262,7 +263,8 @@ window.I18N = {
     "tab.try": "Pruébalo!",
     "tab.demo": "Demo",
     "tips.label": "Cosas que probar",
-    "dl.count": "{n} descargas"
+    "dl.count": "{n} descargas",
+    "dl.sizenote": "(incluye todo el audio, funciona sin conexión)"
   },
   "es-MX": {
     "meta.title": "Slang.exe — El slang inglés, descifrado",
@@ -394,7 +396,8 @@ window.I18N = {
     "tab.try": "Pruébalo!",
     "tab.demo": "Demo",
     "tips.label": "Cosas para probar",
-    "dl.count": "{n} descargas"
+    "dl.count": "{n} descargas",
+    "dl.sizenote": "(incluye todo el audio, funciona sin conexión)"
   },
   "pt-BR": {
     "meta.title": "Slang.exe — Gírias em inglês, decifradas",
@@ -526,7 +529,8 @@ window.I18N = {
     "tab.try": "Experimente!",
     "tab.demo": "Demo",
     "tips.label": "Coisas para testar",
-    "dl.count": "{n} downloads"
+    "dl.count": "{n} downloads",
+    "dl.sizenote": "(inclui todo o áudio, funciona offline)"
   },
   "pt-PT": {
     "meta.title": "Slang.exe — O calão em inglês, decifrado",
@@ -658,7 +662,8 @@ window.I18N = {
     "tab.try": "Experimenta!",
     "tab.demo": "Demo",
     "tips.label": "Coisas para experimentar",
-    "dl.count": "{n} transferências"
+    "dl.count": "{n} transferências",
+    "dl.sizenote": "(inclui todo o áudio, funciona offline)"
   },
   "fr": {
     "meta.title": "Slang.exe — L'argot anglais, décodé",
@@ -790,7 +795,8 @@ window.I18N = {
     "tab.try": "Essayer!",
     "tab.demo": "Démo",
     "tips.label": "À essayer",
-    "dl.count": "{n} téléchargements"
+    "dl.count": "{n} téléchargements",
+    "dl.sizenote": "(tout l'audio inclus, fonctionne hors ligne)"
   },
   "de": {
     "meta.title": "Slang.exe — Englischer Slang, entschlüsselt",
@@ -922,7 +928,8 @@ window.I18N = {
     "tab.try": "Ausprobieren!",
     "tab.demo": "Demo",
     "tips.label": "Probier mal",
-    "dl.count": "{n} Downloads"
+    "dl.count": "{n} Downloads",
+    "dl.sizenote": "(mit allen Audiodateien, funktioniert offline)"
   },
   "it": {
     "meta.title": "Slang.exe — Lo slang inglese, decifrato",
@@ -1054,7 +1061,8 @@ window.I18N = {
     "tab.try": "Provalo!",
     "tab.demo": "Demo",
     "tips.label": "Cose da provare",
-    "dl.count": "{n} download"
+    "dl.count": "{n} download",
+    "dl.sizenote": "(include tutto l'audio, funziona offline)"
   },
   "nl": {
     "meta.title": "Slang.exe — Engelse slang, ontcijferd",
@@ -1186,7 +1194,8 @@ window.I18N = {
     "tab.try": "Probeer het!",
     "tab.demo": "Demo",
     "tips.label": "Probeer dit",
-    "dl.count": "{n} downloads"
+    "dl.count": "{n} downloads",
+    "dl.sizenote": "(inclusief alle audio, werkt offline)"
   },
   "sv": {
     "meta.title": "Slang.exe — Slang, avkodad",
@@ -1318,7 +1327,8 @@ window.I18N = {
     "tab.try": "Testa!",
     "tab.demo": "Demo",
     "tips.label": "Saker att testa",
-    "dl.count": "{n} nedladdningar"
+    "dl.count": "{n} nedladdningar",
+    "dl.sizenote": "(allt ljud ingår, fungerar offline)"
   },
   "pl": {
     "meta.title": "Slang.exe — Slang bez tajemnic",
@@ -1450,7 +1460,8 @@ window.I18N = {
     "tab.try": "Wypróbuj!",
     "tab.demo": "Demo",
     "tips.label": "Co wypróbować",
-    "dl.count": "Pobrania: {n}"
+    "dl.count": "Pobrania: {n}",
+    "dl.sizenote": "(zawiera całe audio, działa offline)"
   },
   "tr": {
     "meta.title": "Slang.exe — Argo, çözüldü",
@@ -1582,7 +1593,8 @@ window.I18N = {
     "tab.try": "Dene!",
     "tab.demo": "Demo",
     "tips.label": "Bunları dene",
-    "dl.count": "{n} indirme"
+    "dl.count": "{n} indirme",
+    "dl.sizenote": "(tüm sesler dahil, çevrimdışı çalışır)"
   },
   "el": {
     "meta.title": "Slang.exe — Η αργκό, αποκωδικοποιημένη",
@@ -1714,7 +1726,8 @@ window.I18N = {
     "tab.try": "Δοκίμασέ το!",
     "tab.demo": "Επίδειξη",
     "tips.label": "Δοκίμασε",
-    "dl.count": "Λήψεις: {n}"
+    "dl.count": "Λήψεις: {n}",
+    "dl.sizenote": "(περιλαμβάνει όλο τον ήχο, λειτουργεί εκτός σύνδεσης)"
   },
   "uk": {
     "meta.title": "Slang.exe — Сленг, розшифровано",
@@ -1846,7 +1859,8 @@ window.I18N = {
     "tab.try": "Спробувати!",
     "tab.demo": "Демо",
     "tips.label": "Що спробувати",
-    "dl.count": "Завантажень: {n}"
+    "dl.count": "Завантажень: {n}",
+    "dl.sizenote": "(усе аудіо всередині, працює офлайн)"
   },
   "ja": {
     "meta.title": "Slang.exe — スラングを、わかりやすく",
@@ -1978,7 +1992,8 @@ window.I18N = {
     "tab.try": "試してみる",
     "tab.demo": "デモ",
     "tips.label": "試してみよう",
-    "dl.count": "ダウンロード数: {n}"
+    "dl.count": "ダウンロード数: {n}",
+    "dl.sizenote": "(全音声を収録、オフラインで動作)"
   },
   "ko": {
     "meta.title": "Slang.exe — 슬랭, 쉽게 풀다",
@@ -2110,7 +2125,8 @@ window.I18N = {
     "tab.try": "체험하기!",
     "tab.demo": "데모",
     "tips.label": "해 볼 만한 것",
-    "dl.count": "다운로드 {n}회"
+    "dl.count": "다운로드 {n}회",
+    "dl.sizenote": "(모든 음성 포함, 오프라인 사용 가능)"
   },
   "zh-CN": {
     "meta.title": "Slang.exe — 俚语，一看就懂",
@@ -2242,6 +2258,7 @@ window.I18N = {
     "tab.try": "试一试!",
     "tab.demo": "演示",
     "tips.label": "试试这些",
-    "dl.count": "已下载 {n} 次"
+    "dl.count": "已下载 {n} 次",
+    "dl.sizenote": "（含全部音频，可离线使用）"
   }
 };
