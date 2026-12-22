@@ -229,6 +229,7 @@
   .dlbox .facts { font: 500 14px var(--mono); margin: 12px 0 16px; display: grid; gap: 4px; }
   .dlbox .btn { width: 100%; font-size: 17px; padding: 16px; }
   .dlbox p { font-size: 15px; color: var(--ink-2); }
+  .dlbox .dlcount { display: block; margin: 8px 0 0; padding: 6px 10px; font-size: 13px; color: var(--ink); text-align: center; }
 
   /* Privacy */
   .priv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -319,7 +320,7 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
         <select id="lang" data-i18n-attr="aria-label=nav.lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es-ES" lang="es-ES">Español (España)</option><option value="es-MX" lang="es-MX">Español (México)</option><option value="pt-BR" lang="pt-BR">Português (Brasil)</option><option value="pt-PT" lang="pt-PT">Português (Portugal)</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="nl" lang="nl">Nederlands</option><option value="sv" lang="sv">Svenska</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="el" lang="el">Ελληνικά</option><option value="uk" lang="uk">Українська</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="zh-CN" lang="zh-CN">中文（简体）</option></select>
       </label>
-      <!-- APK hidden for now: <a class="btn primary" href="#download" data-i18n="nav.download">Download</a> -->
+      <a class="btn primary" href="#download" data-i18n="nav.download">Download</a>
     </nav>
   </div>
 </header>
@@ -331,7 +332,7 @@
       <div class="window">
         <div class="titlebar"><svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" class="shrink-0 inline-block "><rect x="0" y="1" width="16" height="14" fill="#050505"></rect><rect x="1" y="5" width="14" height="9" fill="#D3C4B0"></rect><rect x="1" y="2" width="14" height="3" fill="#C81414"></rect><rect x="12" y="2" width="2" height="2" fill="#DEC02A"></rect><rect x="3" y="7" width="3" height="5" fill="#1D4F7A"></rect><rect x="4" y="8" width="1" height="3" fill="#DEC02A"></rect><rect x="7" y="7" width="6" height="1" fill="#050505"></rect><rect x="7" y="9" width="5" height="1" fill="#5C6064"></rect><rect x="7" y="11" width="4" height="1" fill="#923F2A"></rect></svg> <span>Slang.exe — <span data-i18n="hero.win">Read me</span></span></div>
         <div class="pane inset hero-pane">
-          <!-- APK hidden for now: <p class="kicker" data-i18n="hero.kicker">v1.0.4 · Free for Android</p> -->
+          <p class="kicker" data-i18n="hero.kicker">v1.0.6 · Free for Android</p>
           <h1><span data-i18n="hero.h1a">Slang,</span> <span class="hl" data-i18n="hero.h1b">decoded.</span></h1>
           <p class="lede" data-i18n="hero.lede">A pocket dictionary of British, American and Australian slang. Hear every word in the right accent, see it in a real conversation, and find what people say instead in your own language.</p>
           <div class="stats" aria-label="Entries by region" data-i18n-attr="aria-label=stats.aria">
@@ -404,7 +405,6 @@
     </div>
   </section>
 
-  <!-- APK download hidden for now (restore by removing this comment wrapper)
   <section class="block" id="download">
     <div class="wrap">
       <div class="sec-head">
@@ -413,7 +413,7 @@
       </div>
       <div class="dl">
         <ol class="steps">
-          <li class="outset"><div><h3 data-i18n="dl.s1h">Download the app file</h3><p data-i18n="dl.s1p">Tap the download button on your Android phone. You'll get a file called Slang-exe-1.0.4.apk.</p></div></li>
+          <li class="outset"><div><h3 data-i18n="dl.s1h">Download the app file</h3><p data-i18n="dl.s1p">Tap the download button on your Android phone. You'll get a file called Slang-exe-1.0.6.apk.</p></div></li>
           <li class="outset"><div><h3 data-i18n="dl.s2h">Allow the install</h3><p data-i18n="dl.s2p">Open the file. If Android asks, open Settings, allow installs from this source for your browser, then go back.</p></div></li>
           <li class="outset"><div><h3 data-i18n="dl.s3h">Install and open</h3><p data-i18n="dl.s3p">Tap Install, then Open. No account or sign-up needed.</p></div></li>
           <li class="outset"><div><h3 data-i18n="dl.s4h">Updating later</h3><p data-i18n="dl.s4p">Install the new version over the old one. Your saved words, notes and settings carry over. (If you have 1.0.0 or 1.0.1, uninstall it once first.)</p></div></li>
@@ -421,13 +421,14 @@
         <div class="window dlbox">
           <div class="titlebar"><svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" class="shrink-0 inline-block "><rect x="0" y="1" width="16" height="14" fill="#050505"></rect><rect x="1" y="5" width="14" height="9" fill="#D3C4B0"></rect><rect x="1" y="2" width="14" height="3" fill="#C81414"></rect><rect x="12" y="2" width="2" height="2" fill="#DEC02A"></rect><rect x="3" y="7" width="3" height="5" fill="#1D4F7A"></rect><rect x="4" y="8" width="1" height="3" fill="#DEC02A"></rect><rect x="7" y="7" width="6" height="1" fill="#050505"></rect><rect x="7" y="9" width="5" height="1" fill="#5C6064"></rect><rect x="7" y="11" width="4" height="1" fill="#923F2A"></rect></svg> <span><span data-i18n="dl.win">Setup</span> — Slang.exe</span></div>
           <div class="pane inset">
-            <h3>Slang.exe 1.0.4</h3>
+            <h3>Slang.exe 1.0.6</h3>
             <div class="facts">
               <span data-i18n="dl.size">Size</span><span>5.3 MB</span>
               <span data-i18n="dl.needs">Needs</span><span data-i18n="dl.needsv">Android 8.0 or newer</span>
               <span data-i18n="dl.price">Price</span><span data-i18n="dl.pricev">Free, no ads</span>
             </div>
-            <a class="btn primary" id="apk" href="https://github.com/TiredPleb/slang-exe-site/releases/download/v1.0.4/Slang-exe-1.0.4.apk" download data-i18n="dl.btn">Download the APK</a>
+            <a class="btn primary" id="apk" href="https://github.com/TiredPleb/slang-exe-site/releases/download/v1.0.6/Slang-exe-1.0.6.apk" download data-i18n="dl.btn">Download the APK</a>
+            <p class="dlcount inset mono" id="dlcount" hidden></p>
             <p data-i18n="dl.signed">Signed with the Slang.exe release key, so updates install cleanly over each other.</p>
             <p class="mono" style="font-size:12px;word-break:break-all"><span data-i18n="dl.cert">Certificate SHA-256:</span> 80:55:D5:73:9D:52:2C:AE:FD:57:06:B7:35:54:E2:0B:72:2D:F7:12:D0:78:B2:58:AE:9C:31:7E:CA:62:F7:0F</p>
             <p style="margin-bottom:0" data-i18n="dl.ios">On iPhone? There's no iOS version yet, but the demo above works in any browser.</p>
@@ -436,7 +437,6 @@
       </div>
     </div>
   </section>
-  END APK download -->
 
   <section class="block" id="privacy">
     <div class="wrap">
@@ -456,7 +456,7 @@
 <footer class="outset">
   <div class="wrap">
     <a class="start btn" href="https://tiredpleb.com" title="TiredPleb"><svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" class="shrink-0 inline-block "><rect x="0" y="1" width="16" height="14" fill="#050505"></rect><rect x="1" y="5" width="14" height="9" fill="#D3C4B0"></rect><rect x="1" y="2" width="14" height="3" fill="#C81414"></rect><rect x="12" y="2" width="2" height="2" fill="#DEC02A"></rect><rect x="3" y="7" width="3" height="5" fill="#1D4F7A"></rect><rect x="4" y="8" width="1" height="3" fill="#DEC02A"></rect><rect x="7" y="7" width="6" height="1" fill="#050505"></rect><rect x="7" y="9" width="5" height="1" fill="#5C6064"></rect><rect x="7" y="11" width="4" height="1" fill="#923F2A"></rect></svg> Slang.exe</a>
-    <span data-i18n="foot.ver">Version 1.0.4 · Made by TiredPleb</span>
+    <span data-i18n="foot.ver">Version 1.0.6 · Made by TiredPleb</span>
     <a href="#top" data-i18n="foot.top">Back to top</a>
     <span class="clock inset" id="clock" aria-hidden="true">--:--</span>
   </div>
@@ -505,7 +505,7 @@ function applyLang(next, save) {
     if (lang === 'en') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang);
     history.replaceState(null, '', u);
   }
-  showTip(current);
+  showTip(current); renderCount();
 }
 
 /* App tabs */
@@ -571,6 +571,30 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   addEventListener('resize', fit);
   addEventListener('orientationchange', () => setTimeout(fit, 200));
   fit();
+})();
+
+/* APK download counter: sums GitHub release downloads of every .apk; hidden on any error */
+let dlCount = 0;
+function renderCount() {
+  const el = document.getElementById('dlcount'); if (!el) return;
+  if (!(dlCount > 0)) { el.hidden = true; return; }
+  el.textContent = t('dl.count').replace('{n}', dlCount.toLocaleString(lang));
+  el.hidden = false;
+}
+(async () => {
+  const KEY = 'slangexe_dl_count', TTL = 10 * 60 * 1000;
+  try {
+    const c = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+    if (c && c.n > 0 && Date.now() - c.t < TTL) { dlCount = c.n; renderCount(); return; }
+  } catch (e) {}
+  try {
+    const r = await fetch('https://api.github.com/repos/TiredPleb/slang-exe-site/releases?per_page=100', { headers: { Accept: 'application/vnd.github+json' } });
+    if (!r.ok) return;
+    const rels = await r.json(); if (!Array.isArray(rels)) return;
+    let n = 0;
+    for (const rel of rels) for (const a of (rel.assets || [])) if (/\.apk$/i.test(a.name || '')) n += Number(a.download_count) || 0;
+    if (n > 0) { dlCount = n; try { sessionStorage.setItem(KEY, JSON.stringify({ n, t: Date.now() })); } catch (e) {} renderCount(); }
+  } catch (e) {}
 })();
 
 /* Language switching */

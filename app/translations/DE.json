@@ -1,0 +1,3300 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "wie Sand am Meer",
+  "literal": "like sand by the sea",
+  "synonyms": [
+   "an jeder Ecke zu finden",
+   "Massenware",
+   "nichts Besonderes",
+   "dutzendweise"
+  ],
+  "note": "A very common German idiom used to emphasize that something is omnipresent and therefore unremarkable."
+ },
+ "a-doddle": {
+  "equivalent": "ein Kinderspiel",
+  "literal": "a child's game",
+  "synonyms": [
+   "ein Klacks",
+   "ein Spaziergang",
+   "Pillepalle"
+  ],
+  "note": "'Ein Klacks' or 'ein Kinderspiel' are the most common informal ways to say something is an absolute breeze to finish."
+ },
+ "ace": {
+  "equivalent": "rocken",
+  "literal": "to rock",
+  "synonyms": [
+   "mit Bravour bestehen",
+   "einsacken",
+   "einlochen",
+   "abräumen"
+  ],
+  "note": "While 'rocken' can apply to any successful performance, students frequently use 'Ich hab das gerockt' when acing an exam."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "große Klappe, nichts dahinter",
+  "literal": "big mouth, nothing behind it",
+  "synonyms": [
+   "ein Schaumschläger",
+   "ein Dampfplauderer",
+   "nur heiße Luft"
+  ],
+  "note": "Used to describe braggarts who make grand claims without the competence or follow-through to back them up."
+ },
+ "all-nighter": {
+  "equivalent": "eine Nachtschicht einlegen",
+  "literal": "to insert a night shift",
+  "synonyms": [
+   "durchmachen",
+   "die Nacht durchlernen",
+   "durcharbeiten",
+   "eine Nacht durchziehen"
+  ],
+  "note": "While 'durchmachen' is often for partying, 'eine Nachtschicht einlegen' specifically implies pulling an all-nighter for work or revision."
+ },
+ "ankle-biter": {
+  "equivalent": "Hosenmatz",
+  "literal": "trouser lad",
+  "synonyms": [
+   "Knirps",
+   "Stöpsel",
+   "Dreikäsehoch",
+   "Wicht"
+  ],
+  "note": "A playful, slightly old-fashioned term of endearment for very small children."
+ },
+ "arvo": {
+  "equivalent": "heute Nachmittag",
+  "literal": "this afternoon",
+  "synonyms": [
+   "Nachmittag",
+   "später",
+   "nachher"
+  ],
+  "note": "German lacks a specific contracted slang word for 'afternoon', so speakers casually use temporal adverbs like 'nachher' or shorten phrases in text chat."
+ },
+ "ate": {
+  "equivalent": "abgerissen",
+  "literal": "torn down",
+  "synonyms": [
+   "geil abgeliefert",
+   "rasiert",
+   "zerlegt",
+   "gekillt"
+  ],
+  "note": "Originally from concert culture referring to tearing the house down, it is now widely used for outfits or top performances."
+ },
+ "aura": {
+  "equivalent": "Aura",
+  "literal": "aura",
+  "synonyms": [
+   "Ausstrahlung",
+   "Präsenz",
+   "Charisma",
+   "Vibe"
+  ],
+  "note": "The term 'Aura' (and 'Aura-Punkte') was voted Jugendwort des Jahres 2024 in Germany, cementing its mainstream slang status."
+ },
+ "avo": {
+  "equivalent": "Avo",
+  "literal": "shortening of Avocado",
+  "synonyms": [
+   "Avocado",
+   "Butterfrucht",
+   "Alligatorbirne"
+  ],
+  "note": "Younger Germans and foodies frequently adopt the shortened form 'Avo' in modern café culture."
+ },
+ "bail": {
+  "equivalent": "sich verpissen",
+  "literal": "to piss off",
+  "synonyms": [
+   "abhauen",
+   "abspringen",
+   "einen Abgang machen"
+  ],
+  "note": "For leaving an event use 'abhauen'; when backing out of prior plans at short notice, Germans typically say 'abspringen'."
+ },
+ "ballpark-figure": {
+  "equivalent": "die Hausnummer",
+  "literal": "house number",
+  "synonyms": [
+   "der Daumenwert",
+   "die Pi-mal-Daumen-Zahl",
+   "der Richtwert"
+  ],
+  "note": "Asking for 'eine Hausnummer' is the standard informal business colloquialism for a rough, estimated range or number."
+ },
+ "banter": {
+  "equivalent": "Neckerei",
+  "literal": "teasing",
+  "synonyms": [
+   "Frotzelei",
+   "Aufzieherei",
+   "Gefrotzel",
+   "Sprücheklopfen"
+  ],
+  "note": "While 'Banter' has entered German youth slang directly, terms like 'Frotzelei' capture the playful, affectionate teasing among friends."
+ },
+ "barbie": {
+  "equivalent": "Grillerchen",
+  "literal": "little barbecue",
+  "synonyms": [
+   "Grillabend",
+   "Grillfest",
+   "Angrillen",
+   "Grillparty"
+  ],
+  "note": "Germans treat 'Grillen' as an essential warm-weather ritual, turning the verb directly into a social concept."
+ },
+ "bare": {
+  "equivalent": "übelst",
+  "literal": "most evilly / extremely",
+  "synonyms": [
+   "voll",
+   "mega",
+   "brutal"
+  ],
+  "note": "Colloquial German youth slang frequently turns dramatic adjectives like 'brutal' or 'übelst' into general intensifiers."
+ },
+ "basic": {
+  "equivalent": "Mainstream",
+  "literal": "mainstream",
+  "synonyms": [
+   "Standard",
+   "08/15",
+   "spießig",
+   "Stangenware"
+  ],
+  "note": "'08/15' (null-acht-fünfzehn) is the quintessentially German idiomatic expression for generic, conformist, or uninspired things."
+ },
+ "beat": {
+  "equivalent": "platt",
+  "literal": "flat",
+  "synonyms": [
+   "kaputt",
+   "k.o.",
+   "erledigt",
+   "fertig mit der Welt"
+  ],
+  "note": "Widely used to express feeling completely exhausted and out of energy after a long day."
+ },
+ "bet": {
+  "equivalent": "Safe",
+  "literal": "safe (used as 'for sure / deal')",
+  "synonyms": [
+   "Fix",
+   "Abgemacht",
+   "Läuft"
+  ],
+  "note": "Youth slang frequently uses the Anglicism 'Safe' or the classic 'Läuft' as an enthusiastic one-word confirmation."
+ },
+ "bevvy": {
+  "equivalent": "ein Helles",
+  "literal": "a light beer",
+  "synonyms": [
+   "Bierchen",
+   "Kühles Blondes",
+   "Feierabendbier"
+  ],
+  "note": "Diminutives like 'Bierchen' or regional beer styles like 'ein Helles' evoke the friendly, relaxed British 'bevvy' culture."
+ },
+ "big-whoop": {
+  "equivalent": "Na und?",
+  "literal": "well and?",
+  "synonyms": [
+   "Wayne interessiert's?",
+   "Großes Kino!",
+   "Kein Ding",
+   "Tolles Ding"
+  ],
+  "note": "Often spoken with a dry, sarcastic shrug to diminish something someone else finds impressive."
+ },
+ "bikkie": {
+  "equivalent": "Keks",
+  "literal": "biscuit / cookie",
+  "synonyms": [
+   "Plätzchen",
+   "Kekslein",
+   "Gebäck"
+  ],
+  "note": "'Keks' is the universal everyday word for crisp biscuits, while 'Plätzchen' specifically evokes holiday baking."
+ },
+ "bite-the-bullet": {
+  "equivalent": "in den sauren Apfel beißen",
+  "literal": "to bite into the sour apple",
+  "synonyms": [
+   "die Zähne zusammenbeißen",
+   "durchziehen",
+   "Kröte schlucken"
+  ],
+  "note": "A ubiquitous German idiom used whenever you must tackle an unpleasant chore or obligation."
+ },
+ "bits-and-bobs": {
+  "equivalent": "Krimskrams",
+  "literal": "odds and ends / bric-a-brac",
+  "synonyms": [
+   "Kinkerlitzchen",
+   "Gedöns",
+   "Schnickschnack"
+  ],
+  "note": "Refers warmly to miscellaneous minor items, knick-knacks, or small errands."
+ },
+ "blimey": {
+  "equivalent": "Ach du meine Güte",
+  "literal": "oh you my goodness",
+  "synonyms": [
+   "Donnerwetter",
+   "Alter Falter",
+   "Meine Fresse",
+   "Mensch"
+  ],
+  "note": "'Alter Falter' captures the informal, slightly comical tone of harmless surprise particularly well."
+ },
+ "bloke": {
+  "equivalent": "Typ",
+  "literal": "type",
+  "synonyms": [
+   "Kerl",
+   "Kumpel",
+   "Dude"
+  ],
+  "note": "'Typ' and 'Kerl' are ubiquitous everyday terms for any ordinary guy on the street."
+ },
+ "bludger": {
+  "equivalent": "Drückeberger",
+  "literal": "one who dodges or presses away",
+  "synonyms": [
+   "Faulpelz",
+   "Schmarotzer",
+   "Nullbock-Typ",
+   "Faulenzer"
+  ],
+  "note": "Carries the distinct connotation of someone who deliberately slacks off and avoids responsibility while others do the work."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "zack, fertig",
+  "literal": "zap, done",
+  "synonyms": [
+   "und die Sache hat sich",
+   "schon erledigt",
+   "fertig ist die Laube",
+   "und gut ist"
+  ],
+  "note": "Snappy and universally understood across German regions when summing up a straightforward fix."
+ },
+ "bodge": {
+  "equivalent": "pfuschen",
+  "literal": "to botch",
+  "synonyms": [
+   "hinpfuschen",
+   "zusammenfrickeln",
+   "hinwursten"
+  ],
+  "note": "A botched repair is often referred to as 'Pfusch' or 'Gepfusche'."
+ },
+ "bonkers": {
+  "equivalent": "bekloppt",
+  "literal": "tapped / bonked",
+  "synonyms": [
+   "durchgeknallt",
+   "meschugge",
+   "plemplem",
+   "bescheuert"
+  ],
+  "note": "Both 'bekloppt' and 'durchgeknallt' convey a goofy, non-clinical sense of craziness that fits funny or absurd antics."
+ },
+ "bottle-o": {
+  "equivalent": "Späti",
+  "literal": "late-shop (short for Spätkauf)",
+  "synonyms": [
+   "Getränkemarkt",
+   "Trinkhalle",
+   "Büdchen",
+   "Kiosk"
+  ],
+  "note": "While 'Getränkemarkt' is a dedicated drinks superstore, urban night-time booze shopping revolves around the beloved 'Späti' or 'Büdchen'."
+ },
+ "bougie": {
+  "equivalent": "schickimicki",
+  "literal": "fancy / pseudo-posh",
+  "synonyms": [
+   "versnobt",
+   "nobel",
+   "abgehoben"
+  ],
+  "note": "'Schickimicki' playfully mocks trendy, upscale attitudes and excessive status-conscious lifestyle choices."
+ },
+ "brain-rot": {
+  "equivalent": "Gehirnfäule",
+  "literal": "brain rot",
+  "synonyms": [
+   "Brainrot",
+   "Hirnverbranntheit",
+   "Verblödung",
+   "Reizüberflutung"
+  ],
+  "note": "Younger speakers use the direct loanword 'Brainrot', while literal calques like 'Gehirnfäule' or older terms like 'Verblödung' describe the same cognitive doomscrolling fog."
+ },
+ "break-a-leg": {
+  "equivalent": "Hals- und Beinbruch!",
+  "literal": "neck and leg break!",
+  "synonyms": [
+   "Toi, toi, toi!",
+   "Viel Erfolg!",
+   "Daumen drücken"
+  ],
+  "note": "Traditionally shouted to ward off bad luck before exams, sporting events, or stage performances."
+ },
+ "brekkie": {
+  "equivalent": "Frühstückchen",
+  "literal": "little breakfast",
+  "synonyms": [
+   "Morgenmampf",
+   "Frühstück",
+   "Frühschoppen"
+  ],
+  "note": "While standard 'Frühstück' is dominant, adding the diminutive '-chen' gives it a playful, cozy breakfast vibe."
+ },
+ "brew": {
+  "equivalent": "ein Kännchen Tee",
+  "literal": "a small pot of tea",
+  "synonyms": [
+   "Tässchen Tee",
+   "Ostfriesentee",
+   "Aufguss"
+  ],
+  "note": "While Germans drink more coffee, tea culture thrives in East Frisia with strong, milky rituals akin to a British cuppa."
+ },
+ "broke": {
+  "equivalent": "pleite",
+  "literal": "bankrupt / broke",
+  "synonyms": [
+   "blank",
+   "abgebrannt",
+   "flüssig wie eine Brezel"
+  ],
+  "note": "Extremely common in casual conversation among students and friends when turning down pricey plans."
+ },
+ "brolly": {
+  "equivalent": "Knirps",
+  "literal": "little fellow (originally a brand name for pocket umbrellas)",
+  "synonyms": [
+   "Regenschirm",
+   "Paraplü",
+   "Schirm"
+  ],
+  "note": "'Knirps' specifically denotes a collapsible umbrella, while dialectal terms like 'Paraplü' are used in southern areas."
+ },
+ "brownie-points": {
+  "equivalent": "Pluspunkte",
+  "literal": "plus points",
+  "synonyms": [
+   "Gummipunkte",
+   "Sympathiepunkte",
+   "Bonuspunkte"
+  ],
+  "note": "'Gummipunkte' (rubber points) captures the imaginary, slightly patronizing nature of brownie points best, though 'Pluspunkte' is universally used."
+ },
+ "buck": {
+  "equivalent": "Tacken",
+  "literal": "notch / peg, colloquial for coin or euro",
+  "synonyms": [
+   "Mücken",
+   "Kröten",
+   "Schleifen"
+  ],
+  "note": "Used informally to count euros roughly, as in 'das kostet gerade mal zehn Tacken'."
+ },
+ "bucket-list": {
+  "equivalent": "Löffelliste",
+  "literal": "spoon list (from 'den Löffel abgeben' = to kick the bucket)",
+  "synonyms": [
+   "Bucketlist",
+   "To-do-Liste fürs Leben",
+   "Dinge, die man getan haben muss"
+  ],
+  "note": "While 'Löffelliste' is the clever German idiom based on dying, the anglicism 'Bucketlist' is equally ubiquitous."
+ },
+ "bummed": {
+  "equivalent": "geknickt",
+  "literal": "bent/creased",
+  "synonyms": [
+   "abgefuckt",
+   "bedient",
+   "down",
+   "gefrustet"
+  ],
+  "note": "'Geknickt' captures mild, crestfallen disappointment, whereas 'bedient sein' leans more into annoyed exasperation."
+ },
+ "bummer": {
+  "equivalent": "Echtes Pech",
+  "literal": "real bad luck",
+  "synonyms": [
+   "Schade",
+   "Dumm gelaufen",
+   "Mist"
+  ],
+  "note": "Communicates everyday sympathy for an annoying inconvenience without sounding overly tragic."
+ },
+ "bussin": {
+  "equivalent": "schmeckt übelst",
+  "literal": "tastes evilly good",
+  "synonyms": [
+   "übelst lecker",
+   "derbe geil",
+   "geht hart",
+   "Gourmet shit"
+  ],
+  "note": "In German youth culture, intensifiers like 'übelst' or 'brutal' combined with food descriptors convey the same energy."
+ },
+ "butty": {
+  "equivalent": "die Stulle",
+  "literal": "open-faced or buttered slice of bread",
+  "synonyms": [
+   "die Bemme",
+   "das belegte Brötchen",
+   "die Knifte",
+   "die Schnitte"
+  ],
+  "note": "Commonly used in northern and eastern Germany to refer affectionately to a simple, hearty sandwich."
+ },
+ "buzzkill": {
+  "equivalent": "die Spaßbremse",
+  "literal": "the fun-brake",
+  "synonyms": [
+   "der Spielverderber",
+   "die Stimmungskanone im Minus",
+   "der Partyschreck"
+  ],
+  "note": "Refers universally to anyone whose negative attitude halts everyone else's good time."
+ },
+ "call-shotgun": {
+  "equivalent": "vorne sitzen rufen",
+  "literal": "to shout sitting in front",
+  "synonyms": [
+   "Beifahrer!",
+   "Erster!",
+   "Shotgun rufen"
+  ],
+  "note": "Calling 'Beifahrer!' or 'Vorne!' is traditional in German, though younger generations increasingly just shout 'Shotgun!'."
+ },
+ "cark-it": {
+  "equivalent": "den Geist aufgeben",
+  "literal": "to give up the ghost",
+  "synonyms": [
+   "die Grätsche machen",
+   "verrecken",
+   "hopsgehen",
+   "abschmieren"
+  ],
+  "note": "Both 'den Geist aufgeben' and 'die Grätsche machen' are applied equally to people dying and machines breaking down completely."
+ },
+ "cash-cow": {
+  "equivalent": "die Melkkuh",
+  "literal": "the milking cow",
+  "synonyms": [
+   "Geldesel",
+   "Goldgrube",
+   "Cashcow",
+   "Geldquelle"
+  ],
+  "note": "'Melkkuh' is commonly used in business and journalism to describe reliable revenue-generating entities."
+ },
+ "caught-in-4k": {
+  "equivalent": "auf frischer Tat ertappt",
+  "literal": "caught in the fresh act",
+  "synonyms": [
+   "in 4K erwischt",
+   "hopps genommen",
+   "überführt",
+   "gecrasht"
+  ],
+  "note": "Youth often say 'in 4K erwischt' or 'hopps genommen', putting a modern spin on the traditional idiom for being unambiguously caught red-handed."
+ },
+ "cheeky": {
+  "equivalent": "frech",
+  "literal": "insolent / sassy",
+  "synonyms": [
+   "vorlaut",
+   "dreist",
+   "schelmisch",
+   "keck"
+  ],
+  "note": "While 'frech' can mean genuinely rude, tone of voice easily turns it into an affectionate, cheeky compliment."
+ },
+ "cheerio": {
+  "equivalent": "Tschüssi!",
+  "literal": "bye-bye (diminutive)",
+  "synonyms": [
+   "Tschau!",
+   "Mach's gut!",
+   "Bis dann!",
+   "Servus!"
+  ],
+  "note": "A cheerful, lightweight parting phrase common among friends and colleagues across Germany."
+ },
+ "cheesed-off": {
+  "equivalent": "angefressen",
+  "literal": "partially eaten into / vexed",
+  "synonyms": [
+   "genervt",
+   "angepisst",
+   "bedient",
+   "frustriert"
+  ],
+  "note": "Captures a distinct mixture of quiet irritation and utter exasperation with someone or something."
+ },
+ "cheesy": {
+  "equivalent": "kitschig",
+  "literal": "kitsch-like",
+  "synonyms": [
+   "schmalzig",
+   "platt",
+   "abgedroschen",
+   "schnulzig"
+  ],
+  "note": "'Kitschig' is the quintessential German descriptor for sentimental or cheap clichés in movies, gifts, or romantic gestures."
+ },
+ "chefs-kiss": {
+  "equivalent": "erste Sahne",
+  "literal": "first cream / top cream",
+  "synonyms": [
+   "Gourmet",
+   "ein Gedicht",
+   "Zucker",
+   "einfach perfekt"
+  ],
+  "note": "'Erste Sahne' and 'ein Gedicht' are expressive everyday German ways to praise something as flawlessly executed."
+ },
+ "cheugy": {
+  "equivalent": "uncool",
+  "literal": "uncool / outdated",
+  "synonyms": [
+   "voll out",
+   "cringe",
+   "aus der Zeit gefallen"
+  ],
+  "note": "Used by Gen Z Germans to describe slightly cringe, try-hard, or past-their-prime millennial aesthetic choices."
+ },
+ "chill": {
+  "equivalent": "chillen",
+  "literal": "to chill",
+  "synonyms": [
+   "entspannt",
+   "gechillt",
+   "locker",
+   "abhängen"
+  ],
+  "note": "Borrowed from English decades ago, 'chillen' is now fully integrated into everyday German youth and casual speech."
+ },
+ "chill-out": {
+  "equivalent": "chill mal",
+  "literal": "chill once / calm down",
+  "synonyms": [
+   "komm mal runter",
+   "mach dir keinen Kopf",
+   "entspann dich"
+  ],
+  "note": "Widely adopted by younger speakers to advise someone to relax, breathe, and not escalate minor drama."
+ },
+ "chinwag": {
+  "equivalent": "das Pläuschchen",
+  "literal": "little cozy chat",
+  "synonyms": [
+   "der Kaffeeklatsch",
+   "das Schwätzchen",
+   "der Ratsch",
+   "die Quatschrunde"
+  ],
+  "note": "Affectionate and diminutive, often paired with the verb 'halten' ('ein Pläuschchen halten')."
+ },
+ "chock-a-block": {
+  "equivalent": "rappelvoll",
+  "literal": "rattle-full",
+  "synonyms": [
+   "proppenvoll",
+   "knallvoll",
+   "brechend voll"
+  ],
+  "note": "Prefixes like 'rappel-' or 'proppen-' are standard colloquial intensifiers to describe crowded venues or bursting schedules."
+ },
+ "chockers": {
+  "equivalent": "rappelvoll",
+  "literal": "rattle-full",
+  "synonyms": [
+   "brechend voll",
+   "proppevoll",
+   "gerammelt voll",
+   "knackevoll"
+  ],
+  "note": "Very common and lively adjective used to describe venues, trains, or events packed to the brim."
+ },
+ "chook": {
+  "equivalent": "Hähnchen",
+  "literal": "little rooster",
+  "synonyms": [
+   "Broiler",
+   "Gockel",
+   "Huhn",
+   "Hendel"
+  ],
+  "note": "Regional variations abound, with 'Broiler' popular in eastern Germany and 'Hendel' in the south."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "blau machen",
+  "literal": "to make blue",
+  "synonyms": [
+   "krankfeiern",
+   "schwänzen",
+   "einen Lenz machen"
+  ],
+  "note": "'Blau machen' and 'krankfeiern' are the exact cultural equivalents for calling in sick when perfectly healthy."
+ },
+ "chuffed": {
+  "equivalent": "aus dem Häuschen sein",
+  "literal": "to be out of the little house",
+  "synonyms": [
+   "sich mega freuen",
+   "stolz wie Bolle sein",
+   "überglücklich sein",
+   "happy sein"
+  ],
+  "note": "'Stolz wie Bolle' specifically captures that quaint, quiet local pride reminiscent of British speech."
+ },
+ "chump-change": {
+  "equivalent": "Peanuts",
+  "synonyms": [
+   "Kleingeld",
+   "Kröten",
+   "Taschengeld",
+   "ein Appel und ein Ei"
+  ],
+  "note": "Ever since a famous German banking scandal, 'Peanuts' is widely understood in German colloquial speech alongside 'ein Appel und ein Ei'."
+ },
+ "clap-back": {
+  "equivalent": "Konter",
+  "literal": "counter / comeback",
+  "synonyms": [
+   "Retourkutsche",
+   "Schlagfertigkeit",
+   "Gegenschlag"
+  ],
+  "note": "Often used as a verb phrase like 'einen Konter raushauen' when delivering an instant, witty response to criticism."
+ },
+ "cool-beans": {
+  "equivalent": "Klasse!",
+  "literal": "classy / great!",
+  "synonyms": [
+   "Tutti!",
+   "Knorke!",
+   "Mega!",
+   "Prima!"
+  ],
+  "note": "German speakers often use upbeat, slightly quirky exclamations like 'Klasse!' or retro words like 'Knorke!' for this playful vibe."
+ },
+ "cop-out": {
+  "equivalent": "die faule Ausrede",
+  "literal": "the lazy excuse",
+  "synonyms": [
+   "der Notausgang",
+   "das Einknicken",
+   "Ausflüchte",
+   "die Billiglösung"
+  ],
+  "note": "Refers to a flimsy justification used to evade accountability or shirk a tough challenge."
+ },
+ "couch-potato": {
+  "equivalent": "Couchpotato",
+  "literal": "couch potato (borrowed into German)",
+  "synonyms": [
+   "Stubenhocker",
+   "Faulpelz",
+   "Sofahocker"
+  ],
+  "note": "Directly borrowed and treated as a masculine noun ('der Couchpotato'), sitting alongside classic terms like 'Stubenhocker'."
+ },
+ "cozzie": {
+  "equivalent": "Badezeug",
+  "literal": "bath stuff",
+  "synonyms": [
+   "Badesachen",
+   "Badeklamotten",
+   "Schwimmzeug",
+   "Badehose"
+  ],
+  "note": "'Badezeug' or 'Badesachen' serves as the standard casual catch-all for swimwear, regardless of whether it refers to trunks, a swimsuit, or a bikini."
+ },
+ "cracking": {
+  "equivalent": "Spitze",
+  "literal": "tip / summit",
+  "synonyms": [
+   "erste Sahne",
+   "klasse",
+   "mega",
+   "eins a"
+  ],
+  "note": "'Erste Sahne' (first cream) perfectly reflects that charming, high-grade colloquial praise."
+ },
+ "cram": {
+  "equivalent": "ochsen",
+  "literal": "to ox / to drudge",
+  "synonyms": [
+   "pauken",
+   "büffeln",
+   "durchackern"
+  ],
+  "note": "'Pauken' and 'büffeln' are traditional university staples, while 'ochsen' highlights intensive, relentless last-minute grinding."
+ },
+ "crash": {
+  "equivalent": "einpennen",
+  "literal": "to fall asleep suddenly",
+  "synonyms": [
+   "wegknicken",
+   "abkratzen",
+   "unterkriechen",
+   "pennen"
+  ],
+  "note": "Can refer both to passing out asleep ('sofort einpennen') or crashing on someone's couch ('bei dir pennen')."
+ },
+ "cream-crackered": {
+  "equivalent": "platt",
+  "literal": "flat",
+  "synonyms": [
+   "kaputt",
+   "hinüber",
+   "gerädert",
+   "fertig mit der Welt"
+  ],
+  "note": "A very common informal way to say you are completely exhausted or drained."
+ },
+ "cringe": {
+  "equivalent": "fremdschämen",
+  "literal": "to feel shame on someone else's behalf",
+  "synonyms": [
+   "peinlich",
+   "cringe",
+   "zum Fremdschämen",
+   "unangenehm"
+  ],
+  "note": "While 'cringe' was voted German Youth Word of the Year in 2021, 'Fremdschämen' remains the quintessential cultural concept."
+ },
+ "crook": {
+  "equivalent": "angegriffen",
+  "literal": "attacked / worn down",
+  "synonyms": [
+   "kränklich",
+   "marode",
+   "hinüber",
+   "im Eimer"
+  ],
+  "note": "Informal German often uses 'marode' or 'im Eimer' when something is broken or a person is feeling distinctly unwell and run-down."
+ },
+ "crunch-time": {
+  "equivalent": "die heiße Phase",
+  "literal": "the hot phase",
+  "synonyms": [
+   "der Endspurt",
+   "die Nagelprobe",
+   "die entscheidende Phase",
+   "die Zitterpartie"
+  ],
+  "note": "Ubiquitous in office culture, university study periods, and sports to signify peak deadline pressure."
+ },
+ "cuppa": {
+  "equivalent": "ein Tässchen",
+  "literal": "a little cup",
+  "synonyms": [
+   "ein Heißgetränk",
+   "ein Schluck",
+   "Käffchen",
+   "Tässchen Tee"
+  ],
+  "note": "Germans love diminutive suffixes for comfort drinks, frequently suggesting a cozy 'Käffchen' or 'Tässchen Tee'."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "zur Sache kommen",
+  "literal": "to come to the matter",
+  "synonyms": [
+   "Tacheles reden",
+   "Butter bei die Fische geben",
+   "auf den Punkt kommen"
+  ],
+  "note": "Commonly used in both informal chats and business discussions to speed things along."
+ },
+ "daggy": {
+  "equivalent": "uncool",
+  "literal": "uncool",
+  "synonyms": [
+   "schlunzig",
+   "altbacken",
+   "gammelig",
+   "unmodern"
+  ],
+  "note": "'Schlunzig' captures the scruffy, slightly lazy physical aspect, while 'altbacken' hits the out-of-style nuance."
+ },
+ "deadset": {
+  "equivalent": "echt jetzt",
+  "literal": "really now",
+  "synonyms": [
+   "ungelogen",
+   "im Ernst",
+   "ohne Scheiß",
+   "todsicher"
+  ],
+  "note": "Used as an exclamation or conversational check meaning 'Are you serious?' or 'No lie!'"
+ },
+ "debbie-downer": {
+  "equivalent": "Spielverderber",
+  "literal": "game spoiler",
+  "synonyms": [
+   "Stimmungskiller",
+   "Spaßbremse",
+   "Miesmacher",
+   "Schwarzmaler"
+  ],
+  "note": "'Spaßbremse' (literally 'fun brake') is the go-to punchy modern slang term for someone ruining the atmosphere."
+ },
+ "delulu": {
+  "equivalent": "realitätsfern",
+  "literal": "far from reality",
+  "synonyms": [
+   "delulu",
+   "verpeilt",
+   "in einer Scheinwelt leben",
+   "Wunschdenken haben"
+  ],
+  "note": "Imported straight via TikTok into German youth culture, though older generations might describe it as 'in seiner eigenen Welt leben'."
+ },
+ "devo": {
+  "equivalent": "am Boden zerstört",
+  "literal": "destroyed on the ground",
+  "synonyms": [
+   "fertig mit der Welt",
+   "geknickt",
+   "down",
+   "am Ende"
+  ],
+  "note": "Colloquially, Germans describe feeling deeply gutted or heartbroken as being 'fertig mit der Welt' or 'geknickt'."
+ },
+ "dibs": {
+  "equivalent": "Erster!",
+  "literal": "First!",
+  "synonyms": [
+   "Meins!",
+   "geklafft",
+   "besetzt"
+  ],
+  "note": "Shouted aloud casually among friends to claim the front seat, a snack, or first turn."
+ },
+ "diss": {
+  "equivalent": "dissen",
+  "literal": "to diss",
+  "synonyms": [
+   "runtermachen",
+   "fertigmachen",
+   "anpöbeln",
+   "disqualifizieren"
+  ],
+  "note": "Adapted directly into a regular German verb ('dissen') via 1990s hip-hop culture, used across all youth registers."
+ },
+ "dodgy": {
+  "equivalent": "suspekt",
+  "literal": "suspect / suspicious",
+  "synonyms": [
+   "schattig",
+   "faul",
+   "schräg",
+   "nicht geheuer"
+  ],
+  "note": "Colloquially, Germans often describe shady things as 'nicht ganz geheuer' or simply 'faul' (rotten)."
+ },
+ "dogs-dinner": {
+  "equivalent": "der Sauhaufen",
+  "literal": "sow heap",
+  "synonyms": [
+   "das Chaos",
+   "der Saustall",
+   "der Trümmerhaufen",
+   "das Durcheinander"
+  ],
+  "note": "Used informally to describe either a messy situation, shoddy work, or an unruly group."
+ },
+ "doomscrolling": {
+  "equivalent": "Doomscrollen",
+  "literal": "doomscrolling (loanword)",
+  "synonyms": [
+   "Untergangs-Scrollen",
+   "sich im Newsfeed verbeißen",
+   "Katastrophen-Bingeing"
+  ],
+  "note": "Directly borrowed into modern German conversational usage and conjugated like any standard weak German verb."
+ },
+ "doona": {
+  "equivalent": "Bettdecke",
+  "literal": "bed blanket",
+  "synonyms": [
+   "Plumeau",
+   "Daunendecke",
+   "Oberbett"
+  ],
+  "note": "'Bettdecke' is universally understood, whereas regional terms like 'Plumeau' specifically refer to puffy down duvets."
+ },
+ "dope": {
+  "equivalent": "fett",
+  "literal": "fat",
+  "synonyms": [
+   "geil",
+   "krass",
+   "derbe",
+   "mega"
+  ],
+  "note": "Stemming from German hip-hop culture, 'fett' is standard youth slang for something exceptionally cool."
+ },
+ "drongo": {
+  "equivalent": "Trottel",
+  "literal": "clumsy/foolish person",
+  "synonyms": [
+   "Tölpel",
+   "Dussel",
+   "Pfeife",
+   "Depp"
+  ],
+  "note": "A mild colloquial insult applied to someone being clumsy, clumsy-witted, or generally inept."
+ },
+ "drop-the-ball": {
+  "equivalent": "patzen",
+  "literal": "to blunder / make a mess",
+  "synonyms": [
+   "es vergeigen",
+   "Mist bauen",
+   "einen Bock schießen"
+  ],
+  "note": "Carries an informal, self-deprecating or lightly critical tone when someone fumbles a routine responsibility."
+ },
+ "dude": {
+  "equivalent": "Alter",
+  "literal": "old one",
+  "synonyms": [
+   "Digger",
+   "Typ",
+   "Bro",
+   "Keule"
+  ],
+  "note": "Extremely versatile in German casual speak, serving as a greeting, an address among friends, or an exclamation of surprise."
+ },
+ "dumpster-fire": {
+  "equivalent": "Totalschaden",
+  "literal": "total write-off / total loss",
+  "synonyms": [
+   "Vollkatastrophe",
+   "Trümmerhaufen",
+   "Shitshow",
+   "Chaos pur"
+  ],
+  "note": "While 'Totalschaden' originally refers to a totaled car, Germans frequently use it or 'Vollkatastrophe' to describe an utterly mismanaged disaster."
+ },
+ "dunny": {
+  "equivalent": "Klo",
+  "literal": "short for Klosett (water closet)",
+  "synonyms": [
+   "Pott",
+   "Örtchen",
+   "Abort",
+   "Donnerbalken"
+  ],
+  "note": "'Klo' is universally understood everyday slang, while 'Donnerbalken' specifically evokes the rustic outdoor latrine feel of an outback dunny."
+ },
+ "earbashing": {
+  "equivalent": "eine Standpauke",
+  "literal": "a stand kettle-drum",
+  "synonyms": [
+   "eine Predigt",
+   "ein Einlauf",
+   "ein Anschiss",
+   "vollquatschen"
+  ],
+  "note": "Refers to getting a stern lecture, while the verb 'jemanden vollquatschen' captures the endless relentless talking aspect."
+ },
+ "easy-peasy": {
+  "equivalent": "kinderleicht",
+  "literal": "child-easy",
+  "synonyms": [
+   "ein Kinderspiel",
+   "pipieinfach",
+   "babyleicht",
+   "ein Klacks"
+  ],
+  "note": "Often used playfully by adults and children alike to emphasize how effortless a task is."
+ },
+ "ends": {
+  "equivalent": "Kiez",
+  "literal": "neighbourhood (originally Berlin dialect)",
+  "synonyms": [
+   "Viertel",
+   "Haubezirke",
+   "Ecke"
+  ],
+  "note": "'Kiez' originated in northern/eastern Germany but is widely understood as one's personal local patch or community."
+ },
+ "era": {
+  "equivalent": "Phase",
+  "literal": "phase",
+  "synonyms": [
+   "Ära",
+   "Film",
+   "Trip",
+   "Kapitel"
+  ],
+  "note": "While 'Ära' is imported directly by Gen Z, 'Phase' or 'auf dem ...-Film sein' are the most natural ways to describe being in a specific personal state or chapter."
+ },
+ "esky": {
+  "equivalent": "Kühlbox",
+  "literal": "cooling box",
+  "synonyms": [
+   "Kühltasche",
+   "Thermobox",
+   "Kühltruhe"
+  ],
+  "note": "The standard portable insulated cooler indispensable for German park picnics and lake trips."
+ },
+ "extra": {
+  "equivalent": "drüber",
+  "literal": "over / over the top",
+  "synonyms": [
+   "übertrieben",
+   "anstrengend",
+   "Drama-Queen",
+   "voll drüber"
+  ],
+  "note": "'Voll drüber' succinctly captures the feeling of someone being too theatrical or excessive."
+ },
+ "faff-around": {
+  "equivalent": "herumtrödeln",
+  "literal": "to dally around",
+  "synonyms": [
+   "rumtändeln",
+   "rumdödeln",
+   "Zeit verplempern",
+   "rumwursteln"
+  ],
+  "note": "'Rumdödeln' and 'rumwursteln' capture the exact chaotic, aimless messing about conveyed by the British original."
+ },
+ "fair-dinkum": {
+  "equivalent": "echt jetzt?",
+  "literal": "really now?",
+  "synonyms": [
+   "im Ernst?",
+   "ohne Witz",
+   "ungelogen",
+   "todsicher"
+  ],
+  "note": "Used as a question or tag to verify whether someone is being completely straight with you."
+ },
+ "fair-go": {
+  "equivalent": "faire Chance",
+  "literal": "fair chance",
+  "synonyms": [
+   "faire Behandlung",
+   "gleiches Recht für alle",
+   "Chancengleichheit"
+  ],
+  "note": "Often used in the phrase 'eine faire Chance geben' to appeal to someone's sense of basic fairness and impartiality."
+ },
+ "fam": {
+  "equivalent": "Brudi",
+  "literal": "little brother",
+  "synonyms": [
+   "Digga",
+   "Atze",
+   "Broski",
+   "meine Leute"
+  ],
+  "note": "'Brudi' or 'Digga' are the quintessential German casual terms of endearment for one's tight circle or friend."
+ },
+ "fender-bender": {
+  "equivalent": "der Blechschaden",
+  "literal": "tin / sheet-metal damage",
+  "synonyms": [
+   "der Bagatellschaden",
+   "der Rempler",
+   "der Parkrempler",
+   "der Ditscher"
+  ],
+  "note": "Used colloquially to describe a minor road accident where only the bodywork suffers superficial damage."
+ },
+ "finna": {
+  "equivalent": "dabei sein zu",
+  "literal": "to be in the process of",
+  "synonyms": [
+   "im Begriff sein",
+   "drauf und dran sein",
+   "gleich",
+   "am Start sein"
+  ],
+  "note": "German usually indicates immediate intent adverbially with 'gleich' (right now) or periphrastically rather than via a single slang contraction."
+ },
+ "fit": {
+  "equivalent": "heiß",
+  "literal": "hot",
+  "synonyms": [
+   "scharf",
+   "eine Wucht",
+   "ein Leckerbissen",
+   "zum Anbeißen"
+  ],
+  "note": "Used informally to refer to someone who is exceptionally sexually or physically attractive."
+ },
+ "fixer-upper": {
+  "equivalent": "Bastlerobjekt",
+  "literal": "tinkerer object",
+  "synonyms": [
+   "Bruchbude",
+   "Renovierungsfall",
+   "Sanierungsfall",
+   "Handwerkertraum"
+  ],
+  "note": "'Bastlerobjekt' is common in real estate listings, though 'Handwerkertraum' (handyman's dream) is often used ironically."
+ },
+ "flake": {
+  "equivalent": "versetzen",
+  "literal": "to displace / stand up",
+  "synonyms": [
+   "abspringen",
+   "sitzenlassen",
+   "einen Korb geben",
+   "kneifen"
+  ],
+  "note": "Used when someone cancels last minute or leaves you hanging ('Er hat mich versetzt')."
+ },
+ "flat-out": {
+  "equivalent": "im Dauerstress",
+  "literal": "in permanent stress",
+  "synonyms": [
+   "voll im Stress",
+   "auf Hochtouren",
+   "am Rotieren"
+  ],
+  "note": "Commonly heard in workplace and student settings when someone is completely swamped and working at maximum capacity."
+ },
+ "flex": {
+  "equivalent": "flexen",
+  "literal": "to flex (Germanized loan verb)",
+  "synonyms": [
+   "angeben",
+   "auf dicke Hose machen",
+   "protzen",
+   "prahlen"
+  ],
+  "note": "Common among youth and rap culture, seamlessly adapted into regular German verb conjugation."
+ },
+ "fomo": {
+  "equivalent": "Angst, was zu verpassen",
+  "literal": "fear of missing something",
+  "synonyms": [
+   "FOMO",
+   "Torschlusspanik",
+   "Verpassensangst"
+  ],
+  "note": "Younger Germans use the English acronym 'FOMO' directly, while 'Torschlusspanik' carries a similar, slightly broader existential dread."
+ },
+ "footy": {
+  "equivalent": "Fußi",
+  "literal": "diminutive of football",
+  "synonyms": [
+   "Kicken",
+   "Bolzen",
+   "Fußball"
+  ],
+  "note": "Informal and affectionate slang for soccer, frequently paired with verbs as in 'Fußi gucken' (watching footy)."
+ },
+ "freak-out": {
+  "equivalent": "ausrasten",
+  "literal": "to snap out of gear / go berserk",
+  "synonyms": [
+   "durchdrehen",
+   "abgehen",
+   "ausflippen",
+   "die Fassung verlieren"
+  ],
+  "note": "Can indicate intense anger, panic, or uncontainable excitement depending on context."
+ },
+ "full-of-beans": {
+  "equivalent": "voller Tatendrang",
+  "literal": "full of urge to act",
+  "synonyms": [
+   "aufgedreht",
+   "fit wie ein Turnschuh",
+   "voller Energie",
+   "unter Strom"
+  ],
+  "note": "Can indicate positive lively enthusiasm or, when describing kids, being overly hyperactive."
+ },
+ "gaff": {
+  "equivalent": "die Bude",
+  "literal": "booth / hut",
+  "synonyms": [
+   "die Hütte",
+   "das Nest",
+   "die vier Wände",
+   "die Bleibe"
+  ],
+  "note": "A ubiquitous colloquial term among young people for one's apartment or shared flat."
+ },
+ "gatekeeping": {
+  "equivalent": "Gatekeeping",
+  "literal": "gatekeeping",
+  "synonyms": [
+   "nicht gönnen",
+   "geheim halten",
+   "abschotten",
+   "den Club dichtmachen"
+  ],
+  "note": "The verb phrase 'nicht gönnen' (refusing to let others enjoy something) captures the selfish mindset behind gatekeeping."
+ },
+ "gday": {
+  "equivalent": "Moin",
+  "literal": "good (Low German origin)",
+  "synonyms": [
+   "Servus",
+   "Grüß Gott",
+   "Mahlzeit",
+   "Tagchen"
+  ],
+  "note": "Originally northern German, 'Moin' is now widely used nationwide as an all-purpose casual greeting at any time of day."
+ },
+ "ghosting": {
+  "equivalent": "ghosten",
+  "literal": "to ghost (verb)",
+  "synonyms": [
+   "sich totstellen",
+   "abtauchen",
+   "einfach ignorieren",
+   "sitzenlassen"
+  ],
+  "note": "Readily adopted into urban German dating vernacular, alongside classic expressions like 'sich totstellen'."
+ },
+ "give-it-some-welly": {
+  "equivalent": "ordentlich Gas geben",
+  "literal": "to step on the gas properly",
+  "synonyms": [
+   "Dampf machen",
+   "in die Tasten hauen",
+   "sich reinhängen",
+   "Zunder geben"
+  ],
+  "note": "Borrowed from driving culture, this is used broadly for putting in serious effort or boosting speed."
+ },
+ "glow-up": {
+  "equivalent": "krasse Verwandlung",
+  "literal": "insane transformation",
+  "synonyms": [
+   "Glow-Up",
+   "krasser Wandel",
+   "Generalüberholung",
+   "gemausert"
+  ],
+  "note": "'Glow-Up' is the prevailing internet slang, but the traditional idiom 'sich herausputzen' or 'sich gemausert haben' fits the transformation theme."
+ },
+ "gnarly": {
+  "equivalent": "krass",
+  "literal": "blatant / extreme",
+  "synonyms": [
+   "abgefahren",
+   "heftig",
+   "derb"
+  ],
+  "note": "A versatile everyday German slang word that, just like 'gnarly', can mean either amazingly cool or shockingly intense/gross."
+ },
+ "go-getter": {
+  "equivalent": "die Macherin",
+  "literal": "the doer / maker (m: der Macher)",
+  "synonyms": [
+   "der Macher",
+   "das Energiebündel",
+   "die Kanone",
+   "der Überflieger"
+  ],
+  "note": "Carries high praise in both corporate and personal settings for people who take charge and achieve results."
+ },
+ "go-pear-shaped": {
+  "equivalent": "in die Hose gehen",
+  "literal": "to go into the trousers",
+  "synonyms": [
+   "schiefgehen",
+   "den Bach runtergehen",
+   "nach hinten losgehen",
+   "vor die Wand fahren"
+  ],
+  "note": "Extremely common everyday idiom for plans that go sideways or fail unexpectedly."
+ },
+ "goat": {
+  "equivalent": "der Größte aller Zeiten",
+  "literal": "the greatest of all times",
+  "synonyms": [
+   "GOAT",
+   "Legende",
+   "der absolute Boss",
+   "Ausnahmetalent"
+  ],
+  "note": "The acronym 'GOAT' has entered German internet and sports culture unchanged, alongside calling someone a straight 'Legende'."
+ },
+ "gobby": {
+  "equivalent": "vorlaut",
+  "literal": "forward-loud",
+  "synonyms": [
+   "großmäulig",
+   "frech",
+   "vorwitzig",
+   "vorpreschend"
+  ],
+  "note": "Describes someone, often younger, who talks back or speaks cheekily without restraint."
+ },
+ "gobsmacked": {
+  "equivalent": "baff sein",
+  "literal": "to be baffled / flabbergasted",
+  "synonyms": [
+   "platt sein",
+   "sprachlos sein",
+   "vom Hocker gehauen sein",
+   "aus allen Wolken fallen"
+  ],
+  "note": "'Völlig platt sein' perfectly mirrors the jaw-dropping shock and speechlessness of being gobsmacked."
+ },
+ "gormless": {
+  "equivalent": "verpeilt",
+  "synonyms": [
+   "dösig",
+   "begriffsstutzig",
+   "planlos"
+  ],
+  "note": "Everyday German for someone clueless and slow on the uptake."
+ },
+ "grog": {
+  "equivalent": "Sprit",
+  "literal": "fuel / spirits",
+  "synonyms": [
+   "Allohol",
+   "Stoff",
+   "Suff",
+   "Geistiges"
+  ],
+  "note": "Widely used across German regions to refer informally to any kind of alcoholic drink, especially when drinking heavily."
+ },
+ "grub": {
+  "equivalent": "die Spachtel",
+  "literal": "putty knife / scraper (slang for mouth/filling food)",
+  "synonyms": [
+   "das Futter",
+   "die Mampfe",
+   "die Verpflegung",
+   "die Schonkost"
+  ],
+  "note": "'Futter' and related food slang are common ways to refer to filling, straightforward everyday eats."
+ },
+ "gutted": {
+  "equivalent": "am Boden zerstört",
+  "literal": "destroyed on the floor",
+  "synonyms": [
+   "fertig mit der Welt",
+   "geknickt",
+   "bedient",
+   "gefrustet"
+  ],
+  "note": "'Geknickt' works well for mild-to-moderate deflation, while 'fertig mit der Welt' matches the dramatic weight of being gutted."
+ },
+ "hang-out": {
+  "equivalent": "abhängen",
+  "literal": "to hang down",
+  "synonyms": [
+   "chillen",
+   "rumhängen",
+   "gammeln"
+  ],
+  "note": "Extremely common among youth and young adults to describe spending unstructured time together."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "literal": "hangry (loanword)",
+  "synonyms": [
+   "unterzuckert",
+   "verhungert und gereizt",
+   "hangrig"
+  ],
+  "note": "Urban Germans frequently use 'hangry', but medically minded speakers jokingly blame being 'unterzuckert' (hypoglycemic)."
+ },
+ "hard-yakka": {
+  "equivalent": "Knochenarbeit",
+  "literal": "bone work",
+  "synonyms": [
+   "Maloche",
+   "Plackerei",
+   "Schufterei",
+   "Kärrnerarbeit"
+  ],
+  "note": "Refers to grueling, exhausting physical labor, with 'Maloche' being particularly iconic in the Ruhr area."
+ },
+ "have-a-butchers": {
+  "equivalent": "einen Blick riskieren",
+  "literal": "to risk a look",
+  "synonyms": [
+   "abchecken",
+   "kiebitzen",
+   "drübergucken",
+   "beäugen"
+  ],
+  "note": "Used colloquially when quickly glancing over or inspecting something with curious intent."
+ },
+ "have-a-gander": {
+  "equivalent": "einen Blick riskieren",
+  "literal": "to risk a glance",
+  "synonyms": [
+   "kiebitzen",
+   "mal luschern",
+   "einen Blick werfen",
+   "mal gucken"
+  ],
+  "note": "Conveys taking a quick, curious, or sometimes secretive peek at something."
+ },
+ "head-scratcher": {
+  "equivalent": "harte Nuss",
+  "literal": "hard nut",
+  "synonyms": [
+   "Kopfnuss",
+   "Rätsel",
+   "Buch mit sieben Siegeln"
+  ],
+  "note": "Refers to a puzzling problem or confusing situation that requires deep thinking to crack."
+ },
+ "heaps": {
+  "equivalent": "mega",
+  "literal": "mega (intensifier)",
+  "synonyms": [
+   "voll",
+   "ur",
+   "übelst",
+   "extremer"
+  ],
+  "note": "'Mega' and 'voll' serve as the universal German equivalent for modifying adjectives and expressing enthusiasm."
+ },
+ "hella": {
+  "equivalent": "mega",
+  "literal": "mega / huge",
+  "synonyms": [
+   "übelst",
+   "sau-",
+   "krass"
+  ],
+  "note": "Prefixes like 'sau-' ('saulecker') or words like 'mega' and 'übelst' serve as the ultimate informal German intensifiers."
+ },
+ "hen-do": {
+  "equivalent": "Junggesellinnenabschied",
+  "literal": "bachelorette farewell",
+  "synonyms": [
+   "JGA",
+   "Mädelsabend",
+   "Polterabend"
+  ],
+  "note": "Commonly abbreviated as 'JGA' among younger crowds when planning parties or trips."
+ },
+ "high-key": {
+  "equivalent": "voll",
+  "literal": "fully / completely",
+  "synonyms": [
+   "übelst",
+   "ohne Scheiß",
+   "mega",
+   "richtig"
+  ],
+  "note": "Used as an intensifier before adjectives or verbs to express unapologetic enthusiasm or openness."
+ },
+ "hit-the-road": {
+  "equivalent": "abdüsen",
+  "literal": "to jet off",
+  "synonyms": [
+   "losdüsen",
+   "abzischen",
+   "losmachen"
+  ],
+  "note": "Casual, slightly energetic ways to announce leaving or setting off on a trip."
+ },
+ "hit-the-sack": {
+  "equivalent": "sich in die Kiste hauen",
+  "literal": "to throw oneself into the box/crate",
+  "synonyms": [
+   "in die Falle gehen",
+   "sich pennen legen",
+   "abmatzen",
+   "die Matratze abhorchen"
+  ],
+  "note": "A very common casual way to say you are crashing into bed after a long day."
+ },
+ "hit-up": {
+  "equivalent": "anhauen",
+  "literal": "to strike against",
+  "synonyms": [
+   "anschreibe",
+   "anklingeln",
+   "anfunken"
+  ],
+  "note": "Very common among younger speakers and colleagues when reaching out with a quick question or request."
+ },
+ "hold-your-horses": {
+  "equivalent": "Immer mit der Ruhe!",
+  "literal": "Always with the calm!",
+  "synonyms": [
+   "Mal langsam!",
+   "Halt mal die Luft an!",
+   "Nicht so voreilig!"
+  ],
+  "note": "A standard colloquial admonition urging someone to slow down and stay patient."
+ },
+ "hooroo": {
+  "equivalent": "Tschüssikowski",
+  "literal": "playful variation of Tschüss",
+  "synonyms": [
+   "Tschaui",
+   "Bis denne",
+   "Hau rein",
+   "Tschüssle"
+  ],
+  "note": "A cheeky, cheerful informal send-off, popularized by German pop culture in the late 20th century."
+ },
+ "innit": {
+  "equivalent": "gell",
+  "literal": "isn't it? (dialectal/colloquial tag)",
+  "synonyms": [
+   "oder",
+   "ne",
+   "wa",
+   "nich"
+  ],
+  "note": "Used across southern and central Germany as an all-purpose confirmation tag, while 'ne' dominates the west and north."
+ },
+ "its-giving": {
+  "equivalent": "hat Vibe von",
+  "literal": "has the vibe of",
+  "synonyms": [
+   "strahlt ... aus",
+   "kommt rüber wie",
+   "gibt mir voll ... Vibes",
+   "erinnert hart an"
+  ],
+  "note": "Often combined directly with English loanwords among Gen Z, as in 'das gibt mir voll Main-Character-Vibes'."
+ },
+ "iykyk": {
+  "equivalent": "Wer's weiß, weiß es",
+  "literal": "Whoever knows it, knows it",
+  "synonyms": [
+   "Insider",
+   "Eingeweihte wissen Bescheid",
+   "Wer weiß, der weiß",
+   "Kennste einen, kennste alle"
+  ],
+  "note": "Often used on social media or in group chats to flag a niche reference or private joke."
+ },
+ "jammy": {
+  "equivalent": "ein Glückspilz",
+  "literal": "a lucky mushroom",
+  "synonyms": [
+   "Schwein haben",
+   "Glück im Unglück haben",
+   "ein Duselbauer",
+   "vom Glück verfolgt"
+  ],
+  "note": "Having 'Schwein' or being a 'Glückspilz' denotes getting an undeserved or lucky break."
+ },
+ "jiggery-pokery": {
+  "equivalent": "der Mumpitz",
+  "literal": "nonsense / foolish trick",
+  "synonyms": [
+   "die Mauschelei",
+   "die Trickserei",
+   "der Humbug",
+   "der Schabernack"
+  ],
+  "note": "'Mauschelei' or 'Trickserei' especially fits shady backroom maneuvers and petty deceit."
+ },
+ "jinx": {
+  "equivalent": "Unglücksrabe",
+  "literal": "misfortune raven",
+  "synonyms": [
+   "Pechvogel",
+   "Unglücksbringer",
+   "Pechmarie"
+  ],
+  "note": "When two people speak simultaneously, Germans shout 'Verhext!' or 'Chips, Cola!' rather than a single direct equivalent for the game."
+ },
+ "jonesing": {
+  "equivalent": "Schmacht haben",
+  "literal": "to have yearning/pining",
+  "synonyms": [
+   "auf Entzug sein",
+   "Heißhunger haben",
+   "Gieper haben"
+  ],
+  "note": "Originally related to smoking or hunger cravings, it is widely applied playfully to snacks and coffee."
+ },
+ "kerfuffle": {
+  "equivalent": "das Trara",
+  "literal": "fanfare / hullabaloo",
+  "synonyms": [
+   "das Theater",
+   "das Heckmeck",
+   "das Brimborium",
+   "der Wirbel"
+  ],
+  "note": "Carries an exasperated, dismissive tone toward disproportionate fuss over trivial matters."
+ },
+ "kick-back": {
+  "equivalent": "die Füße hochlegen",
+  "literal": "to put one's feet up",
+  "synonyms": [
+   "entspannen",
+   "ausspannen",
+   "chillen"
+  ],
+  "note": "A vivid everyday idiom describing unwinding and taking a proper break from work or stress."
+ },
+ "kip": {
+  "equivalent": "das Nickerchen",
+  "literal": "a little nod",
+  "synonyms": [
+   "die Mütze Schlaf",
+   "pennen",
+   "ratzen"
+  ],
+  "note": "Taking 'eine Mütze voll Schlaf' or doing 'ein Nickerchen' are the everyday expressions for a casual short snooze."
+ },
+ "knackered": {
+  "equivalent": "im Eimer",
+  "literal": "in the bucket",
+  "synonyms": [
+   "platt",
+   "kaputt",
+   "hinüber",
+   "gerädert"
+  ],
+  "note": "Versatile expression that works equally well for an exhausted person or a broken appliance."
+ },
+ "knees-up": {
+  "equivalent": "die Sause",
+  "literal": "a rushing noise / wild gathering",
+  "synonyms": [
+   "die Fete",
+   "die Feierei",
+   "das Gelage"
+  ],
+  "note": "'Sause' carries a slightly vintage, convivial, and carefree party atmosphere where alcohol and dancing flow freely."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "voll ins Schwarze treffen",
+  "literal": "to hit right into the black (bullseye)",
+  "synonyms": [
+   "abräumen",
+   "den Vogel abschießen",
+   "voll abliefern"
+  ],
+  "note": "Used to describe achieving an outstanding, undeniable triumph or pitch-perfect success."
+ },
+ "knock-off": {
+  "equivalent": "Feierabend machen",
+  "literal": "to make celebration-evening",
+  "synonyms": [
+   "den Stift fallen lassen",
+   "Schluss machen",
+   "zusammenpacken",
+   "den Laden dichtmachen"
+  ],
+  "note": "A culturally sacred German idiom marking the definitive end of the workday and start of leisure."
+ },
+ "kudos": {
+  "equivalent": "Hut ab",
+  "literal": "hat off",
+  "synonyms": [
+   "Respekt",
+   "Chapeau",
+   "Ehre",
+   "Props"
+  ],
+  "note": "'Hut ab' is universally understood, though younger generations often use 'Respekt' or borrowed words like 'Props'."
+ },
+ "lame": {
+  "equivalent": "lahmarschig",
+  "literal": "lame-assed",
+  "synonyms": [
+   "öde",
+   "langweilig",
+   "uncool"
+  ],
+  "note": "A punchy colloquial descriptor for events, people, or ideas deemed unexciting and sluggish."
+ },
+ "leg-it": {
+  "equivalent": "die Beine in die Hand nehmen",
+  "literal": "to take one's legs in one's hand",
+  "synonyms": [
+   "losdüsen",
+   "abhauen",
+   "Fersengeld geben",
+   "flitzen"
+  ],
+  "note": "A vivid and very common idiom used when sprinting away from a situation in a hurry."
+ },
+ "legit": {
+  "equivalent": "echt",
+  "literal": "real / genuine",
+  "synonyms": [
+   "authentisch",
+   "safe",
+   "voll in Ordnung",
+   "korrekt"
+  ],
+  "note": "Younger Germans have incorporated 'legit' directly into youth slang, often using 'safe' or 'korrekt' synonymously."
+ },
+ "let-him-cook": {
+  "equivalent": "Lass ihn mal machen",
+  "literal": "Let him do/make for a bit",
+  "synonyms": [
+   "Lass ihn kochen",
+   "Gib ihm Raum",
+   "Lass ihn werkeln",
+   "Warte mal ab"
+  ],
+  "note": "The literal English loan translation 'Lass ihn kochen' is popular among German Gen Z, while 'Lass ihn mal machen' is standard informal German."
+ },
+ "lit": {
+  "equivalent": "wild",
+  "literal": "wild",
+  "synonyms": [
+   "geht ab",
+   "abgegangen",
+   "brutal",
+   "on fire"
+  ],
+  "note": "For lively parties or chaotic fun, 'wild' or 'geht voll ab' is the go-to expression in modern colloquial German."
+ },
+ "loaded": {
+  "equivalent": "steinreich",
+  "literal": "stone rich",
+  "synonyms": [
+   "stinkreich",
+   "Geld wie Heu haben",
+   "flüssig"
+  ],
+  "note": "Expresses immense personal wealth in everyday spoken German without formal phrasing."
+ },
+ "loo": {
+  "equivalent": "Klo",
+  "literal": "short for Klosett (water closet)",
+  "synonyms": [
+   "Pott",
+   "Örtchen",
+   "Schüssel",
+   "Null-Null"
+  ],
+  "note": "The standard everyday colloquial term for a toilet across all of Germany, perfectly acceptable among friends and family."
+ },
+ "lost-the-plot": {
+  "equivalent": "durchdrehen",
+  "literal": "to spin through",
+  "synonyms": [
+   "am Rad drehen",
+   "neben der Spur sein",
+   "den Verstand verlieren"
+  ],
+  "note": "Said when someone starts acting irrational or loses control, e.g. 'der ist komplett durchgedreht'."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "leicht verdiente Lorbeeren",
+  "literal": "easily earned laurels",
+  "synonyms": [
+   "tief hängende Früchte",
+   "Schnelle Nummer",
+   "geschenkter Punkt",
+   "Elfmeter ohne Torwart"
+  ],
+  "note": "The direct loan translation 'tief hängende Früchte' is also widely understood in modern corporate German."
+ },
+ "low-key": {
+  "equivalent": "irgendwie heimlich",
+  "literal": "somehow secretly",
+  "synonyms": [
+   "dezent",
+   "unter der Hand",
+   "klammheimlich",
+   "insgeheim"
+  ],
+  "note": "Young Germans often use the loanword 'lowkey' directly as an adverb, though 'dezent' captures the subtle, understated vibe."
+ },
+ "lush": {
+  "equivalent": "herrlich",
+  "literal": "splendid / magnificent",
+  "synonyms": [
+   "traumhaft",
+   "wundervoll",
+   "mega",
+   "schön"
+  ],
+  "note": "While 'herrlich' is standard German, it is used casually just like 'lush' to describe food, weather, or lovely experiences."
+ },
+ "maccas": {
+  "equivalent": "Mäckes",
+  "synonyms": [
+   "Mecces",
+   "der goldene Möwe",
+   "Schachtelwirt",
+   "McDreck"
+  ],
+  "note": "The standard German slang abbreviation for McDonald's, often spelled phonetically as 'Mecces' or 'Mäckes'."
+ },
+ "main-character": {
+  "equivalent": "Hauptfigur-Vibes",
+  "literal": "main character vibes",
+  "synonyms": [
+   "Mittelpunkt der Welt",
+   "Diva",
+   "Primadonna",
+   "Selbstdarsteller"
+  ],
+  "note": "Refers playfully to people acting like the star of their own cinematic drama."
+ },
+ "mardy": {
+  "equivalent": "quengelig",
+  "literal": "whiny / fussy",
+  "synonyms": [
+   "zickig",
+   "muffig",
+   "bächtig",
+   "zickig drauf sein"
+  ],
+  "note": "Particularly evocative of childish, petulant bad moods that sour the room."
+ },
+ "mate": {
+  "equivalent": "Kumpel",
+  "literal": "buddy / miner colleague",
+  "synonyms": [
+   "Digger",
+   "Alter",
+   "Kollege",
+   "Freund"
+  ],
+  "note": "'Kumpel' denotes a friend, while 'Digger' or 'Alter' are more commonly used when directly calling out to someone or addressing a stranger informally."
+ },
+ "mates-rates": {
+  "equivalent": "Freundschaftspreis",
+  "literal": "friendship price",
+  "synonyms": [
+   "Kumpeltarif",
+   "Sonderpreis",
+   "Bekanntenrabatt"
+  ],
+  "note": "'Freundschaftspreis' is the standard colloquial term for a discount granted exclusively because of a personal relationship."
+ },
+ "mid": {
+  "equivalent": "unterwältigend",
+  "literal": "underwhelming",
+  "synonyms": [
+   "nichts Besonderes",
+   "mittelprächtig",
+   "eher so lala",
+   "mittelmäßig"
+  ],
+  "note": "'Mittelprächtig' carries a subtly sarcastic edge describing something hyped up that proved quite average."
+ },
+ "miffed": {
+  "equivalent": "eingeschnappt",
+  "literal": "snapped shut / huffy",
+  "synonyms": [
+   "angefressen",
+   "angepisst",
+   "beleidigt",
+   "verschnupft"
+  ],
+  "note": "'Eingeschnappt' perfectly conveys being childishly or mildly offended over a trivial matter."
+ },
+ "mint": {
+  "equivalent": "geil",
+  "literal": "horny (colloquially: awesome)",
+  "synonyms": [
+   "klasse",
+   "spitze",
+   "mega",
+   "krass"
+  ],
+  "note": "Though historically meaning lustful, 'geil' has been the universal everyday slang term for 'awesome' across Germany for decades."
+ },
+ "minted": {
+  "equivalent": "steinreich",
+  "literal": "stone-rich",
+  "synonyms": [
+   "stinkreich",
+   "flüssig",
+   "im Geld schwimmen",
+   "Geld wie Heu haben"
+  ],
+  "note": "Commonly used in everyday conversation to describe someone who is loaded, with 'stinkreich' carrying a slightly punchier, informal emphasis."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "der Besserwisser im Nachhinein",
+  "literal": "the better-knower in hindsight",
+  "synonyms": [
+   "hinterher ist man immer schlauer",
+   "Klugscheißer",
+   "General nach der Schlacht"
+  ],
+  "note": "Often invoked via the proverb 'Hinterher ist man immer schlauer' to dismiss backseat critics."
+ },
+ "mooch": {
+  "equivalent": "schnorren",
+  "literal": "to scrounge",
+  "synonyms": [
+   "schmarotzen",
+   "abstauben",
+   "parasitieren"
+  ],
+  "note": "'Schnorren' is the standard colloquial verb, while the person is called a 'Schnorrer'."
+ },
+ "moreish": {
+  "equivalent": "macht süchtig",
+  "literal": "makes addicted",
+  "synonyms": [
+   "Suchtpotenzial haben",
+   "zum Reinlegen",
+   "unwiderstehlich",
+   "lecker"
+  ],
+  "note": "German lacks a single adjective for 'moreish', so idiomatic phrases referencing addiction like 'macht süchtig' or 'hat Suchtpotenzial' are standardly used."
+ },
+ "mozzie": {
+  "equivalent": "Mücke",
+  "literal": "midge / mosquito",
+  "synonyms": [
+   "Schnake",
+   "Gelse",
+   "Stechmücke",
+   "Blutsauger"
+  ],
+  "note": "Regional usage varies; 'Schnake' dominates in parts of southwest Germany, while 'Gelse' is used in Bavaria and Austria."
+ },
+ "mug": {
+  "equivalent": "der Depp",
+  "literal": "the fool / simpleton",
+  "synonyms": [
+   "der Idiot",
+   "der Trottel",
+   "der Lackaffe",
+   "das Opfer"
+  ],
+  "note": "'Depp' or 'Trottel' capture someone who is easily duped or taken for a ride."
+ },
+ "my-bad": {
+  "equivalent": "Mein Fehler",
+  "literal": "my mistake",
+  "synonyms": [
+   "Mein Patzer",
+   "Geht auf mich",
+   "Sorry, mein Ding"
+  ],
+  "note": "'Mein Fehler' serves as a swift, breezy acknowledgement of guilt without turning it into a solemn apology."
+ },
+ "my-two-cents": {
+  "equivalent": "meinen Senf dazugeben",
+  "literal": "to add one's mustard",
+  "synonyms": [
+   "meine zwei Cent",
+   "meine bescheidene Meinung",
+   "nur so ein Gedanke"
+  ],
+  "note": "Often used self-deprecatingly as 'nur mein Senf dazu' to preface an unsolicited thought without sounding pushy."
+ },
+ "naff": {
+  "equivalent": "cringe",
+  "literal": "cringe (borrowed) / kitschig",
+  "synonyms": [
+   "kitschig",
+   "peinlich",
+   "billig",
+   "uncool"
+  ],
+  "note": "Older speakers use 'kitschig' or 'geschmacklos', while younger crowds rely heavily on 'cringe' and 'peinlich'."
+ },
+ "nerd-out": {
+  "equivalent": "abnerden",
+  "literal": "to nerd off/out",
+  "synonyms": [
+   "fachsimpeln",
+   "sich reinfuchsen",
+   "nerden"
+  ],
+  "note": "A modern Anglicism fully integrated into German colloquial speech for obsessively discussing niche interests."
+ },
+ "nick": {
+  "equivalent": "klauen",
+  "literal": "to steal / pinch",
+  "synonyms": [
+   "zocken",
+   "mopsen",
+   "stibitzen",
+   "mitgehen lassen"
+  ],
+  "note": "'Klauen' is the primary colloquial verb for petty theft in everyday speech."
+ },
+ "nitty-gritty": {
+  "equivalent": "das Eingemachte",
+  "literal": "the preserved / canned goods",
+  "synonyms": [
+   "die Knackpunkte",
+   "die Details",
+   "das Wesentliche",
+   "Tacheles"
+  ],
+  "note": "The idiom 'ans Eingemachte gehen' means getting right down to the core, essential, or toughest details."
+ },
+ "no-biggie": {
+  "equivalent": "Halb so wild!",
+  "literal": "Half as wild!",
+  "synonyms": [
+   "Kein Ding!",
+   "Nicht der Rede wert!",
+   "Kein Problem!"
+  ],
+  "note": "Used as a reassuring response to downplay a hassle, mistake, or apology."
+ },
+ "no-cap": {
+  "equivalent": "ohne Witz",
+  "literal": "without joke",
+  "synonyms": [
+   "ohne Scheiß",
+   "echt jetzt",
+   "ungelogen",
+   "Schwör"
+  ],
+  "note": "'Ohne Scheiß' and 'ohne Witz' are the most natural, ubiquitous expressions to insist you are telling the unvarnished truth."
+ },
+ "no-dramas": {
+  "equivalent": "Kein Ding",
+  "literal": "no thing",
+  "synonyms": [
+   "Passt schon",
+   "Kein Problem",
+   "Nicht dafür",
+   "Null Problemo"
+  ],
+  "note": "'Kein Ding' is universally popular across Germany as a breezy equivalent to both 'no worries' and 'you're welcome'."
+ },
+ "no-worries": {
+  "equivalent": "Kein Ding",
+  "literal": "No thing",
+  "synonyms": [
+   "Kein Problem",
+   "Passt schon",
+   "Macht nichts",
+   "Alles gut"
+  ],
+  "note": "'Kein Ding' or 'Passt schon' covers everything from accepting an apology to acknowledging a thank-you."
+ },
+ "nosh": {
+  "equivalent": "die Spachtel",
+  "literal": "food / grub (related to spatula)",
+  "synonyms": [
+   "die Mampfe",
+   "das Futter",
+   "der Fraß",
+   "die Verpflegung"
+  ],
+  "note": "Terms like 'Mampfe' or 'Futter' (literally animal feed) serve as informal, everyday terms for hearty grub or food."
+ },
+ "npc": {
+  "equivalent": "NPC",
+  "literal": "Non-Player Character",
+  "synonyms": [
+   "Statist",
+   "Mitläufer",
+   "Hintergrundcharakter",
+   "Systemling"
+  ],
+  "note": "Borrowed straight from gaming, German youth use the English acronym NPC to mock generic behaviour."
+ },
+ "on-the-fence": {
+  "equivalent": "hin- und hergerissen sein",
+  "literal": "to be torn back and forth",
+  "synonyms": [
+   "unentschlossen sein",
+   "zwischen den Stühlen sitzen",
+   "weder Fisch noch Fleisch sein"
+  ],
+  "note": "Commonly describes internal paralysis when weighing two options of equal appeal or uncertainty."
+ },
+ "out-of-left-field": {
+  "equivalent": "aus heiterem Himmel",
+  "literal": "out of a clear sky",
+  "synonyms": [
+   "völlig unverhofft",
+   "aus dem Nichts",
+   "wie der Blitz aus heiterem Himmel"
+  ],
+  "note": "Used whenever something completely unexpected or unprompted abruptly interrupts the flow."
+ },
+ "out-of-whack": {
+  "equivalent": "aus dem Lot",
+  "literal": "out of plumb",
+  "synonyms": [
+   "nicht ganz richtig",
+   "im Eimer",
+   "neben der Spur",
+   "durcheinander"
+  ],
+  "note": "'Aus dem Lot' refers to something being off-balance, while 'neben der Spur' applies well to people feeling off."
+ },
+ "over-the-moon": {
+  "equivalent": "aus dem Häuschen sein",
+  "literal": "to be out of the little house",
+  "synonyms": [
+   "im siebten Himmel sein",
+   "sich ein zweites Loch in den Hintern freuen",
+   "auf Wolke sieben schweben"
+  ],
+  "note": "Conveys intense elation and excitement about good news or fortunate events."
+ },
+ "pants": {
+  "equivalent": "für die Tonne",
+  "literal": "for the bin",
+  "synonyms": [
+   "Schrott",
+   "Mist",
+   "unter aller Sau",
+   "Käse"
+  ],
+  "note": "'Für die Tonne' or describing something as 'Mist' or 'Schrott' captures the mild, dismissive disappointment of 'pants'."
+ },
+ "parky": {
+  "equivalent": "arschkalt",
+  "literal": "ass-cold",
+  "synonyms": [
+   "schweinekalt",
+   "saukalt",
+   "frostig",
+   "zapfig"
+  ],
+  "note": "'Arschkalt' and 'saukalt' are the most authentic everyday intensifiers used by Germans when complaining about chilly weather."
+ },
+ "peak": {
+  "equivalent": "mies",
+  "literal": "rotten / bad",
+  "synonyms": [
+   "bitter",
+   "abfuck",
+   "dumm gelaufen"
+  ],
+  "note": "'Bitter' and 'mies' are the most natural ways to express sympathetic annoyance when someone has bad luck."
+ },
+ "peckish": {
+  "equivalent": "Kaffeedurst haben",
+  "literal": "to have a thirst for coffee / light afternoon hunger",
+  "synonyms": [
+   "der kleine Hunger",
+   "etwas knabbern wollen",
+   "appetitlich sein",
+   "Magenknurren haben"
+  ],
+  "note": "Advertising popularized 'der kleine Hunger', but colloquially people say they want 'nur eine Kleinigkeit'."
+ },
+ "peeps": {
+  "equivalent": "Leute",
+  "literal": "people",
+  "synonyms": [
+   "Crew",
+   "Homies",
+   "Truppe",
+   "Atzen"
+  ],
+  "note": "'Leute' is the everyday go-to, while 'Atzen' (especially in Berlin) or 'Crew' fit closer friend groups."
+ },
+ "peng": {
+  "equivalent": "heiß",
+  "literal": "hot",
+  "synonyms": [
+   "schnieke",
+   "hübsch",
+   "der Hammer"
+  ],
+  "note": "'Heiß' works for people, while expressive youth slang like 'der Hammer' is often favored when describing brilliant food or objects."
+ },
+ "periodt": {
+  "equivalent": "Punkt.",
+  "literal": "Period / full stop.",
+  "synonyms": [
+   "Punkt, Aus, Ende.",
+   "Basta",
+   "Ende der Durchsage",
+   "Da gibt's nix zu diskutieren"
+  ],
+  "note": "Saying a sharp 'Punkt.' or 'Punkt, Aus, Ende' carries the exact same emphatic, conversation-ending finality as 'periodt'."
+ },
+ "pig-out": {
+  "equivalent": "sich vollstopfen",
+  "literal": "to stuff oneself full",
+  "synonyms": [
+   "reinhauen",
+   "fressen wie ein Scheunendrescher",
+   "schlemmen"
+  ],
+  "note": "A blunt, casual phrase describing eating excessively large portions with total abandon."
+ },
+ "play-hooky": {
+  "equivalent": "blau·machen",
+  "literal": "to make blue",
+  "synonyms": [
+   "schwänzen",
+   "krankfeiern",
+   "die Schule schwänzen"
+  ],
+  "note": "'Schwänzen' is typical for school, whereas 'blaumachen' easily covers both work and classes."
+ },
+ "plonker": {
+  "equivalent": "der Dulli",
+  "literal": "the silly person / lightweight",
+  "synonyms": [
+   "der Horst",
+   "der Otto",
+   "der Depp",
+   "der Hanswurst"
+  ],
+  "note": "'Dulli' is modern, affectionate slang for a clueless or silly person, mirroring the endearing foolishness of 'plonker'."
+ },
+ "proper": {
+  "equivalent": "ordentlich",
+  "literal": "orderly / tidy",
+  "synonyms": [
+   "richtig",
+   "echt",
+   "gehörig",
+   "anständig"
+  ],
+  "note": "'Ordentlich' is commonly used adverbially to emphasize that something was done thoroughly, authentically, or intensely."
+ },
+ "pukka": {
+  "equivalent": "tipptopp",
+  "literal": "tip-top",
+  "synonyms": [
+   "astrein",
+   "tadellos",
+   "1a",
+   "einwandfrei"
+  ],
+  "note": "'Tipptopp' or 'astrein' capture the sense of something being genuinely high-quality, authentic, and without fault."
+ },
+ "pumped": {
+  "equivalent": "gehypt",
+  "literal": "hyped",
+  "synonyms": [
+   "aufgedreht",
+   "heiß wie Frittenfett",
+   "voll motiviert"
+  ],
+  "note": "Reflects modern youth slang expressing high adrenaline, eagerness, and eager anticipation."
+ },
+ "quid": {
+  "equivalent": "Kröten",
+  "literal": "toads",
+  "synonyms": [
+   "Tacken",
+   "Mäuse",
+   "Kohle",
+   "Ocken"
+  ],
+  "note": "'Tacken' and 'Ocken' are frequently counted like currency units ('fünf Tacken' for five euros)."
+ },
+ "quids-in": {
+  "equivalent": "fein raus sein",
+  "literal": "to be finely out of it",
+  "synonyms": [
+   "im Plus sein",
+   "einen Schnitt machen",
+   "Reibach machen",
+   "gut wegkommen"
+  ],
+  "note": "'Fein raus sein' means to come out ahead or be in an advantageous, comfortable position, often financially."
+ },
+ "rack-off": {
+  "equivalent": "Zisch ab!",
+  "literal": "fizzle off / hiss off",
+  "synonyms": [
+   "Hau ab!",
+   "Mach 'ne Fliege!",
+   "Zieh Leine!",
+   "Verpiss dich!"
+  ],
+  "note": "A blunt but casual dismissal to tell someone to leave you alone immediately."
+ },
+ "rain-check": {
+  "equivalent": "aufgeschoben",
+  "literal": "postponed",
+  "synonyms": [
+   "vertagen",
+   "auf ein andermal verschieben",
+   "Guthaben einlösen"
+  ],
+  "note": "Frequently captured by the proverb 'Aufgeschoben ist nicht aufgehoben' to confirm the commitment remains real."
+ },
+ "rank": {
+  "equivalent": "ranzig",
+  "literal": "rancid",
+  "synonyms": [
+   "eklig",
+   "widerlich",
+   "abartig",
+   "räudig"
+  ],
+  "note": "'Ranzig' is widely used by younger generations to describe anything foul-smelling, unappealing, or generally gross."
+ },
+ "rapt": {
+  "equivalent": "aus dem Häuschen",
+  "literal": "out of the little house",
+  "synonyms": [
+   "hin und weg",
+   "geflasht",
+   "überglücklich",
+   "völlig aus dem Häuschen"
+  ],
+  "note": "Captures a state of bubbling, ecstatic happiness or enthusiasm."
+ },
+ "ratio": {
+  "equivalent": "geratiot",
+  "literal": "ratioed",
+  "synonyms": [
+   "weggedisst",
+   "zerlegt",
+   "in die Schranken gewiesen",
+   "abgefertigt"
+  ],
+  "note": "German internet culture simply adopted the English term into German verb conjugation ('jemanden ratiot haben')."
+ },
+ "receipts": {
+  "equivalent": "Beweise",
+  "literal": "proofs / evidence",
+  "synonyms": [
+   "Screenshots",
+   "Belege",
+   "Quittungen",
+   "Chatverläufe"
+  ],
+  "note": "'Screenshots' is most common online, though literal translations like 'Quittungen bringen' are increasingly used in influencer drama."
+ },
+ "reckon": {
+  "equivalent": "schätzen",
+  "literal": "to estimate/value",
+  "synonyms": [
+   "tippen auf",
+   "vermuten",
+   "glauben",
+   "annehmen"
+  ],
+  "note": "Informal phrases like 'Ich schätze mal' mirror the speculative, laid-back feel of 'I reckon'."
+ },
+ "red-flag": {
+  "equivalent": "Red Flag",
+  "literal": "red flag",
+  "synonyms": [
+   "Alarmsignal",
+   "Warnsignal",
+   "No-Go",
+   "Warnzeichen"
+  ],
+  "note": "German youth almost exclusively use the English loanwords 'Red Flag' and 'Green Flag' directly, though 'No-Go' is an established classic alternative."
+ },
+ "rellie": {
+  "equivalent": "die Sippschaft",
+  "literal": "the clan / kin",
+  "synonyms": [
+   "die Verwandtschaft",
+   "die Sippe",
+   "die Baggage",
+   "das Volk"
+  ],
+  "note": "Used playfully or with slight affectionate eye-rolling to describe relatives or the wider extended family."
+ },
+ "rent-free": {
+  "equivalent": "geht mir nicht aus dem Kopf",
+  "literal": "does not go out of my head",
+  "synonyms": [
+   "Ohrwurm",
+   "spukt im Kopf herum",
+   "festgebrannt",
+   "dauerpräsent"
+  ],
+  "note": "Captures the sensation of an inescapable thought or tune looping in your brain."
+ },
+ "ride-or-die": {
+  "equivalent": "durch dick und dünn gehen",
+  "literal": "to go through thick and thin",
+  "synonyms": [
+   "bester Kumpel",
+   "treue Seele",
+   "Fels in der Brandung"
+  ],
+  "note": "While Gen Z often borrows the English term directly, the German idiom captures the exact same steadfast loyalty."
+ },
+ "rip-off": {
+  "equivalent": "die Abzocke",
+  "literal": "the rip-off",
+  "synonyms": [
+   "der Wucher",
+   "der Nepp",
+   "der Beschiss"
+  ],
+  "note": "Very frequently heard when complaining about predatory prices or fraudulent business practices."
+ },
+ "ripper": {
+  "equivalent": "der Hammer",
+  "literal": "the hammer",
+  "synonyms": [
+   "Spitze",
+   "Klasse",
+   "der Knaller",
+   "sauguat"
+  ],
+  "note": "Calling something 'der Hammer' or 'der Knaller' conveys hearty everyday enthusiasm for something outstanding."
+ },
+ "rizz": {
+  "equivalent": "Flirt-Skills",
+  "literal": "flirting skills",
+  "synonyms": [
+   "Rizz",
+   "Charme",
+   "Masche",
+   "Flirtfaktor"
+  ],
+  "note": "Gen Z in Germany adopted 'Rizz' natively into their slang vocabulary, often used verbatim among teens and online."
+ },
+ "rug-rat": {
+  "equivalent": "Hosenscheißer",
+  "literal": "pants-shitter",
+  "synonyms": [
+   "Köttel",
+   "Zwerg",
+   "Stöpsel",
+   "Krabbler"
+  ],
+  "note": "'Hosenscheißer' is surprisingly affectionate despite its crass literal meaning, alongside gentler terms like 'Stöpsel'."
+ },
+ "salty": {
+  "equivalent": "butthurt",
+  "literal": "butthurt (widely borrowed) / eingeschnappt",
+  "synonyms": [
+   "eingeschnappt",
+   "angepisst",
+   "beleidigt",
+   "patzig"
+  ],
+  "note": "While 'butthurt' and 'salty' are used in German internet/gaming spaces, 'eingeschnappt' is the classic colloquial equivalent."
+ },
+ "sanger": {
+  "equivalent": "Stulle",
+  "literal": "slice of bread with spread/topping",
+  "synonyms": [
+   "Bemme",
+   "Knifte",
+   "Butterbrot"
+  ],
+  "note": "Regional preferences vary widely across Germany, with 'Stulle' being iconic in Berlin and the northeast and 'Bemme' in Saxony."
+ },
+ "scran": {
+  "equivalent": "Mampf",
+  "literal": "munch / grub",
+  "synonyms": [
+   "Spachtel",
+   "Futter",
+   "Fraß",
+   "Fressi"
+  ],
+  "note": "Commonly used in informal speech to refer to everyday hearty meals or snacks."
+ },
+ "screw-up": {
+  "equivalent": "versemmeln",
+  "literal": "to turn into bread rolls",
+  "synonyms": [
+   "vermasseln",
+   "verbocken",
+   "patzen",
+   "verkacken"
+  ],
+  "note": "'Vermasseln' and 'verbocken' are classic everyday terms for botching a task without using vulgar language."
+ },
+ "sending-me": {
+  "equivalent": "killt mich",
+  "literal": "kills me",
+  "synonyms": [
+   "schickt mich",
+   "zerlegt mich",
+   "macht mich fertig",
+   "bricht mich"
+  ],
+  "note": "'Schickt mich' is an exact literal calque used in German slang, though 'killt mich' and 'zerlegt mich' are just as common when something is uncontrollably hilarious."
+ },
+ "servo": {
+  "equivalent": "Tanke",
+  "literal": "short for Tankstelle (petrol station)",
+  "synonyms": [
+   "Tanksäule",
+   "Spritbude",
+   "Raststation"
+  ],
+  "note": "A ubiquitous German shortening used both for refueling and late-night convenience snack and beer runs."
+ },
+ "shady": {
+  "equivalent": "dubios",
+  "literal": "dubious",
+  "synonyms": [
+   "zwielichtig",
+   "suspekt",
+   "faul",
+   "sus"
+  ],
+  "note": "'Zwielichtig' carries the traditional meaning of shady, while the younger demographic heavily uses 'sus' (from Among Us)."
+ },
+ "shambles": {
+  "equivalent": "Chaos",
+  "literal": "chaos",
+  "synonyms": [
+   "Sauhaufen",
+   "Kuddelmuddel",
+   "Durcheinander",
+   "Schlamassel"
+  ],
+  "note": "Widely used to describe unorganized situations, messy rooms, or disastrous projects."
+ },
+ "shattered": {
+  "equivalent": "platt",
+  "literal": "flat / deflated",
+  "synonyms": [
+   "fertig",
+   "kaputt",
+   "k.o.",
+   "hinüber"
+  ],
+  "note": "A very common casual way to say you are completely drained of energy after work or sports."
+ },
+ "shell-be-right": {
+  "equivalent": "Wird schon schiefgehen",
+  "literal": "It will surely go wrong (ironic for: it'll be fine)",
+  "synonyms": [
+   "Das passt schon",
+   "Wird schon werden",
+   "Halb so wild"
+  ],
+  "note": "A beloved paradoxical German idiom meant to soothe nerves before a challenge or after an unintended blunder."
+ },
+ "shook": {
+  "equivalent": "geschockt",
+  "literal": "shocked",
+  "synonyms": [
+   "perplex",
+   "baff",
+   "sprachlos",
+   "von den Socken"
+  ],
+  "note": "'Baff' and 'perplex' capture the dumbfounded, jaw-dropping state implied by being 'shook'."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "quatschen",
+  "literal": "to chat/babble",
+  "synonyms": [
+   "schnacken",
+   "plaudern",
+   "quatschen und tratschen"
+  ],
+  "note": "'Schnacken' is especially popular in Northern Germany, while 'quatschen' is universal across all regions."
+ },
+ "shout": {
+  "equivalent": "eine Runde ausgeben",
+  "literal": "to give out a round",
+  "synonyms": [
+   "schmeißen",
+   "einen ausgeben",
+   "spendieren",
+   "auf mich gehen"
+  ],
+  "note": "The phrase 'geht auf mich' corresponds directly to the Australian 'my shout' when paying for drinks."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "am Boden zerstört",
+  "literal": "destroyed on the ground",
+  "synonyms": [
+   "bedröppelt sein",
+   "geknickt sein",
+   "die Ohren hängen lassen"
+  ],
+  "note": "Commonly used in sports and everyday life when dealing with a bitter loss or dashed hopes."
+ },
+ "side-quest": {
+  "equivalent": "Nebenquest",
+  "literal": "side quest",
+  "synonyms": [
+   "Abstecher",
+   "Nebenschauplatz",
+   "Umweg",
+   "Schnapsidee"
+  ],
+  "note": "Younger Germans use 'Nebenquest' or the original English word when getting hilariously sidetracked on a night out."
+ },
+ "situationship": {
+  "equivalent": "Situationship",
+  "literal": "situationship",
+  "synonyms": [
+   "Was Lockeres",
+   "Freundschaft plus",
+   "Halbbeziehung",
+   "ungeklärte Kiste"
+  ],
+  "note": "While 'Situationship' is heavily used by younger Germans, 'was Lockeres' remains the classic German idiom for undefined dating."
+ },
+ "sketchy": {
+  "equivalent": "suspekt",
+  "literal": "suspect",
+  "synonyms": [
+   "nicht ganz koscher",
+   "faul",
+   "zwielichtig"
+  ],
+  "note": "Idioms like 'nicht ganz koscher' or 'suspekt' are standard colloquial picks to flag something untrustworthy."
+ },
+ "skint": {
+  "equivalent": "pleite",
+  "literal": "bankrupt",
+  "synonyms": [
+   "blank",
+   "abgebrannt",
+   "knapp bei Kasse",
+   "flüssig wie Beton"
+  ],
+  "note": "'Blank' and 'abgebrannt' are classic everyday ways to declare that your wallet is totally empty before payday."
+ },
+ "skive": {
+  "equivalent": "blaumachen",
+  "literal": "to make blue",
+  "synonyms": [
+   "schwänzen",
+   "krankfeiern",
+   "abseilen"
+  ],
+  "note": "Commonly used for skipping both school and work, with 'schwänzen' leaning more towards missing classes."
+ },
+ "slam-dunk": {
+  "equivalent": "Selbstläufer",
+  "literal": "self-runner",
+  "synonyms": [
+   "sichere Kiste",
+   "Heimspiel",
+   "Kinderspiel"
+  ],
+  "note": "A 'Selbstläufer' is an undertaking so naturally effective or easy that it practically succeeds on its own."
+ },
+ "slay": {
+  "equivalent": "abrissmäßig abliefern",
+  "literal": "to deliver in demolition fashion",
+  "synonyms": [
+   "abräumen",
+   "umhauen",
+   "voll abliefern",
+   "alles rasieren"
+  ],
+  "note": "'Slay' is also widely adopted unchanged in German youth culture, while 'abliefern' or 'rasieren' convey pulling off an outstanding feat."
+ },
+ "smoko": {
+  "equivalent": "Kippenpause",
+  "literal": "cigarette break",
+  "synonyms": [
+   "Raucherpause",
+   "Kaffeepause",
+   "Verschnaufpause",
+   "Zigarettenpause"
+  ],
+  "note": "Directly mirrors the cigarette-break origin while being used informally for any quick break from work."
+ },
+ "snag": {
+  "equivalent": "Bratwurst",
+  "literal": "fried sausage",
+  "synonyms": [
+   "Wurst",
+   "Grillwurst",
+   "Würstchen",
+   "Knacker"
+  ],
+  "note": "A cultural staple at outdoor grills, football games, and community gatherings throughout Germany."
+ },
+ "snail-mail": {
+  "equivalent": "Schneckenpost",
+  "literal": "snail post",
+  "synonyms": [
+   "analoge Post",
+   "Brieftaubenpost",
+   "Briefpost",
+   "Papierkram per Post"
+  ],
+  "note": "Commonly used in playful contrast to digital communication, directly mirroring the English metaphor."
+ },
+ "sods-law": {
+  "equivalent": "Murphys Gesetz",
+  "literal": "Murphy's Law",
+  "synonyms": [
+   "Pech gehabt",
+   "Klassiker",
+   "Dumm gelaufen"
+  ],
+  "note": "Germans almost exclusively refer to Murphy's Law when everything that can go wrong does."
+ },
+ "sorted": {
+  "equivalent": "geritzt",
+  "literal": "scratched / carved",
+  "synonyms": [
+   "eingetütet",
+   "geklärt",
+   "unter Dach und Fach",
+   "in trockenen Tüchern"
+  ],
+  "note": "'Die Sache ist geritzt' conveys that an arrangement is locked in and completely settled."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "ein Strich durch die Rechnung",
+  "literal": "a line through the calculation/bill",
+  "synonyms": [
+   "ein Knüppel zwischen die Beine",
+   "ein Sandkorn im Getriebe",
+   "ein Dämpfer"
+  ],
+  "note": "Almost universally paired with 'machen' ('jemandem einen Strich durch die Rechnung machen') to mean scuppering someone's plans."
+ },
+ "spill-the-tea": {
+  "equivalent": "aus dem Nähkästchen plaudern",
+  "literal": "to chat out of the sewing box",
+  "synonyms": [
+   "die Hosen runterlassen",
+   "Tacheles reden",
+   "auspacken",
+   "Klartext reden"
+  ],
+  "note": "While older speakers use this classic idiom, German Gen Z often literally borrows 'Tea spillen' or says 'pack mal aus'."
+ },
+ "spit-the-dummy": {
+  "equivalent": "eine Szene machen",
+  "literal": "to make a scene",
+  "synonyms": [
+   "rumzicken",
+   "an die Decke gehen",
+   "ausrasten",
+   "einen Rappel kriegen"
+  ],
+  "note": "Describes losing one's temper dramatically or acting childishly upset over a trifling issue."
+ },
+ "spitballing": {
+  "equivalent": "herumspinnen",
+  "literal": "to spin around (ideas)",
+  "synonyms": [
+   "Gedankenspiele machen",
+   "Ideen sammeln",
+   "einfach mal in den Raum werfen"
+  ],
+  "note": "A relaxed, colloquial way to describe throwing out wild or unrefined concepts in a brainstorm."
+ },
+ "splash-out": {
+  "equivalent": "auf den Putz hauen",
+  "literal": "to hit the plaster",
+  "synonyms": [
+   "sich etwas gönnen",
+   "die Spendierhosen anhaben",
+   "Geld verpulvern",
+   "Knete rauswerfen"
+  ],
+  "note": "Idiom used when spending lavishly or treating oneself generously without worrying about the bill."
+ },
+ "stan": {
+  "equivalent": "abfeiern",
+  "literal": "to party off / celebrate intensively",
+  "synonyms": [
+   "vergöttern",
+   "stannen",
+   "Fanboy sein",
+   "anhimmeln"
+  ],
+  "note": "'Abfeiern' captures the warm, hype-filled enthusiasm of stanning without sounding obsessive."
+ },
+ "stoked": {
+  "equivalent": "geflasht",
+  "literal": "flashed",
+  "synonyms": [
+   "aus dem Häuschen",
+   "gehypt",
+   "voll dabei",
+   "hin und weg"
+  ],
+  "note": "Commonly used among younger demographics to express intense, positive excitement or mind-blown enthusiasm."
+ },
+ "strewth": {
+  "equivalent": "Ach du meine Güte",
+  "literal": "oh you my goodness",
+  "synonyms": [
+   "Heiliger Bimbam",
+   "Ach du grüne Neune",
+   "Herrjemine",
+   "Du liebe Zeit"
+  ],
+  "note": "These colorful interjections capture the folksy, slightly old-school astonishment and mild exasperation of 'strewth'."
+ },
+ "strop": {
+  "equivalent": "Zickenalarm",
+  "literal": "bitch alarm / tantrum alert",
+  "synonyms": [
+   "Schmollphase",
+   "Bock",
+   "Wutanfall"
+  ],
+  "note": "The phrase 'eine Zicke sein' or 'rumzicken' captures this sulky, irritable mood perfectly."
+ },
+ "stubby": {
+  "equivalent": "Knolle",
+  "literal": "tuber / bulb",
+  "synonyms": [
+   "Maurerbrause",
+   "Stubbi",
+   "Granate",
+   "Pulle"
+  ],
+  "note": "In southwestern Germany (especially Rhineland-Palatinate), 0.33l stubby bottles are literally called 'ein Stubbi', while elsewhere terms like 'Knolle' or 'Granate' apply."
+ },
+ "sunnies": {
+  "equivalent": "Sonnies",
+  "synonyms": [
+   "Sonnenbrille",
+   "Pornobrille",
+   "Cooler-Brille",
+   "Fliegerbrille"
+  ],
+  "note": "While 'Sonnenbrille' is standard, colloquial clipped forms like 'Sonnies' or retro terms like 'Pornobrille' (for oversized shades) are common."
+ },
+ "sus": {
+  "equivalent": "suspekt",
+  "literal": "suspect",
+  "synonyms": [
+   "faul",
+   "nicht ganz koscher",
+   "spanisch vorkommen",
+   "fischig"
+  ],
+  "note": "Younger Germans literally say 'sus' due to internet culture, while 'faul' or 'nicht ganz koscher' are timeless colloquial choices."
+ },
+ "swamped": {
+  "equivalent": "im Stress ertrinken",
+  "literal": "to drown in stress",
+  "synonyms": [
+   "landunter sein",
+   "zugeschüttet sein",
+   "voll bis oben hin",
+   "überfordert"
+  ],
+  "note": "'Landunter sein' draws on maritime flooding imagery, neatly echoing the water metaphor in 'swamped'."
+ },
+ "sweet": {
+  "equivalent": "Nice",
+  "synonyms": [
+   "Geil",
+   "Klasse",
+   "Mega",
+   "Cool"
+  ],
+  "note": "Borrowed from English, 'nice' is widely used by younger generations to acknowledge something genuinely cool or pleasing."
+ },
+ "swot": {
+  "equivalent": "Streber",
+  "literal": "one who strives / nerd",
+  "synonyms": [
+   "Nerd",
+   "Bücherwurm",
+   "Musterknabe"
+  ],
+  "note": "Carries a mildly teasing or envious tone for someone obsessed with good grades or studying."
+ },
+ "ta": {
+  "equivalent": "Danke dir",
+  "literal": "thank you",
+  "synonyms": [
+   "Dankeschön",
+   "Mercí",
+   "Besten Dank"
+  ],
+  "note": "A quick, warm, and highly informal everyday way of expressing gratitude among peers."
+ },
+ "take-a-hike": {
+  "equivalent": "Zieh Leine",
+  "literal": "pull leash / towline",
+  "synonyms": [
+   "Hau ab",
+   "Verpiss dich",
+   "Mach die Biege",
+   "Schleich dich"
+  ],
+  "note": "'Zieh Leine' is punchy and dismissive, while 'Schleich dich' is popular in southern Germany and Austria."
+ },
+ "take-the-biscuit": {
+  "equivalent": "den Vogel abschießen",
+  "literal": "to shoot down the bird",
+  "synonyms": [
+   "dem Fass die Krone ins Gesicht schlagen",
+   "dem Ganzen die Krone aufsetzen",
+   "den Bogen überspannen"
+  ],
+  "note": "Usually carries negative irony to mark an action as an outrageous peak of bad or absurd behavior."
+ },
+ "take-the-l": {
+  "equivalent": "den L kassieren",
+  "literal": "to collect the L",
+  "synonyms": [
+   "eine Niederlage einstecken",
+   "eine Klatsche kassieren",
+   "L einstecken",
+   "ins Gras beißen"
+  ],
+  "note": "German speakers blend the English letter 'L' with the colloquial verb 'kassieren' (to collect/take a beating) when accepting defeat."
+ },
+ "taking-the-mick": {
+  "equivalent": "auf den Arm nehmen",
+  "literal": "to take onto the arm",
+  "synonyms": [
+   "verarschen",
+   "veräppeln",
+   "durch den Kakao ziehen",
+   "hochnehmen"
+  ],
+  "note": "'Verarschen' is the most ubiquitous everyday term among peers, though slightly vulgar, while 'veräppeln' is softer."
+ },
+ "telly": {
+  "equivalent": "Glotze",
+  "literal": "staring tube / goggle box",
+  "synonyms": [
+   "Fernseher",
+   "Flimmerkiste",
+   "Kiste"
+  ],
+  "note": "Derived from 'glotzen' (to stare), this is the most common colloquial term for a television set."
+ },
+ "tenner": {
+  "equivalent": "Zehner",
+  "literal": "tenner / ten-piece",
+  "synonyms": [
+   "Zehn-Euro-Schein",
+   "Zehnerle",
+   "10er"
+  ],
+  "note": "Standard casual term for a ten-euro banknote across German-speaking countries."
+ },
+ "the-bomb": {
+  "equivalent": "der Hammer",
+  "literal": "the hammer",
+  "synonyms": [
+   "der Knaller",
+   "spitze",
+   "der Wahnsinn",
+   "einfach genial"
+  ],
+  "note": "Calling something 'der Hammer' is the go-to way to describe an experience, meal, or object that totally blows you away."
+ },
+ "the-full-monty": {
+  "equivalent": "das volle Programm",
+  "literal": "the full program",
+  "synonyms": [
+   "die volle Breitseite",
+   "mit allem Drum und Dran",
+   "das Rundum-sorglos-Paket"
+  ],
+  "note": "Refers to getting every available option or the complete experience without holding back."
+ },
+ "the-ick": {
+  "equivalent": "der Abturn",
+  "literal": "the turn-off",
+  "synonyms": [
+   "Ekel-Moment",
+   "Cringe-Faktor",
+   "Abtörner",
+   "der Ick"
+  ],
+  "note": "Dating slang in Germany heavily relies on 'Abturn' (from English 'turn-off') to describe sudden repulsion or loss of desire."
+ },
+ "the-lurgy": {
+  "equivalent": "die Seuche",
+  "literal": "the plague / epidemic",
+  "synonyms": [
+   "die Rüsselpest",
+   "der Männerschnupfen",
+   "die Grippewelle"
+  ],
+  "note": "Germans humorously exaggerate common colds and bugs sweeping through an office by calling them 'die Seuche' or 'Rüsselpest'."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "das volle Programm",
+  "literal": "the full program",
+  "synonyms": [
+   "alles drum und dran",
+   "das ganze Paket",
+   "mit allem Drumherum"
+  ],
+  "note": "Heavily used across all generations to describe an experience or package that includes every possible feature."
+ },
+ "thongs": {
+  "equivalent": "Flip-Flops",
+  "synonyms": [
+   "Zehentrenner",
+   "Latschen",
+   "Badelatschen",
+   "Schlappen"
+  ],
+  "note": "'Flip-Flops' is universal in Germany, while 'Badelatschen' or 'Schlappen' cover casual open footwear broadly."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "an die Decke gehen",
+  "literal": "to hit the ceiling",
+  "synonyms": [
+   "ausrasten",
+   "einen Rappel kriegen",
+   "aus der Haut fahren"
+  ],
+  "note": "'Einen Rappel kriegen' or 'ausrasten' convey sudden, exaggerated outbursts over minor frustrations."
+ },
+ "tickety-boo": {
+  "equivalent": "alles paletti",
+  "literal": "everything paletti",
+  "synonyms": [
+   "alles im Lack",
+   "alles in Butter",
+   "tipptopp"
+  ],
+  "note": "A lighthearted, slightly retro way to confirm that everything is running smoothly and without issues."
+ },
+ "tl-dr": {
+  "equivalent": "kurz gesagt",
+  "literal": "briefly said",
+  "synonyms": [
+   "Zusammenfassung",
+   "lange Rede, kurzer Sinn",
+   "auf den Punkt gebracht",
+   "in a nutshell"
+  ],
+  "note": "The traditional idiom 'lange Rede, kurzer Sinn' matches the spirit of TL;DR perfectly when wrapping up a drawn-out story."
+ },
+ "touch-grass": {
+  "equivalent": "an die frische Luft gehen",
+  "literal": "to go out into the fresh air",
+  "synonyms": [
+   "mal klarkommen",
+   "ins echte Leben zurückkehren",
+   "den Kopf freibekommen",
+   "vor die Tür gehen"
+  ],
+  "note": "Online circles often use the loan translation 'Gras anfassen', but standard colloquial advice centers on 'frische Luft schnappen'."
+ },
+ "trackies": {
+  "equivalent": "Jogginghose",
+  "literal": "jogging trousers",
+  "synonyms": [
+   "Schlabberhose",
+   "Gammelhose",
+   "Jogger",
+   "Trainerhose"
+  ],
+  "note": "Standard everyday informal term in Germany, often humorously called 'Gammelhose' when worn purely for lounging at home."
+ },
+ "tradie": {
+  "equivalent": "Handwerker",
+  "literal": "craftsman / manual worker",
+  "synonyms": [
+   "Bauarbeiter",
+   "Schrauber",
+   "Malocher",
+   "Monteur"
+  ],
+  "note": "Handwerker is respected and common in Germany; for blue-collar labor colloquially, 'Malocher' or 'Schrauber' is often used."
+ },
+ "twee": {
+  "equivalent": "kitschig",
+  "literal": "kitschy",
+  "synonyms": [
+   "schnulzig",
+   "niedlich",
+   "schmalzig",
+   "süßlich"
+  ],
+  "note": "Refers to things overly sugary, cute, or sentimentally aesthetic to an eye-rolling degree."
+ },
+ "twenty-four-seven": {
+  "equivalent": "rund um die Uhr",
+  "literal": "around the clock",
+  "synonyms": [
+   "24/7",
+   "pausenlos",
+   "am laufenden Band",
+   "ohne Ende"
+  ],
+  "note": "A timeless classic that Germans happily swap for the borrowed English '24/7' in casual speech."
+ },
+ "understood-the-assignment": {
+  "equivalent": "hat den Auftrag verstanden",
+  "literal": "understood the assignment / mission",
+  "synonyms": [
+   "voll abgeliefert",
+   "auf den Punkt gebracht",
+   "alles richtig gemacht",
+   "genau so und nicht anders"
+  ],
+  "note": "A direct translation that has become completely naturalized in German social media and office banter."
+ },
+ "ute": {
+  "equivalent": "Pritschenwagen",
+  "literal": "platform wagon",
+  "synonyms": [
+   "Pritsche",
+   "Pickup",
+   "Pritschenauto"
+  ],
+  "note": "While 'Pickup' is common for modern imported trucks, 'Pritsche' or 'Pritschenwagen' specifically refers to utility flatbed vehicles used by tradespeople."
+ },
+ "vibe-check": {
+  "equivalent": "die Stimmung peilen",
+  "literal": "to sound out the mood",
+  "synonyms": [
+   "den Puls fühlen",
+   "die Lage abchecken",
+   "abklopfen",
+   "die Stimmung testen"
+  ],
+  "note": "'Vibe-Check' is widely adopted by German youths, but 'die Stimmung peilen' is the authentic idiomatic counterpart."
+ },
+ "vibes": {
+  "equivalent": "Vibes",
+  "literal": "vibes",
+  "synonyms": [
+   "Stimmung",
+   "Schwingungen",
+   "Atmosphäre",
+   "Flair"
+  ],
+  "note": "The English loanword 'Vibes' is fully naturalized in German everyday speech, often paired with 'gute' or 'komische'."
+ },
+ "waffle": {
+  "equivalent": "schwafeln",
+  "literal": "to waffle / blather",
+  "synonyms": [
+   "labern",
+   "faseln",
+   "herumreden",
+   "sabbeln"
+  ],
+  "note": "Expresses irritation at someone talking endlessly without getting to the core point."
+ },
+ "wally": {
+  "equivalent": "Trottel",
+  "literal": "bumbler / fool",
+  "synonyms": [
+   "Dussel",
+   "Tollpatsch",
+   "Depp",
+   "Honk"
+  ],
+  "note": "A mildly insulting or affectionate label for someone who does something clumsily foolish."
+ },
+ "wangle": {
+  "equivalent": "deichseln",
+  "literal": "to steer / shaft a wagon",
+  "synonyms": [
+   "einfädeln",
+   "ergaunern",
+   "hinkriegen",
+   "hinbiegen"
+  ],
+  "note": "Used when managing to pull something off through crafty persuasion or clever maneuvering."
+ },
+ "whatever": {
+  "equivalent": "mir doch egal",
+  "literal": "equal to me anyway",
+  "synonyms": [
+   "wurscht",
+   "schnuppe",
+   "juckt nicht",
+   "wie auch immer"
+  ],
+  "note": "Delivered with a shrug or sigh, it cuts off debate just as bluntly as the English counterpart."
+ },
+ "wind-someone-up": {
+  "equivalent": "auf den Arm nehmen",
+  "literal": "to take onto one's arm",
+  "synonyms": [
+   "verarschen",
+   "aufziehen",
+   "foppen",
+   "hänseln"
+  ],
+  "note": "Commonly used for harmless, playful teasing, whereas 'verarschen' is punchier and can border on outright mockery."
+ },
+ "wingman": {
+  "equivalent": "Wingman",
+  "synonyms": [
+   "Kuppelhilfe",
+   "Flirtbegleiter",
+   "Komplize",
+   "Beifahrer"
+  ],
+  "note": "The English term has been thoroughly adopted into German nightlife and dating culture among millennials and Gen Z."
+ },
+ "wiped-out": {
+  "equivalent": "platt",
+  "literal": "flat",
+  "synonyms": [
+   "erledigt",
+   "K.o.",
+   "hinüber",
+   "vollkommen fertig"
+  ],
+  "note": "Saying 'Ich bin völlig platt' perfectly captures total physical exhaustion after a long day."
+ },
+ "wonky": {
+  "equivalent": "windschief",
+  "literal": "wind-crooked",
+  "synonyms": [
+   "schief",
+   "klapprig",
+   "wackelig",
+   "unrund"
+  ],
+  "note": "Describes physical objects that lean awkwardly or machines and plans that run unsteadily."
+ },
+ "woop-woop": {
+  "equivalent": "am Arsch der Welt",
+  "literal": "at the ass of the world",
+  "synonyms": [
+   "in der Pampa",
+   "in der Walachei",
+   "im Nirgendwo",
+   "jottwedee"
+  ],
+  "note": "Highly colloquial and widely used to describe any place situated in the middle of nowhere; 'jottwedee' (JWD) is specific to Berlin."
+ },
+ "yall": {
+  "equivalent": "ihr alle",
+  "literal": "you all",
+  "synonyms": [
+   "Leute",
+   "ihr Lieben",
+   "zusammen"
+  ],
+  "note": "German distinguishes plural 'you' with 'ihr', but words like 'Leute' or 'zusammen' replicate the inclusive, informal address."
+ },
+ "yeah-nah": {
+  "equivalent": "Jein",
+  "literal": "blend of Ja (yes) and Nein (no)",
+  "synonyms": [
+   "Eher nicht",
+   "Schon, aber nö",
+   "Nicht wirklich",
+   "Naja"
+  ],
+  "note": "'Jein' is the classic German portmanteau capturing non-committal hesitation or polite contradiction."
+ }
+}

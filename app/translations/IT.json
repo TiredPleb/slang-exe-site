@@ -1,0 +1,3326 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "a bizzeffe",
+  "literal": "in overwhelming quantities",
+  "synonyms": [
+   "a palate",
+   "come i funghi",
+   "uno ogni tre per due"
+  ],
+  "note": "Italians often describe such ubiquitous items as sprouting 'come i funghi' (like mushrooms) or found everywhere 'a palate' (by the shovel-load)."
+ },
+ "a-doddle": {
+  "equivalent": "una cazzata",
+  "literal": "a piece of nonsense",
+  "synonyms": [
+   "una passeggiata",
+   "un gioco da ragazzi",
+   "una cavolata",
+   "un bere un bicchier d'acqua"
+  ],
+  "note": "While 'una passeggiata' is polite, 'una cazzata' or 'una cavolata' are the most authentic colloquial ways to express extreme ease."
+ },
+ "ace": {
+  "equivalent": "spaccare",
+  "literal": "to smash",
+  "synonyms": [
+   "sbancare",
+   "fare un figurone",
+   "stravincere"
+  ],
+  "note": "In school and exam contexts, saying you 'hai spaccato' means you nailed it completely."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "tutto fumo e niente arrosto",
+  "literal": "all smoke and no roast",
+  "synonyms": [
+   "un quaquaraquà",
+   "un pallonaro",
+   "chiacchierone",
+   "tante chiacchiere e distintivo"
+  ],
+  "note": "A very standard colloquial idiom used to deflate boastful people who never follow through with action."
+ },
+ "all-nighter": {
+  "equivalent": "nottata",
+  "literal": "long night",
+  "synonyms": [
+   "tirata",
+   "fare l'alba",
+   "nottataccia"
+  ],
+  "note": "Often paired with verbs like 'tirare una nottata' or 'fare notte in bianco' when studying or cramming before a deadline."
+ },
+ "ankle-biter": {
+  "equivalent": "scricciolo",
+  "literal": "wren",
+  "synonyms": [
+   "nano",
+   "tappo",
+   "pulce",
+   "bamboccio"
+  ],
+  "note": "Commonly used as an affectionate way to describe tiny, energetic young kids."
+ },
+ "arvo": {
+  "equivalent": "pome",
+  "literal": "short for pomeriggio (afternoon)",
+  "synonyms": [
+   "pomeriggio",
+   "dopopranzo",
+   "sto pome"
+  ],
+  "note": "Common youth and text-message slang clipping 'pomeriggio' to organize casual afternoon meetups."
+ },
+ "ate": {
+  "equivalent": "ha spaccato",
+  "literal": "he/she broke (it)",
+  "synonyms": [
+   "ha dominato",
+   "ha fatto il botto",
+   "ha fatto centro",
+   "ha servito"
+  ],
+  "note": "Commonly used among young Italians to praise an outstanding look, show, or performance that completely crushed expectations."
+ },
+ "aura": {
+  "equivalent": "carisma",
+  "literal": "charisma",
+  "synonyms": [
+   "stile",
+   "presenza",
+   "fascino",
+   "aria"
+  ],
+  "note": "Italian Gen Z directly uses 'aura' (often tracked as 'punti aura'), but classically this natural cool factor is described as 'carisma' or simply having 'stile'."
+ },
+ "avo": {
+  "equivalent": "avocado",
+  "synonyms": [
+   "avo",
+   "avocado toast"
+  ],
+  "note": "Italian has no slang clipping for avocado; people just say 'avocado'."
+ },
+ "bail": {
+  "equivalent": "dare buca",
+  "literal": "to leave a hole",
+  "synonyms": [
+   "paccare",
+   "dileguarsi",
+   "filarsela",
+   "sgommare"
+  ],
+  "note": "'Paccare' or 'dare il pacco' is ideal for flaking on plans, while 'svignarsela' fits leaving a party early."
+ },
+ "ballpark-figure": {
+  "equivalent": "cifra a spanne",
+  "literal": "figure measured in spans of a hand",
+  "synonyms": [
+   "stima a occhio",
+   "numero indicativo",
+   "cifra approssimativa",
+   "stima a grandi linee"
+  ],
+  "note": "'A spanne' refers to measuring roughly by hand-spans and is universally understood for rough estimates."
+ },
+ "banter": {
+  "equivalent": "cazzeggio",
+  "literal": "fooling around",
+  "synonyms": [
+   "presa per il culo",
+   "sfotto'",
+   "battibecco",
+   "chiacchiere"
+  ],
+  "note": "Crucial to Italian social life, it implies playful teasing and lighthearted nonsense among close friends."
+ },
+ "barbie": {
+  "equivalent": "grigliata",
+  "literal": "grilled food gathering",
+  "synonyms": [
+   "braciata",
+   "barbecue tra amici",
+   "arrostata"
+  ],
+  "note": "An essential fixture of Italian spring and summer holidays, centered on camaraderie and endless grilled meats."
+ },
+ "bare": {
+  "equivalent": "un botto",
+  "literal": "a bang / an explosion",
+  "synonyms": [
+   "un casino",
+   "a pacchi",
+   "una cifra",
+   "a manetta"
+  ],
+  "note": "Modern Italian youth slang widely uses 'un botto' or 'una cifra' as intensifiers meaning 'tons of' or 'extremely'."
+ },
+ "basic": {
+  "equivalent": "scontato",
+  "literal": "discounted / predictable",
+  "synonyms": [
+   "banale",
+   "omologato",
+   "senza sapore",
+   "prevedibile"
+  ],
+  "note": "Labels someone who blindly follows mainstream trends and lacks distinct personal taste."
+ },
+ "beat": {
+  "equivalent": "fatto a pezzi",
+  "literal": "made in pieces",
+  "synonyms": [
+   "cotto",
+   "a terra",
+   "stracco",
+   "distrutto"
+  ],
+  "note": "Evokes feeling physically battered and completely depleted of energy after a long day."
+ },
+ "bet": {
+  "equivalent": "ci sta",
+  "literal": "it fits / it belongs",
+  "synonyms": [
+   "top",
+   "andata",
+   "d'accordo",
+   "affare fatto"
+  ],
+  "note": "'Ci sta' or 'Andata!' are ubiquitous among Italian speakers to express instant agreement or enthusiasm."
+ },
+ "bevvy": {
+  "equivalent": "birretta",
+  "literal": "little beer",
+  "synonyms": [
+   "beva",
+   "cicchetto",
+   "bicchiere",
+   "goccia"
+  ],
+  "note": "Even if spirits or wine are consumed, inviting someone for a 'birretta' is the standard way to suggest casual social drinks."
+ },
+ "big-whoop": {
+  "equivalent": "sai che roba",
+  "literal": "you know what stuff",
+  "synonyms": [
+   "sai che novità",
+   "gran cosa",
+   "e sti cazzi",
+   "me cojoni"
+  ],
+  "note": "Delivered with a sarcastic tone or a classic dismissive Italian hand gesture."
+ },
+ "bikkie": {
+  "equivalent": "biscottino",
+  "literal": "little biscuit",
+  "synonyms": [
+   "biscotto",
+   "frollino",
+   "pasticcino"
+  ],
+  "note": "Diminutives like 'biscottino' capture the affectionate, snacky tone of the Australian abbreviation."
+ },
+ "bite-the-bullet": {
+  "equivalent": "ingoiare il rospo",
+  "literal": "to swallow the toad",
+  "synonyms": [
+   "stringere i denti",
+   "mandare giù il boccone amaro",
+   "farsi coraggio"
+  ],
+  "note": "Used when accepting an unpleasant task or reality that one has been dreading."
+ },
+ "bits-and-bobs": {
+  "equivalent": "cianfrusaglie",
+  "literal": "knick-knacks / odds and ends",
+  "synonyms": [
+   "robette",
+   "chincaglieria",
+   "cosine",
+   "quattro stracci"
+  ],
+  "note": "Used for small, miscellaneous possessions or negligible everyday errands."
+ },
+ "blimey": {
+  "equivalent": "accidenti",
+  "literal": "mishaps / curses",
+  "synonyms": [
+   "caspita",
+   "maddai",
+   "miseriaccia"
+  ],
+  "note": "A polite, expressive exclamation of surprise or mild shock widely accepted across all generations."
+ },
+ "bloke": {
+  "equivalent": "tipo",
+  "literal": "type",
+  "synonyms": [
+   "tizio",
+   "ragazzo",
+   "cristiano",
+   "individuo"
+  ],
+  "note": "'Tipo' or 'tizio' is the standard informal tag for an unspecified guy or fellow."
+ },
+ "bludger": {
+  "equivalent": "fannullone",
+  "literal": "do-nothing",
+  "synonyms": [
+   "scansafatiche",
+   "sfaticato",
+   "lavativo",
+   "pelafandon"
+  ],
+  "note": "Carries an informal, mildly disparaging tone directed at someone habitually dodging physical labor or duties."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "e il gioco è fatto",
+  "literal": "and the game is made",
+  "synonyms": [
+   "e via",
+   "fatto",
+   "e sei a posto"
+  ],
+  "note": "A tidy idiom dropped at the end of a simple recipe or set of quick instructions."
+ },
+ "bodge": {
+  "equivalent": "arrangiare alla carlona",
+  "literal": "to arrange in the manner of Carlone",
+  "synonyms": [
+   "rattoppare",
+   "fare una pezza",
+   "pasticciare",
+   "fare alla meno peggio"
+  ],
+  "note": "Refers to a clumsy, slapdash repair that is meant to hold things together only temporarily."
+ },
+ "bonkers": {
+  "equivalent": "fuori di testa",
+  "literal": "out of one's head",
+  "synonyms": [
+   "schizzato",
+   "da matti",
+   "allucinante"
+  ],
+  "note": "Can fondly describe eccentric friends or denote wildly chaotic situations and absurd pricing."
+ },
+ "bottle-o": {
+  "equivalent": "enoteca",
+  "literal": "wine repository",
+  "synonyms": [
+   "vinaio",
+   "bottiglieria",
+   "negozio di liquori"
+  ],
+  "note": "While supermarkets sell alcohol freely in Italy, a dedicated shop for takeaway wine and spirits is an enoteca."
+ },
+ "bougie": {
+  "equivalent": "fighetto",
+  "literal": "chic / poshy person",
+  "synonyms": [
+   "snob",
+   "radical chic",
+   "pettinato",
+   "finto ricco"
+  ],
+  "note": "Used affectionately or derisively to mock someone indulging in pretentious, upscale lifestyle habits."
+ },
+ "brain-rot": {
+  "equivalent": "cervello in pappa",
+  "literal": "brain turned to mush",
+  "synonyms": [
+   "cervello fritto",
+   "cervello bruciato",
+   "brainrot"
+  ],
+  "note": "Italians say too much scrolling leaves you with your 'cervello in pappa'; Gen Z also uses 'brainrot' directly."
+ },
+ "break-a-leg": {
+  "equivalent": "in bocca al lupo",
+  "literal": "into the wolf's mouth",
+  "synonyms": [
+   "merda merda merda",
+   "buona fortuna",
+   "in culo alla balena"
+  ],
+  "note": "The traditional theatrical wish is 'merda merda merda', while 'in bocca al lupo' (responded to with 'crepi il lupo' or 'viva il lupo') is standard colloquial usage everywhere."
+ },
+ "brekkie": {
+  "equivalent": "colazione",
+  "synonyms": [
+   "colazioncina",
+   "prima colazione"
+  ],
+  "note": "Italians typically stick to 'colazione' (or the affectionate 'colazioncina'), as clipping morning meals isn't standard slang."
+ },
+ "brew": {
+  "equivalent": "tazza di tè",
+  "literal": "cup of tea",
+  "synonyms": [
+   "tè caldo",
+   "tisana",
+   "infuso"
+  ],
+  "note": "Because Italy is overwhelmingly coffee-centric, a comforting everyday hot brew is specifically framed as a simple cup of tea or herbal infusion."
+ },
+ "broke": {
+  "equivalent": "al verde",
+  "literal": "at the green",
+  "synonyms": [
+   "in bolletta",
+   "senza un soldo",
+   "a secco",
+   "spiantato"
+  ],
+  "note": "'Essere al verde' is the standard, everyday Italian idiom to say you're completely out of cash."
+ },
+ "brolly": {
+  "equivalent": "parapioggia",
+  "literal": "rain-guard",
+  "synonyms": [
+   "ombrellino",
+   "ombrello"
+  ],
+  "note": "While standard Italian lacks a widespread pet name like brolly, diminutive or descriptive forms fill this cozy niche."
+ },
+ "brownie-points": {
+  "equivalent": "punti",
+  "literal": "points",
+  "synonyms": [
+   "punti favore",
+   "leziosaggini",
+   "fare il leccaculo"
+  ],
+  "note": "Usually expressed as 'guadagnare punti' (gaining points) with a boss, teacher, or partner."
+ },
+ "buck": {
+  "equivalent": "sacco",
+  "literal": "sack",
+  "synonyms": [
+   "piotta",
+   "scudo",
+   "eurotto",
+   "boccone"
+  ],
+  "note": "Slang like 'un sacco' or regional Roman terms like 'piotta' (historically 100 lire/euro) mimic the casual nature of 'buck'."
+ },
+ "bucket-list": {
+  "equivalent": "cose da fare prima di morire",
+  "literal": "things to do before dying",
+  "synonyms": [
+   "la lista dei desideri",
+   "la mia wishlist",
+   "sogni nel cassetto",
+   "lista della vita"
+  ],
+  "note": "Often referred to as 'la lista delle cose da fare prima di morire' or simply borrowed directly as 'bucket list'."
+ },
+ "bummed": {
+  "equivalent": "scazzato",
+  "literal": "disgruntled / fed up / down",
+  "synonyms": [
+   "abbattuto",
+   "giù di corda",
+   "preso male",
+   "scoglionato"
+  ],
+  "note": "'Preso male' and 'scazzato' capture both the mild sadness and irritable disappointment typical of being bummed."
+ },
+ "bummer": {
+  "equivalent": "che sfiga",
+  "literal": "what bad luck",
+  "synonyms": [
+   "che peccato",
+   "che pacco",
+   "che disdetta",
+   "una bella seccatura"
+  ],
+  "note": "Informal and widespread across all ages to register immediate, light disappointment."
+ },
+ "bussin": {
+  "equivalent": "spaziale",
+  "literal": "spatial/cosmic",
+  "synonyms": [
+   "da paura",
+   "una bomba",
+   "clamoroso",
+   "troppo bono"
+  ],
+  "note": "Italians passionately describe delicious food as 'una bomba' or 'spaziale' to convey extraordinary flavor."
+ },
+ "butty": {
+  "equivalent": "paninazzo",
+  "literal": "big hearty sandwich",
+  "synonyms": [
+   "paninozzo",
+   "tramezzino",
+   "panino imbottito",
+   "sfilatino"
+  ],
+  "note": "The augmentative suffix '-azzo' adds a casual, decadent feel typical of street food and late-night eats."
+ },
+ "buzzkill": {
+  "equivalent": "guastafeste",
+  "literal": "party-spoiler",
+  "synonyms": [
+   "uccisore dell'atmosfera",
+   "pesantone",
+   "portasfiga"
+  ],
+  "note": "Used for someone whose Debbie Downer vibe instantly deflates the room's energy."
+ },
+ "call-shotgun": {
+  "equivalent": "prenotare il posto davanti",
+  "literal": "to reserve the front seat",
+  "synonyms": [
+   "chiamare il davanti",
+   "posto del morto",
+   "sedersi davanti",
+   "beccarsi il davanti"
+  ],
+  "note": "Italians often grimly refer to the passenger seat as 'il posto del morto', shouting to claim it or calling dibs."
+ },
+ "cark-it": {
+  "equivalent": "tirare le cuoia",
+  "literal": "to pull the hides",
+  "synonyms": [
+   "lasciarci le penne",
+   "andarsene all'altro mondo",
+   "crepare",
+   "tirare le cuoia"
+  ],
+  "note": "A colorful colloquial idiom used humorously or matter-of-factly for dying, with 'crepare' or 'fondersi' applying to busted machines."
+ },
+ "cash-cow": {
+  "equivalent": "vacca da mungere",
+  "literal": "cow to be milked",
+  "synonyms": [
+   "gallina dalle uova d'oro",
+   "miniera d'oro",
+   "pozzo di San Patrizio"
+  ],
+  "note": "The idiom 'la gallina dalle uova d'oro' is extremely common, while 'vacca da mungere' carries a slightly more cynical tone."
+ },
+ "caught-in-4k": {
+  "equivalent": "beccato in pieno",
+  "literal": "caught in the full",
+  "synonyms": [
+   "beccato con le mani nel sacco",
+   "colto sul fatto",
+   "sgamato",
+   "preso in castagna"
+  ],
+  "note": "The slang verb 'sgamare' (to catch/bust someone) combined with 'in pieno' perfectly captures being unambiguously nailed with evidence."
+ },
+ "cheeky": {
+  "equivalent": "sfacciatello",
+  "literal": "little cheeky/brazen one",
+  "synonyms": [
+   "furbetto",
+   "sfrontato",
+   "peperino"
+  ],
+  "note": "For spontaneous indulgences, Italians would instead say 'uno sfizio' or 'uno sgarro'."
+ },
+ "cheerio": {
+  "equivalent": "cià",
+  "literal": "casual clipped form of ciao",
+  "synonyms": [
+   "ciao ciao",
+   "alla prossima",
+   "ci vediamo"
+  ],
+  "note": "A relaxed, friendly parting phrase heard all over Italy, especially among friends and colleagues leaving for the day."
+ },
+ "cheesed-off": {
+  "equivalent": "scocciato",
+  "literal": "annoyed / peeled off",
+  "synonyms": [
+   "scazzato",
+   "stufo marcio",
+   "infastidito",
+   "esasperato"
+  ],
+  "note": "Conveys that low-grade, grumpy exasperation when you have had entirely enough of something."
+ },
+ "cheesy": {
+  "equivalent": "trash",
+  "literal": "trash (loanword)",
+  "synonyms": [
+   "sdolcinato",
+   "melenso",
+   "kitsch",
+   "da quattro soldi"
+  ],
+  "note": "'Trash' and 'kitsch' cover tacky aesthetic cheesiness, whereas 'sdolcinato' is preferred for overly mushy romantic corniness."
+ },
+ "chefs-kiss": {
+  "equivalent": "la fine del mondo",
+  "literal": "the end of the world",
+  "synonyms": [
+   "uno spettacolo",
+   "una favola",
+   "bacio da chef",
+   "da leccarsi i baffi"
+  ],
+  "note": "Calling something exceptional 'la fine del mondo' or 'da leccarsi i baffi' (lip-smacking) matches the delighted culinary praise of a chef's kiss."
+ },
+ "cheugy": {
+  "equivalent": "fuori moda",
+  "literal": "out of fashion",
+  "synonyms": [
+   "da boomer",
+   "antiquato",
+   "superato",
+   "passato di cottura"
+  ],
+  "note": "Italian Gen Z frequently uses 'da boomer' to lightly mock try-hard, slightly outdated millennial tropes."
+ },
+ "chill": {
+  "equivalent": "tranqui",
+  "literal": "short for tranquillo",
+  "synonyms": [
+   "scialla",
+   "rilassato",
+   "senza stress",
+   "easy"
+  ],
+  "note": "Both 'tranqui' and the Roman slang 'scialla' capture the essence of keeping things calm and unbothered."
+ },
+ "chill-out": {
+  "equivalent": "rilassati",
+  "literal": "relax yourself",
+  "synonyms": [
+   "datti una calmata",
+   "scialla",
+   "stai sereno",
+   "prendila con calma"
+  ],
+  "note": "'Scialla' is popular youth slang from Rome meaning 'chill/stay calm', while 'rilassati' is universally understood."
+ },
+ "chinwag": {
+  "equivalent": "chiacchierata",
+  "literal": "a good chat",
+  "synonyms": [
+   "quattro chiacchiere",
+   "ciarla",
+   "spettegolata",
+   "chiacchiericcio"
+  ],
+  "note": "'Fare quattro chiacchiere' is the quintessential Italian way to describe an informal gossip or catch-up session."
+ },
+ "chock-a-block": {
+  "equivalent": "pieno zeppo",
+  "literal": "crammed full",
+  "synonyms": [
+   "murato",
+   "strapieno",
+   "intasato",
+   "stipato"
+  ],
+  "note": "Frequently used for crowded bars, rush-hour buses, or packed parking lots."
+ },
+ "chockers": {
+  "equivalent": "pieno zeppo",
+  "literal": "full to the brim",
+  "synonyms": [
+   "strapieno",
+   "murato",
+   "intasato",
+   "pieno come un uovo"
+  ],
+  "note": "'Pieno zeppo' and youth slang 'murato' perfectly convey spaces or venues completely rammed with people."
+ },
+ "chook": {
+  "equivalent": "pollo",
+  "synonyms": [
+   "pollastro",
+   "gallina",
+   "galletto"
+  ],
+  "note": "'Pollastro' captures the slightly informal, folksy vibe when referring to the bird or roasted chicken."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "darsi malato",
+  "literal": "to give oneself sick",
+  "synonyms": [
+   "mettersi in mutua",
+   "marcare visita",
+   "fingersi malato"
+  ],
+  "note": "'Marcare visita' originates from military slang but is widely understood as faking an illness to skip work."
+ },
+ "chuffed": {
+  "equivalent": "al settimo cielo",
+  "literal": "in the seventh heaven",
+  "synonyms": [
+   "gonfio d'orgoglio",
+   "contento come una pasqua",
+   "gasato"
+  ],
+  "note": "'Contento come una pasqua' conveys that bubbly, proud satisfaction seen in casual everyday Italian."
+ },
+ "chump-change": {
+  "equivalent": "due spicci",
+  "literal": "two small coins",
+  "synonyms": [
+   "quattro soldi",
+   "elemosina",
+   "bruscolini"
+  ],
+  "note": "Both 'due spicci' and 'bruscolini' are colorful Italian ways to dismiss an amount of money as negligible."
+ },
+ "clap-back": {
+  "equivalent": "rispondere a tono",
+  "literal": "to reply in tune",
+  "synonyms": [
+   "rimbeccare",
+   "zittire",
+   "ribattere per le rime",
+   "dare una risposta tagliente"
+  ],
+  "note": "Used whenever someone delivers a witty, well-timed retort that shuts down an opponent's critique."
+ },
+ "cool-beans": {
+  "equivalent": "top",
+  "literal": "top",
+  "synonyms": [
+   "bomba",
+   "una favola",
+   "spettacolo",
+   "fichissimo"
+  ],
+  "note": "A breezy, upbeat way to confirm plans or express lighthearted approval."
+ },
+ "cop-out": {
+  "equivalent": "scappatoia",
+  "literal": "escape route / loophole",
+  "synonyms": [
+   "tirata indietro",
+   "via di fuga",
+   "scusa banale"
+  ],
+  "note": "Used to describe a weak excuse or clever evasion of duty; the verbal form is often rendered as 'tirarsi indietro'."
+ },
+ "couch-potato": {
+  "equivalent": "pantofolaio",
+  "literal": "slipper-wearer",
+  "synonyms": [
+   "pigrone",
+   "animale da divano",
+   "poltrone",
+   "sedentario"
+  ],
+  "note": "Calls to mind someone who loves staying at home in slippers instead of going out and doing activities."
+ },
+ "cozzie": {
+  "equivalent": "costume",
+  "literal": "costume / suit",
+  "synonyms": [
+   "costume da bagno",
+   "braghetta",
+   "slip"
+  ],
+  "note": "Every Italian refers to swimwear simply as 'il costume' without needing further specification in summer."
+ },
+ "cracking": {
+  "equivalent": "una bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "spettacolare",
+   "da paura",
+   "una favola"
+  ],
+  "note": "Highly enthusiastic modern praise for anything exceptionally cool, delicious, or thrilling."
+ },
+ "cram": {
+  "equivalent": "fare una sgobbata",
+  "literal": "to do a hard toil",
+  "synonyms": [
+   "studiare a nastro",
+   "fare la notte in bianco sui libri",
+   "sgobbare",
+   "imparare a memoria all'ultimo"
+  ],
+  "note": "Italian students talk about intense last-minute studying through phrases like 'sgobbata' or 'ripassone dell'ultimo minuto'."
+ },
+ "crash": {
+  "equivalent": "crollare",
+  "literal": "to collapse",
+  "synonyms": [
+   "svenire a letto",
+   "appennicarsi",
+   "addormentarsi secco",
+   "fiondarsi a letto"
+  ],
+  "note": "Describes passing out immediately from exhaustion the moment your head hits the pillow."
+ },
+ "cream-crackered": {
+  "equivalent": "cotto",
+  "literal": "cooked",
+  "synonyms": [
+   "fuso",
+   "a pezzi",
+   "lesso",
+   "stracco"
+  ],
+  "note": "Commonly used in everyday Italian to describe extreme physical exhaustion or mental burnout."
+ },
+ "cringe": {
+  "equivalent": "cringe",
+  "literal": "borrowed English term used natively in Italian",
+  "synonyms": [
+   "imbarazzante",
+   "che disagio",
+   "da mettersi le mani nei capelli"
+  ],
+  "note": "Widely adopted unchanged among Italian youth and media, often paired with the colloquial exclamation 'che disagio!'"
+ },
+ "crook": {
+  "equivalent": "a pezzi",
+  "literal": "in pieces",
+  "synonyms": [
+   "malconcio",
+   "indisposto",
+   "scassato",
+   "fuori uso"
+  ],
+  "note": "Can refer both to a human feeling completely unwell or exhausted, and figuratively to a broken-down object."
+ },
+ "crunch-time": {
+  "equivalent": "il momento della verità",
+  "literal": "the moment of truth",
+  "synonyms": [
+   "fase calda",
+   "fase cruciale",
+   "resa dei conti"
+  ],
+  "note": "Used in sports, business, or university contexts when time runs out and decisive performance is mandatory."
+ },
+ "cuppa": {
+  "equivalent": "un goccio di caffè",
+  "literal": "a drop of coffee",
+  "synonyms": [
+   "una tazzina",
+   "una tisana calda",
+   "un caffè al volo"
+  ],
+  "note": "In Italian culture, the universally offered casual pick-me-up is a quick coffee rather than tea."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "andare al sodo",
+  "literal": "to go to the solid matter",
+  "synonyms": [
+   "venire al dunque",
+   "stringere",
+   "tagliare corto",
+   "arrivare al punto"
+  ],
+  "note": "Commonly used in both informal chats and business meetings to urge someone to stop rambling."
+ },
+ "daggy": {
+  "equivalent": "sciatto",
+  "literal": "unkempt / sloppy",
+  "synonyms": [
+   "sfigato",
+   "antiquato",
+   "trasandato",
+   "demodé"
+  ],
+  "note": "Italian distinguishes between aesthetic scruffiness ('sciatto', 'trasandato') and awkward dorkiness ('sfigato')."
+ },
+ "deadset": {
+  "equivalent": "davvero",
+  "literal": "really",
+  "synonyms": [
+   "sul serio",
+   "veramente",
+   "giuro",
+   "senza scherzi"
+  ],
+  "note": "Used both as an emphatic adverb and as a question expressing disbelief, synonymous with 'Ma veramente?'."
+ },
+ "debbie-downer": {
+  "equivalent": "guastafeste",
+  "literal": "party spoiler",
+  "synonyms": [
+   "portasfiga",
+   "menagramo",
+   "piattola",
+   "uccellaccio"
+  ],
+  "note": "While 'guastafeste' literally kills the mood, 'menagramo' specifically targets someone who constantly brings up negative, jinx-inducing thoughts."
+ },
+ "delulu": {
+  "equivalent": "farsi i film",
+  "literal": "to make movies in one's head",
+  "synonyms": [
+   "viaggiare con la testa",
+   "farsi viaggi mentali",
+   "avere le traveggole",
+   "vivere nel proprio mondo"
+  ],
+  "note": "Italian youth also playfully adopt 'delulu' as a loanword, but 'farsi i film' remains the timeless equivalent for romantic self-delusion."
+ },
+ "devo": {
+  "equivalent": "distrutto",
+  "literal": "destroyed",
+  "synonyms": [
+   "a terra",
+   "demoralizzato",
+   "sotto un treno",
+   "sconvolto"
+  ],
+  "note": "'Sotto un treno' is expressive modern youth slang conveying utter emotional devastation or disappointment."
+ },
+ "dibs": {
+  "equivalent": "mio!",
+  "literal": "mine!",
+  "synonyms": [
+   "prenotato!",
+   "l'ho visto prima io!",
+   "ce l'ho io!"
+  ],
+  "note": "Exclaimed spontaneously among friends to claim the shotgun seat or the last bite of pizza."
+ },
+ "diss": {
+  "equivalent": "dissare",
+  "literal": "to diss (italianized verb)",
+  "synonyms": [
+   "smerdare",
+   "sfottere",
+   "perculare",
+   "infamare"
+  ],
+  "note": "Borrowed straight into Italian hip-hop youth slang as a regular -are verb, alongside cruder native equivalents like 'smerdare'."
+ },
+ "dodgy": {
+  "equivalent": "losco",
+  "literal": "shady / squinting",
+  "synonyms": [
+   "sospetto",
+   "farlocco",
+   "poco raccomandabile",
+   "tarocco"
+  ],
+  "note": "'Losco' fits shady people or situations, whereas 'farlocco' or 'tarocco' fits low-quality or fake goods."
+ },
+ "dogs-dinner": {
+  "equivalent": "troiaio",
+  "literal": "pigsty / filthy mess",
+  "synonyms": [
+   "porcile",
+   "casino",
+   "pasticcio",
+   "guazzabuglio"
+  ],
+  "note": "Widely understood across Italy (originally Tuscan) to denote a total disaster, eye-sore, or sloppy work."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "literal": "borrowed English neologism",
+  "synonyms": [
+   "scrollare compulsivamente",
+   "avvelenarsi sui social",
+   "fissarsi con le brutte notizie"
+  ],
+  "note": "The English loanword is commonly used in Italian media, alongside descriptive colloquialisms like 'avvelenarsi'."
+ },
+ "doona": {
+  "equivalent": "piumone",
+  "literal": "big duvet / big down quilt",
+  "synonyms": [
+   "piumino",
+   "trapunta",
+   "coltre"
+  ],
+  "note": "'Piumone' is the universal domestic word in Italy for a thick, cozy down quilt."
+ },
+ "dope": {
+  "equivalent": "una bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "spaziale",
+   "fico",
+   "una figata",
+   "straordinario"
+  ],
+  "note": "Used enthusiastically by younger speakers to praise incredible music, clothes, or events."
+ },
+ "drongo": {
+  "equivalent": "allocco",
+  "literal": "tawny owl",
+  "synonyms": [
+   "babbeo",
+   "fesso",
+   "salame",
+   "tontolone"
+  ],
+  "note": "Refers to a harmless, gullible, or foolish person without crossing into cruel insults."
+ },
+ "drop-the-ball": {
+  "equivalent": "fare una cazzata",
+  "literal": "to do a bullcrap/screw-up",
+  "synonyms": [
+   "toppare",
+   "fare una gaffe",
+   "mandare tutto all'aria",
+   "cannare"
+  ],
+  "note": "Very informal and punchy; in polite settings 'fare un pasticcio' or 'toppare' is preferred."
+ },
+ "dude": {
+  "equivalent": "fra",
+  "literal": "short for fratello (brother)",
+  "synonyms": [
+   "frate",
+   "vecchio",
+   "zio",
+   "tipo"
+  ],
+  "note": "Extremely prevalent among Italian youth as both a generic vocative and an exclamation."
+ },
+ "dumpster-fire": {
+  "equivalent": "un disastro totale",
+  "literal": "a total disaster",
+  "synonyms": [
+   "un casino allucinante",
+   "un macello",
+   "una catastrofe",
+   "un bordello"
+  ],
+  "note": "While 'un disastro' is standard, calling a situation 'un macello' or 'un casino' captures the colorful, chaotic informal vibe."
+ },
+ "dunny": {
+  "equivalent": "cesso",
+  "literal": "cesspool / privy",
+  "synonyms": [
+   "tazza",
+   "bagnetto",
+   "ritirata"
+  ],
+  "note": "Blunt, slightly vulgar, but used constantly among friends in everyday informal speech to mean the restroom."
+ },
+ "earbashing": {
+  "equivalent": "paternale",
+  "literal": "paternal lecture",
+  "synonyms": [
+   "lavata di capo",
+   "cazziatone",
+   "piippozzo",
+   "sfuriata"
+  ],
+  "note": "'Cazziatone' is highly colloquial and pungent slang for a thoroughly severe dressing-down."
+ },
+ "easy-peasy": {
+  "equivalent": "una passeggiata",
+  "literal": "a walk",
+  "synonyms": [
+   "un gioco da ragazzi",
+   "facile facile",
+   "una cazzata",
+   "liscio come l'olio"
+  ],
+  "note": "Conveys that an activity requires practically zero effort and is smooth sailing."
+ },
+ "ends": {
+  "equivalent": "la mia zona",
+  "literal": "my area",
+  "synonyms": [
+   "il quartiere",
+   "il mio rione",
+   "la piazza",
+   "il vicinato"
+  ],
+  "note": "Youth and hip-hop subcultures in Italy identify heavily with 'la zona' or 'il quartiere' to signal local pride and roots."
+ },
+ "era": {
+  "equivalent": "fase",
+  "literal": "phase",
+  "synonyms": [
+   "periodo",
+   "fissa",
+   "trip",
+   "momento"
+  ],
+  "note": "While Gen Z Italians often borrow the English word directly, 'fase' or 'sono in fissa con' are the most natural domestic equivalents."
+ },
+ "esky": {
+  "equivalent": "borsa frigo",
+  "literal": "cooler bag",
+  "synonyms": [
+   "frigo portatile",
+   "ghiacciaia",
+   "frigobar"
+  ],
+  "note": "'Frigo portatile' covers hard boxes, while 'borsa frigo' is the most ubiquitous term for beach outings."
+ },
+ "extra": {
+  "equivalent": "esagerato",
+  "literal": "exaggerated",
+  "synonyms": [
+   "drammatico",
+   "sopra le righe",
+   "troppo carico",
+   "eccessivo"
+  ],
+  "note": "Used for someone who is visually overstyled, overtly dramatic, or simply making a massive fuss over nothing."
+ },
+ "faff-around": {
+  "equivalent": "cazzeggiare",
+  "literal": "to mess/fool around (slang)",
+  "synonyms": [
+   "temporeggiare",
+   "perdere tempo",
+   "menare il can per l'aia",
+   "pettinare le bambole"
+  ],
+  "note": "'Cazzeggiare' is very common everyday informal slang, while 'pettinare le bambole' is a humorous idiom for dithering uselessly."
+ },
+ "fair-dinkum": {
+  "equivalent": "sul serio",
+  "literal": "on the serious",
+  "synonyms": [
+   "veramente",
+   "davvero",
+   "parola d'onore",
+   "senza cazzate"
+  ],
+  "note": "As a question of incredulity, 'Davvero?' or 'Dici sul serio?' perfectly captures the tone of 'Fair dinkum?'"
+ },
+ "fair-go": {
+  "equivalent": "una possibilità",
+  "literal": "a chance",
+  "synonyms": [
+   "un trattamento equo",
+   "una chance",
+   "un'occasione leale",
+   "il giusto spazio"
+  ],
+  "note": "Often used in phrases like 'dare una possibilità a tutti' to express giving someone a fair shake without prejudice."
+ },
+ "fam": {
+  "equivalent": "i miei",
+  "literal": "my ones / my folks",
+  "synonyms": [
+   "frate",
+   "fra",
+   "la comitiva",
+   "la raga"
+  ],
+  "note": "To address a close friend like 'fam', Italians use 'fra' (brother); when referring to the crew collectively, 'la comitiva' or 'il gruppo' is standard."
+ },
+ "fender-bender": {
+  "equivalent": "tamponamento",
+  "literal": "rear-end collision",
+  "synonyms": [
+   "toccatina",
+   "botta",
+   "strisciata",
+   "bottarella"
+  ],
+  "note": "'Tamponamento' is the standard accident type, while 'bottarella' highlights minor, low-stakes panel damage."
+ },
+ "finna": {
+  "equivalent": "sul punto di",
+  "literal": "on the verge of",
+  "synonyms": [
+   "in procinto di",
+   "sto per",
+   "in procinto di fare",
+   "in procinto"
+  ],
+  "note": "Italian lacks an exact youth-slang contraction for 'fixing to', so present continuous forms like 'sto per' are the most natural everyday equivalents."
+ },
+ "fit": {
+  "equivalent": "figo",
+  "literal": "cool / attractive person",
+  "synonyms": [
+   "bono",
+   "gnocco",
+   "favoloso",
+   "strafigo"
+  ],
+  "note": "'Figo' (or 'bono' in central/southern Italy) is the ubiquitous slang term for physically stunning people."
+ },
+ "fixer-upper": {
+  "equivalent": "da ristrutturare",
+  "literal": "to be renovated",
+  "synonyms": [
+   "un rudere",
+   "una catapecchia",
+   "da rimettere a posto",
+   "una topaia"
+  ],
+  "note": "Real estate listings use 'completamente da ristrutturare', but colloquially Italians will call a rough place 'un rudere' or 'una catapecchia'."
+ },
+ "flake": {
+  "equivalent": "tirare un pacco",
+  "literal": "to pull a package",
+  "synonyms": [
+   "dare buca",
+   "bidonare",
+   "dare il pacco",
+   "sollazzare"
+  ],
+  "note": "'Tirare il pacco' or 'dare buca' are the iconic idioms for bailing out on plans without warning."
+ },
+ "flat-out": {
+  "equivalent": "a tutta birra",
+  "literal": "at full beer",
+  "synonyms": [
+   "a palla",
+   "a manetta",
+   "senza sosta",
+   "a spron battuto"
+  ],
+  "note": "Very common in everyday Italian to describe both driving fast and working frantically at maximum capacity."
+ },
+ "flex": {
+  "equivalent": "tirarsela",
+  "literal": "to pull oneself",
+  "synonyms": [
+   "fare il figo",
+   "sfoggiare",
+   "ostentare",
+   "darsi delle arie"
+  ],
+  "note": "Used when someone shows off wealth, looks, or status in a self-important or boastful way."
+ },
+ "fomo": {
+  "equivalent": "ansia di perdersi le cose",
+  "literal": "anxiety of missing out on things",
+  "synonyms": [
+   "sindrome da esclusione",
+   "paura di perdersi qualcosa",
+   "FOMO",
+   "ansia sociale"
+  ],
+  "note": "Young Italians typically adopt the English acronym 'FOMO' directly in conversation rather than translating it."
+ },
+ "footy": {
+  "equivalent": "pallone",
+  "literal": "large ball",
+  "synonyms": [
+   "calcio",
+   "calcetto",
+   "partitella"
+  ],
+  "note": "Italians colloquially refer to the game of football simply as 'il pallone' ('giocare a pallone')."
+ },
+ "freak-out": {
+  "equivalent": "dare di matto",
+  "literal": "to give of crazy",
+  "synonyms": [
+   "sbroccare",
+   "andare fuori di testa",
+   "perdere le staffe",
+   "impazzire"
+  ],
+  "note": "'Sbroccare' is very common everyday slang across central Italy for snapping or losing emotional control."
+ },
+ "full-of-beans": {
+  "equivalent": "scoppiettante",
+  "literal": "sparkling / crackling",
+  "synonyms": [
+   "pieno di energie",
+   "carico a molla",
+   "frizzante",
+   "in palla"
+  ],
+  "note": "'Carico a molla' (wound up like a spring) is especially vivid for high-energy optimism."
+ },
+ "gaff": {
+  "equivalent": "tana",
+  "literal": "den / lair",
+  "synonyms": [
+   "casa base",
+   "baracca",
+   "magione",
+   "covo"
+  ],
+  "note": "Calling one's apartment or house a 'tana' lends a casual, protective, or slightly secretive vibe."
+ },
+ "gatekeeping": {
+  "equivalent": "fare il geloso",
+  "literal": "acting jealous / being possessive",
+  "synonyms": [
+   "tenersi tutto per sé",
+   "fare la selezione",
+   "fare il prezioso",
+   "tenere il segreto"
+  ],
+  "note": "Refers to guarding niche spots, music, or clothing recommendations so other people cannot discover them."
+ },
+ "gday": {
+  "equivalent": "ciao",
+  "literal": "hello / goodbye",
+  "synonyms": [
+   "ciaone",
+   "salve",
+   "ueh"
+  ],
+  "note": "The universal, friendly greeting heard everywhere across Italy among friends and acquaintances."
+ },
+ "ghosting": {
+  "equivalent": "ghostare",
+  "literal": "Italianized verb from 'ghost'",
+  "synonyms": [
+   "sparire nel nulla",
+   "dare buca",
+   "scomparire"
+  ],
+  "note": "An ubiquitous adapted loanword used across Italian dating apps, social media, and youth speech."
+ },
+ "give-it-some-welly": {
+  "equivalent": "dacci dentro",
+  "literal": "give into it",
+  "synonyms": [
+   "spingi",
+   "schiaccia",
+   "dagliene",
+   "pesta sull'acceleratore"
+  ],
+  "note": "A high-energy imperative used both for physical effort and for hitting the gas pedal."
+ },
+ "glow-up": {
+  "equivalent": "trasformazione",
+  "literal": "transformation",
+  "synonyms": [
+   "svolta di look",
+   "fioritura",
+   "cambio radicale",
+   "sbocciare"
+  ],
+  "note": "The verb 'sbocciare' (to blossom) is often applied colloquially to teens who suddenly become attractive after an awkward phase."
+ },
+ "gnarly": {
+  "equivalent": "pazzesco",
+  "literal": "crazy/astonishing",
+  "synonyms": [
+   "da paura",
+   "allucinante",
+   "spaventoso",
+   "tosto"
+  ],
+  "note": "'Da paura' perfectly captures the dual sense of thrillingly awesome or intimidatingly extreme."
+ },
+ "go-getter": {
+  "equivalent": "uno con la cazzimma",
+  "literal": "one with grit/cunning drive",
+  "synonyms": [
+   "uno tosto",
+   "inarrestabile",
+   "un tipo sveglio",
+   "sgalletto"
+  ],
+  "note": "Borrowed from Neapolitan into national youth vernacular to denote intense drive, shrewdness, and relentless ambition."
+ },
+ "go-pear-shaped": {
+  "equivalent": "andare a rotoli",
+  "literal": "to go into rolls / unravel",
+  "synonyms": [
+   "andare a monte",
+   "andare a gambe all'aria",
+   "andare a farsi benedire",
+   "degenerare"
+  ],
+  "note": "Standard everyday idiom for a situation completely collapsing or derailing into chaos."
+ },
+ "goat": {
+  "equivalent": "il migliore di sempre",
+  "literal": "the best ever",
+  "synonyms": [
+   "un fuoriclasse",
+   "il numero uno",
+   "leggenda",
+   "il boss assoluto"
+  ],
+  "note": "'Fuoriclasse' is widely used in Italian sports culture to denote an athlete of singular, historic excellence."
+ },
+ "gobby": {
+  "equivalent": "sfacciato",
+  "literal": "cheeky / brazen",
+  "synonyms": [
+   "linguacciuto",
+   "sfrontato",
+   "sbraitone",
+   "boccalone"
+  ],
+  "note": "Used for someone who is unpleasantly mouthy, cheeky, or speaks out of turn without restraint."
+ },
+ "gobsmacked": {
+  "equivalent": "a bocca aperta",
+  "literal": "with mouth wide open",
+  "synonyms": [
+   "allibito",
+   "senza parole",
+   "basito",
+   "di sasso"
+  ],
+  "note": "'Rimanere a bocca aperta' or 'rimanere basito' denotes being completely speechless with shock or disbelief."
+ },
+ "gormless": {
+  "equivalent": "rintronato",
+  "literal": "stunned / dazed by noise",
+  "synonyms": [
+   "allocco",
+   "rimbambito",
+   "addormentato",
+   "svampito"
+  ],
+  "note": "Conveys the vacant, slightly bewildered look of someone who has no idea what is going on."
+ },
+ "grog": {
+  "equivalent": "cicchetto",
+  "literal": "a small shot",
+  "synonyms": [
+   "bere",
+   "carburante",
+   "sbronza",
+   "ciocca"
+  ],
+  "note": "While 'bere' covers booze generally, 'cicchetto' or slang terms like 'carburante' are used colloquially for fuel/alcohol among friends."
+ },
+ "grub": {
+  "equivalent": "pappa",
+  "literal": "baby mush / food",
+  "synonyms": [
+   "sbobba",
+   "cibo",
+   "mangiatoia",
+   "magnare"
+  ],
+  "note": "Colloquial and affectionate, 'pappa' or the dialectal infinitive 'er magnà' signifies hearty, simple sustenance."
+ },
+ "gutted": {
+  "equivalent": "a pezzi",
+  "literal": "in pieces",
+  "synonyms": [
+   "demolito",
+   "con l'amaro in bocca",
+   "a terra"
+  ],
+  "note": "Expresses profound deflated disappointment and heartache after an upsetting outcome."
+ },
+ "hang-out": {
+  "equivalent": "bazzicare",
+  "literal": "to frequent / hang around",
+  "synonyms": [
+   "beccarsi",
+   "girare",
+   "stare in giro",
+   "cazzeggiare"
+  ],
+  "note": "Commonly used both for frequenting a specific place and lingering casually with friends."
+ },
+ "hangry": {
+  "equivalent": "irascibile per la fame",
+  "literal": "irascible from hunger",
+  "synonyms": [
+   "avere la luna storta per la fame",
+   "incazzoso a stomaco vuoto",
+   "morder la gente dalla fame"
+  ],
+  "note": "Italian lacks a single portmanteau, so speakers typically say 'quando ho fame divento isterico' or 'ho la luna storta dalla fame'."
+ },
+ "hard-yakka": {
+  "equivalent": "mazzo",
+  "literal": "bunch/deck (from 'farsi il mazzo')",
+  "synonyms": [
+   "sgobbo",
+   "sbattimento",
+   "culo",
+   "gavetta"
+  ],
+  "note": "Used in the idiomatic expression 'farsi il mazzo' to indicate backbreaking work or severe effort."
+ },
+ "have-a-butchers": {
+  "equivalent": "dare un'occhiata",
+  "literal": "to give an eye-glance",
+  "synonyms": [
+   "buttare un occhio",
+   "dare uno sguardo",
+   "sbirciare"
+  ],
+  "note": "Everyday colloquial phrasing used when casually checking something out or having a quick peek."
+ },
+ "have-a-gander": {
+  "equivalent": "dare un'occhiata",
+  "literal": "to give an eye-glance",
+  "synonyms": [
+   "buttare un occhio",
+   "dare una sbirciata",
+   "sbirciare",
+   "dare un occhio"
+  ],
+  "note": "A very common informal phrasing used when checking something out casually or quickly."
+ },
+ "head-scratcher": {
+  "equivalent": "rompicapo",
+  "literal": "head-breaker",
+  "synonyms": [
+   "rebus",
+   "grattacapo",
+   "dilemma",
+   "enigma"
+  ],
+  "note": "Used for puzzles, confusing situations, or baffling questions that require hard thinking."
+ },
+ "heaps": {
+  "equivalent": "un botto",
+  "literal": "a bang/blow",
+  "synonyms": [
+   "un sacco",
+   "una cifra",
+   "un casino"
+  ],
+  "note": "Extremely widespread Italian youth slang used both as a noun ('un botto di cose') and an adverb ('mi piace un botto')."
+ },
+ "hella": {
+  "equivalent": "un botto",
+  "literal": "an explosion",
+  "synonyms": [
+   "un sacco",
+   "una cifra",
+   "troppo",
+   "un casino"
+  ],
+  "note": "Ubiquitous among young Italians as an adverbial intensifier meaning 'extremely' or 'a huge amount'."
+ },
+ "hen-do": {
+  "equivalent": "addio al nubilato",
+  "literal": "farewell to spinsterhood",
+  "synonyms": [
+   "festa di addio al nubilato",
+   "serata tra donne"
+  ],
+  "note": "The standard cultural term in Italy for the bride-to-be's pre-wedding celebratory party with friends."
+ },
+ "high-key": {
+  "equivalent": "palesemente",
+  "literal": "blatantly / overtly",
+  "synonyms": [
+   "proprio",
+   "apertamente",
+   "totalmente",
+   "senza filtri"
+  ],
+  "note": "Adverb used to emphasize that something is completely obvious, overt, or unashamedly felt."
+ },
+ "hit-the-road": {
+  "equivalent": "mettersi in marcia",
+  "literal": "to put oneself in march",
+  "synonyms": [
+   "levare le tende",
+   "alzare i tacchi",
+   "sloggiare",
+   "mettersi in viaggio"
+  ],
+  "note": "Used when setting off on a trip or signaling that it is time to depart."
+ },
+ "hit-the-sack": {
+  "equivalent": "fiondarsi a letto",
+  "literal": "to catapult oneself into bed",
+  "synonyms": [
+   "andare a nanna",
+   "buttarsi a letto",
+   "chiudere baracca",
+   "inforcare le coperte"
+  ],
+  "note": "Used colloquially when you are completely depleted of energy and eager to collapse straight onto the mattress."
+ },
+ "hit-up": {
+  "equivalent": "fare un fischio",
+  "literal": "to give a whistle",
+  "synonyms": [
+   "scrivere",
+   "battere un colpo",
+   "contattare",
+   "beccare"
+  ],
+  "note": "A very common casual way to say 'ping me' or 'drop me a line' whenever you are free."
+ },
+ "hold-your-horses": {
+  "equivalent": "frena",
+  "literal": "brake!",
+  "synonyms": [
+   "dacci un taglio",
+   "calma e gesso",
+   "vacci piano",
+   "aspetta un attimo"
+  ],
+  "note": "A very common imperative used to tell someone to slow down, chill out, or not jump to conclusions."
+ },
+ "hooroo": {
+  "equivalent": "ci becchiamo",
+  "literal": "we peck/catch each other",
+  "synonyms": [
+   "ci vediamo",
+   "bella",
+   "stamme bene",
+   "addio"
+  ],
+  "note": "A very common informal sign-off among friends, roughly equivalent to 'catch you later'."
+ },
+ "innit": {
+  "equivalent": "vero?",
+  "literal": "true?",
+  "synonyms": [
+   "no?",
+   "giusto?",
+   "neh?",
+   "dico bene?"
+  ],
+  "note": "Short tags like 'no?' or regional ones like 'neh?' are tacked onto the end of sentences purely to invite confirmation."
+ },
+ "its-giving": {
+  "equivalent": "fa molto",
+  "literal": "it does very (much)",
+  "synonyms": [
+   "dà vibrazioni da",
+   "sa di",
+   "mi sa di",
+   "urla proprio"
+  ],
+  "note": "Used identically to the English phrase by appending a vibe, aesthetic, or persona, as in 'fa molto diva'."
+ },
+ "iykyk": {
+  "equivalent": "chi sa sa",
+  "literal": "he who knows knows",
+  "synonyms": [
+   "per pochi",
+   "gli intenditori capiranno",
+   "solo per iniziati",
+   "a buon intenditor poche parole"
+  ],
+  "note": "A timeless Italian idiom frequently used on social media to hint at insider jokes or niche references."
+ },
+ "jammy": {
+  "equivalent": "culattone",
+  "literal": "big-bottomed (lucky)",
+  "synonyms": [
+   "fortunato sfacciato",
+   "chiapputo",
+   "sfondato",
+   "baciato dalla fortuna"
+  ],
+  "note": "In Italian slang, good fortune is intimately tied to anatomical 'culo' (rear end), expressing enviable, unearned luck."
+ },
+ "jiggery-pokery": {
+  "equivalent": "maneggio",
+  "literal": "handling / scheming",
+  "synonyms": [
+   "imbroglio",
+   "loschi affari",
+   "magheggio",
+   "pastetta"
+  ],
+  "note": "'Magheggio' perfectly captures mildly shady trickery or dubious behind-the-scenes manoeuvring."
+ },
+ "jinx": {
+  "equivalent": "iella",
+  "literal": "bad luck / jinx",
+  "synonyms": [
+   "sfiga",
+   "portasfortuna",
+   "menagramo",
+   "iettatore"
+  ],
+  "note": "A person who brings bad luck is a 'menagramo' or 'iettatore', while 'sfiga' is the everyday slang for the bad luck itself."
+ },
+ "jonesing": {
+  "equivalent": "avere una voglia matta",
+  "literal": "to have a crazy craving",
+  "synonyms": [
+   "morire dalla voglia",
+   "andare in fissa",
+   "avere la scimmia",
+   "sbavare dietro a"
+  ],
+  "note": "'Avere la scimmia' mirrors the exact addiction metaphor of jonesing, used playfully for coffee or snacks."
+ },
+ "kerfuffle": {
+  "equivalent": "putiferio",
+  "literal": "uproar / bedlam",
+  "synonyms": [
+   "casino",
+   "baccano",
+   "polverone",
+   "trambusto"
+  ],
+  "note": "Evokes a dramatic, noisy commotion or minor scandal that blows up out of very little."
+ },
+ "kick-back": {
+  "equivalent": "rilassarsi",
+  "literal": "to relax",
+  "synonyms": [
+   "mettersi comodi",
+   "staccare la spina",
+   "svaccarsi",
+   "prendersela comoda"
+  ],
+  "note": "'Svaccarsi' carries the humorous, informal nuance of physically slumping onto a sofa to do absolutely nothing."
+ },
+ "kip": {
+  "equivalent": "pisolino",
+  "literal": "little snooze",
+  "synonyms": [
+   "pennichella",
+   "sonnellino",
+   "abbiocco",
+   "pisolo"
+  ],
+  "note": "'Pennichella' specifically carries the cherished cultural weight of an afternoon post-lunch nap."
+ },
+ "knackered": {
+  "equivalent": "spompato",
+  "literal": "depumped / deflated",
+  "synonyms": [
+   "a pezzi",
+   "lesso",
+   "stracco",
+   "cotto"
+  ],
+  "note": "Perfect for informal settings to describe utter physical exhaustion after intense effort or a grueling day."
+ },
+ "knees-up": {
+  "equivalent": "festino",
+  "literal": "little party",
+  "synonyms": [
+   "baldoria",
+   "seratona",
+   "sbornia",
+   "chiassata"
+  ],
+  "note": "Evokes a lively, unstructured social gathering involving copious drinks and revelry."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "spaccare",
+  "literal": "to break / to smash",
+  "synonyms": [
+   "fare il botto",
+   "fare centro",
+   "stravincere",
+   "fare faville"
+  ],
+  "note": "Widely used by younger Italians to say someone totally rocked or succeeded beyond expectations."
+ },
+ "knock-off": {
+  "equivalent": "staccare",
+  "literal": "to detach",
+  "synonyms": [
+   "chiudere baracca",
+   "smontare",
+   "posare gli attrezzi",
+   "mollare il colpo"
+  ],
+  "note": "'Staccare' (or 'staccare la spina' / 'smontare dal turno') is universally understood for ending the workday."
+ },
+ "kudos": {
+  "equivalent": "tanto di cappello",
+  "literal": "hats off",
+  "synonyms": [
+   "chapeau",
+   "complimenti",
+   "onore al merito",
+   "bravissimo"
+  ],
+  "note": "Italians frequently use the French loanword 'chapeau' or the idiomatic 'tanto di cappello' to grant props or kudos."
+ },
+ "lame": {
+  "equivalent": "sgangherato",
+  "literal": "unhinged / ramshackle",
+  "synonyms": [
+   "sfigato",
+   "triste",
+   "moscio",
+   "deludente"
+  ],
+  "note": "'Sfigato' or 'moscio' are common colloquial ways to describe things or events that feel pathetic, dull, or uncool."
+ },
+ "leg-it": {
+  "equivalent": "darsela a gambe",
+  "literal": "to give it to legs",
+  "synonyms": [
+   "sgommare",
+   "svignarsela",
+   "tagliare la corda",
+   "scappare a gambe levate"
+  ],
+  "note": "Standard idiomatic slang for sprinting away at top speed to dodge trouble or make an escape."
+ },
+ "legit": {
+  "equivalent": "serio",
+  "literal": "serious",
+  "synonyms": [
+   "onesto",
+   "valido",
+   "legittimo",
+   "figo"
+  ],
+  "note": "Youth slang uses 'serio' or 'onesto' to express that something is authentic, impressive, or genuinely good."
+ },
+ "let-him-cook": {
+  "equivalent": "lascialo fare",
+  "literal": "let him do",
+  "synonyms": [
+   "lascialo lavorare",
+   "dargli corda",
+   "lascialo sfogare",
+   "fidati del processo"
+  ],
+  "note": "Told to onlookers to urge patience while someone pursues an eccentric or seemingly chaotic plan."
+ },
+ "lit": {
+  "equivalent": "infuocato",
+  "literal": "on fire / inflamed",
+  "synonyms": [
+   "una bomba",
+   "pazzesco",
+   "caldo",
+   "al top"
+  ],
+  "note": "Describes an electrifying atmosphere, packed club, or party running at maximum hype."
+ },
+ "loaded": {
+  "equivalent": "pieno di soldi",
+  "literal": "full of money",
+  "synonyms": [
+   "navigare nell'oro",
+   "sfondato",
+   "danaroso",
+   "impaccato"
+  ],
+  "note": "'Pieno di soldi' is universally understood, while 'sfondato' is a more colorful, very informal equivalent."
+ },
+ "loo": {
+  "equivalent": "cesso",
+  "literal": "privy / cesspool",
+  "synonyms": [
+   "bagno",
+   "water",
+   "ritirata"
+  ],
+  "note": "'Cesso' is bluntly colloquial and can sound crude, whereas 'bagno' is the standard polite word used everywhere."
+ },
+ "lost-the-plot": {
+  "equivalent": "perdere la bussola",
+  "literal": "to lose the compass",
+  "synonyms": [
+   "sbroccare",
+   "dare i numeri",
+   "perdere la trebisonda",
+   "andare fuori di testa"
+  ],
+  "note": "Conveys losing one's bearings, acting completely irrational, or flying into sudden confusing erratic behavior."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "vincere facile",
+  "literal": "to win easily",
+  "synonyms": [
+   "un rigore a porta vuota",
+   "gioco da ragazzi",
+   "roba alla portata di tutti",
+   "un compito facile"
+  ],
+  "note": "Often borrowed directly from a famous lottery commercial to denote tasks requiring virtually zero sweat."
+ },
+ "low-key": {
+  "equivalent": "sotto sotto",
+  "literal": "under under",
+  "synonyms": [
+   "a fari spenti",
+   "in sordina",
+   "senza dare nell'occhio",
+   "in confidenza"
+  ],
+  "note": "Denotes an understated attitude or a subtly held preference you don't care to shout from the rooftops."
+ },
+ "lush": {
+  "equivalent": "da paura",
+  "literal": "fearful / of fear",
+  "synonyms": [
+   "spettacolare",
+   "da dio",
+   "una bomba",
+   "stupendo"
+  ],
+  "note": "Extremely versatile in youth slang to describe anything from delicious food to an attractive person."
+ },
+ "maccas": {
+  "equivalent": "il Mac",
+  "literal": "the Mac",
+  "synonyms": [
+   "McDo",
+   "da Mac",
+   "paninoteca zozza"
+  ],
+  "note": "Young Italians almost universally abbreviate McDonald's to simply 'il Mac'."
+ },
+ "main-character": {
+  "equivalent": "fare il divo",
+  "literal": "to act like the diva / star",
+  "synonyms": [
+   "protagonista assoluto",
+   "mettersi al centro dell'attenzione",
+   "fare il fenomeno",
+   "avere arie da star"
+  ],
+  "note": "Often used teasingly to mock someone behaving as if the universe exists purely to witness their dramatic entrance."
+ },
+ "mardy": {
+  "equivalent": "musone",
+  "literal": "big-snout / big pout",
+  "synonyms": [
+   "imbronciato",
+   "lunatico",
+   "permaloso",
+   "scazzato"
+  ],
+  "note": "Evokes someone pulling a childish, sulky face or being easily set off by minor irritations."
+ },
+ "mate": {
+  "equivalent": "fra",
+  "literal": "bro / friar (short for fratello)",
+  "synonyms": [
+   "socio",
+   "frate",
+   "zio",
+   "compare"
+  ],
+  "note": "Used universally in informal modern Italian as a casual vocative between peers or friendly strangers."
+ },
+ "mates-rates": {
+  "equivalent": "prezzo di favore",
+  "literal": "courtesy price",
+  "synonyms": [
+   "prezzo da amici",
+   "trattamento speciale",
+   "sconto comitiva"
+  ],
+  "note": "The phrase 'prezzo da amici' or 'prezzo di favore' reflects deep-rooted Mediterranean customs around transactional favors."
+ },
+ "mid": {
+  "equivalent": "senza infamia e senza lode",
+  "literal": "without infamy and without praise",
+  "synonyms": [
+   "niente di che",
+   "mediocre",
+   "robetta",
+   "un buco nell'acqua"
+  ],
+  "note": "A classical literary turn of phrase that remains universally popular to describe hopelessly lukewarm experiences."
+ },
+ "miffed": {
+  "equivalent": "scocciato",
+  "literal": "cracked / bothered",
+  "synonyms": [
+   "infastidito",
+   "stizzito",
+   "indispettito",
+   "in cagnesco"
+  ],
+  "note": "Captures a slight pique or mild irritation without reaching full-blown anger."
+ },
+ "mint": {
+  "equivalent": "una bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "spaziale",
+   "top",
+   "una figata",
+   "clamoroso"
+  ],
+  "note": "A common colloquial idiom used to express that an object, experience, or track is extraordinarily cool."
+ },
+ "minted": {
+  "equivalent": "pieno di soldi",
+  "literal": "full of money",
+  "synonyms": [
+   "pieno zeppo",
+   "ricco sfondato",
+   "impaccato",
+   "naviga nell'oro"
+  ],
+  "note": "'Impaccato' or 'ricco sfondato' colorfully describe someone who is swimming in cash."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "quello del senno di poi",
+  "literal": "the one with hindsight wisdom",
+  "synonyms": [
+   "professorone a posteriori",
+   "sapientone",
+   "maestrino a cose fatte"
+  ],
+  "note": "Often referenced via the popular idiom 'col senno di poi son piene le fosse' to mock armchair critics."
+ },
+ "mooch": {
+  "equivalent": "scroccare",
+  "literal": "to scrounge/freeload",
+  "synonyms": [
+   "fare il portoghese",
+   "scroccatore",
+   "parassita",
+   "a sbafo"
+  ],
+  "note": "The verb 'scroccare' and noun 'scroccatore' are the quintessential Italian terms for sponging off others, especially for food, drinks, or tickets."
+ },
+ "moreish": {
+  "equivalent": "tira l'altro",
+  "literal": "pulls the next one",
+  "synonyms": [
+   "uno tira l'altro",
+   "crea dipendenza",
+   "irresistibile",
+   "da divorare"
+  ],
+  "note": "Originates from the popular proverb 'una ciliegia tira l'altra' and is the standard Italian way to describe addictive food."
+ },
+ "mozzie": {
+  "equivalent": "zanzara",
+  "literal": "mosquito",
+  "synonyms": [
+   "vampiro",
+   "bestiaccia",
+   "succhia-sangue"
+  ],
+  "note": "Italian does not have a dedicated diminutive slang term for mosquitoes, so speakers typically use humorous epithets like 'vampiro'."
+ },
+ "mug": {
+  "equivalent": "fesso",
+  "literal": "cleft / cracked person",
+  "synonyms": [
+   "allocco",
+   "boccalone",
+   "pollo",
+   "fagiano"
+  ],
+  "note": "Refers to a gullible person easily tricked or taken advantage of in everyday situations."
+ },
+ "my-bad": {
+  "equivalent": "colpa mia",
+  "literal": "my fault",
+  "synonyms": [
+   "ho cannato",
+   "errore mio",
+   "ho fatto una cazzata",
+   "scusa figuraccia"
+  ],
+  "note": "Short, breezy, and acknowledges a minor slip-up without requiring a dramatic formal apology."
+ },
+ "my-two-cents": {
+  "equivalent": "la mia modesta opinione",
+  "literal": "my modest opinion",
+  "synonyms": [
+   "i miei due centesimi",
+   "il mio parere",
+   "la mia",
+   "giusto per dire la mia"
+  ],
+  "note": "Commonly phrased as 'dico la mia' in spoken Italian, though the calque 'i miei due centesimi' is increasingly common online."
+ },
+ "naff": {
+  "equivalent": "trash",
+  "literal": "trash / tacky",
+  "synonyms": [
+   "tamarro",
+   "kitsch",
+   "coatto",
+   "scadente"
+  ],
+  "note": "Describes something deeply uncool, tacky, or devoid of good taste, often with comedic undertones."
+ },
+ "nerd-out": {
+  "equivalent": "fissarsi",
+  "literal": "to fixate oneself",
+  "synonyms": [
+   "nerdare",
+   "intripparsi",
+   "perdersi nei dettagli",
+   "andare in fissa"
+  ],
+  "note": "'Nerdare' is adopted directly into Italian internet and youth culture, while 'andare in fissa' means obsessing over a topic."
+ },
+ "nick": {
+  "equivalent": "fregare",
+  "literal": "to rub / to pinch",
+  "synonyms": [
+   "arraffare",
+   "ciulare",
+   "soffiare",
+   "sgraffignare"
+  ],
+  "note": "A standard colloquial verb meaning to pinch or steal something minor behind someone's back."
+ },
+ "nitty-gritty": {
+  "equivalent": "il nocciolo della questione",
+  "literal": "the core of the matter",
+  "synonyms": [
+   "il sodo",
+   "il succo del discorso",
+   "i dettagli pratici",
+   "il punto"
+  ],
+  "note": "Phrases like 'venire al sodo' or 'il nocciolo' correspond directly to getting down to the nitty-gritty."
+ },
+ "no-biggie": {
+  "equivalent": "fa niente",
+  "literal": "makes nothing",
+  "synonyms": [
+   "non fa nulla",
+   "figurati",
+   "tranquillo",
+   "nessun problema"
+  ],
+  "note": "Everyday polite brush-off indicating that an issue or inconvenience is utterly trivial."
+ },
+ "no-cap": {
+  "equivalent": "sul serio",
+  "literal": "on the serious",
+  "synonyms": [
+   "giuro",
+   "senza cazzate",
+   "parola d'onore",
+   "senza filtri"
+  ],
+  "note": "Emphatically delivered among peers to convince listeners you are speaking absolute, unvarnished truth."
+ },
+ "no-dramas": {
+  "equivalent": "tranquillo",
+  "literal": "calm / quiet",
+  "synonyms": [
+   "nessun problema",
+   "figurati",
+   "zero sbatti",
+   "tutto a posto"
+  ],
+  "note": "A versatile everyday response used both for 'don't worry about it' and casual thanks."
+ },
+ "no-worries": {
+  "equivalent": "figurati",
+  "literal": "picture it (don't mention it)",
+  "synonyms": [
+   "tranquillo",
+   "nessun problema",
+   "di nulla",
+   "ci mancherebbe"
+  ],
+  "note": "The default friendly Italian dismissal to defuse an apology or wave off profuse thanks."
+ },
+ "nosh": {
+  "equivalent": "pappa",
+  "literal": "baby food / soft mash",
+  "synonyms": [
+   "sbobba",
+   "mangiatoia",
+   "beverone",
+   "magnata"
+  ],
+  "note": "An informal and playful term used casually among adults to refer to food or chow time."
+ },
+ "npc": {
+  "equivalent": "comprimario",
+  "literal": "supporting character",
+  "synonyms": [
+   "senza personalità",
+   "comparsa",
+   "uno qualunque",
+   "fantasma"
+  ],
+  "note": "While Gen Z directly says 'un NPC', calling someone a mere 'comparsa' or 'comprimario' captures the idea of someone blending into the background."
+ },
+ "on-the-fence": {
+  "equivalent": "indeciso",
+  "literal": "undecided",
+  "synonyms": [
+   "in bilico",
+   "tra due fuochi",
+   "dubbioso",
+   "in forse"
+  ],
+  "note": "'Essere in bilico' captures the exact physical metaphor of wavering delicately between two alternatives."
+ },
+ "out-of-left-field": {
+  "equivalent": "uscirsene dal nulla",
+  "literal": "to come out of nothing",
+  "synonyms": [
+   "come un fulmine a ciel sereno",
+   "a bruciapelo",
+   "a tradimento",
+   "fuori luogo"
+  ],
+  "note": "Often applied to bizarre or unexpected comments that completely derail a conversation."
+ },
+ "out-of-whack": {
+  "equivalent": "sballato",
+  "literal": "thrown off balance",
+  "synonyms": [
+   "scassato",
+   "fuori fase",
+   "sfasato",
+   "in tilt"
+  ],
+  "note": "'Fuori fase' and 'in tilt' are extremely common for machinery, routines, or bodies operating erratically."
+ },
+ "over-the-moon": {
+  "equivalent": "al settimo cielo",
+  "literal": "in the seventh heaven",
+  "synonyms": [
+   "toccare il cielo con un dito",
+   "felice come una pasqua",
+   "fuori di sé dalla gioia"
+  ],
+  "note": "A universally recognized Italian idiom expressing supreme joy and excitement."
+ },
+ "pants": {
+  "equivalent": "una ciofeca",
+  "literal": "poor-quality coffee / bad beverage",
+  "synonyms": [
+   "una schifezza",
+   "fa pietà",
+   "una baracca",
+   "un pacco"
+  ],
+  "note": "Originally Neapolitan for awful coffee, now used nationally to describe anything shoddy or thoroughly disappointing."
+ },
+ "parky": {
+  "equivalent": "frizzantino",
+  "literal": "fizzy / lightly sparkling",
+  "synonyms": [
+   "freschetto",
+   "rigido",
+   "pungente",
+   "fresco fresco"
+  ],
+  "note": "Often used lightheartedly to describe crisp, bite-in-the-air cold weather."
+ },
+ "peak": {
+  "equivalent": "che sfiga",
+  "literal": "what bad luck",
+  "synonyms": [
+   "che pacco",
+   "una beffa",
+   "che sola",
+   "una bella rogna"
+  ],
+  "note": "Exclaimed spontaneously to acknowledge an unfair, unlucky, or deeply frustrating outcome."
+ },
+ "peckish": {
+  "equivalent": "un certo languorino",
+  "literal": "a certain little languor/hunger",
+  "synonyms": [
+   "fame da snack",
+   "un buchetto allo stomaco",
+   "fame d'aria",
+   "voglia di sgranocchiare"
+  ],
+  "note": "Often paired with the verb 'avere' to politely signal that stomach-rumbling urge for a quick bite."
+ },
+ "peeps": {
+  "equivalent": "i miei",
+  "literal": "my people / my folks",
+  "synonyms": [
+   "la mia gente",
+   "la mia crew",
+   "la cumpa",
+   "i fra"
+  ],
+  "note": "'La cumpa' (from compagnia) refers to one's core group of friends, while 'i miei' usually means either one's crew or family depending on context."
+ },
+ "peng": {
+  "equivalent": "figo",
+  "literal": "cool / hot",
+  "synonyms": [
+   "bono",
+   "spaziale",
+   "una bomba"
+  ],
+  "note": "Italian youth slang for an attractive person or anything great; 'figa' is the feminine form but can be crude."
+ },
+ "periodt": {
+  "equivalent": "punto e basta",
+  "literal": "full stop and that's enough",
+  "synonyms": [
+   "fine della discussione",
+   "punto",
+   "e non si discute",
+   "stop"
+  ],
+  "note": "'Punto e basta' is the quintessential emphatic Italian conversation-ender that brook no debate."
+ },
+ "pig-out": {
+  "equivalent": "abbuffarsi",
+  "literal": "to gorge oneself",
+  "synonyms": [
+   "ingozzarsi",
+   "sfondarsi di cibo",
+   "fare una scorpacciata",
+   "sbranare"
+  ],
+  "note": "'Abbuffarsi' is the quintessential Italian term for eating excessively and greedily, often used warmly after a massive feast."
+ },
+ "play-hooky": {
+  "equivalent": "fare forca",
+  "literal": "to make gallows (Tuscan/widespread regional idiom)",
+  "synonyms": [
+   "fare sega",
+   "bigiare",
+   "bruciare",
+   "tagliare"
+  ],
+  "note": "Italy has intensely regional terms for skipping school: 'fare sega' (Rome), 'bigiare' (Milan), 'bruciare' (Bologna), and 'fare forca' (Florence)."
+ },
+ "plonker": {
+  "equivalent": "pirla",
+  "literal": "spinning top (Lombard origin)",
+  "synonyms": [
+   "ciula",
+   "pirlone",
+   "allocco",
+   "sciocco"
+  ],
+  "note": "While originally Milanese, it is understood throughout Italy as an affectionate yet sharp label for a foolish person."
+ },
+ "proper": {
+  "equivalent": "come si deve",
+  "literal": "as it must be",
+  "synonyms": [
+   "fatto a modo",
+   "coi fiocchi",
+   "sul serio",
+   "vero e proprio"
+  ],
+  "note": "The quintessential phrase to describe something done thoroughly, authentically, or to the highest standard."
+ },
+ "pukka": {
+  "equivalent": "coi fiocchi",
+  "literal": "with ribbons / with bows",
+  "synonyms": [
+   "di prima qualità",
+   "al bacio",
+   "di lusso",
+   "impeccabile"
+  ],
+  "note": "Widely used to denote genuine top-tier quality, whether praising a meal, a deal, or a holiday."
+ },
+ "pumped": {
+  "equivalent": "carico",
+  "literal": "loaded / charged",
+  "synonyms": [
+   "gasato",
+   "carico a molla",
+   "esaltato",
+   "elettrizzato"
+  ],
+  "note": "'Carico a molla' (wound up like a spring) paints a vivid picture of someone buzzing with adrenaline and anticipation."
+ },
+ "quid": {
+  "equivalent": "sacchi",
+  "literal": "sacks",
+  "synonyms": [
+   "piotte",
+   "testoni",
+   "sghei",
+   "carte"
+  ],
+  "note": "Historically applied to liras and now euro banknotes, echoing UK slang for round monetary amounts."
+ },
+ "quids-in": {
+  "equivalent": "a cavallo",
+  "literal": "on horseback",
+  "synonyms": [
+   "in tasca",
+   "in attivo",
+   "in una botte di ferro",
+   "a posto"
+  ],
+  "note": "Being 'a cavallo' implies you have overcome the worst hurdles and are now sitting pretty and secure."
+ },
+ "rack-off": {
+  "equivalent": "smamma",
+  "literal": "leave your mother / scram",
+  "synonyms": [
+   "leva le tende",
+   "sparite",
+   "sgombra",
+   "aria"
+  ],
+  "note": "A blunt but generally non-vulgar imperative telling someone to beat it."
+ },
+ "rain-check": {
+  "equivalent": "rimandare",
+  "literal": "to postpone",
+  "synonyms": [
+   "fare un'altra volta",
+   "aggiornarsi a breve",
+   "tenere buona la proposta",
+   "rimandare a data da destinarsi"
+  ],
+  "note": "Commonly phrased as 'La teniamo buona per la prossima volta' to warmly refuse while keeping plans alive."
+ },
+ "rank": {
+  "equivalent": "rancido",
+  "literal": "rancid",
+  "synonyms": [
+   "nauseabondo",
+   "schifoso",
+   "pestilenziale",
+   "da voltastomaco"
+  ],
+  "note": "Applied directly to foul smells, spoilt food, or utterly gross and dirty conditions."
+ },
+ "rapt": {
+  "equivalent": "al settimo cielo",
+  "literal": "in the seventh heaven",
+  "synonyms": [
+   "gasatissimo",
+   "preso bene",
+   "entusiasta",
+   "felice come una pasqua"
+  ],
+  "note": "'Gasatissimo' or 'preso bene' capture the modern youthful excitement of being thrilled."
+ },
+ "ratio": {
+  "equivalent": "asfaltato",
+  "literal": "asphalted / paved over",
+  "synonyms": [
+   "umiliato",
+   "demolito",
+   "sotterrato",
+   "messo a tacere"
+  ],
+  "note": "While 'ratiato' is entering internet vernacular, getting massively outvoted or crushed in an argument is usually described as being 'asfaltato'."
+ },
+ "receipts": {
+  "equivalent": "le prove",
+  "literal": "the proofs / evidence",
+  "synonyms": [
+   "gli screenshot",
+   "le pezze d'appoggio",
+   "i fatti",
+   "le carte"
+  ],
+  "note": "Often demanded as 'fammi vedere gli screenshot' or idiomatically 'porta le prove' to back up an outrageous claim."
+ },
+ "reckon": {
+  "equivalent": "secondo me",
+  "literal": "according to me",
+  "synonyms": [
+   "mi sa",
+   "penso proprio",
+   "ci scommetto",
+   "ho l'impressione"
+  ],
+  "note": "Introduces personal suppositions and informal evaluations naturally in everyday conversations."
+ },
+ "red-flag": {
+  "equivalent": "campanello d'allarme",
+  "literal": "little alarm bell",
+  "synonyms": [
+   "segnale d'allarme",
+   "brutta cera",
+   "brutta aria",
+   "segno no"
+  ],
+  "note": "'Red flag' is very widely understood among younger Italians, but 'campanello d'allarme' remains the universal colloquial standard across generations."
+ },
+ "rellie": {
+  "equivalent": "i miei",
+  "literal": "mine (usually parents/family)",
+  "synonyms": [
+   "parentado",
+   "i parenti",
+   "la family",
+   "i cugini"
+  ],
+  "note": "'I miei' strictly refers to parents, while 'il parentado' colloquially covers the broader extended family."
+ },
+ "rent-free": {
+  "equivalent": "fissa mentale",
+  "literal": "mental obsession",
+  "synonyms": [
+   "pallino fisso",
+   "chiodo fisso",
+   "fissazione",
+   "non mi esce dalla testa"
+  ],
+  "note": "Describes an inescapable catchy song, embarrassing flashback, or trivial quote dominating your thoughts."
+ },
+ "ride-or-die": {
+  "equivalent": "amico per la pelle",
+  "literal": "friend for the skin",
+  "synonyms": [
+   "fratello",
+   "spalla fissa",
+   "fedelissimo"
+  ],
+  "note": "Used affectionately to describe an intensely loyal best friend who stands by you through everything."
+ },
+ "rip-off": {
+  "equivalent": "fregatura",
+  "literal": "a swindle / a rubbing",
+  "synonyms": [
+   "salasso",
+   "furto",
+   "rapina",
+   "sola"
+  ],
+  "note": "'Fregatura' is standard colloquial Italian for a rip-off, whereas 'furto' is used playfully when prices are extortionate."
+ },
+ "ripper": {
+  "equivalent": "una bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "una figata",
+   "top",
+   "spettacolo",
+   "da paura"
+  ],
+  "note": "'Una bomba' or 'una figata' describe something genuinely awesome, impressive, or extraordinarily good."
+ },
+ "rizz": {
+  "equivalent": "saperci fare",
+  "literal": "knowing how to handle it",
+  "synonyms": [
+   "avere carisma",
+   "essere un dritto",
+   "avere parlantina",
+   "avere fascino"
+  ],
+  "note": "'Saperci fare con qualcuno' is the classic Italian phrase for possessing strong flirting and seductive skills."
+ },
+ "rug-rat": {
+  "equivalent": "nano",
+  "literal": "dwarf",
+  "synonyms": [
+   "gnomo",
+   "scricciolo",
+   "tappo",
+   "piccoletto"
+  ],
+  "note": "Calling toddlers 'nani' (dwarfs) or 'tappi' (stoppers/shorties) is affectionate and ubiquitous among Italian adults."
+ },
+ "salty": {
+  "equivalent": "rosicone",
+  "literal": "gnawer / one who gnaws in jealousy",
+  "synonyms": [
+   "avere il dente avvelenato",
+   "inviperito",
+   "rosicare",
+   "bruciare"
+  ],
+  "note": "Derived from 'rosicare' (to gnaw), perfectly capturing someone bitterly grumbling over a minor loss or slight."
+ },
+ "sanger": {
+  "equivalent": "panino",
+  "literal": "little bread",
+  "synonyms": [
+   "tramezzino",
+   "paninetto",
+   "focaccina",
+   "schiscetta"
+  ],
+  "note": "'Panino' covers everything from a simple stuffed roll to a toastie, omnipresent in Italian snack culture."
+ },
+ "scran": {
+  "equivalent": "pappa",
+  "literal": "baby food / soft mash",
+  "synonyms": [
+   "sbobba",
+   "cibo",
+   "magnare",
+   "pasto"
+  ],
+  "note": "Commonly used colloquially among friends or family to refer to hearty, casual everyday grub."
+ },
+ "screw-up": {
+  "equivalent": "mandare a puttane",
+  "literal": "to send to whores",
+  "synonyms": [
+   "fare una cazzata",
+   "cannare",
+   "sbagliare tutto",
+   "fare un pasticcio"
+  ],
+  "note": "While 'cannare' or 'fare una cazzata' mean to mess up, 'mandare a monte' is a milder, non-vulgar equivalent."
+ },
+ "sending-me": {
+  "equivalent": "sto morendo",
+  "literal": "I am dying",
+  "synonyms": [
+   "sto volando",
+   "mi fa spataccare",
+   "sto piangendo",
+   "mi spacca"
+  ],
+  "note": "'Sto volando' (I'm flying) and 'mi spacca' (it cracks me up) are wildly popular among Italian youth to describe uncontrollable laughter."
+ },
+ "servo": {
+  "equivalent": "benzinaio",
+  "literal": "petrol seller",
+  "synonyms": [
+   "distributore",
+   "pompa di benzina",
+   "stazione di servizio",
+   "area di servizio"
+  ],
+  "note": "Italians regularly say 'passo dal benzinaio' to mean stopping by the station, whether for fuel or quick shop items."
+ },
+ "shady": {
+  "equivalent": "losco",
+  "literal": "shady / sinister",
+  "synonyms": [
+   "poco chiaro",
+   "sospetto",
+   "viscido",
+   "poco raccomandabile"
+  ],
+  "note": "'Losco' perfectly matches the traditional sense of untrustworthy, while modern youth use 'poco chiaro' or 'viscido' for sly disrespect."
+ },
+ "shambles": {
+  "equivalent": "casino",
+  "literal": "brothel",
+  "synonyms": [
+   "burdello",
+   "disastro",
+   "caos",
+   "macello"
+  ],
+  "note": "Extremely widespread informal term for any chaotic, disorganized, or disastrous situation."
+ },
+ "shattered": {
+  "equivalent": "distrutto",
+  "literal": "destroyed",
+  "synonyms": [
+   "a pezzi",
+   "sfinito",
+   "cotto",
+   "morto"
+  ],
+  "note": "A very common everyday idiom describing deep physical or mental exhaustion after a tough day."
+ },
+ "shell-be-right": {
+  "equivalent": "tutto si sistema",
+  "literal": "everything sorts itself out",
+  "synonyms": [
+   "andrà tutto a posto",
+   "non c'è problema",
+   "ci pensa il tempo",
+   "tranquillo, si risolve"
+  ],
+  "note": "A soothing, fatalistic Italian phrase used to shrug off minor setbacks with breezy confidence."
+ },
+ "shook": {
+  "equivalent": "sconvolto",
+  "literal": "overturned / deeply shaken",
+  "synonyms": [
+   "scioccato",
+   "senza parole",
+   "traumatizzato",
+   "allibito"
+  ],
+  "note": "Standard dramatic slang to express total disbelief, awe, or being blindsided by spicy gossip."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "chiacchierare del più e del meno",
+  "literal": "to chat about the more and the less",
+  "synonyms": [
+   "fare quattro chiacchiere",
+   "cianciare",
+   "parlare a vanvera",
+   "cazzeggiare"
+  ],
+  "note": "Captures the relaxed, easy-going nature of gossiping and chatting without any serious agenda."
+ },
+ "shout": {
+  "equivalent": "offro io",
+  "literal": "I offer",
+  "synonyms": [
+   "pago io",
+   "giro mio",
+   "a sto giro ci penso io"
+  ],
+  "note": "The universal phrase shouted across an Italian bar counter when buying a round."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "con l'amaro in bocca",
+  "literal": "with bitterness in the mouth",
+  "synonyms": [
+   "a pezzi",
+   "deluso marcio",
+   "a terra",
+   "con le pive nel sacco"
+  ],
+  "note": "Captures the acute, lingering sting of defeat or disappointment, often heard in sports commentary."
+ },
+ "side-quest": {
+  "equivalent": "deviazione",
+  "literal": "detour / deviation",
+  "synonyms": [
+   "missione secondaria",
+   "fuori programma",
+   "scappatella",
+   "sviatina"
+  ],
+  "note": "Used to describe an unplanned, quirky micro-adventure or bizarre distraction on a night out."
+ },
+ "situationship": {
+  "equivalent": "frequentazione",
+  "literal": "seeing each other",
+  "synonyms": [
+   "storia a metà",
+   "ci stiamo sentendo",
+   "relazione non definita"
+  ],
+  "note": "The usual Italian way to describe dating someone without any official label."
+ },
+ "sketchy": {
+  "equivalent": "losco",
+  "literal": "shady/sinister",
+  "synonyms": [
+   "poco chiaro",
+   "sospetto",
+   "poco raccomandabile",
+   "torbido"
+  ],
+  "note": "Commonly used to describe suspicious characters, dimly lit back alleys, or shady deals."
+ },
+ "skint": {
+  "equivalent": "al verde",
+  "literal": "at the green (referring to empty purses showing the green lining)",
+  "synonyms": [
+   "in bolletta",
+   "senza un becco d'un quattrino",
+   "a secco"
+  ],
+  "note": "The quintessential colloquial phrase to announce that your wallet is completely drained."
+ },
+ "skive": {
+  "equivalent": "marinare la scuola",
+  "literal": "to pickle school",
+  "synonyms": [
+   "fare forca",
+   "fare filone",
+   "bigiare",
+   "imboscarsi"
+  ],
+  "note": "Skipping school or work has highly regional verbs across Italy, with 'bigiare' common in the north and 'fare forca' or 'fare filone' in the center and south."
+ },
+ "slam-dunk": {
+  "equivalent": "un gioco da ragazzi",
+  "literal": "child's play",
+  "synonyms": [
+   "una passeggiata",
+   "un rigore a porta vuota",
+   "una vittoria facile",
+   "cosa fatta"
+  ],
+  "note": "Football imagery like 'un rigore a porta vuota' (a penalty with an empty goal) is the Italian sports equivalent of a slam-dunk."
+ },
+ "slay": {
+  "equivalent": "spaccare",
+  "literal": "to smash",
+  "synonyms": [
+   "fare un figurone",
+   "stravincere",
+   "fare il botto",
+   "essere al top"
+  ],
+  "note": "Youthful and energetic slang used to applaud someone who absolutely aced an appearance or performance."
+ },
+ "smoko": {
+  "equivalent": "pausa cicca",
+  "literal": "cigarette break",
+  "synonyms": [
+   "pausa caffè",
+   "pausetta",
+   "stacco"
+  ],
+  "note": "'Pausa cicca' specifically keeps the original smoking reference of smoko, while 'pausa caffè' is the broader cultural standard."
+ },
+ "snag": {
+  "equivalent": "salamella",
+  "literal": "small sausage",
+  "synonyms": [
+   "salsiccia",
+   "luganega",
+   "verzino",
+   "rostellina"
+  ],
+  "note": "'Salamella' is the quintessential Northern Italian grill and street-festival sausage, mirroring the Aussie barbecue snag."
+ },
+ "snail-mail": {
+  "equivalent": "posta tradizionale",
+  "literal": "traditional mail",
+  "synonyms": [
+   "posta lumaca",
+   "posta cartacea",
+   "posta ordinaria"
+  ],
+  "note": "While 'posta lumaca' is a calque sometimes understood among tech-savvy speakers, 'posta tradizionale' or 'posta cartacea' are the most natural everyday ways to contrast physical mail with digital messaging."
+ },
+ "sods-law": {
+  "equivalent": "legge di Murphy",
+  "literal": "Murphy's law",
+  "synonyms": [
+   "sfiga",
+   "iella",
+   "disdetta"
+  ],
+  "note": "Italians universally refer to Murphy's law or general 'sfiga' when bad luck strikes at the worst time."
+ },
+ "sorted": {
+  "equivalent": "a posto",
+  "literal": "in place",
+  "synonyms": [
+   "tutto sistemato",
+   "risolto",
+   "fatto e finito",
+   "in bolla"
+  ],
+  "note": "Brisk and deeply satisfying way to confirm a problem has been comprehensively handled."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "mettere i bastoni tra le ruote",
+  "literal": "to put sticks between the wheels",
+  "synonyms": [
+   "guastafeste",
+   "rompere le uova nel paniere",
+   "un intralcio"
+  ],
+  "note": "Commonly used both for a sabotaging action and for a person who disrupts an otherwise fine plan."
+ },
+ "spill-the-tea": {
+  "equivalent": "vuotare il sacco",
+  "literal": "to empty the sack",
+  "synonyms": [
+   "spifferare tutto",
+   "sbottonarsi",
+   "cantare"
+  ],
+  "note": "A vivid everyday idiom used whenever someone is finally convinced to reveal juicy gossip or the unvarnished truth."
+ },
+ "spit-the-dummy": {
+  "equivalent": "sbroccare",
+  "literal": "to flip out / lose control",
+  "synonyms": [
+   "dare di matto",
+   "fare una scenata",
+   "partire l'embolo",
+   "incazzarsi"
+  ],
+  "note": "'Partire l'embolo' vividly captures the sudden, unreasonable burst of anger over a minor annoyance."
+ },
+ "spitballing": {
+  "equivalent": "buttare lì delle idee",
+  "literal": "to throw some ideas there",
+  "synonyms": [
+   "sparare a caso",
+   "fare un brainstorming",
+   "buttarla lì",
+   "dire la prima cosa che viene"
+  ],
+  "note": "Conveys casually testing out notions without expecting immediate commitment or judgment."
+ },
+ "splash-out": {
+  "equivalent": "scialare",
+  "literal": "to squander / live luxuriously",
+  "synonyms": [
+   "svenarsi",
+   "spendere e spandere",
+   "allargarsi",
+   "fare una pazzia"
+  ],
+  "note": "Conveys spending lavishly or treating oneself to an indulgence without worrying about the cost."
+ },
+ "stan": {
+  "equivalent": "avere un debole per",
+  "literal": "to have a weakness for",
+  "synonyms": [
+   "impazzire per",
+   "stravedere per",
+   "essere fanatico di",
+   "idolatrare"
+  ],
+  "note": "Italian youth often use the anglicism 'stannare', but traditional colloquial equivalents highlight intense obsession or worship."
+ },
+ "stoked": {
+  "equivalent": "a palla",
+  "literal": "at full ball / at maximum speed",
+  "synonyms": [
+   "gasatissimo",
+   "carico a molla",
+   "preso bene"
+  ],
+  "note": "Conveys intense youthful excitement and high energy, whether heading to an event or celebrating a win."
+ },
+ "strewth": {
+  "equivalent": "madonna mia",
+  "literal": "my Madonna",
+  "synonyms": [
+   "mamma mia",
+   "porca miseria",
+   "accidenti",
+   "caspita"
+  ],
+  "note": "A very common mild exclamation uttered to express disbelief, exasperation, or shock."
+ },
+ "strop": {
+  "equivalent": "muso",
+  "literal": "snout / muzzle",
+  "synonyms": [
+   "broncio",
+   "bizze",
+   "capriccio",
+   "storto"
+  ],
+  "note": "Often used in the phrase 'avere il muso' or 'mettere il broncio' to mean visibly pouting or sulking."
+ },
+ "stubby": {
+  "equivalent": "birretta",
+  "literal": "little beer",
+  "synonyms": [
+   "bionda",
+   "boccetta",
+   "bottiglietta da 33"
+  ],
+  "note": "Standard 33 cl glass bottles are affectionately referred to in diminutive form as 'birretta' regardless of actual thirst."
+ },
+ "sunnies": {
+  "equivalent": "occhiali da sole",
+  "literal": "sunglasses",
+  "synonyms": [
+   "occhiali",
+   "lenti"
+  ],
+  "note": "Italian lacks a specific slang abbreviation for sunglasses, though people informally just say 'gli occhiali' when context is clear."
+ },
+ "sus": {
+  "equivalent": "losco",
+  "literal": "shifty, squinting",
+  "synonyms": [
+   "sospetto",
+   "poco chiaro",
+   "che puzza"
+  ],
+  "note": "Commonly used to describe an untrustworthy person, shady deal, or excuse that clearly does not hold water."
+ },
+ "swamped": {
+  "equivalent": "sommerso",
+  "literal": "submerged",
+  "synonyms": [
+   "ingolfato",
+   "pieno fino al collo",
+   "incasinato",
+   "intasato"
+  ],
+  "note": "Saying you are 'sommerso di lavoro' (submerged in work) or 'pieno fino al collo' (full to the neck) carries the exact same overwhelmed tone."
+ },
+ "sweet": {
+  "equivalent": "top",
+  "literal": "top",
+  "synonyms": [
+   "figata",
+   "spettacolo",
+   "ottimo",
+   "bello"
+  ],
+  "note": "Widely used as an exclamation to react positively to good news or cool plans among young and urban Italians."
+ },
+ "swot": {
+  "equivalent": "secchione",
+  "literal": "big bucket",
+  "synonyms": [
+   "sgobbone",
+   "topo di biblioteca",
+   "saputello"
+  ],
+  "note": "The quintessential Italian schoolyard term for an overachieving student who studies constantly."
+ },
+ "ta": {
+  "equivalent": "grazie mille",
+  "literal": "a thousand thanks",
+  "synonyms": [
+   "grazie",
+   "ti ringrazio",
+   "gentilissimo"
+  ],
+  "note": "Italian lacks a direct clipped one-syllable equivalent, so a breezy, casual 'grazie' fills this role."
+ },
+ "take-a-hike": {
+  "equivalent": "levati dai piedi",
+  "literal": "get out of my feet",
+  "synonyms": [
+   "sparire",
+   "fuori dai piedi",
+   "ma va' a quel paese",
+   "aria"
+  ],
+  "note": "Shouting 'Aria!' (Air!) or 'Levati dai piedi!' is a brisk, dismissive way to tell someone to buzz off without being overtly vulgar."
+ },
+ "take-the-biscuit": {
+  "equivalent": "battere tutti",
+  "literal": "to beat everyone",
+  "synonyms": [
+   "colmare il vaso",
+   "superare ogni limite",
+   "essere il colmo",
+   "vincere il premio oscar"
+  ],
+  "note": "Said with exasperated irony when someone or something reaches an unprecedented level of audacity."
+ },
+ "take-the-l": {
+  "equivalent": "incassare il colpo",
+  "literal": "to take the blow",
+  "synonyms": [
+   "mandare giù il boccone",
+   "accettare la sconfitta",
+   "beccarsi il palo",
+   "ingoiare il rospo"
+  ],
+  "note": "Colloquially, accepting an embarrassing defeat is often described as 'incassare' or 'ingoiare il rospo' (swallowing the toad)."
+ },
+ "taking-the-mick": {
+  "equivalent": "prendere per il culo",
+  "literal": "to take someone by the rear",
+  "synonyms": [
+   "prendere in giro",
+   "sfottere",
+   "perculare"
+  ],
+  "note": "Ranging from mild banter among friends to genuine exasperation when someone pushes boundaries too far."
+ },
+ "telly": {
+  "equivalent": "tivù",
+  "literal": "TV",
+  "synonyms": [
+   "piccolo schermo",
+   "scatola",
+   "televisore"
+  ],
+  "note": "The universal, affectionate shorthand for television used in everyday Italian speech."
+ },
+ "tenner": {
+  "equivalent": "un decino",
+  "literal": "a little ten",
+  "synonyms": [
+   "dieci euro",
+   "dieci sacchi",
+   "un pezzo da dieci"
+  ],
+  "note": "Used informally to refer either to a 10-euro banknote or a 10-euro sum."
+ },
+ "the-bomb": {
+  "equivalent": "una bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "una figata",
+   "uno spettacolo",
+   "la fine del mondo"
+  ],
+  "note": "Used identically to English to describe anything exceptionally good, thrilling, or delicious."
+ },
+ "the-full-monty": {
+  "equivalent": "il pacchetto completo",
+  "literal": "the complete package",
+  "synonyms": [
+   "tutto l'ambaradan",
+   "senza farsi mancare nulla",
+   "con tutti i crismi",
+   "tutto compreso"
+  ],
+  "note": "Conveys an all-in, maximalist approach with every conceivable extra included."
+ },
+ "the-ick": {
+  "equivalent": "scendere la catena",
+  "literal": "the bike chain coming off",
+  "synonyms": [
+   "fare calare l'entusiasmo",
+   "far scendere l'interesse",
+   "prendere a male",
+   "far passare la voglia"
+  ],
+  "note": "'Mi è scesa la catena' perfectly evokes that sudden mechanical halt in attraction triggered by an awkward flaw."
+ },
+ "the-lurgy": {
+  "equivalent": "malanno di stagione",
+  "literal": "seasonal ailment",
+  "synonyms": [
+   "febbretta",
+   "raffreddoraccio",
+   "acciacco",
+   "morbo"
+  ],
+  "note": "Often used humorously to describe whatever generic bug is currently circulating around the office."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "tutto il pacchetto",
+  "literal": "the whole package",
+  "synonyms": [
+   "armi e bagagli",
+   "tutto quanto",
+   "fino in fondo",
+   "tutto compreso"
+  ],
+  "note": "Denotes getting every single extra feature, detail, or item available without holding back."
+ },
+ "thongs": {
+  "equivalent": "infradito",
+  "literal": "between-toes",
+  "synonyms": [
+   "ciabatte",
+   "pianelle",
+   "pantofole da mare"
+  ],
+  "note": "'Infradito' is the ubiquitous standard and colloquial term for toe-post sandals across all regions."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "sbroccare",
+  "literal": "to crack / snap",
+  "synonyms": [
+   "dare di matto",
+   "fare una scenata",
+   "partire per la tangente",
+   "andare in bestia"
+  ],
+  "note": "Popular Rome-origin slang that has spread nationwide to describe suddenly losing one's temper over trivialities."
+ },
+ "tickety-boo": {
+  "equivalent": "tutto liscio",
+  "literal": "all smooth",
+  "synonyms": [
+   "una meraviglia",
+   "a gonfie vele",
+   "tutto a posto",
+   "come un orologio"
+  ],
+  "note": "Used informally to describe situations, events, or plans running smoothly without any hitches."
+ },
+ "tl-dr": {
+  "equivalent": "in breve",
+  "literal": "in short",
+  "synonyms": [
+   "stringendo",
+   "in soldoni",
+   "tirando le somme",
+   "riassumendo"
+  ],
+  "note": "Used playfully to cut someone off when their story is dragging or to introduce the fast takeaway."
+ },
+ "touch-grass": {
+  "equivalent": "farsi una vita",
+  "literal": "to get oneself a life",
+  "synonyms": [
+   "staccare la spina",
+   "tornare coi piedi per terra",
+   "uscire di casa"
+  ],
+  "note": "The classic Italian put-down to tell chronically online or obsessing people to step back into reality."
+ },
+ "trackies": {
+  "equivalent": "pantaloni della tuta",
+  "literal": "tracksuit trousers",
+  "synonyms": [
+   "braghe della tuta",
+   "tuta",
+   "pantaloni felpati"
+  ],
+  "note": "Commonly shortened simply to 'la tuta' when speaking casually about wearing loungewear at home."
+ },
+ "tradie": {
+  "equivalent": "mastro",
+  "literal": "master / craftsman",
+  "synonyms": [
+   "tecnico",
+   "operaio",
+   "manovale",
+   "artigiano"
+  ],
+  "note": "While Italians usually specify the exact trade ('l'idraulico', 'l'elettricista'), 'mastro' or 'tecnico' colloquially encompasses skilled manual tradespeople."
+ },
+ "twee": {
+  "equivalent": "smielato",
+  "literal": "honey-coated",
+  "synonyms": [
+   "stucchevole",
+   "melenso",
+   "lezioso",
+   "sdolcinato"
+  ],
+  "note": "Captures the slightly sickly, cloying quality of things that try far too hard to be sweet or quaint."
+ },
+ "twenty-four-seven": {
+  "equivalent": "ventiquattr'ore su ventiquattro",
+  "literal": "twenty-four hours out of twenty-four",
+  "synonyms": [
+   "h24",
+   "giorno e notte",
+   "ininterrottamente",
+   "a ciclo continuo"
+  ],
+  "note": "'H24' (pronounced acca-ventiquattro) is the ubiquitous colloquial shorthand for non-stop availability or continuous activity."
+ },
+ "understood-the-assignment": {
+  "equivalent": "ha capito il pezzo",
+  "literal": "understood the track/piece",
+  "synonyms": [
+   "ha capito tutto",
+   "era sul pezzo",
+   "ha fatto la cosa giusta",
+   "è entrato nella parte"
+  ],
+  "note": "A colloquial way to applaud someone for executing a concept, dress code, or task with impeccable flair."
+ },
+ "ute": {
+  "equivalent": "furgoncino",
+  "literal": "small van",
+  "synonyms": [
+   "pick-up",
+   "camioncino",
+   "furgone a cassone"
+  ],
+  "note": "The English loanword 'pick-up' is widely understood, but 'camioncino' or 'furgoncino' are the standard colloquial alternatives for utility transports."
+ },
+ "vibe-check": {
+  "equivalent": "sondare il terreno",
+  "literal": "to sound the ground",
+  "synonyms": [
+   "annusare l'aria",
+   "tastare il polso",
+   "fare il punto della situazione"
+  ],
+  "note": "Often used metaphorically to check the general mood of a room or whether everyone is on the same page."
+ },
+ "vibes": {
+  "equivalent": "vibrazioni",
+  "literal": "vibrations",
+  "synonyms": [
+   "aria che tira",
+   "sensazioni",
+   "atmosfera",
+   "energia"
+  ],
+  "note": "Younger Italians routinely use the loanword 'vibe' directly (e.g., 'buone vibe', 'brutta vibe'), while 'sensazioni' suits more general speech."
+ },
+ "waffle": {
+  "equivalent": "infiocchettare",
+  "literal": "to decorate with little ribbons",
+  "synonyms": [
+   "fare chiacchiere",
+   "menare il can per l'aia",
+   "ciarlare",
+   "blaterare"
+  ],
+  "note": "Describes talking endlessly around a point with superfluous, empty rhetoric."
+ },
+ "wally": {
+  "equivalent": "fesso",
+  "literal": "gullible / fool",
+  "synonyms": [
+   "allocco",
+   "zuccone",
+   "babbeo",
+   "fessacchiotto"
+  ],
+  "note": "Mild and affectionate when used among friends to point out a silly or slightly clumsy mistake."
+ },
+ "wangle": {
+  "equivalent": "sfangare",
+  "literal": "to pull out of the mud",
+  "synonyms": [
+   "arrangiarsi",
+   "imbrogliare",
+   "barcamenarsi",
+   "combinare"
+  ],
+  "note": "Reflects the celebrated cultural art of navigating bureaucracy or sticky situations through cunning."
+ },
+ "whatever": {
+  "equivalent": "vabbè",
+  "literal": "short for va bene (all right / whatever)",
+  "synonyms": [
+   "fa lo stesso",
+   "come ti pare",
+   "sai che mi frega",
+   "lasciamo perdere"
+  ],
+  "note": "Depending on intonation, 'vabbè' can signal weary resignation, mild agreement, or utter dismissive apathy."
+ },
+ "wind-someone-up": {
+  "equivalent": "prendere per il culo",
+  "literal": "to take someone by the ass",
+  "synonyms": [
+   "perculare",
+   "sfottere",
+   "prendere in giro",
+   "trollare"
+  ],
+  "note": "Extremely common in informal speech, though mildly vulgar; 'prendere in giro' is the milder, polite equivalent."
+ },
+ "wingman": {
+  "equivalent": "compare",
+  "literal": "godfather / companion",
+  "synonyms": [
+   "spalla",
+   "gregario",
+   "complice"
+  ],
+  "note": "'Fare da spalla' is the standard idiomatic way to describe backing up a friend in romantic or social situations."
+ },
+ "wiped-out": {
+  "equivalent": "fatto a pezzi",
+  "literal": "made into pieces",
+  "synonyms": [
+   "distrutto",
+   "a pezzi",
+   "lesso",
+   "sfinito"
+  ],
+  "note": "Informal expressions like 'sono distrutto' or 'sono a pezzi' are the standard colloquial ways to declare utter exhaustion."
+ },
+ "wonky": {
+  "equivalent": "storto",
+  "literal": "crooked / twisted",
+  "synonyms": [
+   "sbilenco",
+   "sghembo",
+   "traballante",
+   "strambo"
+  ],
+  "note": "Used both for physical objects that sit off-kilter and plans or gadgets that are not functioning smoothly."
+ },
+ "woop-woop": {
+  "equivalent": "in capo al mondo",
+  "literal": "at the head/end of the world",
+  "synonyms": [
+   "in culo ai lupi",
+   "a casa del diavolo",
+   "a Canicattì",
+   "in mezzo al nulla"
+  ],
+  "note": "'In culo ai lupi' is extremely common informal slang meaning out in the middle of nowhere."
+ },
+ "yall": {
+  "equivalent": "ragazzi",
+  "literal": "guys/boys",
+  "synonyms": [
+   "raga",
+   "gente",
+   "voi tutti"
+  ],
+  "note": "'Raga' is the quintessential informal catch-all vocative used across Italy for groups of any gender."
+ },
+ "yeah-nah": {
+  "equivalent": "sì, ma anche no",
+  "literal": "yes, but also no",
+  "synonyms": [
+   "ma no",
+   "sì, vabbè",
+   "anche no",
+   "insomma"
+  ],
+  "note": "A very popular modern colloquialism used to politely or sarcastically shoot down an idea after initial acknowledgement."
+ }
+}

@@ -1,0 +1,2997 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "ten a penny",
+  "literal": "common and cheap",
+  "synonyms": [
+   "two a penny",
+   "common as muck",
+   "everywhere"
+  ],
+  "note": "The British and Irish phrasing uses pence instead of dimes to denote something overly common."
+ },
+ "a-doddle": {
+  "equivalent": "a cinch",
+  "literal": "an easy task",
+  "synonyms": [
+   "easy peasy",
+   "a stretch",
+   "grand",
+   "child's play"
+  ],
+  "note": "Saying something is a cinch means you will have it sorted in no time."
+ },
+ "ace": {
+  "equivalent": "smash",
+  "literal": "to pass brilliantly",
+  "synonyms": [
+   "nail",
+   "fly through",
+   "ace"
+  ],
+  "note": "Irish students will often say they 'smashed' an exam rather than aced it."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "all talk and no trousers",
+  "literal": "full of empty boasts",
+  "synonyms": [
+   "full of wind",
+   "all chin",
+   "gasbag"
+  ],
+  "note": "This colorful phrase highlights someone whose big promises never materialise."
+ },
+ "all-nighter": {
+  "equivalent": "pulling an all-nighter",
+  "literal": "staying awake all night",
+  "synonyms": [
+   "all-night session",
+   "pulling a late one",
+   "session"
+  ],
+  "note": "University students across Ireland use this term during study periods, often fueled by tea."
+ },
+ "ankle-biter": {
+  "equivalent": "a chiseller",
+  "synonyms": [
+   "a small one",
+   "a young fella",
+   "a babby"
+  ],
+  "note": "'Chiseller' is Dublin slang for a small child."
+ },
+ "arvo": {
+  "equivalent": "the afternoon",
+  "synonyms": [
+   "this evening",
+   "after dinner",
+   "after lunch"
+  ],
+  "note": "Irish people often say 'this evening' for any time after lunch; 'dinner' can mean the midday meal."
+ },
+ "ate": {
+  "equivalent": "smashed it",
+  "synonyms": [
+   "deadly",
+   "class",
+   "nailed it"
+  ],
+  "note": "Irish praise for doing something brilliantly."
+ },
+ "aura": {
+  "equivalent": "presence",
+  "literal": "An atmospheric vibe or personal energy",
+  "synonyms": [
+   "vibe",
+   "form",
+   "clout",
+   "grandeur"
+  ],
+  "note": "Younger crowds joke about gaining or losing points depending on how cool their actions are."
+ },
+ "avo": {
+  "equivalent": "avocado",
+  "synonyms": [
+   "pear",
+   "alligator pear"
+  ],
+  "note": "Irish slang rarely shortens food words quite like Australian slang, so the full name is usually kept."
+ },
+ "bail": {
+  "equivalent": "head off",
+  "synonyms": [
+   "cry off",
+   "make a run for it",
+   "bail"
+  ],
+  "note": "'Cry off' means back out of plans in Ireland."
+ },
+ "ballpark-figure": {
+  "equivalent": "rough guess",
+  "literal": "an approximate estimate",
+  "synonyms": [
+   "guesstimate",
+   "around about",
+   "near enough",
+   "rule of thumb"
+  ],
+  "note": "A rough guess is usually enough to get an idea of costs before doing the maths."
+ },
+ "banter": {
+  "equivalent": "slagging",
+  "synonyms": [
+   "the craic",
+   "messing",
+   "taking the piss"
+  ],
+  "note": "'Slagging' is friendly mocking, central to Irish banter."
+ },
+ "barbie": {
+  "equivalent": "barbecue",
+  "synonyms": [
+   "cookout",
+   "gather",
+   "session"
+  ],
+  "note": "Australians say barbie, but in Ireland it is simply a barbecue or an excuse for a sunny session."
+ },
+ "bare": {
+  "equivalent": "loads",
+  "literal": "a large quantity",
+  "synonyms": [
+   "scads",
+   "tons",
+   "lashings"
+  ],
+  "note": "While London youth use bare, Irish speakers traditionally reach for loads or lashings."
+ },
+ "basic": {
+  "equivalent": "ordinary",
+  "literal": "lacking originality",
+  "synonyms": [
+   "plain",
+   "common",
+   "run of the mill"
+  ],
+  "note": "People usually just call someone ordinary rather than using the term basic."
+ },
+ "beat": {
+  "equivalent": "knackered",
+  "literal": "Extremely tired",
+  "synonyms": [
+   "dead on my feet",
+   "wabbit",
+   "battered",
+   "done in"
+  ],
+  "note": "Calling yourself knackered is universally understood in Ireland to mean you are completely exhausted after a long day."
+ },
+ "bet": {
+  "equivalent": "sound",
+  "synonyms": [
+   "grand so",
+   "deadly",
+   "go on so"
+  ],
+  "note": "'Sound' or 'grand so' is the everyday Irish way to agree to a plan."
+ },
+ "bevvy": {
+  "equivalent": "pint",
+  "literal": "an alcoholic drink",
+  "synonyms": [
+   "jars",
+   "drink",
+   "sup"
+  ],
+  "note": "Going out for a few jars is a national pastime."
+ },
+ "big-whoop": {
+  "equivalent": "big deal",
+  "literal": "An unimpressive matter",
+  "synonyms": [
+   "so what",
+   "big swing",
+   "grand is it",
+   "whoop-de-doo"
+  ],
+  "note": "This is often delivered with dry Irish sarcasm to deflate someone making a fuss over nothing."
+ },
+ "bikkie": {
+  "equivalent": "biscuit",
+  "synonyms": [
+   "cookie",
+   "treat",
+   "snack"
+  ],
+  "note": "A sweet biscuit is typically referred to simply as a biscuit or with the brand name rather than a specific slang diminutive."
+ },
+ "bite-the-bullet": {
+  "equivalent": "get on with it",
+  "synonyms": [
+   "suck it up",
+   "grin and bear it",
+   "take it on the chin"
+  ],
+  "note": "Said in Ireland when you just have to face something unpleasant."
+ },
+ "bits-and-bobs": {
+  "equivalent": "bits and bobs",
+  "literal": "miscellaneous small items",
+  "synonyms": [
+   "odds and ends",
+   "things and stuff",
+   "the odd bits"
+  ],
+  "note": "This phrase is universally used in Ireland for random collections of small objects."
+ },
+ "blimey": {
+  "equivalent": "jaysus",
+  "synonyms": [
+   "gorblimey",
+   "holy God",
+   "my god"
+  ],
+  "note": "Jaysus is the ultimate Irish exclamation of shock, though technically taking a holy name in vain."
+ },
+ "bloke": {
+  "equivalent": "lad",
+  "literal": "a fellow or guy",
+  "synonyms": [
+   "fella",
+   "chap",
+   "boyo",
+   "man"
+  ],
+  "note": "Everyday Irish conversation relies heavily on calling any male friend a 'lad'."
+ },
+ "bludger": {
+  "equivalent": "a dosser",
+  "synonyms": [
+   "a waster",
+   "a sponger",
+   "a lazy lump"
+  ],
+  "note": "'Dosser' and 'waster' are Irish for someone who avoids work."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "there you have it",
+  "literal": "the task is finished",
+  "synonyms": [
+   "job's a good un",
+   "happy days",
+   "that's that",
+   "away you go"
+  ],
+  "note": "This classic phrase is just as common in Irish colloquial speech as it is across the Irish Sea."
+ },
+ "bodge": {
+  "equivalent": "make a mess of it",
+  "literal": "to bungle a task",
+  "synonyms": [
+   "botch",
+   "make a hash of it",
+   "cowboy job"
+  ],
+  "note": "Calling someone a cowboy is the ultimate Irish way to describe a shoddy tradesman."
+ },
+ "bonkers": {
+  "equivalent": "barmy",
+  "synonyms": [
+   "mad",
+   "loopy",
+   "balmy"
+  ],
+  "note": "Calling something barmy or completely mad is standard craic across Irish counties."
+ },
+ "bottle-o": {
+  "equivalent": "off-licence",
+  "synonyms": [
+   "offie",
+   "the shop",
+   "the booze shop"
+  ],
+  "note": "In Ireland, everyone heads to the off-licence or just the offie for takeaway drinks."
+ },
+ "bougie": {
+  "equivalent": "notions",
+  "synonyms": [
+   "notions of grandeur",
+   "posh",
+   "D4"
+  ],
+  "note": "Having 'notions' means acting above your station in Ireland; 'D4' means posh Dublin."
+ },
+ "brain-rot": {
+  "equivalent": "brain rot",
+  "synonyms": [
+   "fried",
+   "head's gone",
+   "brain's melted"
+  ],
+  "note": "'Me head's gone' is how Irish people describe mental fog."
+ },
+ "break-a-leg": {
+  "equivalent": "best of luck",
+  "synonyms": [
+   "go n-éirí leat",
+   "break a leg",
+   "knock 'em dead"
+  ],
+  "note": "Irish speakers often drop in 'go n-éirí leat' (may you succeed) before a performance."
+ },
+ "brekkie": {
+  "equivalent": "breakfast",
+  "synonyms": [
+   "mornin' bite",
+   "fry",
+   "fry-up"
+  ],
+  "note": "In Ireland, a cooked morning meal is often lovingly referred to simply as a 'fry' or 'fry-up'."
+ },
+ "brew": {
+  "equivalent": "cuppa",
+  "literal": "a cup of tea",
+  "synonyms": [
+   "cup of tea",
+   "tay",
+   "brew"
+  ],
+  "note": "Offering a cuppa is the mandatory first step when entering any Irish home."
+ },
+ "broke": {
+  "equivalent": "skint",
+  "synonyms": [
+   "brassic",
+   "on the rocks",
+   "not a bean"
+  ],
+  "note": "'Not a bean' (no money at all) is a common Irish way to say you're broke."
+ },
+ "brolly": {
+  "equivalent": "brolly",
+  "synonyms": [
+   "umbrella",
+   "mac",
+   "rain gear"
+  ],
+  "note": "Though brolly is understood, an Irish person is just as likely to get drenched without one and blame the weather."
+ },
+ "brownie-points": {
+  "equivalent": "good boy points",
+  "literal": "favour earned",
+  "synonyms": [
+   "Brownie points",
+   "flattery",
+   "suck-up points"
+  ],
+  "note": "While American slang is understood via media, Irish workplaces tend to just call it sucking up."
+ },
+ "buck": {
+  "equivalent": "a euro",
+  "synonyms": [
+   "a quid",
+   "a yoyo",
+   "a bob"
+  ],
+  "note": "Irish people still call euros 'quid'; 'yoyo' is jokey slang for a euro."
+ },
+ "bucket-list": {
+  "equivalent": "life list",
+  "synonyms": [
+   "dream list",
+   "final run",
+   "tick list"
+  ],
+  "note": "It refers to all the big things you hope to achieve before your time is up."
+ },
+ "bummed": {
+  "equivalent": "gutted",
+  "synonyms": [
+   "fed up",
+   "down in the dumps",
+   "sick"
+  ],
+  "note": "'Gutted' and 'sick' are common Irish ways to say disappointed."
+ },
+ "bummer": {
+  "equivalent": "a pain",
+  "synonyms": [
+   "a dose",
+   "hard luck",
+   "a pity"
+  ],
+  "note": "In Ireland an annoying situation is 'a dose' or 'a pain in the hole'."
+ },
+ "bussin": {
+  "equivalent": "deadly",
+  "synonyms": [
+   "gorgeous",
+   "class",
+   "massive"
+  ],
+  "note": "Irish people call great food 'gorgeous' or 'deadly'."
+ },
+ "butty": {
+  "equivalent": "sambo",
+  "literal": "A sandwich",
+  "synonyms": [
+   "toastie",
+   "roll",
+   "piece"
+  ],
+  "note": "In Ireland, a quick sandwich or filled bread roll is universally called a sambo."
+ },
+ "buzzkill": {
+  "equivalent": "wet blanket",
+  "literal": "Someone who ruins the mood",
+  "synonyms": [
+   "miserable hoor",
+   "killjoy",
+   "joykiller",
+   "sour puss"
+  ],
+  "note": "Irish social circles have little patience for a wet blanket who brings down the craic of a good gathering."
+ },
+ "call-shotgun": {
+  "equivalent": "shotgun",
+  "synonyms": [
+   "bags the front",
+   "dibs on the front",
+   "I'm in the front"
+  ],
+  "note": "Irish kids shout 'shotgun' or 'bags' for the front seat."
+ },
+ "cark-it": {
+  "equivalent": "kick the bucket",
+  "synonyms": [
+   "give up the ghost",
+   "pack in",
+   "go banjaxed"
+  ],
+  "note": "'Banjaxed' is classic Irish for broken."
+ },
+ "cash-cow": {
+  "equivalent": "money spinner",
+  "literal": "lucrative venture",
+  "synonyms": [
+   "goldmine",
+   "cash cow",
+   "earner"
+  ],
+  "note": "A reliable source of income is frequently referred to as a 'money spinner'."
+ },
+ "caught-in-4k": {
+  "equivalent": "red-handed",
+  "literal": "Caught with unmistakable evidence",
+  "synonyms": [
+   "bang to rights",
+   "dead to rights",
+   "stuck",
+   "nabbed"
+  ],
+  "note": "There is no getting out of it once you are spotted clearly like this."
+ },
+ "cheeky": {
+  "equivalent": "bold",
+  "synonyms": [
+   "cheeky",
+   "brazen",
+   "a messer"
+  ],
+  "note": "'Bold' means naughty or cheeky in Ireland, especially of kids."
+ },
+ "cheerio": {
+  "equivalent": "see ya",
+  "synonyms": [
+   "slán",
+   "good luck",
+   "bye bye bye"
+  ],
+  "note": "Irish people say 'good luck' or 'slán' as a goodbye."
+ },
+ "cheesed-off": {
+  "equivalent": "fed up",
+  "literal": "annoyed and tired of something",
+  "synonyms": [
+   "sick to the teeth",
+   "bothered",
+   "aggravated",
+   "peskied"
+  ],
+  "note": "Captures a deep, weary frustration with everyday nuisances."
+ },
+ "cheesy": {
+  "equivalent": "mushy",
+  "literal": "overly sentimental",
+  "synonyms": [
+   "cringe",
+   "ppy",
+   "hokey"
+  ],
+  "note": "Overly sentimental things are often dismissed as being a bit 'cringe' or 'mushy'."
+ },
+ "chefs-kiss": {
+  "equivalent": "spot on",
+  "literal": "Exceedingly good or well-made",
+  "synonyms": [
+   "immaculate",
+   "bang on",
+   "class",
+   "sublime"
+  ],
+  "note": "Used whenever a plan, meal, or moment turns out absolutely flawless."
+ },
+ "cheugy": {
+  "equivalent": "cringe",
+  "synonyms": [
+   "try-hard",
+   "dated",
+   "notions gone wrong"
+  ],
+  "note": "Irish Gen Z just say 'cringe' or 'try-hard' for out-of-date trendy things."
+ },
+ "chill": {
+  "equivalent": "sound",
+  "literal": "Reliable and easygoing",
+  "synonyms": [
+   "laid-back",
+   "easy",
+   "grand",
+   "gas"
+  ],
+  "note": "Describing someone as sound is the highest compliment in Ireland for a person who is relaxed and good company."
+ },
+ "chill-out": {
+  "equivalent": "relax the cacks",
+  "synonyms": [
+   "calm down",
+   "take it handy",
+   "chill"
+  ],
+  "note": "'Relax the cacks' is jokey Irish for calm down."
+ },
+ "chinwag": {
+  "equivalent": "yack",
+  "literal": "a friendly chat",
+  "synonyms": [
+   "blether",
+   "chat",
+   "jaw",
+   "gassing"
+  ],
+  "note": "A good chinwag is an essential part of daily social life, usually over a cup of tea."
+ },
+ "chock-a-block": {
+  "equivalent": "rammed",
+  "literal": "completely packed",
+  "synonyms": [
+   "hoaching",
+   "chocker",
+   "packed to the gills",
+   "bulging"
+  ],
+  "note": "Pubs and streets in Dublin get completely rammed on a Friday evening."
+ },
+ "chockers": {
+  "equivalent": "rammed",
+  "synonyms": [
+   "chock-a-block",
+   "packed",
+   "buckled",
+   "buzzing"
+  ],
+  "note": "When a Dublin pub is completely full, locals will usually say it is absolutely 'rammed'."
+ },
+ "chook": {
+  "equivalent": "chicken",
+  "synonyms": [
+   "hen",
+   "cock",
+   "bird"
+  ],
+  "note": "Irish farmers and rural folk tend to use the traditional terms 'hen' or 'cock' rather than 'chook'."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "pull a sickie",
+  "literal": "fake an illness for time off",
+  "synonyms": [
+   "mitch",
+   "skive",
+   "take a day"
+  ],
+  "note": "To 'skive' or pull a sickie means bunking off work or school."
+ },
+ "chuffed": {
+  "equivalent": "delighted",
+  "synonyms": [
+   "thrilled",
+   "made up",
+   "buzzing"
+  ],
+  "note": "'Delighted' is the classic Irish word for really pleased."
+ },
+ "chump-change": {
+  "equivalent": "pittance",
+  "literal": "a tiny amount of money",
+  "synonyms": [
+   "peanuts",
+   "fuck all",
+   "small change"
+  ],
+  "note": "Insultingly small sums of money are usually described as 'peanuts' or 'pittance'."
+ },
+ "clap-back": {
+  "equivalent": "a comeback",
+  "synonyms": [
+   "a burn",
+   "putting someone in their box",
+   "slagging back"
+  ],
+  "note": "In Ireland you'd 'put someone back in their box' with a sharp reply."
+ },
+ "cool-beans": {
+  "equivalent": "grand",
+  "literal": "Fine or satisfactory",
+  "synonyms": [
+   "happy days",
+   "cracker",
+   "deadly",
+   "savage"
+  ],
+  "note": "Calling something grand is the ultimate versatile Irish response, meaning everything is completely fine."
+ },
+ "cop-out": {
+  "equivalent": "cop-out",
+  "literal": "avoiding responsibility",
+  "synonyms": [
+   "weasel out",
+   "eluding",
+   "take the easy way out"
+  ],
+  "note": "The term is used similarly in Ireland to describe backing out of a tough commitment."
+ },
+ "couch-potato": {
+  "equivalent": "a lazy lump",
+  "synonyms": [
+   "couch potato",
+   "a lie-about",
+   "dosser"
+  ],
+  "note": "A 'dosser' in Ireland is someone who avoids effort."
+ },
+ "cozzie": {
+  "equivalent": "togs",
+  "synonyms": [
+   "swimsuit",
+   "swimming togs",
+   "trunks"
+  ],
+  "note": "'Togs' is the Irish word for swimwear."
+ },
+ "cracking": {
+  "equivalent": "savage",
+  "synonyms": [
+   "cracker",
+   "brilliant",
+   "fierce good"
+  ],
+  "note": "Savage is classic Irish slang used to describe anything exceptionally good or impressive."
+ },
+ "cram": {
+  "equivalent": "cramming",
+  "synonyms": [
+   "pulling an all-nighter",
+   "swotting",
+   "study for the Leaving"
+  ],
+  "note": "Irish students cram for the Leaving Cert the night before."
+ },
+ "crash": {
+  "equivalent": "kip",
+  "synonyms": [
+   "crash",
+   "doss",
+   "hit the hay"
+  ],
+  "note": "'Kip' or 'doss at someone's gaff' means sleep over in Ireland."
+ },
+ "cream-crackered": {
+  "equivalent": "knackered",
+  "literal": "Exhausted",
+  "synonyms": [
+   "banjaxed",
+   "dead on my feet",
+   "wrecked"
+  ],
+  "note": "Irish speakers often prefer banjaxed or knackered to describe absolute physical exhaustion."
+ },
+ "cringe": {
+  "equivalent": "scarlet",
+  "synonyms": [
+   "morto",
+   "mortified",
+   "cringe"
+  ],
+  "note": "Irish people are 'scarlet' or 'morto' when something is embarrassing."
+ },
+ "crook": {
+  "equivalent": "poorly",
+  "synonyms": [
+   "a bit of a dose",
+   "under the weather",
+   "feeling rotten"
+  ],
+  "note": "In Ireland you 'have a dose' when you're sick."
+ },
+ "crunch-time": {
+  "equivalent": "make or break",
+  "literal": "decisive moment",
+  "synonyms": [
+   "squeaky bum time",
+   "the pinch",
+   "crunch time"
+  ],
+  "note": "When pressure peaks, people often refer to it as 'make or break' territory."
+ },
+ "cuppa": {
+  "equivalent": "cuppa",
+  "synonyms": [
+   "mug of tae",
+   "cupán",
+   "brew"
+  ],
+  "note": "A proper cup of tae is the universal Irish solution to any crisis big or small."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "come to the point",
+  "literal": "to get straight to the matter at hand",
+  "synonyms": [
+   "give us the bones of it",
+   "stop codding",
+   "spit it out"
+  ],
+  "note": "Often used when someone is rambling on and you want the main story fast."
+ },
+ "daggy": {
+  "equivalent": "a bit of a dope",
+  "synonyms": [
+   "uncool",
+   "a bit naff",
+   "a bit of a sap"
+  ],
+  "note": "Gentle Irish teasing for someone endearingly uncool."
+ },
+ "deadset": {
+  "equivalent": "dead serious",
+  "synonyms": [
+   "right",
+   "true",
+   "honest to god",
+   "sound"
+  ],
+  "note": "To express absolute truth or astonishment, Irish speakers often lean on phrases like 'honest to God'."
+ },
+ "debbie-downer": {
+  "equivalent": "wet blanket",
+  "synonyms": [
+   "moaner",
+   "joykiller",
+   "killjoy"
+  ],
+  "note": "A person who reliably brings down the mood of the room with complaints."
+ },
+ "delulu": {
+  "equivalent": "away with the fairies",
+  "synonyms": [
+   "dreaming",
+   "living in cloud cuckoo land",
+   "delulu"
+  ],
+  "note": "'Away with the fairies' means out of touch with reality in Ireland."
+ },
+ "devo": {
+  "equivalent": "gutted",
+  "synonyms": [
+   "devastated",
+   "in bits",
+   "heartbroken"
+  ],
+  "note": "Irish people say they're 'in bits' when devastated."
+ },
+ "dibs": {
+  "equivalent": "bags",
+  "literal": "claiming priority or ownership",
+  "synonyms": [
+   "bagsy",
+   "first dibs",
+   "mine"
+  ],
+  "note": "Saying 'bags' or 'bagsy' first secures your claim to the best seat or item."
+ },
+ "diss": {
+  "equivalent": "slag",
+  "literal": "to mock or tease",
+  "synonyms": [
+   "take the piss",
+   "run down",
+   "rip into"
+  ],
+  "note": "In Ireland, insulting or playfully mocking someone is universally known as 'slagging'."
+ },
+ "dodgy": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "iffy",
+   "shady",
+   "a bit off"
+  ],
+  "note": "'Dodgy' is used just the same way in Ireland."
+ },
+ "dogs-dinner": {
+  "equivalent": "a hames",
+  "synonyms": [
+   "a dog's dinner",
+   "a shambles",
+   "a pig's mickey"
+  ],
+  "note": "'Making a hames' of something is Irish for making a mess of it. Not 'dog's bollocks', which means excellent."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "synonyms": [
+   "scrolling",
+   "stuck on the phone",
+   "rotting on TikTok"
+  ],
+  "note": "Irish speakers use the English word."
+ },
+ "doona": {
+  "equivalent": "duvet",
+  "synonyms": [
+   "quilt",
+   "coverlet",
+   "bedclothes"
+  ],
+  "note": "The word 'duvet' is standard across Ireland for the warm bed covering."
+ },
+ "dope": {
+  "equivalent": "savage",
+  "literal": "Brilliant or fierce",
+  "synonyms": [
+   "deadly",
+   "class",
+   "fierce good",
+   "cracker"
+  ],
+  "note": "Calling an experience savage in Ireland means it was exceptionally good and memorable."
+ },
+ "drongo": {
+  "equivalent": "eejit",
+  "synonyms": [
+   "gobshite",
+   "gom",
+   "clown"
+  ],
+  "note": "'Eejit' is the classic Irish word for a fool."
+ },
+ "drop-the-ball": {
+  "equivalent": "make a hames of it",
+  "literal": "to ruin or mess up a task completely",
+  "synonyms": [
+   "make a bodge of it",
+   "mess it up",
+   "cock it up"
+  ],
+  "note": "Making a hames of something implies a very clumsy mistake."
+ },
+ "dude": {
+  "equivalent": "lad",
+  "literal": "A male companion or person",
+  "synonyms": [
+   "fella",
+   "man",
+   "bud",
+   "seamie"
+  ],
+  "note": "Addressed universally to friends and strangers alike, lads is used regardless of actual gender in many group settings."
+ },
+ "dumpster-fire": {
+  "equivalent": "absolute shambles",
+  "synonyms": [
+   "dog's dinner",
+   "car crash",
+   "pigs' ear"
+  ],
+  "note": "Irish people frequently use 'shambles' to describe any situation that has completely gone off the rails."
+ },
+ "dunny": {
+  "equivalent": "the jacks",
+  "synonyms": [
+   "the loo",
+   "the toilet",
+   "the bog"
+  ],
+  "note": "'The jacks' is the classic Irish word for the toilet."
+ },
+ "earbashing": {
+  "equivalent": "giving out",
+  "synonyms": [
+   "an earful",
+   "a bollocking",
+   "ate the head off me"
+  ],
+  "note": "In Ireland you 'give out' to someone when scolding them."
+ },
+ "easy-peasy": {
+  "equivalent": "handy",
+  "synonyms": [
+   "a doddle",
+   "easy peasy",
+   "child's play"
+  ],
+  "note": "'That's handy' means easy in Ireland."
+ },
+ "ends": {
+  "equivalent": "round our way",
+  "synonyms": [
+   "the estate",
+   "the area",
+   "home place"
+  ],
+  "note": "Irish people say 'round our way' or 'the estate' for their local area."
+ },
+ "era": {
+  "equivalent": "phase",
+  "literal": "A specific period of time or form",
+  "synonyms": [
+   "shift",
+   "rip",
+   "state",
+   "loop"
+  ],
+  "note": "People often use this loosely to describe any temporary lifestyle or mood."
+ },
+ "esky": {
+  "equivalent": "coolbox",
+  "synonyms": [
+   "cooler",
+   "ice box",
+   "cool bag"
+  ],
+  "note": "Portable chilled containers are generally called coolboxes or simply coolers in Ireland."
+ },
+ "extra": {
+  "equivalent": "making a show of yourself",
+  "synonyms": [
+   "too much",
+   "carrying on",
+   "over the top"
+  ],
+  "note": "'Making a holy show of yourself' means being embarrassingly over the top."
+ },
+ "faff-around": {
+  "equivalent": "messing about",
+  "synonyms": [
+   "dossing",
+   "acting the maggot",
+   "faffing"
+  ],
+  "note": "'Acting the maggot' means fooling around instead of getting on with it."
+ },
+ "fair-dinkum": {
+  "equivalent": "honest to God",
+  "synonyms": [
+   "no word of a lie",
+   "swear to God",
+   "dead on"
+  ],
+  "note": "'No word of a lie' is classic Irish for 'genuinely true'."
+ },
+ "fair-go": {
+  "equivalent": "a fair shot",
+  "synonyms": [
+   "cothrom na Féinne",
+   "a fair crack",
+   "a fair chance"
+  ],
+  "note": "'Cothrom na Féinne' (fair play) is an Irish phrase used in English too."
+ },
+ "fam": {
+  "equivalent": "the lads",
+  "synonyms": [
+   "the gang",
+   "pal",
+   "bud"
+  ],
+  "note": "'The lads' covers your close friends in Ireland, regardless of gender."
+ },
+ "fender-bender": {
+  "equivalent": "minor prang",
+  "literal": "A small car collision",
+  "synonyms": [
+   "scrape",
+   "bump",
+   "chap",
+   "little smash"
+  ],
+  "note": "A prang is the preferred term for a minor car accident where everyone just checks their bumpers and complains about insurance."
+ },
+ "finna": {
+  "equivalent": "about to",
+  "synonyms": [
+   "going to",
+   "gonna",
+   "on the verge of"
+  ],
+  "note": "There is no Irish slang version; just 'about to'."
+ },
+ "fit": {
+  "equivalent": "ride",
+  "literal": "An attractive person",
+  "synonyms": [
+   "wan",
+   "good-looking",
+   "fine thing"
+  ],
+  "note": "Instead of fit, an attractive person is frequently called a ride in casual Hiberno-English."
+ },
+ "fixer-upper": {
+  "equivalent": "project",
+  "synonyms": [
+   "doer-upper",
+   "state of a place",
+   "ruin"
+  ],
+  "note": "In Ireland, an old house needing total renovation is affectionately called a 'doer-upper'."
+ },
+ "flake": {
+  "equivalent": "cry off",
+  "synonyms": [
+   "bail",
+   "pull out",
+   "leave someone hanging"
+  ],
+  "note": "'Crying off' is backing out of plans at the last minute."
+ },
+ "flat-out": {
+  "equivalent": "up to ninety",
+  "synonyms": [
+   "flat out",
+   "run off my feet",
+   "mad busy"
+  ],
+  "note": "'Up to ninety' means extremely busy or stressed in Ireland."
+ },
+ "flex": {
+  "equivalent": "showing off",
+  "literal": "displaying oneself boastfully",
+  "synonyms": [
+   "swank",
+   "acting the maggot",
+   "skiting",
+   "putting on the dog"
+  ],
+  "note": "In Ireland, excessive boasting is often met with sharp mockery to keep people grounded."
+ },
+ "fomo": {
+  "equivalent": "fear of missing out",
+  "synonyms": [
+   "the dread",
+   "leaving the craic behind",
+   "left outness"
+  ],
+  "note": "The nagging worry that everyone else is having a brilliant time without you."
+ },
+ "footy": {
+  "equivalent": "GAA",
+  "synonyms": [
+   "match",
+   "hurling",
+   "football",
+   "soccer"
+  ],
+  "note": "In Ireland, 'football' specifically means Gaelic football, while 'footy' as an umbrella term isn't locally used."
+ },
+ "freak-out": {
+  "equivalent": "have kittens",
+  "literal": "To panic excessively",
+  "synonyms": [
+   "lose the head",
+   "go apeshit",
+   "throw a wobbler",
+   "have a paddy"
+  ],
+  "note": "Losing the head captures the sudden spike of dramatic panic or anger in everyday Irish storytelling."
+ },
+ "full-of-beans": {
+  "equivalent": "full of divilment",
+  "literal": "Full of mischief and energy",
+  "synonyms": [
+   "bouncing",
+   "peppy",
+   "wild"
+  ],
+  "note": "Divilment captures that lively, energetic, and slightly mischievous Irish spirit."
+ },
+ "gaff": {
+  "equivalent": "gaff",
+  "synonyms": [
+   "house",
+   "place",
+   "free gaff"
+  ],
+  "note": "'Gaff' is everyday Irish slang; a 'free gaff' means the parents are away."
+ },
+ "gatekeeping": {
+  "equivalent": "keeping it to yourself",
+  "synonyms": [
+   "hoarding",
+   "gatekeeping",
+   "being precious about it"
+  ],
+  "note": "Irish speakers mostly use the English word."
+ },
+ "gday": {
+  "equivalent": "well",
+  "synonyms": [
+   "hiya",
+   "howrya",
+   "what's the craic",
+   "allo"
+  ],
+  "note": "Asking 'What's the craic?' or simply saying 'Well!' is the absolute standard Irish greeting."
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "synonyms": [
+   "left on read",
+   "dropped off the face of the earth",
+   "went quiet"
+  ],
+  "note": "Irish speakers use the English word."
+ },
+ "give-it-some-welly": {
+  "equivalent": "give it a lash",
+  "literal": "Apply effort",
+  "synonyms": [
+   "put your back into it",
+   "give it socks",
+   "drive on"
+  ],
+  "note": "To give something a lash means to try your absolute best with maximum effort."
+ },
+ "glow-up": {
+  "equivalent": "turnaround",
+  "synonyms": [
+   "fresh look",
+   "spruce up",
+   "smartening up"
+  ],
+  "note": "A dramatic and impressive personal transformation in style and confidence."
+ },
+ "gnarly": {
+  "equivalent": "fierce",
+  "literal": "extreme or intense",
+  "synonyms": [
+   "wild",
+   "savage",
+   "heavy"
+  ],
+  "note": "Savage is especially versatile in Ireland for anything impressively good or intense."
+ },
+ "go-getter": {
+  "equivalent": "a grafter",
+  "synonyms": [
+   "a go-getter",
+   "a hard worker",
+   "ambitious"
+  ],
+  "note": "A 'grafter' works hard to get on. Not 'chancer', which means a dodgy opportunist."
+ },
+ "go-pear-shaped": {
+  "equivalent": "go tits up",
+  "literal": "a plan failing completely",
+  "synonyms": [
+   "go awry",
+   "fall through",
+   "make a hames of it",
+   "come unstuck"
+  ],
+  "note": "A very common way to describe a well-laid plan completely collapsing into chaos."
+ },
+ "goat": {
+  "equivalent": "the absolute bollocks",
+  "synonyms": [
+   "top drawer",
+   "class",
+   "the finest"
+  ],
+  "note": "Used enthusiastically to describe the supreme champion in any given field."
+ },
+ "gobby": {
+  "equivalent": "lip",
+  "literal": "Talk back rudely",
+  "synonyms": [
+   "chippy",
+   "fresh",
+   "sass"
+  ],
+  "note": "If someone is being cheeky and talkative, you might tell them to stop giving you lip."
+ },
+ "gobsmacked": {
+  "equivalent": "gobsmacked",
+  "synonyms": [
+   "flabbergasted",
+   "knocked for six",
+   "speechless"
+  ],
+  "note": "Used the same way in Ireland as in Britain."
+ },
+ "gormless": {
+  "equivalent": "gom",
+  "literal": "a foolish or clueless person",
+  "synonyms": [
+   "half-wit",
+   "clod",
+   "eejit",
+   "spailpín"
+  ],
+  "note": "Calling someone an eejit is a lighthearted way to point out a silly mistake."
+ },
+ "grog": {
+  "equivalent": "pint",
+  "synonyms": [
+   "sup",
+   "neck-oil",
+   "jars",
+   "bevvy"
+  ],
+  "note": "You will often hear friends asking if you fancy heading out for a few jars of stout."
+ },
+ "grub": {
+  "equivalent": "grub",
+  "synonyms": [
+   "scran",
+   "a feed",
+   "nosh"
+  ],
+  "note": "'A feed' means a big meal in Ireland."
+ },
+ "gutted": {
+  "equivalent": "gutted",
+  "synonyms": [
+   "in bits",
+   "sick",
+   "heartbroken"
+  ],
+  "note": "'Gutted' is used the same way in Ireland."
+ },
+ "hang-out": {
+  "equivalent": "hang",
+  "literal": "to stay around",
+  "synonyms": [
+   "muck about",
+   "loiter",
+   "kick it",
+   "socialise"
+  ],
+  "note": "In Hiberno-English, people often just say 'hang' or 'muck about' instead of the full American phrasal verb."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "synonyms": [
+   "starving and cranky",
+   "ratty",
+   "like a briar"
+  ],
+  "note": "'Like a briar' means prickly and bad-tempered in Ireland."
+ },
+ "hard-yakka": {
+  "equivalent": "hard slog",
+  "synonyms": [
+   "heavy graft",
+   "slave labour",
+   "hard stretch"
+  ],
+  "note": "This is used when a job takes far more physical effort than anyone bargained for."
+ },
+ "have-a-butchers": {
+  "equivalent": "take a gander",
+  "synonyms": [
+   "have a squint",
+   "take a look",
+   "have a squinty",
+   "cast an eye"
+  ],
+  "note": "While Cockney rhyming slang isn't native to Ireland, expressions like taking a gander are widely understood and used."
+ },
+ "have-a-gander": {
+  "equivalent": "take a squint",
+  "literal": "Have a quick look",
+  "synonyms": [
+   "have a keek",
+   "take a look",
+   "have a peek"
+  ],
+  "note": "Taking a squint or having a keek are common regional ways to say you want to look at something."
+ },
+ "head-scratcher": {
+  "equivalent": "puzzler",
+  "literal": "something that puzzles",
+  "synonyms": [
+   "mystery",
+   "teaser",
+   "baffler",
+   "odd business"
+  ],
+  "note": "A quirky problem or confusing situation is often casually dismissed as a right little puzzle."
+ },
+ "heaps": {
+  "equivalent": "loads",
+  "synonyms": [
+   "rakes",
+   "lashings",
+   "a rake of"
+  ],
+  "note": "'A rake of' means lots of something in Ireland."
+ },
+ "hella": {
+  "equivalent": "massive",
+  "literal": "very or extremely",
+  "synonyms": [
+   "fierce",
+   "savage",
+   "deadly",
+   "serious"
+  ],
+  "note": "Using 'savage' as an intensifier is a classic way to describe something brilliant or huge."
+ },
+ "hen-do": {
+  "equivalent": "hen party",
+  "literal": "celebration for a bride-to-be",
+  "synonyms": [
+   "bachelorette",
+   "hen night",
+   "girls' night out"
+  ],
+  "note": "Hen party is the standard phrasing used throughout Ireland."
+ },
+ "high-key": {
+  "equivalent": "dead on",
+  "literal": "completely true or open",
+  "synonyms": [
+   "straight up",
+   "grand and obvious",
+   "right out",
+   "clear as day"
+  ],
+  "note": "This is used when someone is being entirely transparent about their enthusiasm without any sham modesty."
+ },
+ "hit-the-road": {
+  "equivalent": "off",
+  "literal": "leaving",
+  "synonyms": [
+   "shift",
+   "track",
+   "split",
+   "away with you"
+  ],
+  "note": "Irish speakers frequently say 'right, I'm off' or tell someone to 'shift' when leaving."
+ },
+ "hit-the-sack": {
+  "equivalent": "hit the hay",
+  "literal": "An equivalent Hiberno-English idiom for going to sleep.",
+  "synonyms": [
+   "hit the scratcher",
+   "turn in",
+   "flake out"
+  ],
+  "note": "Scratcher is traditional Dublin slang for a bed."
+ },
+ "hit-up": {
+  "equivalent": "give a bell",
+  "literal": "to call someone on the phone",
+  "synonyms": [
+   "give a shout",
+   "drop a line",
+   "buzz"
+  ],
+  "note": "Giving someone a bell or a shout is standard phrasing for reaching out."
+ },
+ "hold-your-horses": {
+  "equivalent": "hold your whist",
+  "literal": "keep quiet and wait",
+  "synonyms": [
+   "wait a tick",
+   "hold on a second",
+   "take your time",
+   "easy on"
+  ],
+  "note": "Traditional phrases like 'hold your whist' are still affectionately used to tell someone to be patient."
+ },
+ "hooroo": {
+  "equivalent": "slán",
+  "synonyms": [
+   "cheerio",
+   "see you",
+   "bye now"
+  ],
+  "note": "A friendly and casual way to wave someone off as you part ways."
+ },
+ "innit": {
+  "equivalent": "isn't it",
+  "literal": "seeking agreement",
+  "synonyms": [
+   "surely",
+   "right",
+   " yeah",
+   "eh"
+  ],
+  "note": "While more common in British urban slang, similar agreement tags are widespread in Irish English."
+ },
+ "its-giving": {
+  "equivalent": "giving",
+  "literal": "emitting a certain vibe",
+  "synonyms": [
+   "giving off",
+   "has the look of",
+   "shaping up to be"
+  ],
+  "note": "While global slang influenced this, locals adapt it naturally with an Irish twist on vibes."
+ },
+ "iykyk": {
+  "equivalent": "yis know how it is",
+  "literal": "A colloquial way of acknowledging shared understanding.",
+  "synonyms": [
+   "if you have the run of it",
+   "sure look it",
+   "only the ones know"
+  ],
+  "note": "Often paired with 'sure look it' to imply an unspoken mutual understanding."
+ },
+ "jammy": {
+  "equivalent": "jammy",
+  "synonyms": [
+   "a lucky so-and-so",
+   "fluky",
+   "born lucky"
+  ],
+  "note": "'Jammy' is used the same way in Ireland."
+ },
+ "jiggery-pokery": {
+  "equivalent": "hanky-panky",
+  "literal": "Underhand shenanigans",
+  "synonyms": [
+   "monkey business",
+   "shenanigans",
+   "skulduggery"
+  ],
+  "note": "Skulduggery is a favourite Irish term for mildly dishonest or sneaky behavior."
+ },
+ "jinx": {
+  "equivalent": "jinx",
+  "synonyms": [
+   "bad egg",
+   "bad omen",
+   "curse"
+  ],
+  "note": "While 'jinx' is understood, people are just as likely to blame the fairies or bad luck for sudden misfortune."
+ },
+ "jonesing": {
+  "equivalent": "dying for",
+  "literal": "having an intense craving",
+  "synonyms": [
+   "gagging for",
+   "gasging for",
+   "desperate for"
+  ],
+  "note": "Irish speakers often say they are 'gagging for' a cup of tea or a pint."
+ },
+ "kerfuffle": {
+  "equivalent": "racket",
+  "literal": "a minor fuss or commotion",
+  "synonyms": [
+   "to-do",
+   "shindy",
+   "row",
+   "bother"
+  ],
+  "note": "Used playfully to dismiss an argument or fuss that was blown completely out of proportion."
+ },
+ "kick-back": {
+  "equivalent": "take it easy",
+  "synonyms": [
+   "chill",
+   "put the feet up",
+   "take it handy"
+  ],
+  "note": "'Take it handy' means relax in Ireland."
+ },
+ "kip": {
+  "equivalent": "forty winks",
+  "literal": "a short nap",
+  "synonyms": [
+   "nod",
+   "doze",
+   "snoze",
+   "shut-eye"
+  ],
+  "note": "A quick nap is essential after a long day of work or a late night out."
+ },
+ "knackered": {
+  "equivalent": "banjaxed",
+  "literal": "Completely exhausted or broken beyond repair.",
+  "synonyms": [
+   "mangled",
+   "wrecked",
+   "dead on one's feet"
+  ],
+  "note": "Banjaxed is a quintessential Irish term used for both extreme tiredness and broken machinery."
+ },
+ "knees-up": {
+  "equivalent": "a hooley",
+  "synonyms": [
+   "a session",
+   "a sesh",
+   "a shindig"
+  ],
+  "note": "A 'hooley' is a lively Irish party."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "nail it",
+  "literal": "to hit the target successfully",
+  "synonyms": [
+   "crack it",
+   "fly through",
+   "make a show of it",
+   "boss it"
+  ],
+  "note": "Instead of baseball idioms, Irish slang favors terms like 'nailing' or 'bossing' a task."
+ },
+ "knock-off": {
+  "equivalent": "knock off",
+  "synonyms": [
+   "finish up",
+   "clock off",
+   "call it a day"
+  ],
+  "note": "'Knock off' is used the same way in Ireland."
+ },
+ "kudos": {
+  "equivalent": "fair play",
+  "synonyms": [
+   "well in",
+   "credit to you",
+   "good on ye"
+  ],
+  "note": "Saying 'fair play to you' is the standard Irish way to give someone praise and credit."
+ },
+ "lame": {
+  "equivalent": "brutal",
+  "synonyms": [
+   "muck",
+   "wojus",
+   "rubbish"
+  ],
+  "note": "'Brutal' and Dublin's 'wojus' both mean bad or rubbish."
+ },
+ "leg-it": {
+  "equivalent": "leg it",
+  "synonyms": [
+   "peg it",
+   "bolt",
+   "make a run for it"
+  ],
+  "note": "'Leg it' and 'peg it' both mean run off fast in Ireland."
+ },
+ "legit": {
+  "equivalent": "legit",
+  "synonyms": [
+   "sound",
+   "dead on",
+   "the real deal"
+  ],
+  "note": "'Dead on' means genuine or right in Ireland."
+ },
+ "let-him-cook": {
+  "equivalent": "let him crack on",
+  "literal": "Allowing someone to proceed with their plan.",
+  "synonyms": [
+   "let him away with it",
+   "give him his head",
+   "let him at it"
+  ],
+  "note": "Cracking on means getting down to work with steady momentum."
+ },
+ "lit": {
+  "equivalent": "savage",
+  "literal": "wildly exciting or great",
+  "synonyms": [
+   "gas",
+   "mighty",
+   "grand"
+  ],
+  "note": "Calling a party \"savage\" or \"mighty\" is the ultimate Irish stamp of approval for a good night."
+ },
+ "loaded": {
+  "equivalent": "rolling in it",
+  "literal": "having abundant money",
+  "synonyms": [
+   "flush",
+   "well-heeled",
+   "made of money",
+   "monied"
+  ],
+  "note": "Describing someone wealthy with the phrase 'rolling in it' is very common across Ireland."
+ },
+ "loo": {
+  "equivalent": "jacks",
+  "synonyms": [
+   "bog",
+   "toilet",
+   "dunny",
+   "lav"
+  ],
+  "note": "Asking for the 'jacks' is the quintessential Irish way to find the restroom in a pub or home."
+ },
+ "lost-the-plot": {
+  "equivalent": "gone off your head",
+  "literal": "Lost control or reasoning",
+  "synonyms": [
+   "having a-wobble",
+   "going spare",
+   " losing the rag"
+  ],
+  "note": "When someone loses their temper or gets wildly confused in Ireland, they have lost the rag."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "easy pickings",
+  "literal": "Goals or tasks that require minimal effort.",
+  "synonyms": [
+   "soft touch",
+   "easy money",
+   "a gift"
+  ],
+  "note": "Used casually to describe any task that requires very little hassle."
+ },
+ "low-key": {
+  "equivalent": "on the quiet",
+  "literal": "Doing something secretly or in an understated manner.",
+  "synonyms": [
+   "softly softly",
+   "quietly does it",
+   "subtle enough"
+  ],
+  "note": "Used to describe something kept under wraps or felt only mildly."
+ },
+ "lush": {
+  "equivalent": "lovely",
+  "synonyms": [
+   "grand",
+   "class",
+   "sound",
+   "beour"
+  ],
+  "note": "In Ireland, things that are exceptionally nice or attractive are usually just called lovely or grand."
+ },
+ "maccas": {
+  "equivalent": "maccas",
+  "synonyms": [
+   "the golden arches",
+   "mickey ds"
+  ],
+  "note": "Though global, the colloquial abbreviation is widely used by younger generations here too."
+ },
+ "main-character": {
+  "equivalent": "having notions",
+  "synonyms": [
+   "main character",
+   "full of yourself",
+   "notions"
+  ],
+  "note": "'Notions' means thinking you're grander than you are."
+ },
+ "mardy": {
+  "equivalent": "in a huff",
+  "synonyms": [
+   "sulking",
+   "narky",
+   "like a briar"
+  ],
+  "note": "'Narky' and 'in a huff' mean sulky in Ireland."
+ },
+ "mate": {
+  "equivalent": "pal",
+  "synonyms": [
+   "bud",
+   "lad",
+   "boss"
+  ],
+  "note": "'Boss' is used to address a man in Dublin."
+ },
+ "mates-rates": {
+  "equivalent": "friend's price",
+  "literal": "discounted rate for acquaintances",
+  "synonyms": [
+   "special deal",
+   "cheap rate",
+   "favor"
+  ],
+  "note": "A friendly discount given to people you know personally."
+ },
+ "mid": {
+  "equivalent": "only alright",
+  "synonyms": [
+   "grand, like",
+   "nothing special",
+   "middling"
+  ],
+  "note": "'Grand, like' damns with faint praise in Ireland."
+ },
+ "miffed": {
+  "equivalent": "pissed off",
+  "synonyms": [
+   "cross",
+   "annoyed",
+   "riled",
+   "put out"
+  ],
+  "note": "If someone is mildly annoyed, Irish people will often say they are cross or slightly rattled."
+ },
+ "mint": {
+  "equivalent": "savage",
+  "synonyms": [
+   "deadly",
+   "class",
+   "fierce good",
+   "sound"
+  ],
+  "note": "Savage is a universal term of approval in Ireland for anything that is really great."
+ },
+ "minted": {
+  "equivalent": "rolling in it",
+  "literal": "having a lot of money",
+  "synonyms": [
+   "loaded",
+   "flush",
+   "well off",
+   "flush with cash"
+  ],
+  "note": "Used when someone is flashing cash or buying a round of drinks for the whole pub."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "an armchair expert",
+  "synonyms": [
+   "wise after the event",
+   "a know-all",
+   "a smart arse"
+  ],
+  "note": "Irish speakers say someone is 'wise after the event'."
+ },
+ "mooch": {
+  "equivalent": "sponger",
+  "synonyms": [
+   "scrounger",
+   "freeloader",
+   "taker"
+  ],
+  "note": "Someone who constantly borrows without paying back is widely called a 'scrounger' or 'sponger'."
+ },
+ "moreish": {
+  "equivalent": "scrumptious",
+  "synonyms": [
+   "tasty",
+   "more-ish",
+   "good",
+   "decent"
+  ],
+  "note": "People in Ireland will usually just say something is deadly to eat or keeps you coming back."
+ },
+ "mozzie": {
+  "equivalent": "midge",
+  "synonyms": [
+   "gnat",
+   "blood-sucker",
+   "fly"
+  ],
+  "note": "While technically different insects, locals often use midge to describe annoying tiny biting bugs."
+ },
+ "mug": {
+  "equivalent": "a sap",
+  "synonyms": [
+   "an eejit",
+   "a gom",
+   "a mug"
+  ],
+  "note": "In Ireland a 'sap' is someone easily taken advantage of."
+ },
+ "my-bad": {
+  "equivalent": "my fault",
+  "synonyms": [
+   "my mistake",
+   "sorry about that",
+   "fair cop"
+  ],
+  "note": "Irish people just say 'my fault' or 'sorry about that'."
+ },
+ "my-two-cents": {
+  "equivalent": "my halfpenny worth",
+  "synonyms": [
+   "my bit",
+   "my grain of salt",
+   "my tuppence"
+  ],
+  "note": "This traditional Hiberno-English phrase adds a charmingly old-school flavor to offering a modest opinion."
+ },
+ "naff": {
+  "equivalent": "tacky",
+  "synonyms": [
+   "naff",
+   "cheesy",
+   "a bit much"
+  ],
+  "note": "'Naff' is understood in Ireland too."
+ },
+ "nerd-out": {
+  "equivalent": "geeking out",
+  "literal": "indulging in nerdy passions",
+  "synonyms": [
+   "going mad over",
+   "obsessing",
+   "deep diving",
+   "talking shop"
+  ],
+  "note": "Tech and hobby enthusiasm is often called 'geeking out' just as it is globally."
+ },
+ "nick": {
+  "equivalent": "rob",
+  "synonyms": [
+   "pinch",
+   "lift",
+   "nick"
+  ],
+  "note": "In Ireland 'rob' is everyday slang for stealing an object."
+ },
+ "nitty-gritty": {
+  "equivalent": "nuts and bolts",
+  "synonyms": [
+   "ins and outs",
+   "long and short of it",
+   "heart of the matter"
+  ],
+  "note": "This phrase is used casually to get down to the core facts of any story or argument."
+ },
+ "no-biggie": {
+  "equivalent": "grand",
+  "literal": "fine or acceptable",
+  "synonyms": [
+   "no bother",
+   "sure look",
+   "not a trouble",
+   "sound"
+  ],
+  "note": "The word 'grand' is the ultimate Irish response to mean everything is fine and unimportant."
+ },
+ "no-cap": {
+  "equivalent": "no word of a lie",
+  "synonyms": [
+   "honest to God",
+   "straight up",
+   "swear to God"
+  ],
+  "note": "'No word of a lie' is classic Irish for 'I'm not lying'."
+ },
+ "no-dramas": {
+  "equivalent": "no worries",
+  "literal": "all good",
+  "synonyms": [
+   "grand",
+   "sound",
+   "no bother"
+  ],
+  "note": "Saying 'grand' or 'no bother' is the default Irish response to reassure someone."
+ },
+ "no-worries": {
+  "equivalent": "grand",
+  "literal": "Expressing that everything is completely fine.",
+  "synonyms": [
+   "sound",
+   "no bother",
+   "not a runner"
+  ],
+  "note": "Grand is the ultimate Irish conversational filler meaning good, fine, or no problem at all."
+ },
+ "nosh": {
+  "equivalent": "grub",
+  "synonyms": [
+   "scran",
+   "feed",
+   "bit of food",
+   "prog"
+  ],
+  "note": "Grub or scran are the go-to Hiberno-English words for a hearty meal."
+ },
+ "npc": {
+  "equivalent": "a sheep",
+  "synonyms": [
+   "NPC",
+   "a drone",
+   "a bit of a drip"
+  ],
+  "note": "Irish Gen Z also use 'NPC' as it is."
+ },
+ "on-the-fence": {
+  "equivalent": "sitting on the ditch",
+  "synonyms": [
+   "half and half",
+   "undecided entirely",
+   "twixt and tween"
+  ],
+  "note": "Using the ditch instead of a fence gives it a distinct rural Irish flavor."
+ },
+ "out-of-left-field": {
+  "equivalent": "out of the blue",
+  "literal": "appearing suddenly and unexpectedly",
+  "synonyms": [
+   "out of nowhere",
+   "suddenly",
+   "unexpectedly"
+  ],
+  "note": "A common way to describe a complete shock or surprise event."
+ },
+ "out-of-whack": {
+  "equivalent": "out of kilter",
+  "synonyms": [
+   "bolixed",
+   "on the blink",
+   "haywire"
+  ],
+  "note": "If a machine or arrangement is acting strangely, Irish speakers often say it's 'on the blink' or 'bolixed'."
+ },
+ "over-the-moon": {
+  "equivalent": "delighted",
+  "literal": "extremely pleased",
+  "synonyms": [
+   "chuffed",
+   "overjoyed",
+   "buzzing"
+  ],
+  "note": "Delighted is a staple response in Ireland for expressing genuine happiness."
+ },
+ "pants": {
+  "equivalent": "rubbish",
+  "synonyms": [
+   "dreadful",
+   "shite",
+   "hopeless",
+   "poor"
+  ],
+  "note": "Calling something pants is distinctly British; Irish people prefer rubbish or absolute shite."
+ },
+ "parky": {
+  "equivalent": "biting",
+  "synonyms": [
+   "freezing",
+   "chiselling",
+   "raw",
+   "snell"
+  ],
+  "note": "When the weather turns freezing, Irish folk will say it's bitter out rather than parky."
+ },
+ "peak": {
+  "equivalent": "rough",
+  "literal": "unfortunate or tough",
+  "synonyms": [
+   "tough",
+   "hard lines",
+   "brutal"
+  ],
+  "note": "When something is genuinely unfortunate, Irish people often just call it rough luck."
+ },
+ "peckish": {
+  "equivalent": "a bit peckish",
+  "synonyms": [
+   "I could eat",
+   "starving",
+   "ready for a bite"
+  ],
+  "note": "'I could eat' is the Irish understatement for being hungry."
+ },
+ "peeps": {
+  "equivalent": "the lads",
+  "synonyms": [
+   "the gang",
+   "the crew",
+   "the girls"
+  ],
+  "note": "'The lads' covers your friend group in Ireland."
+ },
+ "peng": {
+  "equivalent": "a ride",
+  "synonyms": [
+   "a lasher",
+   "a fine thing",
+   "gorgeous"
+  ],
+  "note": "Calling someone 'a ride' means they're very attractive in Ireland."
+ },
+ "periodt": {
+  "equivalent": "end of",
+  "literal": "An emphatic conclusion to a statement",
+  "synonyms": [
+   "deado",
+   "full stop",
+   "case closed",
+   "that's that"
+  ],
+  "note": "Added at the end of a sentence to show you will not be argued with."
+ },
+ "pig-out": {
+  "equivalent": "stow away",
+  "literal": "to eat heavily",
+  "synonyms": [
+   "scoff",
+   "gorge",
+   "wolf down",
+   "pigging"
+  ],
+  "note": "To 'scoff' food down is a staple Hiberno-English expression for a heavy meal."
+ },
+ "play-hooky": {
+  "equivalent": "mitching",
+  "literal": "skipping school or work",
+  "synonyms": [
+   "playing truant",
+   "skiving",
+   "dubging",
+   "bunking off"
+  ],
+  "note": "Skipping school is universally known in Ireland as 'mitching' or 'skiving'."
+ },
+ "plonker": {
+  "equivalent": "eejit",
+  "synonyms": [
+   "gobshite",
+   "gom",
+   "clown"
+  ],
+  "note": "'Eejit' is the classic Irish word for a fool."
+ },
+ "proper": {
+  "equivalent": "fierce",
+  "synonyms": [
+   "desperate",
+   "right",
+   "serious",
+   "pure"
+  ],
+  "note": "Irish speakers frequently use fierce as an intensifier instead of proper."
+ },
+ "pukka": {
+  "equivalent": "sound",
+  "synonyms": [
+   "gas",
+   "class",
+   "deadly",
+   "grand"
+  ],
+  "note": "Pukka is rarely heard in Ireland, where sound or class covers genuine quality."
+ },
+ "pumped": {
+  "equivalent": "buzzing",
+  "synonyms": [
+   "delighted",
+   "up for it",
+   "can't wait"
+  ],
+  "note": "'Buzzing' means very excited in Ireland."
+ },
+ "quid": {
+  "equivalent": "a quid",
+  "synonyms": [
+   "a euro",
+   "a yoyo",
+   "a bob"
+  ],
+  "note": "Irish people still call euros 'quid'."
+ },
+ "quids-in": {
+  "equivalent": "made a killing",
+  "synonyms": [
+   "well off",
+   "flush",
+   "sorted",
+   "up on it"
+  ],
+  "note": "Being quids in means you have landed on your feet financially."
+ },
+ "rack-off": {
+  "equivalent": "away out of that",
+  "literal": "Go away from that place",
+  "synonyms": [
+   "clear off",
+   "hop it",
+   "scram",
+   "give over"
+  ],
+  "note": "Telling someone to away out of that is a standard, lighthearted Hiberno-English way to dismiss nonsense or tell someone to leave."
+ },
+ "rain-check": {
+  "equivalent": "another time",
+  "synonyms": [
+   "rain check",
+   "some other day",
+   "we'll do it again"
+  ],
+  "note": "Irish people say 'another time so' to put plans off politely."
+ },
+ "rank": {
+  "equivalent": "foul",
+  "synonyms": [
+   "rotten",
+   "manky",
+   "disgusting",
+   "vile"
+  ],
+  "note": "Manky or foul are commonly used in Ireland to describe something thoroughly dirty or gross."
+ },
+ "rapt": {
+  "equivalent": "chuffed",
+  "synonyms": [
+   "over the moon",
+   "delighted",
+   "grand"
+  ],
+  "note": "Used when someone is genuinely thrilled with some good news."
+ },
+ "ratio": {
+  "equivalent": "put back in your box",
+  "literal": "put someone in their place",
+  "synonyms": [
+   "cut down to size",
+   "own goal",
+   "making a mug of"
+  ],
+  "note": "Getting ratioed online translates culturally to being publicly made a mug of."
+ },
+ "receipts": {
+  "equivalent": "proof",
+  "literal": "verifiable evidence",
+  "synonyms": [
+   "the evidence",
+   "screenshots",
+   "the truth"
+  ],
+  "note": "Plain speaking is preferred in Ireland, so people generally just ask for the proof."
+ },
+ "reckon": {
+  "equivalent": "reckon",
+  "literal": "To hold an opinion or guess.",
+  "synonyms": [
+   "figure",
+   "guess as much",
+   "suppose"
+  ],
+  "note": "Commonly used across rural and urban Ireland alike to state an opinion casually."
+ },
+ "red-flag": {
+  "equivalent": "bad sign",
+  "literal": "An obvious warning indicator",
+  "synonyms": [
+   "caution",
+   "danger",
+   "warning",
+   "turn-off"
+  ],
+  "note": "It is used widely in dating talk to spot people with dodgy behavior early on."
+ },
+ "rellie": {
+  "equivalent": "relation",
+  "synonyms": [
+   "family",
+   "blood",
+   "kin"
+  ],
+  "note": "People frequently refer to their extended family members simply as their relations."
+ },
+ "rent-free": {
+  "equivalent": "doing your head in",
+  "literal": "Something persistently annoying or occupying your thoughts.",
+  "synonyms": [
+   "sticking in your craw",
+   "haunting you",
+   "playing on your mind"
+  ],
+  "note": "If something is doing your head in, you simply cannot stop thinking about it."
+ },
+ "ride-or-die": {
+  "equivalent": "sound",
+  "literal": "reliable, good-natured, or trustworthy",
+  "synonyms": [
+   "true blue",
+   "good egg",
+   "one of the best"
+  ],
+  "note": "Calling someone sound is high praise for a loyal friend."
+ },
+ "rip-off": {
+  "equivalent": "robbery",
+  "literal": "an overpriced transaction",
+  "synonyms": [
+   "swindle",
+   "con",
+   "dear",
+   "rip"
+  ],
+  "note": "Outrageously high prices in Ireland are frequently met with the exclamation 'absolute robbery'."
+ },
+ "ripper": {
+  "equivalent": "cracker",
+  "synonyms": [
+   "class",
+   "deadly",
+   "savage"
+  ],
+  "note": "An enthusiastic exclamation used when something turns out to be exceptionally good."
+ },
+ "rizz": {
+  "equivalent": "blarney",
+  "synonyms": [
+   "gammon",
+   "smooth talk",
+   "the gift of the gab"
+  ],
+  "note": "Reflects the legendary Irish talent for charming persuasion and witty chat."
+ },
+ "rug-rat": {
+  "equivalent": "a chiseller",
+  "synonyms": [
+   "a small one",
+   "a babby",
+   "a young fella"
+  ],
+  "note": "'Chiseller' is Dublin slang for a small child."
+ },
+ "salty": {
+  "equivalent": "pissed off",
+  "literal": "annoyed or bitter",
+  "synonyms": [
+   "riled",
+   "gnarly",
+   "cross",
+   "put out"
+  ],
+  "note": "Irish speakers often use this to describe someone carrying a petty grudge over a minor slight."
+ },
+ "sanger": {
+  "equivalent": "a sambo",
+  "synonyms": [
+   "a sandwich",
+   "a roll",
+   "a chicken fillet roll"
+  ],
+  "note": "'Sambo' is Irish slang for a sandwich."
+ },
+ "scran": {
+  "equivalent": "grub",
+  "literal": "food or provisions",
+  "synonyms": [
+   "chow",
+   "bit",
+   "muck",
+   "nosh"
+  ],
+  "note": "Often used across Ireland when referring to a quick bite or hearty meal."
+ },
+ "screw-up": {
+  "equivalent": "make a hames of",
+  "synonyms": [
+   "cock-up",
+   "bodge",
+   "bolix it up"
+  ],
+  "note": "To 'make a hames of something' is a wonderfully expressive Irish idiom for completely messing up a task."
+ },
+ "sending-me": {
+  "equivalent": "I'm in bits",
+  "synonyms": [
+   "I'm dying",
+   "killing me",
+   "gas"
+  ],
+  "note": "'In bits' (laughing) and 'gas' (hilarious) are classic Irish."
+ },
+ "servo": {
+  "equivalent": "the garage",
+  "synonyms": [
+   "petrol station",
+   "filling station",
+   "the Applegreen"
+  ],
+  "note": "In Ireland a petrol station is just 'the garage'."
+ },
+ "shady": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "fishy",
+   "sly",
+   "keech"
+  ],
+  "note": "Anything suspicious, untrustworthy, or slightly illicit is universally described as 'dodgy'."
+ },
+ "shambles": {
+  "equivalent": "a hames",
+  "synonyms": [
+   "a shambles",
+   "a dog's dinner",
+   "a mess"
+  ],
+  "note": "'Making a hames' of something is Irish for making a mess of it."
+ },
+ "shattered": {
+  "equivalent": "knackered",
+  "literal": "completely worn out",
+  "synonyms": [
+   "banjaxed",
+   "dead on my feet",
+   "zonked",
+   "done in"
+  ],
+  "note": "Extremely common way to express extreme tiredness after a long day."
+ },
+ "shell-be-right": {
+  "equivalent": "it'll be grand",
+  "synonyms": [
+   "sure it'll be grand",
+   "sure look",
+   "it'll be alright on the night"
+  ],
+  "note": "'Sure it'll be grand' is the national Irish shrug."
+ },
+ "shook": {
+  "equivalent": "rattled",
+  "synonyms": [
+   "shook",
+   "in a heap",
+   "floored"
+  ],
+  "note": "Not 'fluthered', which means drunk in Ireland."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "having the craic",
+  "synonyms": [
+   "chatting away",
+   "chewing the fat",
+   "having a natter"
+  ],
+  "note": "'The craic' is Irish for fun and good conversation."
+ },
+ "shout": {
+  "equivalent": "my round",
+  "literal": "It is my turn to buy drinks",
+  "synonyms": [
+   "my turn",
+   "on me",
+   "getting the bagonis",
+   "standing the drink"
+  ],
+  "note": "In Irish pub culture, saying it is your round is the expected social currency when buying drinks for your group."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "gutted",
+  "literal": "deeply disappointed",
+  "synonyms": [
+   "crestfallen",
+   "miserable",
+   "browned off"
+  ],
+  "note": "Gutted is widely used across Ireland and Britain to convey a crushing sense of disappointment."
+ },
+ "side-quest": {
+  "equivalent": "a detour",
+  "synonyms": [
+   "a side quest",
+   "a wander",
+   "a spin"
+  ],
+  "note": "'Going for a spin' is an aimless drive in Ireland."
+ },
+ "situationship": {
+  "equivalent": "seeing someone",
+  "synonyms": [
+   "a thing",
+   "meeting someone",
+   "not official"
+  ],
+  "note": "In Ireland 'meeting' someone can mean kissing or casually seeing them."
+ },
+ "sketchy": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "iffy",
+   "shady",
+   "a bit off"
+  ],
+  "note": "'Dodgy' covers this in Ireland."
+ },
+ "skint": {
+  "equivalent": "skint",
+  "synonyms": [
+   "broke",
+   "busted",
+   "stone broke"
+  ],
+  "note": "Being stone broke or skint is a universal state of being right before payday."
+ },
+ "skive": {
+  "equivalent": "mitch",
+  "literal": "to skip school or work",
+  "synonyms": [
+   "slag",
+   "play the wag",
+   "loaf"
+  ],
+  "note": "Mitching school is a classic Irish term for playing hookey."
+ },
+ "slam-dunk": {
+  "equivalent": "sure thing",
+  "synonyms": [
+   "dead cert",
+   "cinch",
+   "open and shut"
+  ],
+  "note": "A guaranteed success is commonly called a 'dead cert' across Ireland."
+ },
+ "slay": {
+  "equivalent": "smashed it",
+  "synonyms": [
+   "deadly",
+   "fair play",
+   "nailed it"
+  ],
+  "note": "Irish praise for doing something brilliantly. Not 'mortal', which means drunk."
+ },
+ "smoko": {
+  "equivalent": "tea-break",
+  "synonyms": [
+   "11s",
+   "breather",
+   "cuppa time"
+  ],
+  "note": "The sacred ritual of stopping tools for a quick mug of tea and a chat."
+ },
+ "snag": {
+  "equivalent": "banger",
+  "synonyms": [
+   "sausage",
+   "porker",
+   "link"
+  ],
+  "note": "An essential item for any backyard barbecue when the weather finally clears up."
+ },
+ "snail-mail": {
+  "equivalent": "post",
+  "literal": "ordinary postal service",
+  "synonyms": [
+   "snail post",
+   "paper mail",
+   "the post"
+  ],
+  "note": "In Ireland, physical letters and parcels are simply referred to as 'the post'."
+ },
+ "sods-law": {
+  "equivalent": "Murphy's Law",
+  "literal": "what can go wrong will go wrong",
+  "synonyms": [
+   "typical",
+   "bad craic",
+   "that's the way",
+   "the way things go"
+  ],
+  "note": "Murphy's Law is widely used in Ireland to describe inevitable bad timing."
+ },
+ "sorted": {
+  "equivalent": "sorted",
+  "synonyms": [
+   "grand",
+   "sound",
+   "all set"
+  ],
+  "note": "'Sorted' is used the same way in Ireland."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "spanner in the works",
+  "literal": "a sudden disruption",
+  "synonyms": [
+   "cat among the pigeons",
+   "wrench in the gears",
+   "fly in the ointment"
+  ],
+  "note": "Though originally British, this phrase is completely natural and widely understood in Irish English."
+ },
+ "spill-the-tea": {
+  "equivalent": "spill the beans",
+  "synonyms": [
+   "let the cat out of the bag",
+   "dish the dirt",
+   "give the lowdown"
+  ],
+  "note": "In Hiberno-English, people are more likely to just ask what the craic is rather than spilling tea."
+ },
+ "spit-the-dummy": {
+  "equivalent": "have a paddy",
+  "synonyms": [
+   "lose the head",
+   "flip your lid",
+   "blow a fuse"
+  ],
+  "note": "A colorful phrase describing someone throwing a sudden, dramatic tantrum."
+ },
+ "spitballing": {
+  "equivalent": "throwing ideas about",
+  "literal": "brainstorming casually",
+  "synonyms": [
+   "kite-flying",
+   "chatting away",
+   "chewing the fat"
+  ],
+  "note": "Used when groups casually toss concepts around a pub table."
+ },
+ "splash-out": {
+  "equivalent": "push the boat out",
+  "literal": "spend generously",
+  "synonyms": [
+   "lash out",
+   "fork out",
+   "treat yourself",
+   "break the bank"
+  ],
+  "note": "Used when someone decides to spend a bit extra on a celebration or treat."
+ },
+ "stan": {
+  "equivalent": "mad about",
+  "literal": "wildly enthusiastic regarding someone",
+  "synonyms": [
+   "dead keen on",
+   "right behind",
+   "daft about",
+   "chasing"
+  ],
+  "note": "While borrowed from global pop culture, it sits comfortably alongside traditional phrases of high praise."
+ },
+ "stoked": {
+  "equivalent": "chuffed",
+  "synonyms": [
+   "over the moon",
+   "buzzing",
+   "delighted"
+  ],
+  "note": "While borrowed globally, locals are much more likely to say they are chuffed or buzzin'."
+ },
+ "strewth": {
+  "equivalent": "jaysus",
+  "literal": "exclamation of shock",
+  "synonyms": [
+   "god",
+   "sugar",
+   "holy God"
+  ],
+  "note": "An exclamation heavily used in Irish colloquial speech to express surprise or disbelief."
+ },
+ "strop": {
+  "equivalent": "huff",
+  "literal": "bad mood or sulk",
+  "synonyms": [
+   "mump",
+   "sulk",
+   "grump",
+   "tantrum"
+  ],
+  "note": "Someone in a bad mood is often said to be having a huff."
+ },
+ "stubby": {
+  "equivalent": "bottle",
+  "literal": "small beer bottle",
+  "synonyms": [
+   "pint",
+   "can",
+   "brew"
+  ],
+  "note": "Usually refers to a standard bottled beer rather than a specific small size."
+ },
+ "sunnies": {
+  "equivalent": "shades",
+  "synonyms": [
+   "sunglasses",
+   "glares",
+   "specs"
+  ],
+  "note": "Pulled out on the rare occasions the Irish summer actually delivers sunshine."
+ },
+ "sus": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "fishy",
+   "sketchy",
+   "shifty"
+  ],
+  "note": "Dodgy is the quintessential Irish term for anything that feels a bit off or suspicious."
+ },
+ "swamped": {
+  "equivalent": "under the kosh",
+  "synonyms": [
+   "up to ninety",
+   "buried",
+   "snowed under"
+  ],
+  "note": "Being extremely busy or overwhelmed is brilliantly captured by the phrase 'up to ninety'."
+ },
+ "sweet": {
+  "equivalent": "deadly",
+  "synonyms": [
+   "sound",
+   "class",
+   "savage"
+  ],
+  "note": "Not 'gas', which means funny in Ireland."
+ },
+ "swot": {
+  "equivalent": "geek",
+  "literal": "studious person",
+  "synonyms": [
+   "nerd",
+   "brainbox",
+   "bookworm",
+   "anorak"
+  ],
+  "note": "Used affectionately or teasingly for someone who spends all their time studying."
+ },
+ "ta": {
+  "equivalent": "thanks a million",
+  "literal": "expression of gratitude",
+  "synonyms": [
+   "cheers",
+   "thanks",
+   "grand",
+   "míle maith agat"
+  ],
+  "note": "Cheers and simple thanks are far more common in Ireland than ta."
+ },
+ "take-a-hike": {
+  "equivalent": "away out of that",
+  "synonyms": [
+   "clear off",
+   "go on with ye",
+   "jog on"
+  ],
+  "note": "Saying 'away out of that' can be used playfully in disbelief or genuinely to tell someone to leave."
+ },
+ "take-the-biscuit": {
+  "equivalent": "take the absolute biscuit",
+  "literal": "to be the most outrageous",
+  "synonyms": [
+   "take the cake",
+   "beat all",
+   "go beyond the beyonds"
+  ],
+  "note": "Adding absolute or beyond the beyonds gives it that extra touch of Irish dramatic flair."
+ },
+ "take-the-l": {
+  "equivalent": "wear it",
+  "literal": "Accepting a loss with grace",
+  "synonyms": [
+   "cop it",
+   "take your medicine",
+   "hold the loss",
+   "accept defeat"
+  ],
+  "note": "Better to just take the loss and move on rather than making excuses."
+ },
+ "taking-the-mick": {
+  "equivalent": "taking the piss",
+  "synonyms": [
+   "acting the maggot",
+   "messing",
+   "piss-taking"
+  ],
+  "note": "Acting the maggot is a uniquely Irish way to describe messing around or taking the piss."
+ },
+ "telly": {
+  "equivalent": "tube",
+  "literal": "television set",
+  "synonyms": [
+   "box",
+   "idiot box",
+   "television",
+   "set"
+  ],
+  "note": "People in Ireland frequently just say the box or television."
+ },
+ "tenner": {
+  "equivalent": "a tenner",
+  "synonyms": [
+   "ten euro",
+   "ten quid",
+   "a ten-euro note"
+  ],
+  "note": "'Tenner' is used for a ten-euro note in Ireland."
+ },
+ "the-bomb": {
+  "equivalent": "savage",
+  "literal": "brilliant or intense",
+  "synonyms": [
+   "massive",
+   "deadly",
+   "fierce good"
+  ],
+  "note": "The word 'savage' is universally used in Ireland to describe anything of exceptionally high quality."
+ },
+ "the-full-monty": {
+  "equivalent": "the whole nine yards",
+  "literal": "everything included",
+  "synonyms": [
+   "the whole kit and caboodle",
+   "the lot",
+   "lock stock and barrel"
+  ],
+  "note": "Irish speakers tend to use alternative idioms like the whole nine yards rather than the British film reference."
+ },
+ "the-ick": {
+  "equivalent": "the scunner",
+  "synonyms": [
+   "the turn-off",
+   "the bogie",
+   "the creeps"
+  ],
+  "note": "A sudden, inexplicable loss of romantic interest caused by a minor quirk."
+ },
+ "the-lurgy": {
+  "equivalent": "the lurg",
+  "literal": "the plague or illness",
+  "synonyms": [
+   "the flu",
+   "a head on him",
+   "a heavy chest",
+   "the bogie"
+  ],
+  "note": "People often joke about catching the lurg when a common cold spreads through the workplace."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "the whole kit and caboodle",
+  "literal": "everything included",
+  "synonyms": [
+   "the whole lot",
+   "the full shilling",
+   "lock, stock, and barrel"
+  ],
+  "note": "Used to describe getting or doing the absolute entirety of something."
+ },
+ "thongs": {
+  "equivalent": "flip-flops",
+  "synonyms": [
+   "sliders",
+   "sandals",
+   "flipflops"
+  ],
+  "note": "Not 'runners', which means trainers in Ireland."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "have a paddy",
+  "literal": "to lose one's temper",
+  "synonyms": [
+   "flip your wig",
+   "go mental",
+   "lose the run of yourself",
+   "fly off the handle"
+  ],
+  "note": "Losing your cool over nothing is described as losing the run of yourself."
+ },
+ "tickety-boo": {
+  "equivalent": "grand",
+  "synonyms": [
+   "sound",
+   "all good",
+   "right as rain"
+  ],
+  "note": "'Grand' is the Irish word for fine."
+ },
+ "tl-dr": {
+  "equivalent": "long story short",
+  "literal": "brief summary",
+  "synonyms": [
+   "to make a long story short",
+   "in a nutshell",
+   "short cut"
+  ],
+  "note": "Traditional conversational shorthand is preferred over internet acronyms in face-to-face chat."
+ },
+ "touch-grass": {
+  "equivalent": "get a life",
+  "synonyms": [
+   "cop on",
+   "wise up",
+   "go outside"
+  ],
+  "note": "Telling someone to cop on is the traditional Irish way to snap someone back to reality."
+ },
+ "trackies": {
+  "equivalent": "tracksuits",
+  "literal": "tracksuit bottoms",
+  "synonyms": [
+   "bottoms",
+   "gear",
+   "sweats"
+  ],
+  "note": "Commonly used in Ireland to describe casual athletic trousers."
+ },
+ "tradie": {
+  "equivalent": "tradesman",
+  "synonyms": [
+   "builder",
+   "handy-man",
+   "fitter"
+  ],
+  "note": "Refers to skilled construction and repair workers in a casual, everyday manner."
+ },
+ "twee": {
+  "equivalent": "sugary",
+  "literal": "excessively quaint",
+  "synonyms": [
+   "sickly",
+   "mushy",
+   "cutesy",
+   "soft"
+  ],
+  "note": "Used to describe things that are overly sentimental or annoyingly sweet."
+ },
+ "twenty-four-seven": {
+  "equivalent": "round the clock",
+  "synonyms": [
+   "all hours",
+   "day and daily",
+   "from sun to sun"
+  ],
+  "note": "Used to describe something that happens continuously without a break."
+ },
+ "understood-the-assignment": {
+  "equivalent": "nailed it",
+  "literal": "completed a task perfectly",
+  "synonyms": [
+   "hit the nail on the head",
+   "played a blinder",
+   "spot on"
+  ],
+  "note": "Playing a blinder is a classic Irish phrase often used when someone does exceptionally well."
+ },
+ "ute": {
+  "equivalent": "jeep",
+  "literal": "utility vehicle or pickup",
+  "synonyms": [
+   "pickup",
+   "van",
+   "car"
+  ],
+  "note": "In Ireland, open-backed work vehicles or large SUVs are often broadly referred to as jeeps."
+ },
+ "vibe-check": {
+  "equivalent": "read the room",
+  "synonyms": [
+   " suss it out",
+   "take the pulse",
+   "get the gist"
+  ],
+  "note": "Checking the vibe usually translates to seeing what the craic is in a particular circle."
+ },
+ "vibes": {
+  "equivalent": "craic",
+  "synonyms": [
+   "atmosphere",
+   "energy",
+   "the feel"
+  ],
+  "note": "Captures the overall mood or social atmosphere of a place or gathering."
+ },
+ "waffle": {
+  "equivalent": "blather",
+  "synonyms": [
+   "rabbiting on",
+   "codology",
+   "talking shite"
+  ],
+  "note": "'Blather' and 'codology' mean pointless talk in Ireland."
+ },
+ "wally": {
+  "equivalent": "eejit",
+  "synonyms": [
+   "gom",
+   "clown",
+   "dope"
+  ],
+  "note": "Not 'gombeen', which means a shady opportunist."
+ },
+ "wangle": {
+  "equivalent": "stroke",
+  "literal": "to manage cleverly",
+  "synonyms": [
+   "blag",
+   "fudge",
+   "manage",
+   "twist"
+  ],
+  "note": "To get your way through clever persuasion or gentle cunning."
+ },
+ "whatever": {
+  "equivalent": "grand so",
+  "synonyms": [
+   "sure look",
+   "ah well",
+   "sure look it"
+  ],
+  "note": "This is used as a shoulder-shrugging dismissal or acceptance of how things are."
+ },
+ "wind-someone-up": {
+  "equivalent": "take the rise out of someone",
+  "synonyms": [
+   "slag someone",
+   "mess with someone",
+   "cod someone",
+   "pull someone's leg"
+  ],
+  "note": "In Ireland, pulling someone's leg or taking the rise out of them is a staple of everyday craic."
+ },
+ "wingman": {
+  "equivalent": "wingman",
+  "synonyms": [
+   "your mate",
+   "backup",
+   "hype man"
+  ],
+  "note": "Irish speakers use the English word."
+ },
+ "wiped-out": {
+  "equivalent": "knackered",
+  "synonyms": [
+   "wrecked",
+   "banjaxed",
+   "done in"
+  ],
+  "note": "'Wrecked' and 'knackered' mean exhausted in Ireland."
+ },
+ "wonky": {
+  "equivalent": "skew-whiff",
+  "synonyms": [
+   "crooked",
+   "cock-eyed",
+   "banjaxed"
+  ],
+  "note": "'Banjaxed' is Irish for broken or out of order."
+ },
+ "woop-woop": {
+  "equivalent": "the back of beyond",
+  "literal": "somewhere extremely remote",
+  "synonyms": [
+   "out the country",
+   "timbuktu",
+   "the sticks"
+  ],
+  "note": "Refers jokingly to any place that is far away or out in the countryside."
+ },
+ "yall": {
+  "equivalent": "ye",
+  "literal": "plural you",
+  "synonyms": [
+   "yis",
+   "youuns",
+   "all of you"
+  ],
+  "note": "Traditional Hiberno-English heavily uses 'ye' or 'yis' for addressing multiple people."
+ },
+ "yeah-nah": {
+  "equivalent": "yeah no",
+  "synonyms": [
+   "sure look",
+   "aye right",
+   "grand like"
+  ],
+  "note": "This conversational filler is a staple of Irish diplomatic avoidance and agreement."
+ }
+}

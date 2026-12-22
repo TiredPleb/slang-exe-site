@@ -1,0 +1,3252 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "με το τσουβάλι",
+  "literal": "me to tsouváli ('by the sackful')",
+  "synonyms": [
+   "με τη σέσουλα",
+   "του κλότσου και του μπάτσου",
+   "σωρός"
+  ],
+  "note": "A vivid idiomatic expression conveying excessive abundance and consequently negligible value."
+ },
+ "a-doddle": {
+  "equivalent": "παιχνιδάκι",
+  "literal": "paichnidaki (little game / toy)",
+  "synonyms": [
+   "πανευκολάκι",
+   "νεράκι",
+   "της πλάκας"
+  ],
+  "note": "A very common metaphor used to describe an effortlessly simple chore, test, or favor."
+ },
+ "ace": {
+  "equivalent": "σκίζω",
+  "literal": "skízo ('to rip / to tear')",
+  "synonyms": [
+   "διαπρέπω",
+   "το καίω",
+   "γράφω άριστα",
+   "κεντάω"
+  ],
+  "note": "Phrased as 'έσκισα' in the past tense, this is the quintessential Greek slang for acing an exam or nailing a performance."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "όλο λόγια και από πράξεις τίποτα",
+  "literal": "olo logia kai apo praxeis tipota (literally: all words and nothing from actions)",
+  "synonyms": [
+   "μεγάλο στόμα",
+   "μπλαμπλάς",
+   "μόνο λόγια"
+  ],
+  "note": "A colloquial critique applied to braggarts who make grand promises they never keep."
+ },
+ "all-nighter": {
+  "equivalent": "ξενύχτι",
+  "literal": "xenýchti ('night spent awake')",
+  "synonyms": [
+   "λευκή νύχτα",
+   "νυχτέρι",
+   "ξαγρύπνια"
+  ],
+  "note": "Applies both to pulling an all-nighter for studies/work and staying out partying until dawn."
+ },
+ "ankle-biter": {
+  "equivalent": "πιτσιρίκι",
+  "literal": "pitsiríki (little squirt / little kid)",
+  "synonyms": [
+   "μπόμπιρας",
+   "κουτσούβελο",
+   "σπόρος"
+  ],
+  "note": "Widely used affectionately across Greece to refer to toddlers or lively young children."
+ },
+ "arvo": {
+  "equivalent": "απογευματάκι",
+  "literal": "apogevmataki (little afternoon)",
+  "synonyms": [
+   "το απόγευμα",
+   "απογευματινή",
+   "δειλινό"
+  ],
+  "note": "Greek naturally uses the endearing diminutive form to evoke a cozy, relaxed afternoon meetup."
+ },
+ "ate": {
+  "equivalent": "κέντησε",
+  "literal": "kentise (embroidered)",
+  "synonyms": [
+   "έδωσε ρέστα",
+   "τα 'σπασε",
+   "ζωγράφισε",
+   "τα ισοπέδωσε"
+  ],
+  "note": "Used admiringly when someone nails a performance, outfit, or accomplishment with pure finesse."
+ },
+ "aura": {
+  "equivalent": "αύρα",
+  "literal": "avra (aura / breeze)",
+  "synonyms": [
+   "αέρας",
+   "χάρισμα",
+   "στιλ",
+   "παρουσία"
+  ],
+  "note": "Though the English slang originated from the Greek root, young Greeks use 'αύρα' or 'αέρας' to denote effortless swagger and presence."
+ },
+ "avo": {
+  "equivalent": "αβοκάντο",
+  "literal": "avokánto (literally: avocado)",
+  "synonyms": [
+   "αβοκαντάκι",
+   "αβοκάντα"
+  ],
+  "note": "Greek rarely truncates exotic produce names, preferring the affectionate diminutive 'αβοκαντάκι' in hipster café menus."
+ },
+ "bail": {
+  "equivalent": "κάνω κοπάνα",
+  "literal": "kano kopana (to cut out / play truant)",
+  "synonyms": [
+   "την κάνω",
+   "στρίβω",
+   "ρίχνω άκυρο",
+   "φεύγω σφαίρα"
+  ],
+  "note": "Used both for ditching a social engagement last minute and for sneaking away from an event early."
+ },
+ "ballpark-figure": {
+  "equivalent": "στο περίπου",
+  "literal": "sto peripou (in approximation)",
+  "synonyms": [
+   "κατά προσέγγιση",
+   "στο περίπου νούμερο",
+   "χοντρικά",
+   "στο περίπου ποσό"
+  ],
+  "note": "Ubiquitously used in everyday bargaining, trade, and casual chats to indicate a rough estimate."
+ },
+ "banter": {
+  "equivalent": "καζούρα",
+  "literal": "kazoura (good-natured teasing/ribbing)",
+  "synonyms": [
+   "πείραγμα",
+   "καλαμπούρι",
+   "δούλεμα",
+   "χαβαλές"
+  ],
+  "note": "Indispensable in Greek social gatherings, referring to affectionate teasing and witty mock-insults among friends."
+ },
+ "barbie": {
+  "equivalent": "ψήσιμο",
+  "literal": "psísimo - roasting / grilling",
+  "synonyms": [
+   "τσίκνισμα",
+   "μπάρμπεκιου",
+   "σουβλάκια στα κάρβουνα"
+  ],
+  "note": "'Πάμε για ψήσιμο' captures both the cooking process and the relaxed, meat-centered outdoor gathering around a charcoal grill."
+ },
+ "bare": {
+  "equivalent": "φουλ",
+  "literal": "foul (literally: full)",
+  "synonyms": [
+   "τίγκα",
+   "άπειρο",
+   "γκαργκάλα"
+  ],
+  "note": "Popular youth slang used as an intensifier meaning 'extremely' or 'heaps of'."
+ },
+ "basic": {
+  "equivalent": "κλισέ",
+  "literal": "klise (cliché)",
+  "synonyms": [
+   "συνηθισμένος",
+   "προβλέψιμος",
+   "της σειράς",
+   "χωρίς φαντασία"
+  ],
+  "note": "Labels someone or something as conformist, cookie-cutter, or uninspiredly mainstream."
+ },
+ "beat": {
+  "equivalent": "πτώμα",
+  "literal": "ptóma (corpse)",
+  "synonyms": [
+   "κομμάτια",
+   "λιώμα",
+   "ξεθεωμένος"
+  ],
+  "note": "Greeks commonly describe extreme physical or mental fatigue by claiming to be a 'corpse' or in 'pieces'."
+ },
+ "bet": {
+  "equivalent": "έγινε",
+  "literal": "égine (done / it happened)",
+  "synonyms": [
+   "μέσα",
+   "έκλεισε",
+   "ψήνομαι",
+   "έφυγες"
+  ],
+  "note": "Short, snappy acknowledgment confirming agreement or acceptance of plans in Greek chats and talk."
+ },
+ "bevvy": {
+  "equivalent": "ποτάκι",
+  "literal": "potaki (little drink)",
+  "synonyms": [
+   "μπυρίτσα",
+   "γουλιές",
+   "ρακές",
+   "κρασάκι"
+  ],
+  "note": "Diminutives like 'ποτάκι' or 'μπυρίτσα' are standard colloquial hospitality terms for getting drinks with friends."
+ },
+ "big-whoop": {
+  "equivalent": "σιγά τα λάχανα",
+  "literal": "sigá ta láchana (slowly the cabbages / big deal)",
+  "synonyms": [
+   "σιγά τα ωά",
+   "και τι έγινε;",
+   "σιγά το πράγμα"
+  ],
+  "note": "A humorous, classic dismissive idiom used to downplay exaggerated accomplishments."
+ },
+ "bikkie": {
+  "equivalent": "μπισκοτάκι",
+  "literal": "biskotáki (literally: little biscuit)",
+  "synonyms": [
+   "μπισκότο",
+   "κουλουράκι",
+   "κράκερ"
+  ],
+  "note": "Diminutives like 'μπισκοτάκι' are universally deployed in Greece to describe snacks alongside coffee."
+ },
+ "bite-the-bullet": {
+  "equivalent": "πίνω το πικρό ποτήρι",
+  "literal": "pino to pikro potiri (drink the bitter glass)",
+  "synonyms": [
+   "παίρνω τη μεγάλη απόφαση",
+   "το παίρνω απόφαση",
+   "σφίγγω τα δόντια"
+  ],
+  "note": "While 'σφίγγω τα δόντια' denotes enduring pain, 'το παίρνω απόφαση' captures resolving to finally get it over with."
+ },
+ "bits-and-bobs": {
+  "equivalent": "ψιλοπράγματα",
+  "literal": "psilopragmata (literally: fine/small things)",
+  "synonyms": [
+   "μικροπράγματα",
+   "ψιλολοΐδια",
+   "σαβούρα"
+  ],
+  "note": "Refers warmly or neutrally to trivial items, minor clutter, or sundry everyday errands."
+ },
+ "blimey": {
+  "equivalent": "πω πω",
+  "literal": "po po - an emphatic exclamation of wonder or shock",
+  "synonyms": [
+   "άμάν",
+   "κοίτα να δεις",
+   "έλα ρε"
+  ],
+  "note": "'Πω πω' is a harmless, instinctive utterance used universally across Greece to register mild shock, admiration, or exasperation."
+ },
+ "bloke": {
+  "equivalent": "τύπος",
+  "literal": "typos (guy / type)",
+  "synonyms": [
+   "μάγκας",
+   "παλικάρι",
+   "άτομο",
+   "φίλος"
+  ],
+  "note": "The quintessential neutral, informal Greek term for referring to an unfamiliar or ordinary guy."
+ },
+ "bludger": {
+  "equivalent": "τεμπέλαρος",
+  "literal": "tempelaros (big lazy person)",
+  "synonyms": [
+   "λουφαδόρος",
+   "τεμπελχανάς",
+   "ακαμάτης",
+   "χαραμοφάης"
+  ],
+  "note": "Refers colloquially to a lazy parasite who relies on others' efforts."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "και καθάρισες",
+  "literal": "kai katharises (and you're cleared / done)",
+  "synonyms": [
+   "και τέλειωσε",
+   "και τέρμα",
+   "και είσαι έτοιμος",
+   "και έδεσες"
+  ],
+  "note": "Delivered at the conclusion of practical advice to mean a task is effortlessly completed."
+ },
+ "bodge": {
+  "equivalent": "πασαλείβω",
+  "literal": "pasalívo ('to smear over')",
+  "synonyms": [
+   "τσαπατσουλιά",
+   "πασαλείμματα",
+   "προχειροδουλειά"
+  ],
+  "note": "'Πασαλείβω' means to do a sloppy, makeshift job."
+ },
+ "bonkers": {
+  "equivalent": "για δέσιμο",
+  "literal": "gia desimo - fit to be tied up",
+  "synonyms": [
+   "παλαβός",
+   "σαλταρισμένος",
+   "αλλού γι' αλλού",
+   "ό,τι να 'ναι"
+  ],
+  "note": "'Ό,τι να 'ναι' is commonly used to describe chaotic, nonsensical situations, while 'παλαβός' affectionately tags eccentric behavior."
+ },
+ "bottle-o": {
+  "equivalent": "κάβα",
+  "literal": "kava - wine cellar / liquor store",
+  "synonyms": [
+   "καβάτζα",
+   "ποτάδικο",
+   "περίπτερο"
+  ],
+  "note": "A 'κάβα' is the standard dedicated retail shop for packaged wine, beer, and spirits, though a neighborhood 'περίπτερο' (kiosk) handles late-night emergency beers."
+ },
+ "bougie": {
+  "equivalent": "σνομπ",
+  "literal": "snob (bourgeois / pretentious)",
+  "synonyms": [
+   "γκλαμουράτος",
+   "δήθεν",
+   "λουξ",
+   "κυριλέ"
+  ],
+  "note": "'Κυριλέ' and 'δήθεν' often carry this exact teasing tone toward overly posh, upscale tastes or pretensions."
+ },
+ "brain-rot": {
+  "equivalent": "κάψιμο",
+  "literal": "kapsimo (burn / burning out)",
+  "synonyms": [
+   "κάψιμο εγκεφάλου",
+   "αποβλάκωση",
+   "λιώσιμο",
+   "μούδιασμα"
+  ],
+  "note": "Long established in Greek youth culture to describe mental exhaustion or turning into a zombie from excessive gaming or screen time."
+ },
+ "break-a-leg": {
+  "equivalent": "σπάσε τα πόδια σου",
+  "literal": "spase ta podia sou (break your legs)",
+  "synonyms": [
+   "καλή επιτυχία",
+   "σκίσε",
+   "καλό ξεκίνημα"
+  ],
+  "note": "Literally translated in theatrical and youth circles, though 'σκίσε' (tear them apart) is equally common before big events."
+ },
+ "brekkie": {
+  "equivalent": "πρωινό",
+  "literal": "proinó (literally: morning meal)",
+  "synonyms": [
+   "πρωινάκι",
+   "καφές και κάτι",
+   "δεκατιανό"
+  ],
+  "note": "Adding the diminutive '-άκι' turns the standard meal name into a relaxed, cozy breakfast slang."
+ },
+ "brew": {
+  "equivalent": "τσάι",
+  "literal": "tsai (tea)",
+  "synonyms": [
+   "τσαγάκι",
+   "τσάι του βουνού",
+   "αφέψημα",
+   "ζεστό"
+  ],
+  "note": "Greens don't have a specific Northern English-style brew slang, so the affectionate diminutive 'τσαγάκι' is commonly used."
+ },
+ "broke": {
+  "equivalent": "ταπί",
+  "literal": "tapí (carpet / flat broke)",
+  "synonyms": [
+   "άφραγκος",
+   "πανί με πανί",
+   "στον άσο",
+   "ταπί και ψύχραιμος"
+  ],
+  "note": "Extremely common among students and friends when turning down plans due to empty pockets."
+ },
+ "brolly": {
+  "equivalent": "ομπρελίτσα",
+  "literal": "obrelitsa - little umbrella",
+  "synonyms": [
+   "ομπρέλα",
+   "αδιάβροχο"
+  ],
+  "note": "Greek typically relies on the affectionate diminutive 'ομπρελίτσα' rather than an entirely separate slang noun for umbrellas."
+ },
+ "brownie-points": {
+  "equivalent": "πόντοι",
+  "literal": "póntoi ('points')",
+  "synonyms": [
+   "καλά λόγια",
+   "εύσημα",
+   "γλείψιμο"
+  ],
+  "note": "Often used in the phrase 'μαζεύω πόντους' (collecting points) to indicate scoring favor with someone in authority or a partner."
+ },
+ "buck": {
+  "equivalent": "ευρωλάκι",
+  "literal": "evroláki (little euro)",
+  "synonyms": [
+   "φράγκο",
+   "μονόευρο",
+   "ψιλά"
+  ],
+  "note": "While 'φράγκο' persists from older currency, 'ευρωλάκι' is common for minor, single-euro amounts."
+ },
+ "bucket-list": {
+  "equivalent": "πράγματα που θέλω να κάνω πριν πεθάνω",
+  "literal": "prágmata pou thélo na káno prin petháno (things I want to do before I die)",
+  "synonyms": [
+   "λίστα επιθυμιών",
+   "όνειρα ζωής",
+   "στόχοι ζωής"
+  ],
+  "note": "While widely translated literally, younger Greeks also borrow 'μπακετ λιστ' directly in casual speech."
+ },
+ "bummed": {
+  "equivalent": "ξενερωμένος",
+  "literal": "xeneroménos (sobered up / buzzkilled)",
+  "synonyms": [
+   "σκασμένος",
+   "ξενέρωσα",
+   "στραβωμένος",
+   "χαλασμένος"
+  ],
+  "note": "Captures the exact feeling of disappointment and mood deflation when plans fall apart."
+ },
+ "bummer": {
+  "equivalent": "πακέτο",
+  "literal": "pakéto (package / bummer)",
+  "synonyms": [
+   "ξενέρα",
+   "ήττα",
+   "στραβή",
+   "κρίμα"
+  ],
+  "note": "'Μεγάλο πακέτο' or 'ξενέρα' perfectly expresses sudden, deflating disappointments in youth slang."
+ },
+ "bussin": {
+  "equivalent": "μούρλια",
+  "literal": "mourlia (madness / deliciousness)",
+  "synonyms": [
+   "όνειρο",
+   "κόλαση",
+   "πεντανόστιμο",
+   "άλλο πράγμα"
+  ],
+  "note": "A vivid colloquial descriptor for food so delicious it sends you into a state of pure joy."
+ },
+ "butty": {
+  "equivalent": "σάντουιτς",
+  "literal": "sándouits (sandwich)",
+  "synonyms": [
+   "πιτόγυρο",
+   "βρώμικο",
+   "τοστάκι"
+  ],
+  "note": "While 'σάντουιτς' is standard, Greeks usually grab a quick street-food staple like 'βρώμικο' (street food cart sandwich) or 'πιτόγυρο' when craving a hearty hot handheld bite."
+ },
+ "buzzkill": {
+  "equivalent": "ξενέρωτος",
+  "literal": "xenéroto̱s (watered down / uncool person)",
+  "synonyms": [
+   "ξενέρωμα",
+   "στριμμένος",
+   "γκρινιάρης"
+  ],
+  "note": "Refers to both a person who dampens the mood and a situation that deflates excitement."
+ },
+ "call-shotgun": {
+  "equivalent": "πιάνω συνοδηγό",
+  "literal": "piano synodigo (I grab passenger seat)",
+  "synonyms": [
+   "καπαρώνω μπροστά",
+   "πιάνω μπροστά",
+   "μπροστά εγώ"
+  ],
+  "note": "Usually shouted by Greek youth heading to a car to stake their claim on the front passenger seat."
+ },
+ "cark-it": {
+  "equivalent": "τα τίναξε",
+  "literal": "ta tinaxe (he/she/it shook them out)",
+  "synonyms": [
+   "παρέδωσε πνεύμα",
+   "τα κακάρωσε",
+   "ψόφησε",
+   "χάλασε τελείως"
+  ],
+  "note": "Can be applied casually both to a person dying and an appliance abruptly breaking down."
+ },
+ "cash-cow": {
+  "equivalent": "χρυσωρυχείο",
+  "literal": "chrysoricheío ('goldmine')",
+  "synonyms": [
+   "μηχανή κοπής χρήματος",
+   "κότα με τα χρυσά αυγά",
+   "χοντρή μπίζνα"
+  ],
+  "note": "While 'the hen with golden eggs' is common folklore, calling a lucrative business a 'χρυσωρυχείο' is the standard colloquial business metaphor."
+ },
+ "caught-in-4k": {
+  "equivalent": "πιάστηκες στα πράσα",
+  "literal": "piastikes sta prasa (caught in the leeks)",
+  "synonyms": [
+   "ξεμπροστιάστηκες",
+   "τσακώθηκες",
+   "πιάστηκες στα πράσα επ' αυτοφώρω",
+   "καρφώθηκες"
+  ],
+  "note": "A time-honored Greek idiom that carries the exact meaning of being caught red-handed with undeniable proof."
+ },
+ "cheeky": {
+  "equivalent": "τσουχτερός",
+  "literal": "tsouchteros (piquant / sharp / cheeky)",
+  "synonyms": [
+   "πονηρούλης",
+   "πειρακτήρι",
+   "φατσούλα"
+  ],
+  "note": "When describing a playful, mischievous person, Greeks often affectionately say 'πειρακτήρι' or 'ζαβολιάρης'."
+ },
+ "cheerio": {
+  "equivalent": "τα λέμε",
+  "literal": "ta leme (we'll speak)",
+  "synonyms": [
+   "γεια χαρά",
+   "χαιρετίσματα",
+   "τα λέμε μετά"
+  ],
+  "note": "A warm, ubiquitous, and casual everyday parting phrase heard throughout Greece."
+ },
+ "cheesed-off": {
+  "equivalent": "μου τη δίνει",
+  "literal": "mou ti dinei (it gives it to me / it gets on my nerves)",
+  "synonyms": [
+   "πήρα ανάποδες",
+   "μου έχει σπάσει τα νεύρα",
+   "τα έχω πάρει",
+   "αγανάκτησα"
+  ],
+  "note": "Expresses classic everyday irritation, exhaustion, and being thoroughly fed up."
+ },
+ "cheesy": {
+  "equivalent": "κιτς",
+  "literal": "kits ('kitsch')",
+  "synonyms": [
+   "δευτεράντζα",
+   "μελό",
+   "φτηνιάρικο",
+   "σαχλό"
+  ],
+  "note": "Borrowed from German, 'κιτς' covers both visual tackiness and overly cheesy, melodramatic situations or dialogue."
+ },
+ "chefs-kiss": {
+  "equivalent": "λουκούμι",
+  "literal": "loukoumi (Turkish delight / sweet treat)",
+  "synonyms": [
+   "μούρλια",
+   "όνειρο",
+   "άλλο πράγμα",
+   "τέλειο"
+  ],
+  "note": "Calling something 'λουκούμι' or 'μούρλια' signifies that it is exquisite, flawless, or hitting the spot perfectly."
+ },
+ "cheugy": {
+  "equivalent": "μπανάλ",
+  "literal": "banál (banal / outmoded)",
+  "synonyms": [
+   "ντεμοντέ",
+   "παλιακό",
+   "ξεπερασμένο"
+  ],
+  "note": "Borrowed from French, 'μπανάλ' expresses something uninspired, tacky, or lagging slightly behind the times."
+ },
+ "chill": {
+  "equivalent": "χαλαρά",
+  "literal": "chalará (loosely / relaxed)",
+  "synonyms": [
+   "χαλαρώνω",
+   "άνετος",
+   "αραχτός"
+  ],
+  "note": "Particularly associated with the laid-back lifestyle of northern Greece, but embraced nationwide as a motto and state of mind."
+ },
+ "chill-out": {
+  "equivalent": "χαλάρωσε",
+  "literal": "chalárose (relax)",
+  "synonyms": [
+   "άραξε",
+   "ηρέμησε",
+   "πάρε το χαλαρά"
+  ],
+  "note": "Both 'χαλάρωσε' and 'άραξε' are universal staples of casual Greek hangout culture."
+ },
+ "chinwag": {
+  "equivalent": "κουβεντούλα",
+  "literal": "kouventoula (little chat)",
+  "synonyms": [
+   "πλακίτσα",
+   "μπλα μπλα",
+   "κουτσομπολιό",
+   "μουχαμπέτι"
+  ],
+  "note": "A cozy, informal catch-up between friends, often paired with coffee."
+ },
+ "chock-a-block": {
+  "equivalent": "πήγκα",
+  "literal": "pingka (jam-packed / overflowing)",
+  "synonyms": [
+   "τίγκα",
+   "ασφυκτικά γεμάτο",
+   "πίτα",
+   "φίσκα"
+  ],
+  "note": "Invariable slang words like 'πήγκα' or 'τίγκα' are universally used to describe packed buses, bars, and congested streets."
+ },
+ "chockers": {
+  "equivalent": "πίτα",
+  "literal": "píta (literally: pie / solid like pita)",
+  "synonyms": [
+   "πήγμα",
+   "φουλ",
+   "ασφυκτικά γεμάτο",
+   "τίγκα"
+  ],
+  "note": "'Τίγκα' and 'πίτα' are ubiquitous slang for clubs, buses, or venues that are bursting at the seams."
+ },
+ "chook": {
+  "equivalent": "κοτόπουλο",
+  "literal": "kotópoulo (literally: chicken)",
+  "synonyms": [
+   "κοτοπουλάκι",
+   "κότα",
+   "πουλερικό"
+  ],
+  "note": "While 'κότα' refers to live hens or cowards, food menus and family dinners colloquially use 'κοτοπουλάκι'."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "κάνω τον άρρωστο",
+  "literal": "káno ton árrosto ('I play the sick one')",
+  "synonyms": [
+   "παίρνω αναρρωτική",
+   "λουφάρω",
+   "το παίζω άρρωστος"
+  ],
+  "note": "Faking illness to skip work."
+ },
+ "chuffed": {
+  "equivalent": "καταχαρούμενος",
+  "literal": "katacharoumenos (overjoyed)",
+  "synonyms": [
+   "στα ουράνια",
+   "πλέω σε πελάγη ευτυχίας",
+   "ενθουσιασμένος"
+  ],
+  "note": "Describes deep satisfaction and pride, often conveyed idiomatically by being 'in the heavens'."
+ },
+ "chump-change": {
+  "equivalent": "ψίχουλα",
+  "literal": "psíchoula ('crumbs')",
+  "synonyms": [
+   "ψιλά",
+   "δεκάρες",
+   "πενταροδεκάρες"
+  ],
+  "note": "Used to dismiss a payout, wage, or sum of money as negligible, literally comparing it to breadcrumbs."
+ },
+ "clap-back": {
+  "equivalent": "πληρωμένη απάντηση",
+  "literal": "pliroméni apántisi (paid / fitting response)",
+  "synonyms": [
+   "τάπωμα",
+   "αποστόμωση",
+   "το τάπωσε"
+  ],
+  "note": "The slang noun 'τάπωμα' or verb 'τάπωσε' denotes cleanly shutting someone down with a sharp retort."
+ },
+ "cool-beans": {
+  "equivalent": "τέλεια",
+  "literal": "télia (perfect)",
+  "synonyms": [
+   "τζιτζί",
+   "τούμπανο",
+   "πρώτο"
+  ],
+  "note": "While 'τέλεια' is standard and cheerful, retro slang like 'τζιτζί' captures the quirky, upbeat tone of 'cool beans'."
+ },
+ "cop-out": {
+  "equivalent": "υπεκφυγή",
+  "literal": "ypekfygí ('evasion')",
+  "synonyms": [
+   "δικαιολογία",
+   "στρίβειν διά του αρραβώνος",
+   "κάνω πίσω"
+  ],
+  "note": "'Στρίβειν διά του αρραβώνος' is a jokey Greek phrase for slipping out of a commitment."
+ },
+ "couch-potato": {
+  "equivalent": "τεμπέλης του καναπέ",
+  "literal": "tempélis tou kanapé (lazybones of the sofa)",
+  "synonyms": [
+   "καναπεδάτος",
+   "αραχτός",
+   "σπιτόγατος"
+  ],
+  "note": "Used playfully to tease a friend or family member who refuses to get up from the television."
+ },
+ "cozzie": {
+  "equivalent": "μαγιό",
+  "literal": "magio (swimsuit, from French maillot)",
+  "synonyms": [
+   "μπικίνι",
+   "βερμούδα"
+  ],
+  "note": "A standard and casual term used universally for both men's and women's swimwear."
+ },
+ "cracking": {
+  "equivalent": "τούμπανο",
+  "literal": "toubano - bass drum (slang for top-tier/superb)",
+  "synonyms": [
+   "κορυφαίο",
+   "μούρλια",
+   "αστέρι",
+   "λουκούμι"
+  ],
+  "note": "'Μούρλια' works delightfully for food and drinks, while 'τούμπανο' or 'κορυφαίο' fit killer goals, music, or high-quality finds."
+ },
+ "cram": {
+  "equivalent": "παπαγαλίζω",
+  "literal": "papagalízo (to parrot)",
+  "synonyms": [
+   "λιώνω στο διάβασμα",
+   "πήζω",
+   "ξεσκίζομαι στο διάβασμα"
+  ],
+  "note": "Refers to frantic, mindless memorization or marathon study sessions right before university exams."
+ },
+ "crash": {
+  "equivalent": "ξεραίνομαι",
+  "literal": "xerainomai (I dry out / I pass out into sleep)",
+  "synonyms": [
+   "πέφτω ξερός",
+   "ξεροχύνομαι",
+   "την πέφτω"
+  ],
+  "note": "Colloquially describes collapsing immediately into bed and sleeping deeply from sheer exhaustion."
+ },
+ "cream-crackered": {
+  "equivalent": "πτώμα",
+  "literal": "ptóma (corpse)",
+  "synonyms": [
+   "κομμάτια",
+   "λιώμα",
+   "ξεθεωμένος",
+   "πεθαμένος"
+  ],
+  "note": "Saying 'είμαι πτώμα' is the ultimate everyday Greek way to express extreme exhaustion after a long workday."
+ },
+ "cringe": {
+  "equivalent": "κριντζιά",
+  "literal": "krintzia (cringe)",
+  "synonyms": [
+   "ντροπή",
+   "ξεφτίλα",
+   "ετεροντροπή"
+  ],
+  "note": "Hellenized as 'κριντζ' or 'κριντζιά', youth use it constantly alongside the formal concept 'ετεροντροπή' (vicarious embarrassment)."
+ },
+ "crook": {
+  "equivalent": "χάλια",
+  "literal": "chalia (miserable/shitty)",
+  "synonyms": [
+   "κομμάτια",
+   "άρρωστος",
+   "πτώμα",
+   "σαράβαλο"
+  ],
+  "note": "Used idiomatically to describe feeling unwell, exhausted, or a machine in terrible shape."
+ },
+ "crunch-time": {
+  "equivalent": "η ώρα της κρίσης",
+  "literal": "i óra tis krísis ('the hour of judgment')",
+  "synonyms": [
+   "το σημείο μηδέν",
+   "τα ζόρια",
+   "κρίσιμη στιγμή"
+  ],
+  "note": "Used to describe high-pressure moments where decisive action is mandatory, also framed informally as 'ήρθαν τα ζόρια'."
+ },
+ "cuppa": {
+  "equivalent": "καφεδάκι",
+  "literal": "kafedaki - little coffee",
+  "synonyms": [
+   "τσαγάκι",
+   "ένα ζεστό",
+   "καφές"
+  ],
+  "note": "Because Greece is overwhelmingly an espresso/frappé culture, the comforting ritual equivalent of the British cuppa is universally 'ένα καφεδάκι'."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "μπες στο ψητό",
+  "literal": "bes sto psito (enter into the roast meat)",
+  "synonyms": [
+   "κόψε τις σάλτσες",
+   "τα λέμε σταράτα",
+   "πάμε στο θέμα",
+   "άσε τα λόγια"
+  ],
+  "note": "Commonly used in both informal chats and work contexts when someone is talking too much without getting to the core point."
+ },
+ "daggy": {
+  "equivalent": "ντεμοντέ",
+  "literal": "demodé ('out of fashion')",
+  "synonyms": [
+   "παλιομοδίτικος",
+   "άκυρος",
+   "χαριτωμένα ξενέρωτος"
+  ],
+  "note": "Uncool but in an endearing way."
+ },
+ "deadset": {
+  "equivalent": "στάνταρ",
+  "literal": "stántar (literally: standard / definitely)",
+  "synonyms": [
+   "όντως",
+   "στα ίσια",
+   "τσεκαρισμένο",
+   "σοβαρά τώρα"
+  ],
+  "note": "Used as an emphatic interjection when verifying or declaring undeniable truth."
+ },
+ "debbie-downer": {
+  "equivalent": "ξενέρωτος",
+  "literal": "xenérotos (buzzkill / uncool person)",
+  "synonyms": [
+   "γκρινιάρης",
+   "μίζερος",
+   "μαυρόψυχος",
+   "καταστροφολόγος"
+  ],
+  "note": "Refers colloquially to anyone who deflates positive energy by complaining or being overly gloomy."
+ },
+ "delulu": {
+  "equivalent": "στον κόσμο του",
+  "literal": "ston kósmo tou (in his/her own world)",
+  "synonyms": [
+   "ζει σε συννεφάκι",
+   "αιθεροβάμων",
+   "παραμυθιασμένος",
+   "ονειροπαρμένος"
+  ],
+  "note": "Affectionately used to mock someone's self-deceptive optimism or unrealistic romantic fantasies."
+ },
+ "devo": {
+  "equivalent": "κομμάτια",
+  "literal": "kommatia (in pieces)",
+  "synonyms": [
+   "διαλυμένος",
+   "χάλια",
+   "πτώμα",
+   "πατωμένος"
+  ],
+  "note": "Expresses being emotionally shattered, crushed, or intensely disappointed."
+ },
+ "dibs": {
+  "equivalent": "ρεζερβέ",
+  "literal": "rezerve (reserved, from French)",
+  "synonyms": [
+   "το καπάρωσα",
+   "δικό μου",
+   "πρόλαβα",
+   "πρώτος"
+  ],
+  "note": "Saying 'δικό μου!' or 'το καπάρωσα' is the most natural way Greeks quickly stake a claim on a seat or item."
+ },
+ "diss": {
+  "equivalent": "κράζω",
+  "literal": "krázo ('to caw / to squawk')",
+  "synonyms": [
+   "στολίζω",
+   "θάβω",
+   "τα χώνω",
+   "αδειάζω"
+  ],
+  "note": "A staple slang verb meaning to openly roast, publicly insult, or loudly criticize someone."
+ },
+ "dodgy": {
+  "equivalent": "ύποπτος",
+  "literal": "ýpoptos ('suspicious')",
+  "synonyms": [
+   "μούφα",
+   "λαμογιά",
+   "βρωμάει"
+  ],
+  "note": "'Μούφα' means fake or unreliable; 'βρωμάει η δουλειά' means it smells fishy."
+ },
+ "dogs-dinner": {
+  "equivalent": "μπάχαλο",
+  "literal": "báchalo (mess / chaos)",
+  "synonyms": [
+   "αχούρι",
+   "χάλι μαύρο",
+   "κουλουβάχατα",
+   "τσίρκο"
+  ],
+  "note": "Commonly used to describe situations, poorly executed tasks, or physical spaces that have turned into chaotic shambles."
+ },
+ "doomscrolling": {
+  "equivalent": "μαύρο σκρολάρισμα",
+  "literal": "mávro skrolárisma ('black scrolling')",
+  "synonyms": [
+   "ατελείωτο σκρολάρισμα",
+   "χάζεμα στις ειδήσεις",
+   "καταθλιπτικό σκρολάρισμα"
+  ],
+  "note": "Greeks mostly borrow 'σκρολάρω' for scrolling."
+ },
+ "doona": {
+  "equivalent": "πάπλωμα",
+  "literal": "páploma (literally: quilt / duvet)",
+  "synonyms": [
+   "παπλωματάκι",
+   "πουπουλένιο",
+   "κουβέρτα"
+  ],
+  "note": "Every Greek home uses 'πάπλωμα' as the universal term for puffy winter bedding."
+ },
+ "dope": {
+  "equivalent": "γαμάτο",
+  "literal": "gamáto (f***ing awesome)",
+  "synonyms": [
+   "τούμπανο",
+   "άπαιχτο",
+   "μπόμπα"
+  ],
+  "note": "Extremely prevalent among younger Greeks to express that something is exceptionally good or impressive."
+ },
+ "drongo": {
+  "equivalent": "στόκος",
+  "literal": "stókos (literally: putty / wall spackle)",
+  "synonyms": [
+   "γκαβός",
+   "κούτσουρο",
+   "τούβλο",
+   "γκασμάς"
+  ],
+  "note": "Inanimate construction materials like putty, brick, and pickaxes are the cornerstone of mild Greek insults for thick people."
+ },
+ "drop-the-ball": {
+  "equivalent": "τα κάνω θάλασσα",
+  "literal": "ta kano thalassa (I make them sea / I mess things up completely)",
+  "synonyms": [
+   "τα κάνω μαντάρα",
+   "κάνω πατάτα",
+   "την πατάω",
+   "τα κάνω ρόιδο"
+  ],
+  "note": "Describes completely bungling a responsibility, universally understood across all generations."
+ },
+ "dude": {
+  "equivalent": "ρε φίλε",
+  "literal": "re fíle (hey friend)",
+  "synonyms": [
+   "μαλάκα",
+   "ρε συ",
+   "τύπος"
+  ],
+  "note": "Functions as a ubiquitous, informal filler, friendly direct address, or reaction of astonishment depending on inflection."
+ },
+ "dumpster-fire": {
+  "equivalent": "μπάχαλο",
+  "literal": "mpachalo; absolute mess / shambles",
+  "synonyms": [
+   "ναυάγιο",
+   "χάος",
+   "πανωλεθρία",
+   "της πόπης"
+  ],
+  "note": "Widely used in everyday Greek to describe an unmitigated disaster, total lack of order, or an event spiraling completely out of control."
+ },
+ "dunny": {
+  "equivalent": "καμπινές",
+  "literal": "kampinés ('outhouse')",
+  "synonyms": [
+   "αποχωρητήριο",
+   "μέρος",
+   "τουαλέτα"
+  ],
+  "note": "'Καμπινές' is old-fashioned Greek for a toilet, especially an outdoor one."
+ },
+ "earbashing": {
+  "equivalent": "πρήξιμο",
+  "literal": "priximo (swelling/annoyance)",
+  "synonyms": [
+   "κατσάδα",
+   "κράξιμο",
+   "ψαλμός",
+   "μουρμούρα"
+  ],
+  "note": "'Πρήξιμο' captures the intense annoyance of being relentlessly talked at, while 'κατσάδα' covers a fierce telling-off."
+ },
+ "easy-peasy": {
+  "equivalent": "παιχνιδάκι",
+  "literal": "paichnidáki (little game / child's play)",
+  "synonyms": [
+   "πανεύκολο",
+   "βούτυρο",
+   "γελοίο"
+  ],
+  "note": "Often paired with the verb 'είναι' to casually dismiss a task as effortlessly simple."
+ },
+ "ends": {
+  "equivalent": "γειτονιά",
+  "literal": "geitoniá ('neighbourhood')",
+  "synonyms": [
+   "λημέρια",
+   "τα μέρη μου",
+   "η περιοχή μου"
+  ],
+  "note": "'Τα λημέρια μου' means my home turf."
+ },
+ "era": {
+  "equivalent": "φάση",
+  "literal": "fási ('phase')",
+  "synonyms": [
+   "περίοδος",
+   "εποχή",
+   "κόλλημα"
+  ],
+  "note": "'Είμαι σε φάση...' means I'm in my ... era."
+ },
+ "esky": {
+  "equivalent": "ψυγειάκι",
+  "literal": "psygeiáki (literally: little fridge)",
+  "synonyms": [
+   "φορητό ψυγείο",
+   "ψυγειάκι παραλίας"
+  ],
+  "note": "The indispensable companion for beach trips, universally referred to with this affectionate diminutive."
+ },
+ "extra": {
+  "equivalent": "υπερβολικός",
+  "literal": "ypervolikos (exaggerated / excessive)",
+  "synonyms": [
+   "δραματικός",
+   "υπερπαραγωγή",
+   "φορτωμένος"
+  ],
+  "note": "Describes someone who does way too much or makes a massive theatrical production out of trivial things."
+ },
+ "faff-around": {
+  "equivalent": "ψειρίζω",
+  "literal": "pseirizo (to pick lice / obsess over trifles)",
+  "synonyms": [
+   "κωλυσιεργώ",
+   "χασομεράω",
+   "φλυαρώ"
+  ],
+  "note": "'Χασομεράω' means to waste time passively, while 'ψειρίζω' captures the obsessive dithering over pointless details."
+ },
+ "fair-dinkum": {
+  "equivalent": "στα αλήθεια",
+  "literal": "sta alítheia ('truly')",
+  "synonyms": [
+   "όντως",
+   "ειλικρινά",
+   "σοβαρά τώρα"
+  ],
+  "note": "Used to stress that something is genuine."
+ },
+ "fair-go": {
+  "equivalent": "δίκαιη ευκαιρία",
+  "literal": "díkaii efkairía (fair opportunity)",
+  "synonyms": [
+   "στα ίσια",
+   "μία ευκαιρία",
+   "τίμια πράγματα"
+  ],
+  "note": "Often phrased as 'δώσε του μια ευκαιρία' (give him a chance) to demand fairness or a decent shot."
+ },
+ "fam": {
+  "equivalent": "αλάνι",
+  "literal": "alani (street-smart friend / rogue)",
+  "synonyms": [
+   "αδερφέ",
+   "μπρο",
+   "φιλαράκι",
+   "παρεάκι"
+  ],
+  "note": "Used as an affectionate, fraternal address among close friends and peers in casual conversation."
+ },
+ "fender-bender": {
+  "equivalent": "τρακαρισματάκι",
+  "literal": "trakarismatáki (little crash)",
+  "synonyms": [
+   "μικροτρακάρισμα",
+   "γρατζουνιά",
+   "στούκα"
+  ],
+  "note": "The diminutive ending softens the incident, making it clear the accident was just a harmless scrape."
+ },
+ "finna": {
+  "equivalent": "ψήνομαι να",
+  "literal": "psínomai na (I'm roasting/keen to)",
+  "synonyms": [
+   "πάω να",
+   "είμαι έτοιμος να",
+   "ετοιμάζομαι να",
+   "έχω σκοπό να"
+  ],
+  "note": "Slang expressing immediate readiness or strong inclination to go and do something."
+ },
+ "fit": {
+  "equivalent": "κορμάρα",
+  "literal": "kormára (great body)",
+  "synonyms": [
+   "τεμάχιο",
+   "κουκλί",
+   "μοντέλο",
+   "θεά"
+  ],
+  "note": "Used colloquially among friends to praise someone who has a stunning or highly attractive physique."
+ },
+ "fixer-upper": {
+  "equivalent": "ρημάδι",
+  "literal": "rimádi (literal: ruin / wreck)",
+  "synonyms": [
+   "ερείπιο",
+   "χαλάσματα",
+   "χρέπι",
+   "για γκρέμισμα"
+  ],
+  "note": "While real estate listings might politely say 'χρήζει ανακαίνισης' (needs renovation), everyday Greeks informally call a dilapidated bargain property a 'ρημάδι' or 'ερείπιο' with potential."
+ },
+ "flake": {
+  "equivalent": "πιστολιάζω",
+  "literal": "pistoliázo (to pistol / to blow someone off)",
+  "synonyms": [
+   "κρεμάω",
+   "στήνω",
+   "πιστόλι"
+  ],
+  "note": "To 'πιστολιάσεις' someone or give them a 'πιστόλι' specifically means bailing out on plans at the last minute."
+ },
+ "flat-out": {
+  "equivalent": "στο φουλ",
+  "literal": "sto foul (at full blast)",
+  "synonyms": [
+   "τρέχω και δεν φτάνω",
+   "με χίλια",
+   "στο τέρμα"
+  ],
+  "note": "Frequently used to describe someone working relentlessly at maximum speed or experiencing intense stress."
+ },
+ "flex": {
+  "equivalent": "κάνω φιγούρα",
+  "literal": "kano figoura (to make a figure / show off)",
+  "synonyms": [
+   "πουλάω μούρη",
+   "κάνω μόστρα",
+   "φλεξάρω",
+   "κοκορεύομαι"
+  ],
+  "note": "Commonly used across all generations to describe overt showing off, though youth also use the Hellenized loanword 'φλεξάρω'."
+ },
+ "fomo": {
+  "equivalent": "άγχος μη χάσω τίποτα",
+  "literal": "ánchos mi cháso típota (anxiety lest I miss anything)",
+  "synonyms": [
+   "φόβος μην είμαι απ' έξω",
+   "φαγούρα να πάω",
+   "τρέξιμο μην το χάσω"
+  ],
+  "note": "Though the English acronym 'FOMO' is common among youth, this descriptive phrasing conveys the authentic feeling."
+ },
+ "footy": {
+  "equivalent": "τόπι",
+  "literal": "tópi ('ball')",
+  "synonyms": [
+   "μπάλα",
+   "ποδόσφαιρο",
+   "μπαλίτσα"
+  ],
+  "note": "'Πάμε για μπάλα' is the everyday Greek way to say 'let's play football'."
+ },
+ "freak-out": {
+  "equivalent": "φρικάρω",
+  "literal": "frikáro (to freak out)",
+  "synonyms": [
+   "τα παίρνω στο κρανίο",
+   "αλλοιθωρίζω",
+   "τα χάνω"
+  ],
+  "note": "Directly borrowed and Hellenized into the colloquial Greek verb system to express sudden panic, rage, or deep shock."
+ },
+ "full-of-beans": {
+  "equivalent": "στην πρίζα",
+  "literal": "stin príza (plugged into the socket)",
+  "synonyms": [
+   "τούρμπο",
+   "μες στην τρελή χαρά",
+   "γεμάτος ενέργεια"
+  ],
+  "note": "Captures the buzzing, restless energy of someone who simply cannot sit still."
+ },
+ "gaff": {
+  "equivalent": "σπιτάκι",
+  "literal": "spitáki (little house)",
+  "synonyms": [
+   "κρησφύγετο",
+   "παλατάκι",
+   "βάση"
+  ],
+  "note": "Greeks affectionately use diminutive forms like 'το σπιτάκι μου' or playful words like 'το κρησφύγετο' to refer to their home pad."
+ },
+ "gatekeeping": {
+  "equivalent": "κρατάω μυστικό",
+  "literal": "kratao mystiko (I keep secret)",
+  "synonyms": [
+   "τσιγκουνεύομαι πληροφορίες",
+   "κάνω το δύσκολο",
+   "ιδιοκτησιακή νοοτροπία",
+   "κρατάω καβάντζα"
+  ],
+  "note": "Used online and in youth circles for hoarding cool locations, thrift spots, or niche music from others."
+ },
+ "gday": {
+  "equivalent": "γεια",
+  "literal": "geia (literally: health)",
+  "synonyms": [
+   "γεια χαρά",
+   "γειά σου",
+   "τι λέει",
+   "γεια σας"
+  ],
+  "note": "'Γεια χαρά' captures the warm, easygoing, friendly spirit of an authentic local hello."
+ },
+ "ghosting": {
+  "equivalent": "ρίχνω πιστόλι",
+  "literal": "richno pistoli (to drop/fire a pistol on someone)",
+  "synonyms": [
+   "εξαφανίζομαι",
+   "γίνομαι καπνός",
+   "στήνω"
+  ],
+  "note": "While 'ρίχνω πιστόλι' commonly means standing someone up, it extends in modern dating slang to cutting contact abruptly."
+ },
+ "give-it-some-welly": {
+  "equivalent": "πάτα το",
+  "literal": "páta to (step on it)",
+  "synonyms": [
+   "δώσε γκάζι",
+   "χώσε",
+   "πάτα γκάζι"
+  ],
+  "note": "Frequently shouted when urging a driver to speed up or telling someone to put genuine muscle into a physical action."
+ },
+ "glow-up": {
+  "equivalent": "μεταμόρφωση",
+  "literal": "metamórfosi (transformation)",
+  "synonyms": [
+   "έγινε άλλος άνθρωπος",
+   "φώτισε",
+   "άνθισε",
+   "έφτιαξε"
+  ],
+  "note": "Describes a noticeable leap in personal style, fitness, or general confidence and beauty."
+ },
+ "gnarly": {
+  "equivalent": "άγριο",
+  "literal": "agrio (wild / fierce)",
+  "synonyms": [
+   "βαρβάτο",
+   "επικό",
+   "ζοριλίκι",
+   "αρρωστημένο"
+  ],
+  "note": "Depending on context, 'βαρβάτο' captures the impressive aspect, while 'ζοριλίκι' highlights the dangerous or gnarly difficulty."
+ },
+ "go-getter": {
+  "equivalent": "γάτος",
+  "literal": "gátos (cat / clever and resourceful person)",
+  "synonyms": [
+   "ξεφτέρι",
+   "τσακάλι",
+   "δραστήριος"
+  ],
+  "note": "Comparing someone to a 'γάτος' or 'τσακάλι' (jackal) praises their street smarts, drive, and ability to get results."
+ },
+ "go-pear-shaped": {
+  "equivalent": "πήγε κατά διαόλου",
+  "literal": "pige kata diaolou (it went to the devil)",
+  "synonyms": [
+   "στράβωσε",
+   "έγινε μπάχαλο",
+   "πάτωσε",
+   "τα 'κανε θάλασσα"
+  ],
+  "note": "Used whenever plans derail unpredictably and turn into a complete mess."
+ },
+ "goat": {
+  "equivalent": "ο απόλυτος",
+  "literal": "o apólytos (the absolute one)",
+  "synonyms": [
+   "ο κορυφαίος",
+   "θεός",
+   "παίχτης",
+   "ο καλύτερος όλων των εποχών"
+  ],
+  "note": "Frequently applied to sports legends and cultural icons to denote unparalleled excellence."
+ },
+ "gobby": {
+  "equivalent": "ξεδιάντροπος",
+  "literal": "xediántropos (shameless / cheeky)",
+  "synonyms": [
+   "θρασύς",
+   "αυθάδης",
+   "μεγάλο στόμα",
+   "ξετσίπωτος"
+  ],
+  "note": "Refers pointedly to someone loud-mouthed and disrespectful who does not know when to keep quiet."
+ },
+ "gobsmacked": {
+  "equivalent": "έμεινα κάγκελο",
+  "literal": "emeina kagkelo (I was left like a railing)",
+  "synonyms": [
+   "έπαθα πλάκα",
+   "έμεινα άναυδος",
+   "κουφάθηκα"
+  ],
+  "note": "Classic Greek idioms indicating that unexpected news turned you completely rigid with shock."
+ },
+ "gormless": {
+  "equivalent": "χαζούλης",
+  "literal": "chazoulis (silly one / simpleton)",
+  "synonyms": [
+   "αφελέστατος",
+   "στον κόσμο του",
+   "αφηρημένος",
+   "αγαθιάρης"
+  ],
+  "note": "Captures the absent-minded, slightly clueless demeanor of someone staring blankly into space."
+ },
+ "grog": {
+  "equivalent": "ξύδια",
+  "literal": "xýdia (lit. vinegars)",
+  "synonyms": [
+   "ποτά",
+   "μπύρες",
+   "οινόπνευμα",
+   "πιοτό"
+  ],
+  "note": "Commonly used in the plural to refer loosely to drinks or a heavy drinking session among friends."
+ },
+ "grub": {
+  "equivalent": "μάσα",
+  "literal": "mása (chewing / munch)",
+  "synonyms": [
+   "μάμι",
+   "φαγί",
+   "τσιμπολόγημα"
+  ],
+  "note": "'Μάσα' is ubiquitous street slang for chow or food, often used in phrases like 'πάμε για μάσα' (let's go get some grub)."
+ },
+ "gutted": {
+  "equivalent": "ξενερωμένος",
+  "literal": "xeneromenos - sobered up / stripped of excitement",
+  "synonyms": [
+   "κομμάτια",
+   "σκασμένος",
+   "πάτωσα"
+  ],
+  "note": "'Ξενέρωσα' expresses the exact deflated, bitter disappointment felt when great expectations come crashing down."
+ },
+ "hang-out": {
+  "equivalent": "αράζω",
+  "literal": "arazo (to dock, to moor a boat)",
+  "synonyms": [
+   "τη βρίσκω",
+   "σουλατσάρω",
+   "λιώνω",
+   "περνάω την ώρα μου"
+  ],
+  "note": "Widely used by youth and adults alike to describe chilling out with friends or spending idle time at a specific spot."
+ },
+ "hangry": {
+  "equivalent": "νευριασμένος από την πείνα",
+  "literal": "nevriasmenos apo tin peina (irritated from hunger)",
+  "synonyms": [
+   "σκυλιάζω από την πείνα",
+   "πεινασμένος και έξαλλος",
+   "λιμασμένος"
+  ],
+  "note": "'Σκυλιάζω από την πείνα' captures the furious, snarling temper that flares up before a meal."
+ },
+ "hard-yakka": {
+  "equivalent": "λούκι",
+  "literal": "loúki (lit. drainpipe/gutter)",
+  "synonyms": [
+   "μανίκι",
+   "παλούκι",
+   "χαμάλικι",
+   "αγγαρεία"
+  ],
+  "note": "Terms like 'λούκι' or 'μανίκι' are staple slang for an exhausting, demanding task or rough ordeal."
+ },
+ "have-a-butchers": {
+  "equivalent": "ρίχνω μια ματιά",
+  "literal": "ríchno mia matiá (literally: throw an eye / glance)",
+  "synonyms": [
+   "τσέκαρε",
+   "πάρε μάτι",
+   "κοίτα λίγο",
+   "ρίξε ένα βλέφαρο"
+  ],
+  "note": "A very standard everyday colloquialism used whenever asking or offering to inspect something briefly."
+ },
+ "have-a-gander": {
+  "equivalent": "ρίχνω μια ματιά",
+  "literal": "ríchno mia matiá ('I throw a glance')",
+  "synonyms": [
+   "παίρνω μάτι",
+   "τσεκάρω",
+   "ρίχνω ένα βλέφαρο"
+  ],
+  "note": "Casual Greek for taking a look."
+ },
+ "head-scratcher": {
+  "equivalent": "σπαζοκεφαλιά",
+  "literal": "spazokefalia (head-breaker)",
+  "synonyms": [
+   "γρίφος",
+   "μυστήριο",
+   "μπέρδεμα",
+   "κουφό"
+  ],
+  "note": "Used for anything baffling, ranging from a tricky literal puzzle to a genuinely confusing situation."
+ },
+ "heaps": {
+  "equivalent": "φουλ",
+  "literal": "foul (full)",
+  "synonyms": [
+   "φίσκα",
+   "άπειρα",
+   "πάρα πολύ"
+  ],
+  "note": "The loanword 'φουλ' and the colloquial 'άπειρα' (infinitely) serve as ubiquitous Greek youth intensifiers for 'heaps'."
+ },
+ "hella": {
+  "equivalent": "φουλ",
+  "literal": "foul (full / completely)",
+  "synonyms": [
+   "πάρα πολύ",
+   "τρέλα",
+   "άγρια",
+   "θάνατο"
+  ],
+  "note": "Borrowed from English 'full', this serves as a massive colloquial intensifier modifying adjectives and verbs alike."
+ },
+ "hen-do": {
+  "equivalent": "μπάτσελορ πάρτι γυναικών",
+  "literal": "batselor parti gynaikon (literally: women's bachelor party)",
+  "synonyms": [
+   "μπάτσελορ",
+   "κοριτσίστικο μπάτσελορ",
+   "προγαμιαίο πάρτι"
+  ],
+  "note": "Greeks usually adopt the term 'bachelor' for both men and women, clarifying by gender when necessary."
+ },
+ "high-key": {
+  "equivalent": "ξεκάθαρα",
+  "literal": "xekathara (clearly / plainly)",
+  "synonyms": [
+   "ανοιχτά",
+   "τελείως",
+   "γκαραντί",
+   "στεγνά"
+  ],
+  "note": "Used adverbially to emphasize that an opinion or feeling is overt and unapologetic."
+ },
+ "hit-the-road": {
+  "equivalent": "την κάνω",
+  "literal": "tin kano (to make it / to pull it off)",
+  "synonyms": [
+   "παίρνω δρόμο",
+   "την κοπανάω",
+   "αναχωρώ",
+   "την πουλεύω"
+  ],
+  "note": "A very popular and casual way to announce that you are leaving a gathering or heading home."
+ },
+ "hit-the-sack": {
+  "equivalent": "την πέφτω",
+  "literal": "tin péfto (lit. I fall it)",
+  "synonyms": [
+   "πάω για νάνι",
+   "ξεραίνομαι",
+   "πάω για ύπνο"
+  ],
+  "note": "Widely used by people of all ages when announcing they are calling it a night."
+ },
+ "hit-up": {
+  "equivalent": "κάνω ένα σήμα",
+  "literal": "kano ena sima (I make a signal)",
+  "synonyms": [
+   "ρίχνω σύρμα",
+   "στέλνω μήνυμα",
+   "παίρνω τηλέφωνο",
+   "περνάω από"
+  ],
+  "note": "'Ρίχνω σύρμα' and 'κάνω σήμα' are widespread slang for pinging someone or giving them a heads-up."
+ },
+ "hold-your-horses": {
+  "equivalent": "ώπα",
+  "literal": "opa (whoa / hold on)",
+  "synonyms": [
+   "κράτα πισινή",
+   "περίμενε ένα λεπτό",
+   "χαλάρωσε",
+   "μη βιάζεσαι"
+  ],
+  "note": "While 'ώπα' is famous for celebrating, said firmly with raised hands it means 'whoa, slow down'."
+ },
+ "hooroo": {
+  "equivalent": "τα λέμε",
+  "literal": "ta léme (lit. we speak/we'll talk)",
+  "synonyms": [
+   "γειά",
+   "άντε γεια",
+   "φιλάκια",
+   "τα λέμε μετά"
+  ],
+  "note": "The standard casual everyday sign-off across all age groups in Greece."
+ },
+ "innit": {
+  "equivalent": "έτσι;",
+  "literal": "etsi? (like that? / right?)",
+  "synonyms": [
+   "ε;",
+   "κι έτσι;",
+   "σωστά;",
+   "ναι;"
+  ],
+  "note": "Tacked onto the end of sentences universally to invite consensus, mirroring UK conversational cadence."
+ },
+ "its-giving": {
+  "equivalent": "μου βγάζει",
+  "literal": "mou vgázei ('it gives me')",
+  "synonyms": [
+   "έχει φάση",
+   "θυμίζει",
+   "κάνει μπαμ ότι"
+  ],
+  "note": "Greek youth say 'μου βγάζει ...' for the vibe something gives off."
+ },
+ "iykyk": {
+  "equivalent": "όποιος κατάλαβε, κατάλαβε",
+  "literal": "ópoios katálave, katálave (lit. whoever understood, understood)",
+  "synonyms": [
+   "για λίγους",
+   "μόνο οι μυημένοι",
+   "ξέρουν αυτοί"
+  ],
+  "note": "A proverbial idiom perfectly mirroring the insider nod of internet-era IYKYK."
+ },
+ "jammy": {
+  "equivalent": "κωλόφαρδος",
+  "literal": "kolófardos (broad-assed, extremely lucky)",
+  "synonyms": [
+   "φαρδύς",
+   "τυχεράκιας",
+   "φάρδος"
+  ],
+  "note": "A vibrant and slightly coarse colloquialism routinely thrown at friends who enjoy undeserved good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "κομπίνα",
+  "literal": "kombína (dodge / scheme)",
+  "synonyms": [
+   "λαμογιά",
+   "πονηριά",
+   "μαγειρέματα",
+   "βρωμοδουλειά"
+  ],
+  "note": "'Λαμογιά' and 'κομπίνα' perfectly describe questionable, shady maneuvers or minor underhanded tricks."
+ },
+ "jinx": {
+  "equivalent": "γκαντεμιά",
+  "literal": "gkantemiá (bad luck / jinx)",
+  "synonyms": [
+   "γκαντέμης",
+   "γκίνια",
+   "μάτιασμα",
+   "τσουρούφλισμα"
+  ],
+  "note": "For a person or situation bringing bad luck Greeks use 'γκαντέμης' or 'γκαντεμιά', but when two people say the same thing at once they spontaneously exclaim 'κόκκινο' (red) while touching something red to ward off bad luck."
+ },
+ "jonesing": {
+  "equivalent": "έχω στερητικό",
+  "literal": "echo steritiko (I have withdrawal symptoms)",
+  "synonyms": [
+   "πεθαίνω για",
+   "ψοφάω για",
+   "μου 'χει λείψει φουλ",
+   "λιγουρεύομαι"
+  ],
+  "note": "Exaggerating mock withdrawal symptoms ('στερητικό') is standard banter for craving coffee, sweets, or a smoke."
+ },
+ "kerfuffle": {
+  "equivalent": "βαβούρα",
+  "literal": "vavoura (hubbub / commotion)",
+  "synonyms": [
+   "φασαρία",
+   "σαματάς",
+   "ανακατωσούρα",
+   "χαμός"
+  ],
+  "note": "Refers to a noisy disturbance or pointless brouhaha over something relatively minor."
+ },
+ "kick-back": {
+  "equivalent": "χαλαρώνω",
+  "literal": "khalarono (to loosen up)",
+  "synonyms": [
+   "ξεσκάω",
+   "αράζω",
+   "ξεκουράζομαι",
+   "παίρνω ανάσα"
+  ],
+  "note": "Used universally in informal Greek to express taking a break, taking off your shoes, and recharging."
+ },
+ "kip": {
+  "equivalent": "υπνάκος",
+  "literal": "ypnakos (little sleep)",
+  "synonyms": [
+   "λαγοκοίμημα",
+   "ξάπλα",
+   "σιέστα"
+  ],
+  "note": "Refers to a quick rest or afternoon snooze, a cornerstone of traditional Mediterranean daily rhythm."
+ },
+ "knackered": {
+  "equivalent": "κομμάτια",
+  "literal": "kommátia (lit. pieces)",
+  "synonyms": [
+   "πτώμα",
+   "ξεθεωμένος",
+   "λιώμα",
+   "τα 'χω παίξει"
+  ],
+  "note": "Commonly used in 'είμαι κομμάτια' to express being completely physically or mentally drained."
+ },
+ "knees-up": {
+  "equivalent": "γλέντι",
+  "literal": "glenti (feast / traditional celebration)",
+  "synonyms": [
+   "ξεφάντωμα",
+   "τσιμπούσι",
+   "πάρτι",
+   "χαμός"
+  ],
+  "note": "Evokes lively gatherings involving food, abundant alcohol, traditional folk dancing, and enthusiastic revelry."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "σκίζω",
+  "literal": "skizo (to tear / rip)",
+  "synonyms": [
+   "γράφω ιστορία",
+   "κεντάω",
+   "τα σπάω",
+   "δίνω ρέστα"
+  ],
+  "note": "Commonly said in past tense ('έσκισα') after acing an exam, an interview, or a major performance."
+ },
+ "knock-off": {
+  "equivalent": "σχολάω",
+  "literal": "scholáo (to dismiss / finish work or school)",
+  "synonyms": [
+   "κλείνω",
+   "την κάνω",
+   "τελειώνω"
+  ],
+  "note": "The universal Greek expression for clocking off or concluding your workday shift."
+ },
+ "kudos": {
+  "equivalent": "μπράβο",
+  "literal": "brávo (well done / bravo)",
+  "synonyms": [
+   "εύγε",
+   "μάγκας",
+   "ρεσπέκτ",
+   "συγχαρητήρια"
+  ],
+  "note": "Although 'kudos' derives from ancient Greek, modern Greeks colloquially say 'μπράβο' or the youth slang 'ρεσπέκτ' to offer quick props or credit."
+ },
+ "lame": {
+  "equivalent": "μούφα",
+  "literal": "moufa (fake / bogus / dud)",
+  "synonyms": [
+   "ξενέρωτο",
+   "πατάτα",
+   "άκυρο",
+   "μάπα"
+  ],
+  "note": "Applied widely to events, movies, jokes, or objects that fail completely to impress."
+ },
+ "leg-it": {
+  "equivalent": "την κάνω",
+  "literal": "tin kano (I make it / I make a run for it)",
+  "synonyms": [
+   "γίνομαι καπνός",
+   "το βάζω στα πόδια",
+   "την κοπανάω",
+   "στρίβω"
+  ],
+  "note": "Ubiquitous slang for dashing off or fleeing quickly to avoid consequences or delays."
+ },
+ "legit": {
+  "equivalent": "αυθεντικός",
+  "literal": "afthentikós (authentic/genuine)",
+  "synonyms": [
+   "σταράτος",
+   "γνήσιος",
+   "ντόμπρος",
+   "μπεσαλής"
+  ],
+  "note": "Used to describe someone or something trustworthy, genuine, or credible, often applied to straight-talking, reliable people."
+ },
+ "let-him-cook": {
+  "equivalent": "άσε τον να κάνει τα δικά του",
+  "literal": "áse ton na kánei ta diká tou (lit. let him do his own things)",
+  "synonyms": [
+   "άσε τον να κεντήσει",
+   "δώσ' του χώρο",
+   "άσε τον να δείξει"
+  ],
+  "note": "Implies giving someone space to do their thing because they might pull off something impressive."
+ },
+ "lit": {
+  "equivalent": "μπόμπα",
+  "literal": "bomba (bomb)",
+  "synonyms": [
+   "φωτιά",
+   "χαμός",
+   "πανικός",
+   "σούπερ"
+  ],
+  "note": "Used enthusiastically by youth to describe a raging party, a high-energy venue, or an incredible vibe."
+ },
+ "loaded": {
+  "equivalent": "φραγκάτος",
+  "literal": "frangátos ('full of francs/money')",
+  "synonyms": [
+   "λεφτάς",
+   "παραλής",
+   "ματσωμένος"
+  ],
+  "note": "Common Greek slang for someone with lots of money."
+ },
+ "loo": {
+  "equivalent": "αποχωρητήριο",
+  "literal": "apochoritírio (literally: departure room / lavatory)",
+  "synonyms": [
+   "τουαλέτα",
+   "μέρος",
+   "μπάνιο"
+  ],
+  "note": "'Μέρος' (literally: place) is the discreet, colloquial everyday euphemism closely mimicking 'the loo'."
+ },
+ "lost-the-plot": {
+  "equivalent": "τα 'χει παίξει",
+  "literal": "ta 'chei páixei (they have played them out / burnt out)",
+  "synonyms": [
+   "έχασε τη μπάλα",
+   "σάλεψε",
+   "λάλησε",
+   "τα 'χασε"
+  ],
+  "note": "'Έχασε τη μπάλα' (lost the ball) and 'τα 'παιξε' are the exact idioms used when someone goes erratic or loses control of reality."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "εύκολος στόχος",
+  "literal": "éfkolos stóchos (lit. easy target)",
+  "synonyms": [
+   "στο πιάτο",
+   "βούτυρο στο ψωμί μου",
+   "εύκολη λεία"
+  ],
+  "note": "Describes effortless wins or low-effort opportunities in both professional and casual Greek contexts."
+ },
+ "low-key": {
+  "equivalent": "στο χαλαρό",
+  "literal": "sto chalaró (lit. in the relaxed/chill way)",
+  "synonyms": [
+   "στα μουλωχτά",
+   "λιγουλάκι",
+   "ψιλο-"
+  ],
+  "note": "The prefix 'ψιλο-' (e.g. 'ψιλογουστάρω') often captures the modern adverbial use of low-key."
+ },
+ "lush": {
+  "equivalent": "μούρλια",
+  "literal": "mourlia (madness/delight)",
+  "synonyms": [
+   "λουκούμι",
+   "τζάμι",
+   "τέλειο",
+   "μπόμπα"
+  ],
+  "note": "Commonly used to describe delectable food, wonderful experiences, or attractive people in an informal setting."
+ },
+ "maccas": {
+  "equivalent": "Μακ",
+  "literal": "Mak (short for McDonald's)",
+  "synonyms": [
+   "ΜακΝτόναλντς",
+   "Μακάδες",
+   "τα Μακ"
+  ],
+  "note": "Greeks usually just clip the brand name to 'τα Μακ' when suggesting a fast-food run."
+ },
+ "main-character": {
+  "equivalent": "πρωταγωνιστής",
+  "literal": "protagonistís (lit. protagonist)",
+  "synonyms": [
+   "το παίζει κέντρο του κόσμου",
+   "ντίβα",
+   "σταρ"
+  ],
+  "note": "Often used sarcastically to tease someone behaving as though the spotlight belongs solely to them."
+ },
+ "mardy": {
+  "equivalent": "στραβομουτσούνης",
+  "literal": "stravomoutsounis (crooked-faced / pouting)",
+  "synonyms": [
+   "γκρινιάρης",
+   "μουτρωμένος",
+   "κατσούφης",
+   "ξινός"
+  ],
+  "note": "Carries an affectionate or mildly mocking tone for childish sulking and pouty behavior."
+ },
+ "mate": {
+  "equivalent": "φίλε",
+  "literal": "file (friend)",
+  "synonyms": [
+   "ρε συ",
+   "δικέ μου",
+   "αδερφέ",
+   "μάγκα"
+  ],
+  "note": "Widely used as an affectionate vocative for friends as well as a casual, polite greeting to male strangers."
+ },
+ "mates-rates": {
+  "equivalent": "φιλική τιμή",
+  "literal": "filiki timi (friendly price)",
+  "synonyms": [
+   "τιμή γνωριμίας",
+   "σκοτώνω την τιμή",
+   "τιμή κόστους"
+  ],
+  "note": "Commonly requested and offered across trades and informal services in Greece for acquaintances."
+ },
+ "mid": {
+  "equivalent": "της σειράς",
+  "literal": "tis seirás (lit. off the rack / of the row)",
+  "synonyms": [
+   "μέτριο",
+   "μάπα",
+   "τίποτα το ιδιαίτερο"
+  ],
+  "note": "Conveys an item, experience, or media that feels totally generic and unremarkable."
+ },
+ "miffed": {
+  "equivalent": "ξενερωμένος",
+  "literal": "xeneromenos (sobered up / buzzkilled)",
+  "synonyms": [
+   "στραβωμένος",
+   "τσαντισμένος",
+   "αρπαγμένος"
+  ],
+  "note": "Expresses a mix of slight annoyance, deflation, and disappointment over a minor letdown."
+ },
+ "mint": {
+  "equivalent": "αστέρι",
+  "literal": "asteri (star)",
+  "synonyms": [
+   "κορυφή",
+   "τούμπανο",
+   "πένα",
+   "τέλειο"
+  ],
+  "note": "Used by youth and adults alike to praise something running flawlessly or looking brand new."
+ },
+ "minted": {
+  "equivalent": "φραγκάτος",
+  "literal": "fragkatos (loaded with franks / money)",
+  "synonyms": [
+   "έχων",
+   "παραλής",
+   "γκαζωμένος",
+   "γεμάτος"
+  ],
+  "note": "Very casual and common term for someone with deep pockets or visibly flashy wealth."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "μετά Χριστόν προφήτης",
+  "literal": "meta Christon profitis (a prophet after Christ)",
+  "synonyms": [
+   "ξερόλας εκ των υστέρων",
+   "προπονητής της κερκίδας",
+   "πονηρός εκ του ασφαλούς",
+   "έξυπνος κατόπιν εορτής"
+  ],
+  "note": "An enduring Greek idiom for someone who acts all-knowing once the risk has passed and the results are known."
+ },
+ "mooch": {
+  "equivalent": "τρακαδόρος",
+  "literal": "trakadóros (literally: one who collides/hits up)",
+  "synonyms": [
+   "τζαμπατζής",
+   "παράσιτο",
+   "σφουγγοκωλάριος",
+   "αρπαχτής"
+  ],
+  "note": "Used playfully or with mild annoyance among friends, especially when someone habitually asks for cigarettes, drinks, or small change."
+ },
+ "moreish": {
+  "equivalent": "εθιστικό",
+  "literal": "ethistiko (addictive)",
+  "synonyms": [
+   "κόλλημα",
+   "δε σταματάς",
+   "πειρασμός"
+  ],
+  "note": "Greek usually relies on describing food as a compulsive habit or temptation to convey that one bite is never enough."
+ },
+ "mozzie": {
+  "equivalent": "κουνούπι",
+  "literal": "kounoúpi (lit. mosquito)",
+  "synonyms": [
+   "κουνουπάκι",
+   "ζουζούνι",
+   "κουνούπια"
+  ],
+  "note": "Diminutives like 'κουνουπάκι' are often used casually, though the everyday noun itself dominates."
+ },
+ "mug": {
+  "equivalent": "κορόιδο",
+  "literal": "koroido (sucker)",
+  "synonyms": [
+   "θύμα",
+   "χάνος",
+   "κοιμισμένος"
+  ],
+  "note": "Standard colloquial term for someone easily duped or consistently taken advantage of by others."
+ },
+ "my-bad": {
+  "equivalent": "δικό μου",
+  "literal": "diko mou (my [fault])",
+  "synonyms": [
+   "λάθος μου",
+   "σόρι",
+   "πατάτα μου",
+   "στραβή μου"
+  ],
+  "note": "An extremely widespread modern shorthand among young Greeks to own up swiftly and harmlessly to an error."
+ },
+ "my-two-cents": {
+  "equivalent": "η γνώμη μου",
+  "literal": "i gnómi mou (my opinion / my take)",
+  "synonyms": [
+   "η άποψή μου",
+   "έτσι το βλέπω εγώ",
+   "αν θες τη γνώμη μου"
+  ],
+  "note": "Often preceded by 'απλά' (just) to soften unsolicited advice or keep an opinion humble."
+ },
+ "naff": {
+  "equivalent": "κακόγουστο",
+  "literal": "kakógousto ('in bad taste')",
+  "synonyms": [
+   "κιτς",
+   "δευτεράντζα",
+   "τσίπικο"
+  ],
+  "note": "Tacky or uncool."
+ },
+ "nerd-out": {
+  "equivalent": "καίγομαι",
+  "literal": "kaigomai (to get burned / scorched)",
+  "synonyms": [
+   "κολλάω",
+   "πορώνομαι",
+   "ψειρίζω",
+   "λιώνω"
+  ],
+  "note": "Originally related to spending endless hours gaming or coding, it now covers intense obsession with any niche hobby."
+ },
+ "nick": {
+  "equivalent": "βουτάω",
+  "literal": "voutao (to dive / to swipe)",
+  "synonyms": [
+   "σουφρώνω",
+   "τσιμπάω",
+   "ξαφρίζω",
+   "αρπάζω"
+  ],
+  "note": "Refers to petty theft, pilfering small items, or sneakily grabbing food off someone's plate."
+ },
+ "nitty-gritty": {
+  "equivalent": "το ζουμί",
+  "literal": "to zoumí (lit. the juice/broth)",
+  "synonyms": [
+   "η ουσία",
+   "τα ψιλά γράμματα",
+   "το προκείμενο",
+   "το ψητό"
+  ],
+  "note": "Most commonly heard in the conversational nudge 'μπες στο ζουμί' (get to the point/details), highlighting the essential core of a matter."
+ },
+ "no-biggie": {
+  "equivalent": "σιγά",
+  "literal": "siga (slowly / faintly / no big deal)",
+  "synonyms": [
+   "δεν τρέχει τίποτα",
+   "κλάιν",
+   "δεν πειράζει",
+   "σιγά τα λάχανα"
+  ],
+  "note": "Often paired as 'σιγά το πράγμα' or 'δεν τρέχει' to instantly brush off apologies or minor issues."
+ },
+ "no-cap": {
+  "equivalent": "χωρίς πλάκα",
+  "literal": "chorís pláka (lit. without joke)",
+  "synonyms": [
+   "στα αλήθεια",
+   "δεν κάνω πλάκα",
+   "σοβαρά μιλάω",
+   "στανταράκι"
+  ],
+  "note": "Used to underline sincere conviction and emphasize that something is not an exaggeration."
+ },
+ "no-dramas": {
+  "equivalent": "κανένα θέμα",
+  "literal": "kanena thema (no issue)",
+  "synonyms": [
+   "κανένα πρόβλημα",
+   "όλα καλά",
+   "σιγά το πράγμα",
+   "τίποτα"
+  ],
+  "note": "Widely used informally by all ages to dismiss apologies or say 'you're welcome'."
+ },
+ "no-worries": {
+  "equivalent": "δεν τρέχει τίποτα",
+  "literal": "den tréchei típota (lit. nothing is running)",
+  "synonyms": [
+   "κανένα πρόβλημα",
+   "μην αγχώνεσαι",
+   "όλα καλά",
+   "σιγά το πράγμα"
+  ],
+  "note": "The default, friendly Greek dismissal for apologies, gratitude, or minor hiccups."
+ },
+ "nosh": {
+  "equivalent": "μάσα",
+  "literal": "masa (chewing / grub)",
+  "synonyms": [
+   "μαμ",
+   "μάσι",
+   "φαγί",
+   "τσιμπολόγημα"
+  ],
+  "note": "Very casual street slang for grub, food, or a hearty feast among close friends."
+ },
+ "npc": {
+  "equivalent": "κομπάρσος",
+  "literal": "komparsos (extra / background actor)",
+  "synonyms": [
+   "γλάστρα",
+   "ρομποτάκι",
+   "περαστικός",
+   "άκυρος"
+  ],
+  "note": "Used playfully or dismissively for someone who acts passively, mechanically, or lacks individual presence."
+ },
+ "on-the-fence": {
+  "equivalent": "είμαι στο ενδιάμεσο",
+  "literal": "eímai sto endiámeso (I am in-between)",
+  "synonyms": [
+   "αμφιταλαντεύομαι",
+   "είμαι αναποφάσιστος",
+   "παίζω μεταξύ δύο",
+   "δεν έχω καταλήξει"
+  ],
+  "note": "Describes an unresolved state where one is torn between two options or outcomes."
+ },
+ "out-of-left-field": {
+  "equivalent": "από το πουθενά",
+  "literal": "apo to pouthena (out of nowhere)",
+  "synonyms": [
+   "ξεκάρφωτο",
+   "κουφό",
+   "κεραυνός εν αιθρία",
+   "άκυρο"
+  ],
+  "note": "'Ξεκάρφωτο' specifically highlights an idea or statement that lacks any logical connection to the topic."
+ },
+ "out-of-whack": {
+  "equivalent": "τα 'χει παίξει",
+  "literal": "ta 'chi péxi (lit. it has played them / it has lost it)",
+  "synonyms": [
+   "είναι χαλασμένο",
+   "τα 'χει φτύσει",
+   "μπάχαλο",
+   "έχει απορρυθμιστεί"
+  ],
+  "note": "Extremely common in casual conversation to describe gadgets, appliances, or routines that are misbehaving or totally malfunctioning."
+ },
+ "over-the-moon": {
+  "equivalent": "πετάω στα σύννεφα",
+  "literal": "petao sta synnefa (literally: I'm flying in the clouds)",
+  "synonyms": [
+   "πλέω σε πελάγη ευτυχίας",
+   "είμαι τρισευτυχισμένος",
+   "έξω φρενών από χαρά"
+  ],
+  "note": "Conveys uncontainable joy or euphoria, commonly used in everyday speech."
+ },
+ "pants": {
+  "equivalent": "μούφα",
+  "literal": "moufa (fake / bogus / rubbish)",
+  "synonyms": [
+   "μάπα",
+   "χάλια",
+   "για τα πανηγύρια",
+   "πατάτα"
+  ],
+  "note": "Indicates that an item, movie, or outcome is bogus, shoddy, or deeply disappointing."
+ },
+ "parky": {
+  "equivalent": "ξυρίζει",
+  "literal": "xyrizei (it shaves)",
+  "synonyms": [
+   "κόκαλο",
+   "ψόφος",
+   "δαγκώνει",
+   "ψυχρούλα"
+  ],
+  "note": "Vividly captures that piercing, biting cold weather that feels like a razor against your skin."
+ },
+ "peak": {
+  "equivalent": "ξενέρα",
+  "literal": "xenera (literally: sobering up / total buzzkill)",
+  "synonyms": [
+   "πακέτο",
+   "πίκρα",
+   "γαμώτο"
+  ],
+  "note": "Essential Greek youth slang signifying a dreadful, anticlimactic, or deeply frustrating situation."
+ },
+ "peckish": {
+  "equivalent": "λιγούρα",
+  "literal": "ligoura (a craving / faint hunger)",
+  "synonyms": [
+   "τσιμπολόγημα",
+   "ψιλοπεινάω",
+   "μικρή πείνα"
+  ],
+  "note": "Usually framed as having a 'λιγούρα' (a minor urge to nibble on something sweet or savory)."
+ },
+ "peeps": {
+  "equivalent": "παρέα",
+  "literal": "paréa (company / close group of friends)",
+  "synonyms": [
+   "τα παιδιά",
+   "οι δικοί μου",
+   "κολλητοί",
+   "παρεάκι"
+  ],
+  "note": "While 'παρέα' specifically refers to your tight circle of friends hanging out together, phrases like 'τα παιδιά' or 'οι δικοί μου' are used identically to refer casually to one's peeps or crew."
+ },
+ "peng": {
+  "equivalent": "κουκλάρα",
+  "literal": "kouklara (literally: huge doll)",
+  "synonyms": [
+   "τούμπανο",
+   "θεά",
+   "αστέρι"
+  ],
+  "note": "Slang for a remarkably striking or beautiful woman, also used generically among youth for top-tier quality."
+ },
+ "periodt": {
+  "equivalent": "και τέλος",
+  "literal": "kai telos (and that is the end)",
+  "synonyms": [
+   "τελεία και παύλα",
+   "τέλος",
+   "δεν σηκώνει κουβέντα",
+   "αυτό ήταν"
+  ],
+  "note": "Placed at the end of a sentence to shut down any further discussion or counterargument emphatically."
+ },
+ "pig-out": {
+  "equivalent": "σκάω στο φαΐ",
+  "literal": "skao sto fai (to burst from food)",
+  "synonyms": [
+   "καταβροχθίζω",
+   "τσακίζω",
+   "μπουκώνομαι",
+   "ξεσκίζομαι"
+  ],
+  "note": "Captures the delightfully overindulgent feeling of eating until you are physically ready to pop."
+ },
+ "play-hooky": {
+  "equivalent": "κάνω κοπάνα",
+  "literal": "kano kopana (to make a thumping/slamming escape)",
+  "synonyms": [
+   "λουφάρω",
+   "την κοπανάω",
+   "κάνω σκασιαρχείο",
+   "απουσιάζω"
+  ],
+  "note": "The universal term used by Greek students (and nostalgic adults) for ditching school or obligations."
+ },
+ "plonker": {
+  "equivalent": "βλάκας",
+  "literal": "vlakas (fool / idiot)",
+  "synonyms": [
+   "κούρκουδας",
+   "στόκος",
+   "γκαβός",
+   "ανεπρόκοπος"
+  ],
+  "note": "A milder, colloquial insult used when someone makes a silly mistake or acts foolishly."
+ },
+ "proper": {
+  "equivalent": "κανονικά",
+  "literal": "kanoniká ('properly / for real')",
+  "synonyms": [
+   "τρελά",
+   "πολύ",
+   "άγρια"
+  ],
+  "note": "'Κανονικά' is used as an intensifier, e.g. 'κανονικά τρελό'."
+ },
+ "pukka": {
+  "equivalent": "πρώτο πράγμα",
+  "literal": "proto pragma (first-rate thing)",
+  "synonyms": [
+   "άψογο",
+   "λουξ",
+   "γκανιάν",
+   "κλάσης"
+  ],
+  "note": "Signifies genuine top-tier quality or reliability, akin to calling goods high-spec or prime."
+ },
+ "pumped": {
+  "equivalent": "πορωμένος",
+  "literal": "poromenos (calloused / deeply hardened / hyper-passionate)",
+  "synonyms": [
+   "τσιτωμένος",
+   "στην πρίζα",
+   "γκαζωμένος",
+   "ψημένος"
+  ],
+  "note": "Comes from 'πόρωση', describing an intense, electric state of extreme excitement or dedication."
+ },
+ "quid": {
+  "equivalent": "ευρώ",
+  "literal": "evró (euro)",
+  "synonyms": [
+   "φράγκα",
+   "λεπτά",
+   "χαρτούρα"
+  ],
+  "note": "While modern Greeks use 'φράγκα' for general cash, a direct colloquial unit counter is usually just 'ευρώ' or retro 'τάλιρο' for five."
+ },
+ "quids-in": {
+  "equivalent": "κερδισμένος",
+  "literal": "kerdismenos (winning / ahead)",
+  "synonyms": [
+   "κονόμησα",
+   "βγήκα από πάνω",
+   "έφτιαξα την καλή"
+  ],
+  "note": "Describes coming out with a net gain financially or ending up in a clearly advantageous position."
+ },
+ "rack-off": {
+  "equivalent": "ξεκουμπίσου",
+  "literal": "xekoubísou (unbutton yourself / bugger off)",
+  "synonyms": [
+   "άι χάσου",
+   "στρίβε",
+   "πάρε δρόμο"
+  ],
+  "note": "Used as an abrupt, colloquial dismissal telling someone to go away."
+ },
+ "rain-check": {
+  "equivalent": "το αφήνουμε για άλλη φορά",
+  "literal": "to afínoume yia álli forá (we leave it for another time)",
+  "synonyms": [
+   "άλλη φορά",
+   "το αναβάλλουμε",
+   "μέσα για την επόμενη"
+  ],
+  "note": "A polite, friendly postponement that assures the inviter that you genuinely want to reschedule."
+ },
+ "rank": {
+  "equivalent": "μπίχλα",
+  "literal": "bichla (gunk / grime)",
+  "synonyms": [
+   "αηδία",
+   "βρώμα",
+   "σιχαμάρα",
+   "λέρα"
+  ],
+  "note": "Used as an exclamation or noun describing extreme filth, bad hygiene, or revolting odors."
+ },
+ "rapt": {
+  "equivalent": "κατενθουσιασμένος",
+  "literal": "katenthousiasménos (lit. completely thrilled)",
+  "synonyms": [
+   "πετάει στα σύννεφα",
+   "μες στην τρελή χαρά",
+   "ενθουσιασμένος",
+   "πανευτυχής"
+  ],
+  "note": "Phrases like 'μες στην τρελή χαρά' are the natural colloquial way to describe being overjoyed."
+ },
+ "ratio": {
+  "equivalent": "τάπωμα",
+  "literal": "tapoma (capping / slamming shut)",
+  "synonyms": [
+   "τάπα",
+   "ξεφτίλισμα",
+   "κατάπωση",
+   "άκυρο"
+  ],
+  "note": "Borrowed from real-life retorts to indicate getting thoroughly put in your place or outvoted online."
+ },
+ "receipts": {
+  "equivalent": "αποδείξεις",
+  "literal": "apodeixeis (proofs / receipts)",
+  "synonyms": [
+   "ντοκουμέντα",
+   "στοιχεία",
+   "σκρινσοτς",
+   "γραπτά"
+  ],
+  "note": "Refers colloquially to screenshots and chat logs brought out to settle arguments or expose someone."
+ },
+ "reckon": {
+  "equivalent": "λέω",
+  "literal": "léo ('I say')",
+  "synonyms": [
+   "νομίζω",
+   "κόβω",
+   "το βλέπω"
+  ],
+  "note": "'Λέω να...' and 'κόβω ότι...' are casual Greek for 'I reckon'. Not 'ψήνω', which means to persuade."
+ },
+ "red-flag": {
+  "equivalent": "καμπανάκι",
+  "literal": "kabanaki (little bell / warning bell)",
+  "synonyms": [
+   "ύποπτο πράγμα",
+   "σήμα κινδύνου",
+   "ύποπτη συμπεριφορά",
+   "μακριά από αυτό"
+  ],
+  "note": "While Gen Z often uses the English loanword directly, 'καμπανάκι' is the standard colloquial metaphor for a warning sign in relationships or behavior."
+ },
+ "rellie": {
+  "equivalent": "σόι",
+  "literal": "sói (lit. extended family/kin)",
+  "synonyms": [
+   "συγγενολόι",
+   "δικοί μου",
+   "φαμίλια"
+  ],
+  "note": "'Σόι' captures the warm, chaotic, and expansive nature of Greek extended family gatherings."
+ },
+ "rent-free": {
+  "equivalent": "μου έχει καρφωθεί στο μυαλό",
+  "literal": "mou échei karfotheí sto myaló (lit. it has nailed itself in my mind)",
+  "synonyms": [
+   "μου κόλλησε",
+   "δεν μου φεύγει από το μυαλό",
+   "έφαγα κόλλημα"
+  ],
+  "note": "A very vivid colloquial expression for catchy songs, lingering insults, or obsessions that refuse to leave."
+ },
+ "ride-or-die": {
+  "equivalent": "αδερφός",
+  "literal": "aderfos (brother)",
+  "synonyms": [
+   "κολλητός",
+   "δικός μου άνθρωπος",
+   "πιστός σαν σκύλος",
+   "σπαθί"
+  ],
+  "note": "Used affectionately among close companions to describe unconditional loyalty and unbreakable bonds."
+ },
+ "rip-off": {
+  "equivalent": "πιάσιμο κώλου",
+  "literal": "piasimo kolou (a grabbing of the backside / being swindled)",
+  "synonyms": [
+   "κλεψιά",
+   "γδάρσιμο",
+   "ληστεία",
+   "μούφα"
+  ],
+  "note": "Mildly crude but ubiquitous street slang for being grossly overcharged or cheated financially."
+ },
+ "ripper": {
+  "equivalent": "τούμπανο",
+  "literal": "toúmbano (lit. drum)",
+  "synonyms": [
+   "τέλειο",
+   "γαμάτο",
+   "κορυφή",
+   "άπαιχτο"
+  ],
+  "note": "'Κορυφή' and 'άπαιχτο' serve as upbeat everyday slang for something top-tier or fantastic."
+ },
+ "rizz": {
+  "equivalent": "καμάκι",
+  "literal": "kamáki ('harpoon'; flirting game)",
+  "synonyms": [
+   "πέραση",
+   "γοητεία",
+   "μπρίο"
+  ],
+  "note": "'Καμάκι' is classic Greek slang for flirting skill."
+ },
+ "rug-rat": {
+  "equivalent": "μπόμπιρας",
+  "literal": "bómpiras (little toddler / rascal)",
+  "synonyms": [
+   "πιτσιρίκι",
+   "σπόρος",
+   "κουτσούβελο",
+   "διαβολάκος"
+  ],
+  "note": "A playful, affectionate term used for energetic little kids or toddlers, similar to 'little rascal'."
+ },
+ "salty": {
+  "equivalent": "ξενερωμένος",
+  "literal": "xeneromenos (sobered up / turned off / sour)",
+  "synonyms": [
+   "πικραμένος",
+   "στραβωμένος",
+   "τσατισμένος",
+   "ξινισμένος"
+  ],
+  "note": "Captures the petty resentment and sour attitude of someone who took an L or was teased."
+ },
+ "sanger": {
+  "equivalent": "σαντουιτσάκι",
+  "literal": "santouitsáki (little sandwich)",
+  "synonyms": [
+   "σάντουιτς",
+   "τοστάκι",
+   "ψωμάκι"
+  ],
+  "note": "Diminutives like 'σαντουιτσάκι' or 'τοστάκι' are beloved in casual Greek when grabbing a quick bite."
+ },
+ "scran": {
+  "equivalent": "μάσα",
+  "literal": "masa (chewing / grub)",
+  "synonyms": [
+   "μαμ",
+   "μάσαλο",
+   "φαΐ"
+  ],
+  "note": "Commonly used among friends when referring to satisfying, hearty chow or grabbing a bite."
+ },
+ "screw-up": {
+  "equivalent": "τα θαλασσώνω",
+  "literal": "ta thalassono (literally: to make things sea-like / to drown things in the sea)",
+  "synonyms": [
+   "τα κάνω μαντάρα",
+   "τα κάνω μπάχαλο",
+   "κάνω γκάφα",
+   "τα κάνω ρόιδο"
+  ],
+  "note": "Extremely common in everyday speech to describe blundering or ruining a situation, usually without being overly offensive."
+ },
+ "sending-me": {
+  "equivalent": "πεθαίνω",
+  "literal": "petheno (I am dying)",
+  "synonyms": [
+   "έκλαψα",
+   "λιώνω",
+   "έχω σκάσει στα γέλια",
+   "δεν αντέχω"
+  ],
+  "note": "Hyperbolic expressions of death or crying from laughter are the default way Greeks express uncontrollable amusement."
+ },
+ "servo": {
+  "equivalent": "βενζινάδικο",
+  "literal": "venzinádiko (gasoline place)",
+  "synonyms": [
+   "πρατήριο",
+   "βενζίνη",
+   "γκαράζ"
+  ],
+  "note": "Refers universally to the filling station and its mini-market, standard across Greek colloquial speech."
+ },
+ "shady": {
+  "equivalent": "ύποπτος",
+  "literal": "ypoptos (suspicious)",
+  "synonyms": [
+   "λαμόγιο",
+   "βρώμικος",
+   "σκοτεινός",
+   "κουτοπόνηρος"
+  ],
+  "note": "While 'ύποπτος' directly covers the suspicious angle, young Greeks frequently use 'λαμόγιο' to label untrustworthy people or say 'ρίχνει σπόντες' when someone is sneakily throwing shade."
+ },
+ "shambles": {
+  "equivalent": "μπάχαλο",
+  "literal": "bachalo (mess / uproar)",
+  "synonyms": [
+   "μπορδέλο",
+   "χάος",
+   "πανηγύρι"
+  ],
+  "note": "A very frequent colloquial term to describe absolute disorder, lack of organisation, or utter chaos."
+ },
+ "shattered": {
+  "equivalent": "πτώμα",
+  "literal": "ptoma (corpse)",
+  "synonyms": [
+   "κομμάτια",
+   "λιώμα",
+   "ξεθεωμένος"
+  ],
+  "note": "Saying 'είμαι πτώμα' (I am a corpse) is the go-to dramatic Greek way to say you are utterly exhausted."
+ },
+ "shell-be-right": {
+  "equivalent": "όλα καλά θα πάνε",
+  "literal": "óla kalá tha páne (all will go well)",
+  "synonyms": [
+   "θα στρώσει",
+   "δε βαριέσαι",
+   "δεν τρέχει τίποτα",
+   "χαλαρά"
+  ],
+  "note": "Captures the classic Mediterranean fatalism and relaxed optimism that everything sorts itself out eventually."
+ },
+ "shook": {
+  "equivalent": "έμεινα παγωτό",
+  "literal": "emeina pagoto (I remained ice cream)",
+  "synonyms": [
+   "κουφάθηκα",
+   "έπαθα πλάκα",
+   "έμεινα κάγκελο",
+   "έμεινα άφωνος"
+  ],
+  "note": "A beloved idiom expressing total disbelief, shock, or being stunned into immobility."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "λέμε τα δικά μας",
+  "literal": "leme ta dika mas (we are saying our own things)",
+  "synonyms": [
+   "τα λέμε",
+   "κουβεντιάζουμε",
+   "λέμε καμιά κουβέντα",
+   "σκοτώνουμε την ώρα"
+  ],
+  "note": "Standard idiomatic way to describe getting together simply to talk about life, gossip, and nothing in particular."
+ },
+ "shout": {
+  "equivalent": "κερνάω",
+  "literal": "kernáo (I treat / buy for others)",
+  "synonyms": [
+   "κεράσματα",
+   "κερασμένο",
+   "το κέρασμα"
+  ],
+  "note": "Hospitality and treating others to food or drinks ('κέρασμα') is a central, generous social ritual in Greek culture."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "είμαι στα πατώματα",
+  "literal": "eimai sta patomata (literally: I am on the floors)",
+  "synonyms": [
+   "έχω φάει ξενέρα",
+   "είμαι χώμα",
+   "μου κόπηκαν τα φτερά"
+  ],
+  "note": "Colloquially captures deep emotional deflation and disappointment, often after a personal loss or sports defeat."
+ },
+ "side-quest": {
+  "equivalent": "παράκαμψη",
+  "literal": "parakampsi (detour)",
+  "synonyms": [
+   "ξεστράτισμα",
+   "παράλληλη περιπέτεια",
+   "άκυρη αποστολή",
+   "λοξοδρόμηση"
+  ],
+  "note": "Refers affectionately to whimsical, totally unplanned micro-adventures that derail the original agenda."
+ },
+ "situationship": {
+  "equivalent": "φάση",
+  "literal": "fasi (phase / scene)",
+  "synonyms": [
+   "μπερδεμένη κατάσταση",
+   "κάτι ενδιάμεσο",
+   "φλου κατάσταση",
+   "χωρίς ταμπέλες"
+  ],
+  "note": "Saying 'έχουμε μια φάση' is the classic Greek way to describe seeing someone without defining the relationship."
+ },
+ "sketchy": {
+  "equivalent": "ύποπτος",
+  "literal": "ypoptos (suspicious)",
+  "synonyms": [
+   "μούφα",
+   "βρωμάει η δουλειά",
+   "σκοτεινός",
+   "περίεργος"
+  ],
+  "note": "Phrases like 'βρωμάει η δουλειά' (the deal stinks) or calling a place/person 'μούφα' convey untrustworthiness."
+ },
+ "skint": {
+  "equivalent": "άφραγκος",
+  "literal": "afragkos - without a franc / broke",
+  "synonyms": [
+   "πανί με πανί",
+   "ταπί",
+   "στον άσο",
+   "ρέστος"
+  ],
+  "note": "'Ταπί και ψύχραιμος' (broke and calm) or 'στον άσο' are cherished idiomatic ways Greeks describe being totally out of money."
+ },
+ "skive": {
+  "equivalent": "κάνω κοπάνα",
+  "literal": "kano kopana (literally: to make a truant/strike)",
+  "synonyms": [
+   "λουφάρω",
+   "την κοπανάω",
+   "κάνω λούφα"
+  ],
+  "note": "Widely used by students and workers alike to describe skipping obligations or slacking off."
+ },
+ "slam-dunk": {
+  "equivalent": "στο τσεπάκι",
+  "literal": "sto tsepáki (in the little pocket)",
+  "synonyms": [
+   "σιγουράκι",
+   "παιχνιδάκι",
+   "δεμένο γάιδαρο",
+   "βούτυρο στο ψωμί μου"
+  ],
+  "note": "Commonly used in the phrase «το 'χω στο τσεπάκι» (I have it in the bag) to convey absolute certainty of victory or success."
+ },
+ "slay": {
+  "equivalent": "κεντάς",
+  "literal": "kentás (lit. you are embroidering)",
+  "synonyms": [
+   "τα σπας",
+   "έσκισες",
+   "έγραψες"
+  ],
+  "note": "Derived from embroidery, 'κέντησες' or 'τα σπας' expresses complete mastery and stunning performance."
+ },
+ "smoko": {
+  "equivalent": "τσιγαροδιάλειμμα",
+  "literal": "tsigarodiálimma (lit. cigarette break)",
+  "synonyms": [
+   "διάλειμμα",
+   "ξεσκάσιμο",
+   "ανάσα",
+   "στάση"
+  ],
+  "note": "A very standard office and worksite term referring specifically to stepping out for a smoke or a brief breather."
+ },
+ "snag": {
+  "equivalent": "λουκανικάκι",
+  "literal": "loukanikáki (lit. little sausage)",
+  "synonyms": [
+   "λουκάνικο",
+   "χωριάτικο",
+   "σουβλάκι"
+  ],
+  "note": "The diminutive conveys warmth and appetite, especially when grilled at outdoor gatherings."
+ },
+ "snail-mail": {
+  "equivalent": "παραδοσιακό ταχυδρομείο",
+  "literal": "paradosiakó tachydromeío ('traditional post')",
+  "synonyms": [
+   "κλασικό ταχυδρομείο",
+   "ταχυδρομείο",
+   "ΕΛΤΑ"
+  ],
+  "note": "Greeks usually jokingly refer to the physical post by citing the national carrier ('ΕΛΤΑ') or specifying 'traditional' to contrast it with instant digital communication."
+ },
+ "sods-law": {
+  "equivalent": "νόμος του Μέρφυ",
+  "literal": "nomos tou Merfy (Murphy's law)",
+  "synonyms": [
+   "γκαντεμιά",
+   "γκίνια",
+   "στραβομάρα"
+  ],
+  "note": "While Murphy's law is the direct concept, Greeks often shout 'τι γκαντεμιά!' when everything goes wrong at once."
+ },
+ "sorted": {
+  "equivalent": "τακτοποιήθηκε",
+  "literal": "taktopoiíthike (lit. it has been put in order)",
+  "synonyms": [
+   "έκλεισε",
+   "κανονίστηκε",
+   "έγινε η δουλειά",
+   "όλα κομπλέ"
+  ],
+  "note": "Phrase variations like 'όλα κομπλέ' ('all complete/sorted') are routinely heard in daily conversation."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "τρικλοποδιά",
+  "literal": "triklopodia (literally: a trip/tripping someone)",
+  "synonyms": [
+   "μου χαλάει τη σούπα",
+   "βάζω εμπόδια",
+   "μου ανακατεύει την τράπουλα"
+  ],
+  "note": "Often used with verbs like βάζω (to put/cause) to indicate deliberate or accidental disruption of plans."
+ },
+ "spill-the-tea": {
+  "equivalent": "κελαηδάω",
+  "literal": "kelaïdao - to sing like a bird / to warble",
+  "synonyms": [
+   "ξερνάω τα πάντα",
+   "τα βγάζω στη φόρα",
+   "δίνω στεγνά"
+  ],
+  "note": "Used playfully or confrontationally to urge someone to stop holding back juicy gossip and tell all."
+ },
+ "spit-the-dummy": {
+  "equivalent": "τα πήρε στο κρανίο",
+  "literal": "ta píre sto kranío (lit. took it to the skull)",
+  "synonyms": [
+   "στράβωσε",
+   "έφαγε φρίκη",
+   "τα πήρε",
+   "έγινε μπαρούτι"
+  ],
+  "note": "'Στράβωσε' nicely mirrors the childish sulking aspect of throwing a petulant tantrum."
+ },
+ "spitballing": {
+  "equivalent": "πετάω ιδέες",
+  "literal": "petao idees (throwing ideas)",
+  "synonyms": [
+   "λέω ό,τι μου κατέβει",
+   "ρίχνω πράγματα στο τραπέζι",
+   "κουβέντα να γίνεται",
+   "δοκιμάζω ιδέες"
+  ],
+  "note": "Refers to brainstorming casually without expecting every suggestion to be viable or binding."
+ },
+ "splash-out": {
+  "equivalent": "ξηλώνομαι",
+  "literal": "xilonomai (to unpick/unravel oneself)",
+  "synonyms": [
+   "τα σκάω",
+   "ματώνω",
+   "τα χώνω"
+  ],
+  "note": "Used when spending a substantial amount of cash, either reluctantly or treat-wise, parting with your hard-earned euros."
+ },
+ "stan": {
+  "equivalent": "είμαι πορωμένος",
+  "literal": "eimai poromenos (to be obsessed / fired up)",
+  "synonyms": [
+   "λιώνω για",
+   "πεθαίνω για",
+   "φανατίζομαι",
+   "είμαι άρρωστος με"
+  ],
+  "note": "Expresses intense, devoted fandom or hyperfixation on a celebrity, team, or artist."
+ },
+ "stoked": {
+  "equivalent": "ψημένος",
+  "literal": "psimenos - baked / roasted",
+  "synonyms": [
+   "πορωμένος",
+   "στην τσίτα",
+   "φτιαγμένος"
+  ],
+  "note": "In modern Greek slang, being 'ψημένος' or 'πορωμένος' conveys high-energy anticipation or genuine enthusiasm for an event or plan."
+ },
+ "strewth": {
+  "equivalent": "πω πω",
+  "literal": "po po (exclamation of disbelief)",
+  "synonyms": [
+   "παναγία μου",
+   "αμάν",
+   "έλα ρε",
+   "τι λες τώρα"
+  ],
+  "note": "A common vocalized exclamation expressing sudden shock, astonishment, or dismay."
+ },
+ "strop": {
+  "equivalent": "μούτρα",
+  "literal": "moútra ('faces / sulk')",
+  "synonyms": [
+   "νεύρα",
+   "κρατάω μούτρα",
+   "κακή διάθεση"
+  ],
+  "note": "'Κρατάω μούτρα' means to sulk."
+ },
+ "stubby": {
+  "equivalent": "μπουκαλάκι",
+  "literal": "boukalaki (little bottle)",
+  "synonyms": [
+   "μπυρίτσα",
+   "τριαντατριάρα",
+   "μικρή μπύρα"
+  ],
+  "note": "'Τριαντατριάρα' specifically refers to the standard 330ml small beer bottle served in Greek tavernas and kiosks."
+ },
+ "sunnies": {
+  "equivalent": "γυαλάκια",
+  "literal": "yialákia (lit. little glasses)",
+  "synonyms": [
+   "γυαλιά",
+   "γυαλιά ηλίου"
+  ],
+  "note": "While 'γυαλιά ηλίου' is the formal term, dropping down to 'γυαλάκια' gives that familiar, casual tone."
+ },
+ "sus": {
+  "equivalent": "ύποπτος",
+  "literal": "ypoptos - suspicious",
+  "synonyms": [
+   "βρωμάει η δουλειά",
+   "παράξενος",
+   "σκοτεινός",
+   "μου φαίνεται περίεργο"
+  ],
+  "note": "Greeks frequently use the idiom 'βρωμάει η δουλειά' (the job stinks) or simply call someone 'ύποπτος' to capture shady vibes."
+ },
+ "swamped": {
+  "equivalent": "πήξαμε",
+  "literal": "píxame (lit. 'we curdled / congealed')",
+  "synonyms": [
+   "έχω πήξει",
+   "πνίγομαι στη δουλειά",
+   "έχω τρελαθεί",
+   "τα 'χω παίξει"
+  ],
+  "note": "Derived from the military slang for enduring grueling duties, 'πήζω' (to congeal) is the ubiquitous everyday Greek way to say you are buried in work."
+ },
+ "sweet": {
+  "equivalent": "τέλεια",
+  "literal": "téleia ('perfect')",
+  "synonyms": [
+   "μια χαρά",
+   "τζιτζί",
+   "τούμπανο",
+   "λουκούμι"
+  ],
+  "note": "A versatile and upbeat response to express satisfaction or enthusiastically acknowledge good news."
+ },
+ "swot": {
+  "equivalent": "φυτό",
+  "literal": "fytó ('plant')",
+  "synonyms": [
+   "σπασίκλας",
+   "διαβαστερός",
+   "κολλημένος με το διάβασμα"
+  ],
+  "note": "A 'φυτό' is a Greek student who does nothing but study."
+ },
+ "ta": {
+  "equivalent": "θενκς",
+  "literal": "thenks (thanks)",
+  "synonyms": [
+   "να 'σαι καλά",
+   "ευχαριστώ",
+   "μερσί"
+  ],
+  "note": "While 'ευχαριστώ' is standard, a quick 'θενκς' or the friendly 'να 'σαι καλά' serves the ultra-casual function of 'ta'."
+ },
+ "take-a-hike": {
+  "equivalent": "δρόμο",
+  "literal": "dromo (literally: road / hit the road)",
+  "synonyms": [
+   "πάρε δρόμο",
+   "τράβα",
+   "κουρέψου",
+   "ξεκουμπίσου"
+  ],
+  "note": "A blunt, dismissive command used in everyday informal Greek to sharply tell an annoying or unwanted person to go away."
+ },
+ "take-the-biscuit": {
+  "equivalent": "αυτό πάει πολύ",
+  "literal": "afto paei poly (literally: this goes too much)",
+  "synonyms": [
+   "ξεπερνάει κάθε όριο",
+   "παρατράβηξε το σκοινί",
+   "αυτό παραπάει"
+  ],
+  "note": "Expresses indignation or utter disbelief at someone's excessive cheek or unreasonable behaviour."
+ },
+ "take-the-l": {
+  "equivalent": "λούζομαι την ήττα",
+  "literal": "louzomai tin itta (I bathe in the defeat / I take the defeat)",
+  "synonyms": [
+   "έφαγα ήττα",
+   "το τρώω",
+   "πάω κουβά",
+   "πίνω το πικρό ποτήρι"
+  ],
+  "note": "'Έφαγα ήττα' or 'λούζομαι την ήττα' is the classic slang way to describe coping with a total failure or loss."
+ },
+ "taking-the-mick": {
+  "equivalent": "δουλεύω",
+  "literal": "doulevo - to work / to deceive casually",
+  "synonyms": [
+   "κάνω καζούρα",
+   "παίρνω στο ψιλό",
+   "τρολάρω"
+  ],
+  "note": "The idiom 'με δουλεύεις;' is the quintessential Greek phrase for asking if someone is pulling your leg or being absurd."
+ },
+ "telly": {
+  "equivalent": "χαζοκούτι",
+  "literal": "chazokouti (idiot box)",
+  "synonyms": [
+   "τιβί",
+   "κουτί",
+   "δέκτης"
+  ],
+  "note": "A playful, mildly derogatory everyday term for the television set and mindless watching."
+ },
+ "tenner": {
+  "equivalent": "δεκάρικο",
+  "literal": "dekáriko ('a tenner')",
+  "synonyms": [
+   "δεκάευρο",
+   "ένα δεκάρι",
+   "χαρτονόμισμα των δέκα"
+  ],
+  "note": "Greeks call the €10 note a 'δεκάρικο'."
+ },
+ "the-bomb": {
+  "equivalent": "μπόμπα",
+  "literal": "bómba ('bomb')",
+  "synonyms": [
+   "φωτιά",
+   "όλα τα λεφτά",
+   "γαμάτο",
+   "κορυφή"
+  ],
+  "note": "Widely used as an adjective or exclamation to praise high-quality food, objects, or experiences."
+ },
+ "the-full-monty": {
+  "equivalent": "όλο το πακέτο",
+  "literal": "olo to paketo (literally: the whole package)",
+  "synonyms": [
+   "κομπλέ",
+   "με όλα τα κομφόρ",
+   "φουλ"
+  ],
+  "note": "Frequently borrowed directly or expressed via everyday phrases to mean complete with every single feature or extra."
+ },
+ "the-ick": {
+  "equivalent": "ξενέρα",
+  "literal": "xenéra ('turn-off')",
+  "synonyms": [
+   "αποστροφή",
+   "σιχαμάρα",
+   "ξενέρωμα"
+  ],
+  "note": "Sudden loss of attraction."
+ },
+ "the-lurgy": {
+  "equivalent": "ίωση",
+  "literal": "iosi (viral infection)",
+  "synonyms": [
+   "κρύωμα",
+   "αρρώστια",
+   "συνάχι"
+  ],
+  "note": "While technically meaning a viral infection, Greeks routinely use it colloquially to dismiss any vague seasonal bug or cold."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "όλο το πακέτο",
+  "literal": "olo to paketo (the whole package)",
+  "synonyms": [
+   "τα πάντα όλα",
+   "με όλα τα κομφόρ",
+   "απ' όλα",
+   "όλο το σκηνικό"
+  ],
+  "note": "'Τα πάντα όλα' is an iconic modern Greek colloquialism popularized by sports commentators and everyday slang."
+ },
+ "thongs": {
+  "equivalent": "σαγιονάρες",
+  "literal": "sayionáres (from Japanese 'sayonara')",
+  "synonyms": [
+   "παντόφλες",
+   "διχάλες",
+   "σαγιονάρα"
+  ],
+  "note": "The universal term in Greece for flip-flops, an indispensable part of summer beach life."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "τα παίρνω στο κρανίο",
+  "literal": "ta pairno sto kranio (to take them into the skull / to lose one's temper)",
+  "synonyms": [
+   "φορτώνω",
+   "τα παίρνω",
+   "γίνομαι μπαρούτι",
+   "μου ανάβουν τα λαμπάκια"
+  ],
+  "note": "Expresses sudden, visible irritation or throwing a brief fit of anger over a minor frustration."
+ },
+ "tickety-boo": {
+  "equivalent": "όλα ρολόι",
+  "literal": "ola roloi (literally: everything [like a] clock)",
+  "synonyms": [
+   "όλα τζιτζί",
+   "όλα μέλι γάλα",
+   "όλα πρίμα"
+  ],
+  "note": "A very common everyday idiom denoting that things are running smoothly and according to plan."
+ },
+ "tl-dr": {
+  "equivalent": "με δυο λόγια",
+  "literal": "me dyo logia (in two words)",
+  "synonyms": [
+   "εν συντομία",
+   "στο ψητό",
+   "σούμα",
+   "περιληπτικά"
+  ],
+  "note": "Used to bypass waffle and jump straight to the executive summary or key takeaway."
+ },
+ "touch-grass": {
+  "equivalent": "βγες λίγο έξω",
+  "literal": "vges ligo exo - go outside a bit",
+  "synonyms": [
+   "ξεκόλλα από την οθόνη",
+   "πάρε λίγο αέρα",
+   "προσγειώσου"
+  ],
+  "note": "Direct calques like 'άγγιξε γρασίδι' exist among Gen-Z online, but 'βγες λίγο έξω να πάρεις αέρα' remains the most natural reprimand for chronically online obsessives."
+ },
+ "trackies": {
+  "equivalent": "φόρμα",
+  "literal": "forma (form/tracksuit)",
+  "synonyms": [
+   "φορμίτσα",
+   "παντελόνι φόρμας",
+   "αθλητικό"
+  ],
+  "note": "Standard everyday casual wear term used universally across Greece for sweatpants."
+ },
+ "tradie": {
+  "equivalent": "μάστορας",
+  "literal": "mástoras (lit. master craftsman/handyman)",
+  "synonyms": [
+   "τεχνίτης",
+   "τεχνικός",
+   "μαστοράκος"
+  ],
+  "note": "A respectful yet deeply affectionate colloquial term used both as a title and a form of address for any skilled tradesperson."
+ },
+ "twee": {
+  "equivalent": "γλυκανάλατος",
+  "literal": "glykanálatos ('sweet and unsalted')",
+  "synonyms": [
+   "μελό",
+   "κιτς",
+   "ζαχαρένιος"
+  ],
+  "note": "Means overly sweet or sentimental in a bland way."
+ },
+ "twenty-four-seven": {
+  "equivalent": "όλο το εικοσιτετράωρο",
+  "literal": "ólo to eikositetráoro (the entire 24-hour period)",
+  "synonyms": [
+   "συνέχεια",
+   "ασταμάτητα",
+   "μέρα νύχτα",
+   "όλη την ώρα"
+  ],
+  "note": "Emphasizes relentless, non-stop activity, often used exaggeratedly in everyday complaints."
+ },
+ "understood-the-assignment": {
+  "equivalent": "έπιασε το νόημα",
+  "literal": "epiaze to noima (caught the meaning)",
+  "synonyms": [
+   "ήξερε τι έκανε",
+   "έδωσε ακριβώς αυτό",
+   "το 'χει απόλυτα",
+   "τα 'κανε όλα σωστά"
+  ],
+  "note": "Refers to someone completely delivering on the expected vibe, aesthetic, or brief flawlessly."
+ },
+ "ute": {
+  "equivalent": "αγροτικό",
+  "literal": "agrotiko (agricultural vehicle)",
+  "synonyms": [
+   "καρότσα",
+   "πικ-απ",
+   "ημιφορτηγό"
+  ],
+  "note": "Originally referring to rural utility trucks, 'αγροτικό' is the ubiquitous term for any flatbed pickup."
+ },
+ "vibe-check": {
+  "equivalent": "κόβω κλίμα",
+  "literal": "kovo klima - to cut/gauge the climate",
+  "synonyms": [
+   "πιάνω τον παλμό",
+   "τσεκάρω τη φάση",
+   "διαβάζω την ατμόσφαιρα"
+  ],
+  "note": "'Τσεκάρω τη φάση' is particularly popular among young people to see if the overall mood or group energy feels right."
+ },
+ "vibes": {
+  "equivalent": "αύρα",
+  "literal": "ávra (aura / vibe)",
+  "synonyms": [
+   "κλίμα",
+   "ατμόσφαιρα",
+   "διάθεση",
+   "φάση"
+  ],
+  "note": "'Φάση' (phase/scene) is the ubiquitous youth slang for the general vibe or situation."
+ },
+ "waffle": {
+  "equivalent": "αερολογίες",
+  "literal": "aerologies (air-words / rambling nonsense)",
+  "synonyms": [
+   "παρλάτες",
+   "σάλτσες",
+   "μπαρούφες"
+  ],
+  "note": "Often phrased as 'βάζει πολλές σάλτσες' (adds too much sauce) or simply 'λέει αερολογίες' when someone talks endlessly without point."
+ },
+ "wally": {
+  "equivalent": "στόκος",
+  "literal": "stokos (putty / filler)",
+  "synonyms": [
+   "μπούφος",
+   "ούφο",
+   "χαζός"
+  ],
+  "note": "A mild, colloquial insult comparing someone's wits to wall filler or an airhead."
+ },
+ "wangle": {
+  "equivalent": "βρίσκω άκρη",
+  "literal": "vrísko ákri ('I find an edge / a way')",
+  "synonyms": [
+   "τα κανονίζω",
+   "το καταφέρνω με τα λόγια",
+   "μέσω κονέ"
+  ],
+  "note": "Getting something through clever persuasion or connections."
+ },
+ "whatever": {
+  "equivalent": "ό,τι να 'ναι",
+  "literal": "ó,ti na 'nai (whatever it may be)",
+  "synonyms": [
+   "στα κομμάτια",
+   "δεν με νοιάζει",
+   "όπως θες",
+   "έλα μωρέ"
+  ],
+  "note": "Commonly used dismissively to indicate that something makes no sense, or simply that you don't care."
+ },
+ "wind-someone-up": {
+  "equivalent": "δούλεμα",
+  "literal": "doylema (literally: working someone over)",
+  "synonyms": [
+   "τρολάρισμα",
+   "πείραγμα",
+   "ψάρωμα",
+   "καζούρα"
+  ],
+  "note": "Commonly used as a noun or verb ('δούλεψε με') when playfully tricking someone into believing nonsense."
+ },
+ "wingman": {
+  "equivalent": "αβανταδόρος",
+  "literal": "avantadóros ('shill' or 'booster')",
+  "synonyms": [
+   "τσιράκι",
+   "βοηθός",
+   "πλάτη"
+  ],
+  "note": "Originally from street vendor culture, it describes someone who sets up an assist or provides favorable buildup for a friend in social or romantic settings."
+ },
+ "wiped-out": {
+  "equivalent": "πτώμα",
+  "literal": "ptóma ('corpse')",
+  "synonyms": [
+   "λιώμα",
+   "κομμάτια",
+   "ξεθεωμένος",
+   "τα 'χω παίξει"
+  ],
+  "note": "Saying 'είμαι πτώμα' (I am a corpse) is the standard and extremely graphic Greek colloquialism for being dead tired."
+ },
+ "wonky": {
+  "equivalent": "στραβός",
+  "literal": "stravos (crooked / squint)",
+  "synonyms": [
+   "κουτσός",
+   "φάλτσος",
+   "χάρβαλο"
+  ],
+  "note": "Used for anything physically lopsided, unsteady, or malfunctioning in a wonky, haphazard fashion."
+ },
+ "woop-woop": {
+  "equivalent": "στου διαόλου τη μάνα",
+  "literal": "stou diaolou ti mana (at the devil's mother)",
+  "synonyms": [
+   "στην κολοπετεινίτσα",
+   "στην άκρη του κόσμου",
+   "στου βοδιού το κέρατο"
+  ],
+  "note": "Classic Greek idioms describing an absurdly remote or godforsaken location far from civil amenities."
+ },
+ "yall": {
+  "equivalent": "παιδιά",
+  "literal": "paidia (children / guys)",
+  "synonyms": [
+   "μάγκες",
+   "λαός",
+   "εσείς",
+   "παρεάκι"
+  ],
+  "note": "'Παιδιά' is the universal, natural way Greeks address any group regardless of the members' actual age."
+ },
+ "yeah-nah": {
+  "equivalent": "ναι μεν αλλά",
+  "literal": "ne men allá (lit. yes indeed, but)",
+  "synonyms": [
+   "άσε καλύτερα",
+   "μπα",
+   "όχι ακριβώς",
+   "ναι, αλλά όχι"
+  ],
+  "note": "Greeks often soften a polite refusal by briefly acknowledging the thought before declining with 'μπα' or 'άσε καλύτερα'."
+ }
+}

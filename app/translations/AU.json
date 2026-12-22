@@ -1,0 +1,2993 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "two a penny",
+  "literal": "Extremely common",
+  "synonyms": [
+   "ten a penny",
+   "common as",
+   "everywhere"
+  ],
+  "note": "Since Australia doesn't use dimes, locals might also say \"common as muck\" instead."
+ },
+ "a-doddle": {
+  "equivalent": "a breeze",
+  "literal": "Something very easy",
+  "synonyms": [
+   "a cinch",
+   "easy peasy",
+   "piece of piss"
+  ],
+  "note": "Used to describe any task that requires very little effort to complete."
+ },
+ "ace": {
+  "equivalent": "nail",
+  "literal": "To succeed brilliantly",
+  "synonyms": [
+   "smash",
+   "ace",
+   "fly through"
+  ],
+  "note": "Aussies love to say they \"nailed\" an exam or \"smashed\" an interview."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "all chin",
+  "literal": "all talk with no action",
+  "synonyms": [
+   "big noter",
+   "skite",
+   "gasbag"
+  ],
+  "note": "A big noter is someone who loves to brag at the pub but never follows through."
+ },
+ "all-nighter": {
+  "equivalent": "pulling an all-nighter",
+  "literal": "Staying awake all night to work",
+  "synonyms": [
+   "all-nighter",
+   "pulling a burner",
+   "latey"
+  ],
+  "note": "University students across Australia use this universally when deadlines loom."
+ },
+ "ankle-biter": {
+  "equivalent": "rugrat",
+  "synonyms": [
+   "midget",
+   "kiddo",
+   "tacker"
+  ],
+  "note": "Often used with fond exasperation by Aussie parents."
+ },
+ "arvo": {
+  "equivalent": "arvo",
+  "literal": "afternoon",
+  "synonyms": [
+   "smoko",
+   "brekkie",
+   "barbie"
+  ],
+  "note": "This is a quintessential Aussie abbreviation used constantly in casual settings."
+ },
+ "ate": {
+  "equivalent": "nailed it",
+  "synonyms": [
+   "crushed it",
+   "slayed",
+   "killed it"
+  ],
+  "note": "Aussie slang often uses direct action verbs to praise a successful effort or great outfit."
+ },
+ "aura": {
+  "equivalent": "vibe",
+  "literal": "the overall energy or presence someone gives off",
+  "synonyms": [
+   "presence",
+   "mojo",
+   "mana"
+  ],
+  "note": "While Gen Z uses aura points, older Aussies just talk about someone having a good or dodgy vibe."
+ },
+ "avo": {
+  "equivalent": "avo",
+  "synonyms": [
+   "avocado",
+   "smashed avo",
+   "avos"
+  ],
+  "note": "Australians say 'avo' everywhere, famously 'smashed avo' on toast."
+ },
+ "bail": {
+  "equivalent": "shoot through",
+  "synonyms": [
+   "piss off",
+   "bail",
+   "head off"
+  ],
+  "note": "'Shoot through' means leave or take off in Australia."
+ },
+ "ballpark-figure": {
+  "equivalent": "rough estimate",
+  "literal": "An approximate number",
+  "synonyms": [
+   "guesstimate",
+   "ballpark",
+   "rough guess"
+  ],
+  "note": "Used when an exact number isn't known but you need a general idea."
+ },
+ "banter": {
+  "equivalent": "chiacking",
+  "literal": "Aussie slang for teasing",
+  "synonyms": [
+   "skiting",
+   "taking the piss",
+   "ribbing"
+  ],
+  "note": "This term is commonly used among mates to describe playful teasing and giving each other a hard time."
+ },
+ "barbie": {
+  "equivalent": "barbie",
+  "literal": "Barbecue",
+  "synonyms": [
+   "barbecue",
+   "bbq",
+   "cookout"
+  ],
+  "note": "The quintessential Australian social gathering, traditionally featuring snags on the grill."
+ },
+ "bare": {
+  "equivalent": "heaps",
+  "literal": "a large quantity",
+  "synonyms": [
+   "loads",
+   "oodles",
+   "bags"
+  ],
+  "note": "Aussies use heaps all the time instead of very or a lot."
+ },
+ "basic": {
+  "equivalent": "vanilla",
+  "synonyms": [
+   "mainstream",
+   "cookie-cutter",
+   "plain"
+  ],
+  "note": "Describes someone who blindly follows popular trends without any unique flair."
+ },
+ "beat": {
+  "equivalent": "knackered",
+  "synonyms": [
+   "shattered",
+   "zonked",
+   "dead on your feet"
+  ],
+  "note": "Extremely common expression for utter physical exhaustion after a long day."
+ },
+ "bet": {
+  "equivalent": "too right",
+  "literal": "absolute agreement",
+  "synonyms": [
+   "righto",
+   "for sure",
+   "dead set"
+  ],
+  "note": "Used instantly to show total agreement or enthusiasm."
+ },
+ "bevvy": {
+  "equivalent": "cold one",
+  "synonyms": [
+   "tinnie",
+   "coldie",
+   "schooner"
+  ],
+  "note": "'Coldie' and 'tinnie' are Aussie for a beer."
+ },
+ "big-whoop": {
+  "equivalent": "big deal",
+  "synonyms": [
+   "whoop-de-doo",
+   "who cares",
+   "so what"
+  ],
+  "note": "Sarcastic Aussie reply to something unimpressive."
+ },
+ "bikkie": {
+  "equivalent": "bikkie",
+  "literal": "abbreviation for biscuit",
+  "synonyms": [
+   "biscuit",
+   "cookie"
+  ],
+  "note": "Aussies use 'bikkie' for sweet biscuits, and the phrase 'cost a bikkie' means something is expensive."
+ },
+ "bite-the-bullet": {
+  "equivalent": "suck it up",
+  "literal": "tolerate hardship",
+  "synonyms": [
+   "pull your head in",
+   "get stuck in",
+   "crack on"
+  ],
+  "note": "Australians often prefer a blunt nudge to just get on with the task."
+ },
+ "bits-and-bobs": {
+  "equivalent": "bits and pieces",
+  "literal": "small miscellaneous items",
+  "synonyms": [
+   "odds and ends",
+   "sundries",
+   "stuff"
+  ],
+  "note": "A casual way to refer to a random collection of small things lying around."
+ },
+ "blimey": {
+  "equivalent": "crikey",
+  "synonyms": [
+   "strewth",
+   "stone the crows",
+   "geez"
+  ],
+  "note": "'Crikey' and 'strewth' are classic Aussie surprise words."
+ },
+ "bloke": {
+  "equivalent": "bloke",
+  "literal": "An everyday man",
+  "synonyms": [
+   "chap",
+   "fellow",
+   "guy"
+  ],
+  "note": "A classic term for an ordinary man, deeply embedded in traditional Aussie culture."
+ },
+ "bludger": {
+  "equivalent": "bludger",
+  "synonyms": [
+   "slacker",
+   "cruiser",
+   "freeloader",
+   "loaf"
+  ],
+  "note": "Calling someone a bludger is a classic Aussie way to accuse them of not pulling their weight."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "she'll be right",
+  "synonyms": [
+   "too easy",
+   "done and dusted",
+   "beauty"
+  ],
+  "note": "She'll be right is the ultimate Australian phrase for assuring everything will work out fine."
+ },
+ "bodge": {
+  "equivalent": "jury-rig",
+  "literal": "to put together makeshift repairs",
+  "synonyms": [
+   "patch up",
+   "cobble together",
+   "make do"
+  ],
+  "note": "Often used when someone fixes a broken fence or car with duct tape and hope."
+ },
+ "bonkers": {
+  "equivalent": "mad as a cut snake",
+  "synonyms": [
+   "off your rocker",
+   "nuts",
+   "troppo"
+  ],
+  "note": "'Mad as a cut snake' is Aussie for crazy. Not 'cactus', which means broken."
+ },
+ "bottle-o": {
+  "equivalent": "bottle-o",
+  "literal": "Bottle shop",
+  "synonyms": [
+   "bottlo",
+   "bottle shop",
+   "liquor store"
+  ],
+  "note": "The essential weekend destination for picking up cold drinks before heading to a mate's place."
+ },
+ "bougie": {
+  "equivalent": "flash",
+  "literal": "Showy or expensive",
+  "synonyms": [
+   "swanky",
+   " posh",
+   "ritzy"
+  ],
+  "note": "Used to describe things or people that are high-end or overly fancy."
+ },
+ "brain-rot": {
+  "equivalent": "cooked brain",
+  "literal": "mental fatigue from too much mindless internet scrolling",
+  "synonyms": [
+   "fried",
+   "cooked",
+   "mushy brain"
+  ],
+  "note": "Aussies love the word cooked to describe someone whose brain is fried from technology or late nights."
+ },
+ "break-a-leg": {
+  "equivalent": "chookas",
+  "literal": "theatrical good luck wish",
+  "synonyms": [
+   "good on ya",
+   "break a leg",
+   "all the best"
+  ],
+  "note": "Chookas is the traditional Aussie stage shout before curtain-up."
+ },
+ "brekkie": {
+  "equivalent": "brekkie",
+  "synonyms": [
+   "breakfast",
+   "brekky",
+   "a fry-up"
+  ],
+  "note": "Everyday Australian for breakfast."
+ },
+ "brew": {
+  "equivalent": "cuppa",
+  "literal": "A cup of tea",
+  "synonyms": [
+   "cuppa tea",
+   "hot one",
+   "brew"
+  ],
+  "note": "A nice hot cuppa solves just about any drama in an Aussie household."
+ },
+ "broke": {
+  "equivalent": "skint",
+  "literal": "having no money",
+  "synonyms": [
+   "flat broke",
+   "struggle street",
+   "without a brass razoo"
+  ],
+  "note": "An everyday expression for when your bank account has hit rock bottom."
+ },
+ "brolly": {
+  "equivalent": "brolly",
+  "literal": "Umbrella",
+  "synonyms": [
+   "umbrella",
+   "rain shelter"
+  ],
+  "note": "Though a British import, 'brolly' is universally understood across Australia for a wet-weather shield."
+ },
+ "brownie-points": {
+  "equivalent": "brownie points",
+  "literal": "Favour earned with authority figures",
+  "synonyms": [
+   "merit",
+   "good graces",
+   " brownie points"
+  ],
+  "note": "A borrowed term widely understood in Australian workplaces and relationships."
+ },
+ "buck": {
+  "equivalent": "dollar",
+  "literal": "a dollar coin or note",
+  "synonyms": [
+   "smacker",
+   "buck",
+   "dollar coin"
+  ],
+  "note": "While traditionally American, 'bucks' is frequently used in casual Australian pricing talk."
+ },
+ "bucket-list": {
+  "equivalent": "bucket list",
+  "synonyms": [
+   "life goals",
+   "must-do list",
+   "dream list"
+  ],
+  "note": "Australians use 'bucket list' as is."
+ },
+ "bummed": {
+  "equivalent": "gutted",
+  "literal": "Extremely disappointed.",
+  "synonyms": [
+   "stuffed",
+   " cut up",
+   " down in the dumps"
+  ],
+  "note": "Gutted is the quintessential Australian and British way to express deep disappointment."
+ },
+ "bummer": {
+  "equivalent": "bit rough",
+  "synonyms": [
+   "bummer",
+   "stiff cheddar",
+   "that's a shame"
+  ],
+  "note": "'Stiff cheddar' and 'bit rough' are Aussie sympathy for bad luck."
+ },
+ "bussin": {
+  "equivalent": "unreal",
+  "synonyms": [
+   "goes hard",
+   "ripper feed",
+   "bloody delicious"
+  ],
+  "note": "Australians call great food 'unreal' or 'a ripper feed'."
+ },
+ "butty": {
+  "equivalent": "sanga",
+  "synonyms": [
+   "sanger",
+   "sambo",
+   "roll"
+  ],
+  "note": "'Sanga' and 'sanger' are Aussie for sandwich."
+ },
+ "buzzkill": {
+  "equivalent": "wet blanket",
+  "synonyms": [
+   "killjoy",
+   "party pooper",
+   "downer"
+  ],
+  "note": "Used to describe someone who ruins the good vibes at a gathering."
+ },
+ "call-shotgun": {
+  "equivalent": "call shotgun",
+  "literal": "Claiming the front seat",
+  "synonyms": [
+   "front seat",
+   "shotgun",
+   "riding shotgun"
+  ],
+  "note": "The universal rule for claiming the front passenger seat by shouting it out first."
+ },
+ "cark-it": {
+  "equivalent": "cark it",
+  "synonyms": [
+   "kick the bucket",
+   "croak",
+   "give up the ghost",
+   "bite the dust"
+  ],
+  "note": "Used just as easily for a dying car battery as it is for a deceased pet."
+ },
+ "cash-cow": {
+  "equivalent": "cash cow",
+  "literal": "A reliable profit generator",
+  "synonyms": [
+   "moneymaker",
+   "milker",
+   "cash cow"
+  ],
+  "note": "Standard business slang used just as frequently in Australian corporate environments."
+ },
+ "caught-in-4k": {
+  "equivalent": "bang to rights",
+  "literal": "caught red-handed with undeniable proof",
+  "synonyms": [
+   "caught red-handed",
+   "dead to rights",
+   "busted cold"
+  ],
+  "note": "A classic Aussie twist on being caught in the act without any way to deny it."
+ },
+ "cheeky": {
+  "equivalent": "cheeky",
+  "literal": "saucy or playful",
+  "synonyms": [
+   "mischievous",
+   "saucy",
+   "larrikin"
+  ],
+  "note": "Often used Down Under to describe a sneaky pint or a playful prank."
+ },
+ "cheerio": {
+  "equivalent": "seeya",
+  "literal": "see you later",
+  "synonyms": [
+   "catch ya",
+   "later",
+   "hoo roo"
+  ],
+  "note": "Cheerio is a bit dated in Australia, replaced by much punchier farewells."
+ },
+ "cheesed-off": {
+  "equivalent": "pissed off",
+  "synonyms": [
+   "fed up",
+   "done with",
+   "stuffed"
+  ],
+  "note": "Pissed off is universally understood and very common in casual Aussie speech."
+ },
+ "cheesy": {
+  "equivalent": "corny",
+  "literal": "Overly sentimental or tacky",
+  "synonyms": [
+   "cringe",
+   "cheesy",
+   "daggy"
+  ],
+  "note": "While \"cheesy\" is understood, Australians often prefer \"daggy\" to describe something uncool or awkwardly unstylish."
+ },
+ "chefs-kiss": {
+  "equivalent": "spot on",
+  "literal": "absolute perfection",
+  "synonyms": [
+   "ripper",
+   "beauty",
+   "absolute pearler"
+  ],
+  "note": "When something is top-tier or flawless, calling it a ripper or spot on hits the right Aussie note."
+ },
+ "cheugy": {
+  "equivalent": "cringe",
+  "literal": "out of touch or overly basic",
+  "synonyms": [
+   "daggy",
+   "try-hard",
+   "basic"
+  ],
+  "note": "Describes anything that tries a bit too hard to be trendy and misses the mark."
+ },
+ "chill": {
+  "equivalent": "cruisy",
+  "synonyms": [
+   "laid-back",
+   "bludger",
+   "mellow"
+  ],
+  "note": "Captures the quintessential relaxed Australian attitude toward life."
+ },
+ "chill-out": {
+  "equivalent": "bludge",
+  "literal": "to relax and avoid effort",
+  "synonyms": [
+   "kick back",
+   "take five",
+   "cruising"
+  ],
+  "note": "A classic Aussie term for taking it easy and enjoying downtime."
+ },
+ "chinwag": {
+  "equivalent": "yarn",
+  "synonyms": [
+   "chat",
+   "chinwag",
+   "natter"
+  ],
+  "note": "'A yarn' is Aussie for a chat."
+ },
+ "chock-a-block": {
+  "equivalent": "chockers",
+  "literal": "Packed full",
+  "synonyms": [
+   "packed to the rafters",
+   "jam-packed",
+   "rammed"
+  ],
+  "note": "Extremely common in everyday Aussie conversation to describe crowded places or full spaces."
+ },
+ "chockers": {
+  "equivalent": "chockers",
+  "literal": "completely full",
+  "synonyms": [
+   "packed",
+   "jam-packed",
+   "rammed",
+   "full up"
+  ],
+  "note": "Often used when describing traffic, parking lots, or venues that are at maximum capacity."
+ },
+ "chook": {
+  "equivalent": "chook",
+  "literal": "a chicken",
+  "synonyms": [
+   "chicken",
+   "bird",
+   "hen"
+  ],
+  "note": "You will hear 'chook' both on farms and when buying a roasted bird at the supermarket."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "chuck a sickie",
+  "synonyms": [
+   "pull a sickie",
+   "take a mental health day",
+   "skip work",
+   "wag"
+  ],
+  "note": "A beloved Aussie tradition when the weather is too good to spend indoors."
+ },
+ "chuffed": {
+  "equivalent": " stoked",
+  "literal": "very pleased",
+  "synonyms": [
+   "pleased as Punch",
+   "over the moon",
+   "wrapt"
+  ],
+  "note": "Stoked is the go-to Aussie word for being genuinely thrilled."
+ },
+ "chump-change": {
+  "equivalent": "peanuts",
+  "literal": "A very small amount of money",
+  "synonyms": [
+   "chicken feed",
+   "small change",
+   "sweet fuck-all"
+  ],
+  "note": "Aussies love calling a tiny sum \"peanuts\" or \"chicken feed\"."
+ },
+ "clap-back": {
+  "equivalent": "fire back",
+  "synonyms": [
+   "give it back",
+   "have a go back",
+   "bite back"
+  ],
+  "note": "Aussie for hitting back with a sharp reply."
+ },
+ "cool-beans": {
+  "equivalent": "beauty",
+  "synonyms": [
+   "ripper",
+   "sweet as",
+   "bonzer"
+  ],
+  "note": "An enthusiastic way to express approval or that everything is sorted."
+ },
+ "cop-out": {
+  "equivalent": "pike out",
+  "synonyms": [
+   "squib it",
+   "chicken out",
+   "cop-out"
+  ],
+  "note": "'Pike out' and 'squib it' mean back out of something in Australia."
+ },
+ "couch-potato": {
+  "equivalent": "couch potato",
+  "synonyms": [
+   "bludger",
+   "vegging out",
+   "lounge lizard"
+  ],
+  "note": "Australians use 'couch potato' as is."
+ },
+ "cozzie": {
+  "equivalent": "cozzie",
+  "synonyms": [
+   "togs",
+   "bathers",
+   "swimmers"
+  ],
+  "note": "Which one you use often depends entirely on which state or territory you grew up in."
+ },
+ "cracking": {
+  "equivalent": "ripper",
+  "literal": "Remarkably good",
+  "synonyms": [
+   "beauty",
+   "cracker",
+   "bonzer"
+  ],
+  "note": "Instead of cracking, an Aussie will proudly declare something to be an absolute 'ripper'."
+ },
+ "cram": {
+  "equivalent": "cram",
+  "literal": "to study frantically at the last minute",
+  "synonyms": [
+   "pull an all-nighter",
+   "burn the midnight oil",
+   "jam study"
+  ],
+  "note": "The universal student ritual of last-minute revision."
+ },
+ "crash": {
+  "equivalent": "pass out",
+  "synonyms": [
+   "kip",
+   "hit the hay",
+   "doona day"
+  ],
+  "note": "Frequently used after a big day at the beach or a heavy pub session."
+ },
+ "cream-crackered": {
+  "equivalent": "knackered",
+  "synonyms": [
+   "shattered",
+   "exhausted",
+   "done for"
+  ],
+  "note": "Used widely by Aussies to describe extreme physical fatigue after a long shift."
+ },
+ "cringe": {
+  "equivalent": "cringe",
+  "literal": "secondhand embarrassment",
+  "synonyms": [
+   "awkward",
+   "embarrassing",
+   "painful"
+  ],
+  "note": "Used universally by Aussies to describe anything deeply uncool."
+ },
+ "crook": {
+  "equivalent": "crook",
+  "synonyms": [
+   " crook as Rookwood",
+   " unwell",
+   " off-colour",
+   " under the weather"
+  ],
+  "note": "If you are feeling crook, it is time to stay home and watch daytime television."
+ },
+ "crunch-time": {
+  "equivalent": "crunch time",
+  "literal": "The critical final period",
+  "synonyms": [
+   "squeaky bum time",
+   "the business end",
+   "crunch time"
+  ],
+  "note": "Footy fans and workers alike use this to describe the ultimate moment of pressure."
+ },
+ "cuppa": {
+  "equivalent": "cuppa",
+  "literal": "A cup of tea",
+  "synonyms": [
+   "cup of tea",
+   "brew",
+   "cuppa tea"
+  ],
+  "note": "A comforting Aussie staple offered to guests the moment they walk through the door."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "get to the point",
+  "literal": "Skip the preamble",
+  "synonyms": [
+   "spit it out",
+   "stop beating around the bush",
+   "get down to brass tacks"
+  ],
+  "note": "Aussie mates usually appreciate straight shooters who don't muck around with long stories."
+ },
+ "daggy": {
+  "equivalent": "daggy",
+  "literal": "uncool or unstylish",
+  "synonyms": [
+   "nuff",
+   "uncool",
+   "geeky",
+   "nerdy"
+  ],
+  "note": "Being a 'dag' is often a term of endearment rather than a harsh insult."
+ },
+ "deadset": {
+  "equivalent": "deadset",
+  "literal": "truly or absolutely",
+  "synonyms": [
+   "fair dinkum",
+   "truely",
+   "for real",
+   "genuinely"
+  ],
+  "note": "Used both as an intensifier and as a question to express genuine surprise."
+ },
+ "debbie-downer": {
+  "equivalent": "wet blanket",
+  "literal": "Someone who ruins the fun.",
+  "synonyms": [
+   "joykill",
+   "party pooper",
+   "miserable bugger"
+  ],
+  "note": "Aussie slang prefers traditional colourful insults over specific American name-references."
+ },
+ "delulu": {
+  "equivalent": "delulu",
+  "literal": "Delusional in a fun way.",
+  "synonyms": [
+   "dreaming",
+   "way off track",
+   "cooked"
+  ],
+  "note": "Often paired with the uniquely Aussie term 'cooked' to describe someone wildly unrealistic."
+ },
+ "devo": {
+  "equivalent": "devo",
+  "synonyms": [
+   "gutted",
+   "bummed",
+   "shattered",
+   "crestfallen"
+  ],
+  "note": "Used when things do not go your way, from missing a footy match to losing your wallet."
+ },
+ "dibs": {
+  "equivalent": "bags",
+  "literal": "Claiming an item first",
+  "synonyms": [
+   "bags I",
+   "call dibs",
+   "mine"
+  ],
+  "note": "Kids and adults alike yell 'bags' to claim the front seat of a car or the last slice of pizza."
+ },
+ "diss": {
+  "equivalent": "bag",
+  "literal": "To insult or speak ill of",
+  "synonyms": [
+   "slag",
+   "put down",
+   "hammer"
+  ],
+  "note": "Aussies traditionally prefer \"bagging\" someone rather than \"dissing\" them."
+ },
+ "dodgy": {
+  "equivalent": "dodgy",
+  "literal": "suspicious or unreliable",
+  "synonyms": [
+   "shifty",
+   "fishy",
+   "suss"
+  ],
+  "note": "Suss is a very common Aussie shorthand for anything that looks untrustworthy."
+ },
+ "dogs-dinner": {
+  "equivalent": "dog's breakfast",
+  "synonyms": [
+   "mess",
+   "shambles",
+   "pear-shaped"
+  ],
+  "note": "Used to describe a situation that is completely disorganized or botched."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "literal": "obsessive bad news reading",
+  "synonyms": [
+   "scroll fatigue",
+   "doom-surfing",
+   "phone zombie"
+  ],
+  "note": "A modern digital habit recognized just as easily in Australia as anywhere else."
+ },
+ "doona": {
+  "equivalent": "doona",
+  "literal": "a duvet or quilt",
+  "synonyms": [
+   "quilt",
+   "duvet",
+   "blanket"
+  ],
+  "note": "Australians generally prefer 'doona' over the British 'duvet' or American 'comforter'."
+ },
+ "dope": {
+  "equivalent": "sick",
+  "synonyms": [
+   "rad",
+   "Choice",
+   "ace"
+  ],
+  "note": "Used to describe something exceptionally cool or high quality."
+ },
+ "drongo": {
+  "equivalent": "drongo",
+  "literal": "a silly or foolish person",
+  "synonyms": [
+   "galah",
+   "muppet",
+   "galah",
+   "plonker"
+  ],
+  "note": "A classic, harmless Aussie insult named after an unlucky racehorse from the 1920s."
+ },
+ "drop-the-ball": {
+  "equivalent": "stuff it up",
+  "synonyms": [
+   "muck it up",
+   "cock it up",
+   "drop the ball"
+  ],
+  "note": "'Stuff it up' is everyday Aussie for making a mess of something."
+ },
+ "dude": {
+  "equivalent": "mate",
+  "synonyms": [
+   "bloke",
+   "fella",
+   "legend"
+  ],
+  "note": "The universal Aussie address for friends, strangers, and everyone in between."
+ },
+ "dumpster-fire": {
+  "equivalent": "dog's breakfast",
+  "synonyms": [
+   "dog's dinner",
+   "clusterfuck",
+   "trainwreck",
+   "shambles"
+  ],
+  "note": "Aussie slang loves culinary metaphors to describe total chaos."
+ },
+ "dunny": {
+  "equivalent": "dunny",
+  "synonyms": [
+   "loo",
+   "bog",
+   "crapper",
+   "lavatory"
+  ],
+  "note": "Every historic Aussie pub has a dunny out the back near the beer garden."
+ },
+ "earbashing": {
+  "equivalent": "earbashing",
+  "synonyms": [
+   "nagging",
+   "yarning",
+   "gobbing off",
+   "jawing"
+  ],
+  "note": "If someone corners you at a barbecue, expect a solid earbashing about local politics."
+ },
+ "easy-peasy": {
+  "equivalent": "easy as",
+  "synonyms": [
+   "piece of piss",
+   "breeze",
+   "no worries"
+  ],
+  "note": "Australians love to shorten phrases, and this one is often capped off with 'pièce of piss'."
+ },
+ "ends": {
+  "equivalent": "stomping ground",
+  "literal": "local neighbourhood",
+  "synonyms": [
+   "hood",
+   "manor",
+   "local area"
+  ],
+  "note": "Refers to the specific suburb or area where you grew up or hang out."
+ },
+ "era": {
+  "equivalent": "phase",
+  "literal": "a temporary period or focus in one's life",
+  "synonyms": [
+   "chapter",
+   "mood",
+   "trip"
+  ],
+  "note": "Aussies often casually drop that they are having a particular phase or moment when trying out a new lifestyle or vibe."
+ },
+ "esky": {
+  "equivalent": "esky",
+  "literal": "brand name used generically for a cooler",
+  "synonyms": [
+   "cooler",
+   "chilly bin",
+   "ice box"
+  ],
+  "note": "An essential piece of gear for any Australian beach trip or backyard barbecue."
+ },
+ "extra": {
+  "equivalent": "doing the most",
+  "synonyms": [
+   " dramatic",
+   "over the top",
+   "showy"
+  ],
+  "note": "Used to call out someone whose behavior or outfit is unnecessarily exaggerated."
+ },
+ "faff-around": {
+  "equivalent": "muck around",
+  "literal": "waste time playfully",
+  "synonyms": [
+   "mess about",
+   "tarry",
+   "piddle about"
+  ],
+  "note": "Mucking around is the preferred Aussie way to describe unproductive dawdling."
+ },
+ "fair-dinkum": {
+  "equivalent": "fair dinkum",
+  "literal": "genuine and true",
+  "synonyms": [
+   "struth",
+   "true blue",
+   "dinkum"
+  ],
+  "note": "The ultimate test of authenticity in traditional Australian slang."
+ },
+ "fair-go": {
+  "equivalent": "fair go",
+  "literal": "an equitable opportunity",
+  "synonyms": [
+   "a fair shake",
+   "a decent go",
+   "a proper look-in"
+  ],
+  "note": "It is an essential Aussie plea for justice and a reasonable chance for everyone."
+ },
+ "fam": {
+  "equivalent": "mate",
+  "literal": "a close friend or companion",
+  "synonyms": [
+   "bloke",
+   "cobber",
+   "legend"
+  ],
+  "note": "Mate is the ultimate Australian term of address for friends and strangers alike."
+ },
+ "fender-bender": {
+  "equivalent": "bingle",
+  "synonyms": [
+   "stoush",
+   "prang",
+   "minor prang"
+  ],
+  "note": "A uniquely Australian term for a minor fender-bender."
+ },
+ "finna": {
+  "equivalent": "gonna",
+  "literal": "About to do something.",
+  "synonyms": [
+   "about to",
+   "right on the verge",
+   "set to"
+  ],
+  "note": "Aussies use standard shortening like 'gonna' rather than the American Southern 'finna'."
+ },
+ "fit": {
+  "equivalent": "hottie",
+  "synonyms": [
+   "fox",
+   "stunner",
+   "good-looking"
+  ],
+  "note": "Used to describe someone who is exceptionally attractive, replacing the British version."
+ },
+ "fixer-upper": {
+  "equivalent": "handyman's special",
+  "synonyms": [
+   "renovator's delight",
+   "tear-down",
+   "project home"
+  ],
+  "note": "Often used in real estate listings to attract optimistic buyers."
+ },
+ "flake": {
+  "equivalent": "pike",
+  "synonyms": [
+   "pike out",
+   "bail",
+   "no-show"
+  ],
+  "note": "A 'piker' is someone who cancels plans in Australia."
+ },
+ "flat-out": {
+  "equivalent": "flat out",
+  "literal": "moving at maximum speed",
+  "synonyms": [
+   "flat out like a lizard drinking",
+   "going hard",
+   "run off your feet"
+  ],
+  "note": "Used universally in Australia to describe being frantically busy."
+ },
+ "flex": {
+  "equivalent": "skite",
+  "synonyms": [
+   "big-note yourself",
+   "show off",
+   "carry on"
+  ],
+  "note": "'Skite' and 'big-note yourself' mean brag in Australia."
+ },
+ "fomo": {
+  "equivalent": "FOMO",
+  "literal": "Fear of missing out.",
+  "synonyms": [
+   "left out",
+   "missing the sesh",
+   "feeling excluded"
+  ],
+  "note": "Widely used among younger Australians, especially regarding weekend social events."
+ },
+ "footy": {
+  "equivalent": "footy",
+  "literal": "football",
+  "synonyms": [
+   "rugby",
+   "AFL",
+   "soccer"
+  ],
+  "note": "The exact sport 'footy' refers to sparks friendly regional rivalries across the country."
+ },
+ "freak-out": {
+  "equivalent": "spit the dummy",
+  "synonyms": [
+   "lose your cool",
+   "flip out",
+   "wobble"
+  ],
+  "note": "Comes from a baby throwing its pacifier, now used for adults throwing tantrums."
+ },
+ "full-of-beans": {
+  "equivalent": "caffeinated",
+  "synonyms": [
+   "bouncing",
+   "hyper",
+   "full throttle"
+  ],
+  "note": "Though understood, Aussies might also just say someone is wired or full of energy."
+ },
+ "gaff": {
+  "equivalent": "place",
+  "synonyms": [
+   "pad",
+   "crib",
+   "house"
+  ],
+  "note": "While 'gaff' is known, locals usually refer to their home as their pad or crib."
+ },
+ "gatekeeping": {
+  "equivalent": "keeping to yourself",
+  "synonyms": [
+   "dog in the manger",
+   "hoarding",
+   "being selfish"
+  ],
+  "note": "Describes the frustrating habit of withholding cool recommendations so others cannot enjoy them."
+ },
+ "gday": {
+  "equivalent": "g'day",
+  "literal": "good day",
+  "synonyms": [
+   "hello",
+   "hi",
+   "hiya",
+   "how ya going"
+  ],
+  "note": "The quintessential Australian greeting, though ironically tourists say it more than locals."
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "literal": "vanishing without trace",
+  "synonyms": [
+   "doing a runner",
+   "bailing",
+   "dropping off the radar"
+  ],
+  "note": "A modern dating term used widely across Australian urban circles."
+ },
+ "give-it-some-welly": {
+  "equivalent": "give it some curry",
+  "synonyms": [
+   "give it a boot",
+   "give it heaps",
+   "floor it"
+  ],
+  "note": "Used when telling someone to step on the accelerator or put extra effort in."
+ },
+ "glow-up": {
+  "equivalent": "glow-up",
+  "literal": "A major positive transformation.",
+  "synonyms": [
+   "sharp transformation",
+   "looking mint",
+   "major upgrade"
+  ],
+  "note": "Used widely in pop culture and social media chats by Aussies of all backgrounds."
+ },
+ "gnarly": {
+  "equivalent": "sick",
+  "literal": "Exceptionally cool or intense",
+  "synonyms": [
+   "ripper",
+   "rad",
+   "heavy"
+  ],
+  "note": "While surf culture brought gnarly over, Aussies use sick or ripper much more often today."
+ },
+ "go-getter": {
+  "equivalent": "keen bean",
+  "synonyms": [
+   "high flyer",
+   "strivers",
+   "overachiever"
+  ],
+  "note": "Used both admiringly and teasingly for someone with too much energy."
+ },
+ "go-pear-shaped": {
+  "equivalent": "go belly up",
+  "synonyms": [
+   "tits up",
+   "go wrong",
+   "blow up"
+  ],
+  "note": "When plans fail completely, Aussies often say they went belly up."
+ },
+ "goat": {
+  "equivalent": "GOAT",
+  "literal": "Greatest of all time.",
+  "synonyms": [
+   "legend",
+   "top dog",
+   "gun"
+  ],
+  "note": "While GOAT is used, calling someone a absolute 'legend' or a 'gun' is more traditionally Australian."
+ },
+ "gobby": {
+  "equivalent": "big-mouthed",
+  "synonyms": [
+   "loudmouth",
+   "skite",
+   "cheeky"
+  ],
+  "note": "Describes someone who talks too much or runs their mouth off inappropriately."
+ },
+ "gobsmacked": {
+  "equivalent": "flabbergasted",
+  "literal": "utterly astonished",
+  "synonyms": [
+   "stupefied",
+   "blown away",
+   "knocked for six"
+  ],
+  "note": "Knocked for six borrows cricket imagery to describe total shock."
+ },
+ "gormless": {
+  "equivalent": "dill",
+  "synonyms": [
+   "drongo",
+   "galah",
+   "a few stubbies short of a six-pack"
+  ],
+  "note": "Classic Aussie ways to call someone clueless. Not 'daggy', which means uncool."
+ },
+ "grog": {
+  "equivalent": "booze",
+  "synonyms": [
+   "coldies",
+   "brew",
+   "beverages",
+   "bevvies"
+  ],
+  "note": "Often used when inviting mates over for a casual drink on a hot afternoon."
+ },
+ "grub": {
+  "equivalent": "tucker",
+  "synonyms": [
+   "food",
+   "kai",
+   "bite"
+  ],
+  "note": "'Tucker' is the classic Australian term for food, especially hearty everyday meals."
+ },
+ "gutted": {
+  "equivalent": "gutted",
+  "synonyms": [
+   "shattered",
+   "devo",
+   "cut up"
+  ],
+  "note": "Australians say 'gutted' or 'devo'."
+ },
+ "hang-out": {
+  "equivalent": "catch up",
+  "synonyms": [
+   "hang",
+   "kick back",
+   "have a yarn"
+  ],
+  "note": "Australians 'catch up' with mates to hang out."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "literal": "hungry and angry",
+  "synonyms": [
+   "snappy",
+   "cranky",
+   "growly"
+  ],
+  "note": "A widely understood portmanteau for when low blood sugar ruins your mood."
+ },
+ "hard-yakka": {
+  "equivalent": "heavy slog",
+  "synonyms": [
+   "hard yards",
+   "backbreaking toil",
+   "heavy graft",
+   "hard grind"
+  ],
+  "note": "Aussie workers use this to describe a tough shift or demanding construction project."
+ },
+ "have-a-butchers": {
+  "equivalent": "have a squiz",
+  "literal": "to have a quick look",
+  "synonyms": [
+   "have a gander",
+   "have a look",
+   "take a dekko",
+   "have a stickybeak"
+  ],
+  "note": "Aussie English prefers unique native formations over Cockney rhyming slang."
+ },
+ "have-a-gander": {
+  "equivalent": "have a squiz",
+  "synonyms": [
+   "take a look",
+   "have a dekko",
+   "take a goggle"
+  ],
+  "note": "'Sviz' is the quintessential Aussie way to ask for a quick look at something."
+ },
+ "head-scratcher": {
+  "equivalent": "stumper",
+  "synonyms": [
+   "puzzler",
+   "brain-teaser",
+   "head-scratcher"
+  ],
+  "note": "Not 'corker', which means something excellent."
+ },
+ "heaps": {
+  "equivalent": "heaps",
+  "literal": "a great quantity",
+  "synonyms": [
+   "loads",
+   "bags",
+   "oodles"
+  ],
+  "note": "An essential Aussie intensifier used to amplify adjectives and nouns alike."
+ },
+ "hella": {
+  "equivalent": "bloody",
+  "literal": "Very or a lot",
+  "synonyms": [
+   "fair",
+   "dead",
+   "proper"
+  ],
+  "note": "The classic Aussie intensifier placed before adjectives to crank up the emphasis."
+ },
+ "hen-do": {
+  "equivalent": "hens party",
+  "literal": "celebration for a bride-to-be",
+  "synonyms": [
+   "hens night",
+   "bachelorette",
+   "girls night out"
+  ],
+  "note": "The standard Australian term for a pre-wedding celebration for women."
+ },
+ "high-key": {
+  "equivalent": "deadset",
+  "synonyms": [
+   "fair dinkum",
+   "straight up",
+   "bloody oath"
+  ],
+  "note": "Deadset is heavily used to emphasize that something is completely true and undeniable."
+ },
+ "hit-the-road": {
+  "equivalent": "make tracks",
+  "synonyms": [
+   "shoot through",
+   "head off",
+   "hit the frog and toad"
+  ],
+  "note": "'Frog and toad' is Aussie rhyming slang for road."
+ },
+ "hit-the-sack": {
+  "equivalent": "hit the hay",
+  "synonyms": [
+   "hit the sack",
+   "turn in",
+   "crash"
+  ],
+  "note": "Used the same way in Australia."
+ },
+ "hit-up": {
+  "equivalent": "give a bell",
+  "literal": "Contact someone via phone",
+  "synonyms": [
+   "buzz",
+   "drop a line",
+   "reach out"
+  ],
+  "note": "A classic way to tell a mate to flick you a message or call later."
+ },
+ "hold-your-horses": {
+  "equivalent": "fair go",
+  "literal": "ask for patience or a fair chance",
+  "synonyms": [
+   "slow down",
+   "wait a tick",
+   "hold your fire"
+  ],
+  "note": "A classic Aussie expression asking someone to wait and be reasonable."
+ },
+ "hooroo": {
+  "equivalent": "see ya",
+  "synonyms": [
+   "catch ya",
+   "later",
+   "cheerio",
+   "peace out"
+  ],
+  "note": "A cheerfully casual way to bid someone farewell as you part ways."
+ },
+ "innit": {
+  "equivalent": "eh",
+  "synonyms": [
+   "right",
+   "gotta",
+   "true"
+  ],
+  "note": "Aussie English often uses a rising 'eh?' at the end of sentences instead of 'innit'."
+ },
+ "its-giving": {
+  "equivalent": "giving",
+  "synonyms": [
+   "has major vibes",
+   "reminds me of",
+   "looks like"
+  ],
+  "note": "Commonly used in casual chat to describe the specific aesthetic or energy of a situation."
+ },
+ "iykyk": {
+  "equivalent": "if you know you know",
+  "literal": "shared inside knowledge",
+  "synonyms": [
+   "IYKYK",
+   "those in the know",
+   "the local whisper"
+  ],
+  "note": "Mostly used online or among mates referencing local hidden spots."
+ },
+ "jammy": {
+  "equivalent": "lucky dog",
+  "synonyms": [
+   "blessed",
+   "chancy",
+   "fortunate"
+  ],
+  "note": "Describes someone who gets away with things purely through sheer good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "monkey business",
+  "synonyms": [
+   "hanky-panky",
+   "shenanigans",
+   "skulduggery"
+  ],
+  "note": "Used to lightly dismiss shady or mischievous behaviour without accusing a felony."
+ },
+ "jinx": {
+  "equivalent": "hex",
+  "synonyms": [
+   "jinxer",
+   "bad egg",
+   " Jonah"
+  ],
+  "note": "While jinx is understood, Aussies also use hex or blame a Jonah for bad luck."
+ },
+ "jonesing": {
+  "equivalent": "hanging out for",
+  "synonyms": [
+   "busting for",
+   "dying for",
+   "keen as"
+  ],
+  "note": "'Hanging out for' means craving in Australia."
+ },
+ "kerfuffle": {
+  "equivalent": "hoo-ha",
+  "synonyms": [
+   "fuss",
+   "drama",
+   "stoush"
+  ],
+  "note": "Not 'bingle', which means a car crash."
+ },
+ "kick-back": {
+  "equivalent": "pull up a stump",
+  "literal": "to sit down and relax",
+  "synonyms": [
+   "bludge",
+   "sit back",
+   "chill out"
+  ],
+  "note": "Bludging is the quintessential Australian way to describe taking it easy."
+ },
+ "kip": {
+  "equivalent": "shuteye",
+  "literal": "A short sleep",
+  "synonyms": [
+   "snore",
+   "snooze",
+   "forty winks"
+  ],
+  "note": "Handy term for grabbing a quick nap during the day."
+ },
+ "knackered": {
+  "equivalent": "knackered",
+  "literal": "exhausted",
+  "synonyms": [
+   "shattered",
+   "buggered",
+   "dog-tired"
+  ],
+  "note": "Shattered is widely used down under when you are completely wiped out."
+ },
+ "knees-up": {
+  "equivalent": "a piss-up",
+  "literal": "A boozy gathering",
+  "synonyms": [
+   "shindig",
+   "bash",
+   "hooley"
+  ],
+  "note": "Refers to a lively social gathering, usually involving plenty of drinks."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "nail it",
+  "literal": "to achieve complete success",
+  "synonyms": [
+   "ace it",
+   "crush it",
+   "go off"
+  ],
+  "note": "Used to praise someone who has done an exceptional job."
+ },
+ "knock-off": {
+  "equivalent": "knock off",
+  "synonyms": [
+   "knock-off time",
+   "clock off",
+   "pack up"
+  ],
+  "note": "'Knock-off time' is classic Aussie for the end of the workday."
+ },
+ "kudos": {
+  "equivalent": "props",
+  "synonyms": [
+   "mad props",
+   "praise",
+   "credit"
+  ],
+  "note": "Props is widely used in casual Australian speech to show appreciation."
+ },
+ "lame": {
+  "equivalent": "daggy",
+  "literal": "unfashionable or awkward",
+  "synonyms": [
+   "crap",
+   "hopeless",
+   "weak"
+  ],
+  "note": "Daggy affectionately describes something uncool or socially awkward."
+ },
+ "leg-it": {
+  "equivalent": "do a runner",
+  "synonyms": [
+   "bolt",
+   "shoot through",
+   "hightail it"
+  ],
+  "note": "'Do a runner' means run off in Australia."
+ },
+ "legit": {
+  "equivalent": "fair dinkum",
+  "synonyms": [
+   "bonza",
+   "true blue",
+   "dinkum"
+  ],
+  "note": "Fair dinkum is the quintessential Aussie way to say something is genuine."
+ },
+ "let-him-cook": {
+  "equivalent": "let him cook",
+  "literal": "give someone space to work",
+  "synonyms": [
+   "let him do his thing",
+   "trust the process",
+   "give him a run"
+  ],
+  "note": "Adopted widely from global internet slang by younger Aussies."
+ },
+ "lit": {
+  "equivalent": "hectic",
+  "synonyms": [
+   "goes off",
+   "ripper",
+   "absolute madness"
+  ],
+  "note": "Hectic is a versatile Aussie term used to describe anything from a wild party to an amazing event."
+ },
+ "loaded": {
+  "equivalent": "flush",
+  "literal": "having plenty of cash",
+  "synonyms": [
+   "rolling in it",
+   "stacked",
+   "cashed up"
+  ],
+  "note": "Being cashed up means having a healthy bank balance."
+ },
+ "loo": {
+  "equivalent": "dunny",
+  "synonyms": [
+   "loo",
+   "toilet",
+   "bog"
+  ],
+  "note": "'Dunny' is Aussie for toilet."
+ },
+ "lost-the-plot": {
+  "equivalent": "lost the plot",
+  "synonyms": [
+   "gone troppo",
+   "lost it",
+   "flipped out"
+  ],
+  "note": "'Gone troppo' means gone a bit mad in Australia."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "easy pickings",
+  "literal": "simple tasks",
+  "synonyms": [
+   "easy gig",
+   "bludger's job",
+   "straightforward"
+  ],
+  "note": "Used in workplaces and casual yarns alike for uncomplicated tasks."
+ },
+ "low-key": {
+  "equivalent": "low-key",
+  "literal": "subtly or secretly",
+  "synonyms": [
+   "on the quiet",
+   "subtly",
+   "fairly"
+  ],
+  "note": "Commonly integrated into modern casual Australian conversations."
+ },
+ "lush": {
+  "equivalent": "beauty",
+  "literal": "meaning excellent or attractive",
+  "synonyms": [
+   "ripper",
+   "bonza",
+   "sick",
+   "beaut"
+  ],
+  "note": "While 'beauty' or 'ripper' are classic Aussie ways to describe something great, 'sick' is also very common among younger crowds."
+ },
+ "maccas": {
+  "equivalent": "Maccas",
+  "synonyms": [
+   "Macca's",
+   "the golden arches"
+  ],
+  "note": "An essential Australian abbreviation that even the official signs occasionally embrace."
+ },
+ "main-character": {
+  "equivalent": "main character",
+  "literal": "acting like the star",
+  "synonyms": [
+   "big noter",
+   "showing off",
+   "tall poppy"
+  ],
+  "note": "Aussies might gently tease someone acting like a big noter if they draw too much focus."
+ },
+ "mardy": {
+  "equivalent": "cranky",
+  "synonyms": [
+   "grouchy",
+   "sulky",
+   "snaky"
+  ],
+  "note": "Cranky is the standard Aussie term for someone being in a bad mood."
+ },
+ "mate": {
+  "equivalent": "mate",
+  "literal": "friend or general address",
+  "synonyms": [
+   "cobber",
+   "bloke",
+   "fella",
+   "legends"
+  ],
+  "note": "Mate is a cornerstone of Australian communication, used universally for friends and total strangers alike."
+ },
+ "mates-rates": {
+  "equivalent": "mates-rates",
+  "synonyms": [
+   "family discount",
+   "special price",
+   "hook-up",
+   "deal"
+  ],
+  "note": "The unspoken economic system of trading favours and discounts among mates."
+ },
+ "mid": {
+  "equivalent": "average as",
+  "synonyms": [
+   "nothing special",
+   "ordinary",
+   "so-so"
+  ],
+  "note": "Australians add 'as' for emphasis; 'ordinary' means poor."
+ },
+ "miffed": {
+  "equivalent": "dirty",
+  "synonyms": [
+   "shirty",
+   "cranky",
+   "filthy"
+  ],
+  "note": "'Dirty on someone' or 'filthy' means annoyed in Australia."
+ },
+ "mint": {
+  "equivalent": "ripper",
+  "literal": "top quality",
+  "synonyms": [
+   "bonza",
+   "beaut",
+   "choice",
+   "rad"
+  ],
+  "note": "Calling something a 'ripper' is a timeless Aussie way to give absolute high praise."
+ },
+ "minted": {
+  "equivalent": "loaded",
+  "synonyms": [
+   "rolling in it",
+   "flush",
+   "cashed up"
+  ],
+  "note": "Cashed up is a very common Aussie way to describe someone with plenty of money."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "expert after the event",
+  "literal": "Giving advice too late",
+  "synonyms": [
+   "backseat driver",
+   "captain hindsight",
+   "knob"
+  ],
+  "note": "Used lovingly or critically to call out someone telling you how you should have done it."
+ },
+ "mooch": {
+  "equivalent": "bludger",
+  "synonyms": [
+   "freeloader",
+   "sponge",
+   "cruiser"
+  ],
+  "note": "A bludger is someone who avoids work or takes things without paying their fair share."
+ },
+ "moreish": {
+  "equivalent": "goes down a treat",
+  "literal": "tastes fantastic and keeps you eating",
+  "synonyms": [
+   "good tucker",
+   "bloody delicious",
+   "tasty",
+   "ripper"
+  ],
+  "note": "Aussies usually just praise good food by calling it proper tucker that goes down easy."
+ },
+ "mozzie": {
+  "equivalent": "mozzie",
+  "synonyms": [
+   "mosquito",
+   "mozzy",
+   "bloodsucker"
+  ],
+  "note": "Everyday Aussie word for mosquito."
+ },
+ "mug": {
+  "equivalent": "mug",
+  "synonyms": [
+   "galah",
+   "drongo",
+   "sucker"
+  ],
+  "note": "Australians use 'mug' the same way."
+ },
+ "my-bad": {
+  "equivalent": "my bad",
+  "literal": "Owning up to a mistake",
+  "synonyms": [
+   "my mistake",
+   "sorry",
+   "oops"
+  ],
+  "note": "A casual, widespread way to quickly apologize for a minor slip-up."
+ },
+ "my-two-cents": {
+  "equivalent": "two bobs worth",
+  "literal": "An old Australian expression based on pre-decimal currency.",
+  "synonyms": [
+   "two cents",
+   "tuppence worth",
+   "opinion"
+  ],
+  "note": "Aussie slang often keeps older colloquialisms alive with a slightly self-deprecating twist."
+ },
+ "naff": {
+  "equivalent": "daggy",
+  "synonyms": [
+   "tacky",
+   "ordinary",
+   "a bit off"
+  ],
+  "note": "'Ordinary' means bad or naff in Australia."
+ },
+ "nerd-out": {
+  "equivalent": "geek out",
+  "literal": "to indulge an obsession",
+  "synonyms": [
+   "drool over",
+   "talk shop",
+   "dive in"
+  ],
+  "note": "Perfect for when someone gets overly excited about their favorite hobby."
+ },
+ "nick": {
+  "equivalent": "knock off",
+  "synonyms": [
+   "pinch",
+   "lift",
+   "swipe"
+  ],
+  "note": "'Knock off' means steal in Australia."
+ },
+ "nitty-gritty": {
+  "equivalent": "brass tacks",
+  "synonyms": [
+   "nuts and bolts",
+   "hard yakka",
+   "bottom line"
+  ],
+  "note": "Hard yakka refers specifically to the hard work involved in the details."
+ },
+ "no-biggie": {
+  "equivalent": "no worries",
+  "literal": "it is completely fine",
+  "synonyms": [
+   "she'll be right",
+   "too easy",
+   "no dramas"
+  ],
+  "note": "No worries is the ultimate Australian phrase for reassurance."
+ },
+ "no-cap": {
+  "equivalent": "fair dinkum",
+  "literal": "truly honest",
+  "synonyms": [
+   "struth",
+   "no bull",
+   "dead set"
+  ],
+  "note": "Fair dinkum is the classic Aussie way to guarantee you are telling the absolute truth."
+ },
+ "no-dramas": {
+  "equivalent": "no dramas",
+  "synonyms": [
+   "no worries",
+   "too easy",
+   "sweet as",
+   "all good"
+  ],
+  "note": "The ultimate chilled-out Aussie response to almost any expression of thanks."
+ },
+ "no-worries": {
+  "equivalent": "no worries",
+  "literal": "that is completely fine",
+  "synonyms": [
+   "no drama",
+   "she'll be right",
+   "too easy"
+  ],
+  "note": "An absolute staple of Australian conversational etiquette."
+ },
+ "nosh": {
+  "equivalent": "tucker",
+  "synonyms": [
+   "grub",
+   "a feed",
+   "a bite"
+  ],
+  "note": "'Tucker' and 'a feed' mean food in Australia."
+ },
+ "npc": {
+  "equivalent": "bot",
+  "synonyms": [
+   "zombie",
+   "drone",
+   "passenger"
+  ],
+  "note": "Used playfully to describe someone who seems completely unaware of their surroundings or lacks originality."
+ },
+ "on-the-fence": {
+  "equivalent": "sit on the fence",
+  "literal": "Staying neutral or undecided.",
+  "synonyms": [
+   "swings and roundabouts",
+   "undecided",
+   "playing both sides"
+  ],
+  "note": "Commonly used in everyday Aussie banter when mates refuse to make a choice."
+ },
+ "out-of-left-field": {
+  "equivalent": "out of the blue",
+  "literal": "Suddenly and unexpectedly",
+  "synonyms": [
+   "out of nowhere",
+   "fair rattled",
+   "left-field"
+  ],
+  "note": "Great for describing a total surprise that catches you completely off guard."
+ },
+ "out-of-whack": {
+  "equivalent": "out of whack",
+  "synonyms": [
+   "cactus",
+   "kaput",
+   "buggered"
+  ],
+  "note": "When something is truly broken down or malfunctioning, Aussies often call it cactus."
+ },
+ "over-the-moon": {
+  "equivalent": "stoked",
+  "literal": "extremely pleased or excited",
+  "synonyms": [
+   "wrapped",
+   "over the moon",
+   "rapt"
+  ],
+  "note": "Being stoked is the ultimate Australian way to express pure excitement."
+ },
+ "pants": {
+  "equivalent": "rubbish",
+  "synonyms": [
+   "crap",
+   "ordinary",
+   "shithouse"
+  ],
+  "note": "'Shithouse' and 'ordinary' mean bad in Australia."
+ },
+ "parky": {
+  "equivalent": "nippy",
+  "literal": "chilly weather",
+  "synonyms": [
+   "brass monkey",
+   "freezing",
+   "cool change",
+   "frosty"
+  ],
+  "note": "Aussies will often complain that it is bloody 'nippy' when a sudden southerly wind hits."
+ },
+ "peak": {
+  "equivalent": "rough",
+  "synonyms": [
+   "bad luck",
+   "tough break",
+   "rough as guts"
+  ],
+  "note": "'Rough as guts' means really bad in Australia."
+ },
+ "peckish": {
+  "equivalent": "a bit peckish",
+  "synonyms": [
+   "hungry",
+   "starving",
+   "empty"
+  ],
+  "note": "While peckish is understood, Aussies are just as likely to say they could murder a pie."
+ },
+ "peeps": {
+  "equivalent": "mates",
+  "synonyms": [
+   "blokes",
+   "fellas",
+   "crew"
+  ],
+  "note": "Mates is the universal Australian term for friends and companions."
+ },
+ "peng": {
+  "equivalent": "hottie",
+  "synonyms": [
+   "a looker",
+   "a sort",
+   "smokin'"
+  ],
+  "note": "Australians call an attractive person a 'hottie' or 'a sort'."
+ },
+ "periodt": {
+  "equivalent": "end of story",
+  "literal": "final statement with no room for argument",
+  "synonyms": [
+   "full stop",
+   "case closed",
+   "end of"
+  ],
+  "note": "Using full stop at the end of a sentence serves the exact same emphatic closing purpose."
+ },
+ "pig-out": {
+  "equivalent": "gorge",
+  "literal": "to eat excessively",
+  "synonyms": [
+   "blow out",
+   "feast",
+   "load up"
+  ],
+  "note": "Often used after a massive weekend BBQ or pub feed."
+ },
+ "play-hooky": {
+  "equivalent": "bludge",
+  "literal": "to shirk responsibilities",
+  "synonyms": [
+   "chuck a sickie",
+   "skip",
+   "dodge"
+  ],
+  "note": "Chuck a sickie is the specific Aussie term for taking a fake day off work."
+ },
+ "plonker": {
+  "equivalent": "drongo",
+  "synonyms": [
+   "galah",
+   "dill",
+   "goose"
+  ],
+  "note": "'Goose' and 'galah' are Aussie for a fool."
+ },
+ "proper": {
+  "equivalent": "fair dinkum",
+  "literal": "truly genuine",
+  "synonyms": [
+   "deadset",
+   "right",
+   "bonza",
+   "bloody"
+  ],
+  "note": "Using 'fair dinkum' or 'deadset' guarantees that whatever you are saying is 100 percent authentic."
+ },
+ "pukka": {
+  "equivalent": "dinki-di",
+  "literal": "authentic and reliable",
+  "synonyms": [
+   "fair dinkum",
+   "top-tier",
+   " grouse",
+   " solid"
+  ],
+  "note": "Calling something 'dinki-di' means it is as genuinely Australian and reliable as they come."
+ },
+ "pumped": {
+  "equivalent": "stoked",
+  "literal": "extremely excited",
+  "synonyms": [
+   "psyched",
+   "hyped",
+   "keen"
+  ],
+  "note": "Being stoked means you are thrilled about an upcoming event."
+ },
+ "quid": {
+  "equivalent": "bucks",
+  "synonyms": [
+   "dollars",
+   "dosh",
+   "a gold coin"
+  ],
+  "note": "Australians say 'bucks'; $1 and $2 coins are 'gold coins'."
+ },
+ "quids-in": {
+  "equivalent": "on a winner",
+  "literal": "financially ahead",
+  "synonyms": [
+   "laughing",
+   "quids in",
+   "sweet",
+   "flush"
+  ],
+  "note": "If you are doing well financially, Aussies will say you are 'laughing' or 'on a winner'."
+ },
+ "rack-off": {
+  "equivalent": "get stuffed",
+  "synonyms": [
+   "hooray",
+   "bog off",
+   "push off"
+  ],
+  "note": "A classic Aussie dismissal that usually carries a humorous edge rather than genuine hostility."
+ },
+ "rain-check": {
+  "equivalent": "rain check",
+  "literal": "postponing an invitation",
+  "synonyms": [
+   "take a rain check",
+   "catch you next time",
+   "postpone"
+  ],
+  "note": "A polite and common way to decline an offer while keeping future plans open."
+ },
+ "rank": {
+  "equivalent": "feral",
+  "synonyms": [
+   "grotty",
+   "rank",
+   "revolting"
+  ],
+  "note": "'Feral' means disgusting in Australia."
+ },
+ "rapt": {
+  "equivalent": " stoked",
+  "synonyms": [
+   "over the moon",
+   "chuffed",
+   "thrilled",
+   "wrapped"
+  ],
+  "note": "Used enthusiastically to express absolute delight about some good news."
+ },
+ "ratio": {
+  "equivalent": "ratioed",
+  "synonyms": [
+   "got owned",
+   "dragged",
+   "hammered"
+  ],
+  "note": "A term born on social media to describe a reply that thoroughly discredits the original post."
+ },
+ "receipts": {
+  "equivalent": "proof",
+  "synonyms": [
+   "screenshots",
+   "evidence",
+   "paper trail"
+  ],
+  "note": "Essential terminology for backing up gossip or arguments with hard digital evidence."
+ },
+ "reckon": {
+  "equivalent": "reckon",
+  "literal": "to suppose or think",
+  "synonyms": [
+   "guess",
+   "suppose",
+   "figger"
+  ],
+  "note": "A totally natural everyday word across Australia for expressing an opinion."
+ },
+ "red-flag": {
+  "equivalent": "major alarm bell",
+  "literal": "an obvious warning sign of trouble ahead",
+  "synonyms": [
+   "shifty trait",
+   "bad egg sign",
+   "warning sign"
+  ],
+  "note": "Used universally in Aussie dating culture to spot someone who is dodgy or trouble."
+ },
+ "rellie": {
+  "equivalent": "rellies",
+  "synonyms": [
+   "the folks",
+   "family",
+   "the clan"
+  ],
+  "note": "'Rellies' is the everyday Aussie word for relatives."
+ },
+ "rent-free": {
+  "equivalent": "stuck in my head",
+  "literal": "occupying constant thoughts",
+  "synonyms": [
+   "lingering",
+   "doing my head in",
+   "on repeat"
+  ],
+  "note": "Used when a catchy tune or random memory won't leave you alone."
+ },
+ "ride-or-die": {
+  "equivalent": "true blue",
+  "literal": "Genuinely loyal and authentic",
+  "synonyms": [
+   "mate for life",
+   "solid",
+   "bloody legend"
+  ],
+  "note": "Calling someone true blue is the highest compliment for a steadfast, dependable mate."
+ },
+ "rip-off": {
+  "equivalent": "ripoff",
+  "literal": "an overpriced item",
+  "synonyms": [
+   "robbery",
+   "gouge",
+   "swindle"
+  ],
+  "note": "Used when something costs way more than it is actually worth."
+ },
+ "ripper": {
+  "equivalent": "bonza",
+  "synonyms": [
+   "beauty",
+   "absolute corker",
+   "top-notch",
+   "beaut"
+  ],
+  "note": "The quintessential exclamation to describe something exceptionally good or lucky."
+ },
+ "rizz": {
+  "equivalent": "rizz",
+  "literal": "Charisma in flirting.",
+  "synonyms": [
+   "charm",
+   "smooth talk",
+   "game"
+  ],
+  "note": "Adopted readily by younger generations through global internet culture."
+ },
+ "rug-rat": {
+  "equivalent": "ankle-biter",
+  "synonyms": [
+   "tacker",
+   "little tacker",
+   "nipper"
+  ],
+  "note": "Ankle-biter is a classic Aussie affectionate term for a small child."
+ },
+ "salty": {
+  "equivalent": "dirty",
+  "synonyms": [
+   "cranky",
+   "shitty",
+   "filthy"
+  ],
+  "note": "'I'm dirty' or 'shitty' means annoyed in Australia."
+ },
+ "sanger": {
+  "equivalent": "sanger",
+  "literal": "a sandwich",
+  "synonyms": [
+   "sangwidge",
+   "roll",
+   "doorstop"
+  ],
+  "note": "A wonderfully casual and affectionate term for any sandwich."
+ },
+ "scran": {
+  "equivalent": "tucker",
+  "literal": "food or provisions",
+  "synonyms": [
+   "grub",
+   "feed",
+   "bite"
+  ],
+  "note": "A classic Aussie term often heard when calling people over for a hearty meal."
+ },
+ "screw-up": {
+  "equivalent": "bungle",
+  "synonyms": [
+   "cock-up",
+   "botch",
+   "hash"
+  ],
+  "note": "A bungle or cock-up describes a major error or mishandled situation."
+ },
+ "sending-me": {
+  "equivalent": "cracking me up",
+  "literal": "causing uncontrollable laughter",
+  "synonyms": [
+   "doing my head in",
+   "killing me",
+   "slaying me"
+  ],
+  "note": "A very common Aussie colloquialism for something that is hilariously funny."
+ },
+ "servo": {
+  "equivalent": "servo",
+  "literal": "a service station",
+  "synonyms": [
+   "service station",
+   "garage",
+   "petrol station"
+  ],
+  "note": "The standard shorthand for fuel stops across the entire country."
+ },
+ "shady": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "fishy",
+   "sus",
+   "shifty"
+  ],
+  "note": "Dodgy is the go-to Aussie word for anything suspicious or untrustworthy."
+ },
+ "shambles": {
+  "equivalent": "dog's breakfast",
+  "literal": "a messy meal for a dog",
+  "synonyms": [
+   "clusterfuck",
+   "fiasco",
+   "muck-up"
+  ],
+  "note": "Used to describe a complete and utter mess or poorly managed situation."
+ },
+ "shattered": {
+  "equivalent": "knackered",
+  "literal": "exhausted or broken down",
+  "synonyms": [
+   "flat out",
+   "buggered",
+   "zonked"
+  ],
+  "note": "Commonly used after a massive day at work or physical labor."
+ },
+ "shell-be-right": {
+  "equivalent": "she'll be right",
+  "literal": "everything will turn out fine",
+  "synonyms": [
+   "no worries",
+   "she'll live",
+   "too easy"
+  ],
+  "note": "Captures the ultimate relaxed Australian philosophy toward minor problems."
+ },
+ "shook": {
+  "equivalent": "gobsmacked",
+  "synonyms": [
+   "floored",
+   "stuffed",
+   "baffled"
+  ],
+  "note": "Gobsmacked remains a classic Aussie expression for being utterly surprised or shocked."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "yarn",
+  "literal": "to chat idly",
+  "synonyms": [
+   "chinwag",
+   "chat",
+   "gab"
+  ],
+  "note": "Having a yarn is a beloved pastime across the country."
+ },
+ "shout": {
+  "equivalent": "my shout",
+  "synonyms": [
+   "turn",
+   "round",
+   "treat"
+  ],
+  "note": "A sacred social contract in Aussie pub culture where everyone takes turns buying drinks."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "gutted",
+  "literal": "extremely disappointed",
+  "synonyms": [
+   "chockers",
+   "disappointed",
+   "bummed out"
+  ],
+  "note": "If your local footy team loses, you will be completely gutted."
+ },
+ "side-quest": {
+  "equivalent": "detour",
+  "synonyms": [
+   "random mission",
+   "quick wander",
+   "spontaneous trip"
+  ],
+  "note": "Used when getting distracted by a completely unrelated and unexpected activity during the day."
+ },
+ "situationship": {
+  "equivalent": "thing",
+  "synonyms": [
+   "ambiguous relationship",
+   "hookup situation",
+   "casual thing"
+  ],
+  "note": "Aussie slang keeps it simple by referring to undefined romances simply as 'having a thing'."
+ },
+ "sketchy": {
+  "equivalent": "dodgy",
+  "literal": "Suspicious or unreliable",
+  "synonyms": [
+   "shifty",
+   "suss",
+   "fishy"
+  ],
+  "note": "If a bloke or a situation looks dodgy, best to steer well clear."
+ },
+ "skint": {
+  "equivalent": "skint",
+  "literal": "Having no money",
+  "synonyms": [
+   "flat broke",
+   "skint",
+   "stony broke"
+  ],
+  "note": "A common colloquialism shared with British English to describe having empty pockets."
+ },
+ "skive": {
+  "equivalent": "bludge",
+  "literal": "to avoid work or effort",
+  "synonyms": [
+   "slacking",
+   "dogging it",
+   "cruising"
+  ],
+  "note": "Aussies love to bludge when they want to avoid hard yakka."
+ },
+ "slam-dunk": {
+  "equivalent": "dead cert",
+  "synonyms": [
+   "sure thing",
+   "sitter",
+   "walk in the park"
+  ],
+  "note": "Not 'cushy number', which means an easy job."
+ },
+ "slay": {
+  "equivalent": "crush it",
+  "literal": "to do exceptionally well",
+  "synonyms": [
+   "nail it",
+   "ace it",
+   "ripper"
+  ],
+  "note": "Aussies often say you absolutely nailed it when you do a top job."
+ },
+ "smoko": {
+  "equivalent": "tea break",
+  "synonyms": [
+   "breather",
+   "cuppa time",
+   "pause",
+   "recess"
+  ],
+  "note": "A sacred workplace ritual cherished by tradies across the nation."
+ },
+ "snag": {
+  "equivalent": "snag",
+  "synonyms": [
+   "sausage",
+   "snags",
+   "sausage sizzle"
+  ],
+  "note": "Everyday Aussie word; a 'sausage sizzle' is a community barbecue."
+ },
+ "snail-mail": {
+  "equivalent": "snail mail",
+  "literal": "Traditional postal service",
+  "synonyms": [
+   "surface mail",
+   "regular post",
+   "snail mail"
+  ],
+  "note": "Aussies use this too, but often just call it \"the post\" or \"snail mail\" when contrasting with email."
+ },
+ "sods-law": {
+  "equivalent": "Murphy's Law",
+  "synonyms": [
+   "just my luck",
+   "typical",
+   "sod's law"
+  ],
+  "note": "Australians use 'Murphy's Law' or 'just my luck'."
+ },
+ "sorted": {
+  "equivalent": "sorted",
+  "literal": "completely organized",
+  "synonyms": [
+   "sweet",
+   " locked away",
+   "looked after"
+  ],
+  "note": "A comforting word meaning everything is under control and fine."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "spanner in the works",
+  "literal": "an unexpected disruption",
+  "synonyms": [
+   "curveball",
+   "wrench",
+   "blocker"
+  ],
+  "note": "Even though Aussies use spanner, they might also just say someone threw a curveball."
+ },
+ "spill-the-tea": {
+  "equivalent": "spill the beans",
+  "literal": "To reveal a secret",
+  "synonyms": [
+   "dish the dirt",
+   "drop the gossip",
+   "give us the goss"
+  ],
+  "note": "While originally American slang, Australians readily use 'spill the beans' or simply ask for 'the goss' to get the latest scoop."
+ },
+ "spit-the-dummy": {
+  "equivalent": "throw a wobbly",
+  "synonyms": [
+   "lose your cool",
+   "blow a gasket",
+   "fly off the handle",
+   "flip your lid"
+  ],
+  "note": "Evokes the dramatic meltdown of a toddler, applied equally to adults throwing tantrums."
+ },
+ "spitballing": {
+  "equivalent": "brainstorming",
+  "literal": "Throwing ideas around",
+  "synonyms": [
+   "kicking ideas around",
+   "chatting shit",
+   "throwing stuff at the wall"
+  ],
+  "note": "Often used in casual workplace yarn sessions to see what sticks."
+ },
+ "splash-out": {
+  "equivalent": "splash the cash",
+  "literal": "spend money freely",
+  "synonyms": [
+   "go hard",
+   "splurge",
+   " shout"
+  ],
+  "note": "Usually saved for payday weekend or treating mates to a round."
+ },
+ "stan": {
+  "equivalent": "keen",
+  "synonyms": [
+   "right into",
+   "mad on",
+   "backing"
+  ],
+  "note": "Aussies often say they are dead keen or mad on something rather than using stan."
+ },
+ "stoked": {
+  "equivalent": "stoked",
+  "synonyms": [
+   "rapt",
+   "chuffed",
+   "pumped"
+  ],
+  "note": "Everyday Aussie word for thrilled."
+ },
+ "strewth": {
+  "equivalent": "strewth",
+  "synonyms": [
+   "fair dinkum",
+   "blimey",
+   "gosh",
+   "geez"
+  ],
+  "note": "A slightly old-school exclamation that you will still hear older Aussies drop in disbelief."
+ },
+ "strop": {
+  "equivalent": "sulk",
+  "literal": "showing bad temper",
+  "synonyms": [
+   "dummy spit",
+   "hissy fit",
+   "cranky"
+  ],
+  "note": "In Australia, someone throwing a tantrum is often said to 'spit the dummy'."
+ },
+ "stubby": {
+  "equivalent": "stubby",
+  "synonyms": [
+   "tinny",
+   "coldie",
+   "longneck",
+   "bottle"
+  ],
+  "note": "A cold stubby is practically mandatory after a hot day working on the tools."
+ },
+ "sunnies": {
+  "equivalent": "sunnies",
+  "synonyms": [
+   "shades",
+   "sunglasses",
+   "sunnies"
+  ],
+  "note": "Everyday Aussie word for sunglasses."
+ },
+ "sus": {
+  "equivalent": "sus",
+  "literal": "Suspicious or dodgy",
+  "synonyms": [
+   "dodgy",
+   "fishy",
+   "shifty"
+  ],
+  "note": "Aussies love shortening words, and 'sus' or 'dodgy' are the go-to ways to call out anything questionable."
+ },
+ "swamped": {
+  "equivalent": "flat out",
+  "synonyms": [
+   "snowed under",
+   "up to my eyeballs",
+   " slammed"
+  ],
+  "note": "Being flat out means you are extremely busy with a mountain of work."
+ },
+ "sweet": {
+  "equivalent": "beauty",
+  "literal": "An expression of satisfaction",
+  "synonyms": [
+   "sweet as",
+   "ripper",
+   "bonza"
+  ],
+  "note": "Adding \"as\" to the end of adjectives like \"sweet as\" is a classic Aussie way to add emphasis."
+ },
+ "swot": {
+  "equivalent": "nerd",
+  "synonyms": [
+   "brainiac",
+   "geek",
+   "try-hard"
+  ],
+  "note": "Aussies use 'nerd' or 'try-hard'."
+ },
+ "ta": {
+  "equivalent": "ta",
+  "literal": "thanks",
+  "synonyms": [
+   "cheers",
+   "thanks mate",
+   "beauty"
+  ],
+  "note": "A brief, casual way to express gratitude across everyday Aussie interactions."
+ },
+ "take-a-hike": {
+  "equivalent": "get stuffed",
+  "synonyms": [
+   "rack off",
+   "clear off",
+   "pull your head in"
+  ],
+  "note": "Rack off is a classic, slightly cheeky Australian way to tell someone to go away."
+ },
+ "take-the-biscuit": {
+  "equivalent": "take the cake",
+  "literal": "to be the most extreme example",
+  "synonyms": [
+   "crowned",
+   "beat all",
+   "stretching it"
+  ],
+  "note": "Used when a situation or someone's behaviour is utterly unbelievable."
+ },
+ "take-the-l": {
+  "equivalent": "wear the loss",
+  "literal": "to gracefully accept defeat or a bad outcome",
+  "synonyms": [
+   "cop it",
+   "take a hit",
+   "wear it"
+  ],
+  "note": "Aussies often advise others to just cop it on the chin when things don't go their way."
+ },
+ "taking-the-mick": {
+  "equivalent": "taking the piss",
+  "literal": "Mocking or teasing",
+  "synonyms": [
+   "pulling your leg",
+   "mucking around",
+   "roasting"
+  ],
+  "note": "Australians prefer 'taking the piss' over the British 'mick' when someone is poking fun or acting ridiculously."
+ },
+ "telly": {
+  "equivalent": "idiot box",
+  "literal": "television set",
+  "synonyms": [
+   "box",
+   "tube",
+   "television"
+  ],
+  "note": "A slightly retro term still fondly used for the living room entertainment center."
+ },
+ "tenner": {
+  "equivalent": "ten bucks",
+  "synonyms": [
+   "a tenner",
+   "ten dollars",
+   "a ten-dollar note"
+  ],
+  "note": "Australians say 'ten bucks'."
+ },
+ "the-bomb": {
+  "equivalent": "beaut",
+  "literal": "Something exceptionally good",
+  "synonyms": [
+   "ripper",
+   "top-shelf",
+   "sick"
+  ],
+  "note": "While \"the bomb\" was occasionally used in the 90s, Australians lean towards \"ripper\" or simply \"sick\" for top-tier things."
+ },
+ "the-full-monty": {
+  "equivalent": "the whole nine yards",
+  "literal": "everything completely",
+  "synonyms": [
+   "the whole kit and kaboodle",
+   "everything",
+   "the works"
+  ],
+  "note": "Used when you want to get every possible option available."
+ },
+ "the-ick": {
+  "equivalent": "the ick",
+  "literal": "Sudden repulsion.",
+  "synonyms": [
+   "cringe",
+   "gives me the shivers",
+   "turned right off"
+  ],
+  "note": "Popularized by social media, used heavily in modern dating contexts across Australia."
+ },
+ "the-lurgy": {
+  "equivalent": "the lurgy",
+  "synonyms": [
+   "the flu",
+   "a bug",
+   "crook"
+  ],
+  "note": "Australians also say 'the lurgy'; being sick is 'crook'."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "the whole kit and kaboodle",
+  "literal": "Everything included",
+  "synonyms": [
+   "the lot",
+   "the full set",
+   "hook, line and sinker"
+  ],
+  "note": "Used casually to mean everything available without missing a single bit."
+ },
+ "thongs": {
+  "equivalent": "thongs",
+  "synonyms": [
+   "flip-flops",
+   "double pluggers",
+   "sandals"
+  ],
+  "note": "Everyday Aussie word for flip-flops."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "spit the dummy",
+  "literal": "To lose one's temper",
+  "synonyms": [
+   "lose it",
+   "blow a fuse",
+   "have a conniption"
+  ],
+  "note": "A very common Aussie idiom for throwing a tantrum or getting overly upset."
+ },
+ "tickety-boo": {
+  "equivalent": "beaut",
+  "literal": "fine or excellent",
+  "synonyms": [
+   "ripper",
+   "bonzer",
+   "sweet as"
+  ],
+  "note": "Calling something 'beaut' or saying 'sweet as' means everything is going great."
+ },
+ "tl-dr": {
+  "equivalent": "long story short",
+  "synonyms": [
+   "summing up",
+   "in a nutshell",
+   "bottom line"
+  ],
+  "note": "Used online and offline to cut straight to the point after a lengthy explanation."
+ },
+ "touch-grass": {
+  "equivalent": "get offline",
+  "literal": "Step away from the internet",
+  "synonyms": [
+   "go outside",
+   "touch some grass",
+   " log off"
+  ],
+  "note": "Used online and offline in Australia as a cheeky reality check for anyone too obsessed with social media."
+ },
+ "trackies": {
+  "equivalent": "trackies",
+  "synonyms": [
+   "sweaties",
+   "joggers",
+   "daks",
+   "sweats"
+  ],
+  "note": "A staple of casual Australian wear, usually worn for lounging around the house."
+ },
+ "tradie": {
+  "equivalent": "tradie",
+  "synonyms": [
+   "chippy",
+   "sparky",
+   "brickie"
+  ],
+  "note": "Everyday Aussie word for a tradesperson."
+ },
+ "twee": {
+  "equivalent": "cutesy",
+  "literal": "excessively quaint",
+  "synonyms": [
+   "sickly sweet",
+   "precious",
+   "soft"
+  ],
+  "note": "Used when something is just a bit too sugary and contrived for comfort."
+ },
+ "twenty-four-seven": {
+  "equivalent": "twenty-four seven",
+  "literal": "Constant time coverage.",
+  "synonyms": [
+   "all round the clock",
+   "constantly",
+   "non-stop"
+  ],
+  "note": "Standard global usage is fully understood and used across Australia."
+ },
+ "understood-the-assignment": {
+  "equivalent": "nailed the brief",
+  "synonyms": [
+   "hit the nail on the head",
+   "got it spot on",
+   "played a blinder"
+  ],
+  "note": "This phrase is frequently used when someone executes a task or look with absolute perfection."
+ },
+ "ute": {
+  "equivalent": "ute",
+  "synonyms": [
+   "pick-up",
+   "trayback",
+   "four-wheel-drive",
+   "workhorse"
+  ],
+  "note": "An absolute icon of the Australian road, seen in every driveway from the bush to the suburbs."
+ },
+ "vibe-check": {
+  "equivalent": "vibe check",
+  "literal": "Assessing the atmosphere",
+  "synonyms": [
+   "read the room",
+   "check the vibe",
+   "mood check"
+  ],
+  "note": "Adopted widely by younger generations to test the energy of a social setting or person."
+ },
+ "vibes": {
+  "equivalent": "vibes",
+  "literal": "Atmosphere and energy.",
+  "synonyms": [
+   "good energy",
+   "atmosphere",
+   "good form"
+  ],
+  "note": "Essential part of the Australian lexicon for describing any social setting or hangout."
+ },
+ "waffle": {
+  "equivalent": "rabbit on",
+  "synonyms": [
+   "crap on",
+   "bang on",
+   "earbash"
+  ],
+  "note": "'Crap on' means talk at length without saying much in Australia."
+ },
+ "wally": {
+  "equivalent": "muppet",
+  "literal": "a silly person",
+  "synonyms": [
+   "drongo",
+   "galah",
+   "clown"
+  ],
+  "note": "A lighthearted insult for someone being particularly goofy or clueless."
+ },
+ "wangle": {
+  "equivalent": "wangle",
+  "synonyms": [
+   "finagle",
+   "swing it",
+   "work it"
+  ],
+  "note": "Australians use 'wangle' too."
+ },
+ "whatever": {
+  "equivalent": "yeah nah",
+  "literal": "A versatile Australian phrase meaning everything or nothing.",
+  "synonyms": [
+   "nah yeah",
+   "too right",
+   "get stuffed"
+  ],
+  "note": "While 'whatever' is used globally, Aussies love the ambiguity of 'yeah nah' to brush things off."
+ },
+ "wind-someone-up": {
+  "equivalent": "pull someone's leg",
+  "literal": "to pull someone's leg",
+  "synonyms": [
+   "take the piss",
+   "give it to someone",
+   "stir",
+   "rib"
+  ],
+  "note": "Aussie slang often relies on lighthearted teasing to test a mate's sense of humor."
+ },
+ "wingman": {
+  "equivalent": "wingman",
+  "literal": "A supportive friend in dating",
+  "synonyms": [
+   "mate",
+   "sidekick",
+   "backer"
+  ],
+  "note": "Borrowed from American slang, though Aussies usually just rely on a trusty \"mate\" to help them out."
+ },
+ "wiped-out": {
+  "equivalent": "knackered",
+  "literal": "Exhausted or fallen over",
+  "synonyms": [
+   "shattered",
+   "zonked",
+   " stuffed"
+  ],
+  "note": "In surf-heavy Australia, \"wipe out\" is also famously used for falling off a wave or a bike."
+ },
+ "wonky": {
+  "equivalent": "skew-whiff",
+  "synonyms": [
+   "out of whack",
+   "cockeyed",
+   "dodgy"
+  ],
+  "note": "Aussie for crooked or unsteady."
+ },
+ "woop-woop": {
+  "equivalent": "woop-woop",
+  "synonyms": [
+   "the middle of nowhere",
+   "the sticks",
+   "back o' Bourke",
+   "beyond the black stump"
+  ],
+  "note": "If someone moves way out to Woop Woop, do not expect them to pop over for a quick coffee."
+ },
+ "yall": {
+  "equivalent": "you mob",
+  "literal": "Group of people",
+  "synonyms": [
+   "youse",
+   "you guys",
+   "all of you"
+  ],
+  "note": "Youse is extremely common across suburban Australia when addressing a crowd."
+ },
+ "yeah-nah": {
+  "equivalent": "yeah nah",
+  "synonyms": [
+   "nah yeah",
+   "sort of",
+   "maybe",
+   "kinda"
+  ],
+  "note": "A masterclass in diplomatic conversational hedging and polite disagreement."
+ }
+}

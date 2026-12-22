@@ -1,0 +1,3260 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "널리고 널렸다",
+  "literal": "neolligo neollyeotda (spread out all over the place)",
+  "synonyms": [
+   "발에 치이다",
+   "흔해 빠졌다",
+   "지천에 깔렸다"
+  ],
+  "note": "'발에 치이다' (literally 'getting kicked around by feet') humorously emphasizes that something is so plentiful it is practically underfoot."
+ },
+ "a-doddle": {
+  "equivalent": "식은 죽 먹기",
+  "literal": "sigeun juk meokgi (eating cooled porridge)",
+  "synonyms": [
+   "누워서 떡 먹기",
+   "땅 파서 먹기",
+   "쏜살같음"
+  ],
+  "note": "누구나 손쉽게 해낼 수 있는 아주 간단한 일을 비유할 때 즐겨 사용됩니다."
+ },
+ "ace": {
+  "equivalent": "찢었다",
+  "literal": "jjijeotda (ripped it / tore it up)",
+  "synonyms": [
+   "만점 받다",
+   "뿌셨다",
+   "올킬하다"
+  ],
+  "note": "Modern slang meaning you absolutely destroyed an exam, stage, or challenge in the best possible way."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "아가리 파이터",
+  "literal": "agari pa-i-teo ('mouth fighter')",
+  "synonyms": [
+   "말만 번지르르한 놈",
+   "허풍쟁이",
+   "입만 산 놈"
+  ],
+  "note": "A very common internet and youth slang term mockingly aimed at someone who talks tough online or in person but cannot back it up."
+ },
+ "all-nighter": {
+  "equivalent": "밤샘",
+  "literal": "bamsaem (night-staying)",
+  "synonyms": [
+   "올나잇",
+   "철야",
+   "밤새우기"
+  ],
+  "note": "Often used in verb form as '밤새다' or '밤샘 공부', ubiquitous among college students during cram seasons."
+ },
+ "ankle-biter": {
+  "equivalent": "꼬맹이",
+  "literal": "kkomaengi (little kid / tot)",
+  "synonyms": [
+   "꼬마",
+   "애송이",
+   "꼬랭이",
+   "코흘리개"
+  ],
+  "note": "Widely used by older people or adults to refer fondly to toddlers and small children."
+ },
+ "arvo": {
+  "equivalent": "오후",
+  "literal": "ohu (afternoon)",
+  "synonyms": [
+   "낮",
+   "점심때",
+   "해 질 녘",
+   "낮 시간"
+  ],
+  "note": "While Korean does not have a playful clipped slang term for afternoon like 'arvo', '오후' or '낮' are ubiquitous in casual daily scheduling."
+ },
+ "ate": {
+  "equivalent": "찢었다",
+  "literal": "jjijeotda (tore it up / ripped it)",
+  "synonyms": [
+   "뿌셨다",
+   "삼켰다",
+   "레전드 찍었다",
+   "폼 미쳤다"
+  ],
+  "note": "Originally from breaking stages or records, it is the quintessential Korean praise for someone who completely nailed a performance or look."
+ },
+ "aura": {
+  "equivalent": "간지",
+  "literal": "ganji (cool style/vibe)",
+  "synonyms": [
+   "폼",
+   "포스",
+   "아우라",
+   "간지력"
+  ],
+  "note": "While '아우라' is also understood, '폼' (form) or '간지' capture the charismatic swagger and effortlessly cool presence scored online."
+ },
+ "avo": {
+  "equivalent": "아보",
+  "literal": "abo (short for avocado)",
+  "synonyms": [
+   "아보카도",
+   "아보과"
+  ],
+  "note": "A modern cafe and foodie abbreviation for avocado, particularly common on youth menus and social media."
+ },
+ "bail": {
+  "equivalent": "잠수 타다",
+  "literal": "jamsu tada (dive / vanish)",
+  "synonyms": [
+   "째다",
+   "도망치다",
+   "바람 쐬다"
+  ],
+  "note": "약속을 갑자기 취소하고 연락을 끊으며 사라질 때 흔히 쓰는 속어입니다."
+ },
+ "ballpark-figure": {
+  "equivalent": "어림잡은 수치",
+  "literal": "eorimjabeun suchi (rough estimate)",
+  "synonyms": [
+   "대충",
+   "짐작",
+   "개략적인 금액"
+  ],
+  "note": "정확하지는 않지만 대략적으로 가늠해 보는 수치를 말할 때 유용합니다."
+ },
+ "banter": {
+  "equivalent": "노가리",
+  "literal": "nogari (fish talk / idle chat)",
+  "synonyms": [
+   "티키타카",
+   "농담따먹기",
+   "입담"
+  ],
+  "note": "이 표현은 친구들끼리 주고받는 가벼운 수다와 농담을 유쾌하게 이르는 말입니다."
+ },
+ "barbie": {
+  "equivalent": "바베큐",
+  "literal": "babekyu (barbecue)",
+  "synonyms": [
+   "고기파티",
+   "바비큐 파티",
+   "야외 고기구이"
+  ],
+  "note": "Koreans love grilling outdoors, commonly referring to relaxed social cookouts with friends as a '고기파티' (meat party)."
+ },
+ "bare": {
+  "equivalent": "완전",
+  "literal": "wanjeon (totally)",
+  "synonyms": [
+   "엄청",
+   "겁나",
+   "대박 많이"
+  ],
+  "note": "Common casual intensifiers meaning 'really' or 'loads of'."
+ },
+ "basic": {
+  "equivalent": "양산형",
+  "literal": "yangsanhyeong (mass-produced model)",
+  "synonyms": [
+   "클론",
+   "흔남흔녀 스타일",
+   "국룰 스타일",
+   "뻔하다"
+  ],
+  "note": "Borrowed from industrial manufacturing and gaming, it denotes people who dress, look, or act in an unoriginal, trend-following manner."
+ },
+ "beat": {
+  "equivalent": "녹초가 되다",
+  "literal": "nokchoga doeda (to become melted greens)",
+  "synonyms": [
+   "파김치가 되다",
+   "기진맥진하다",
+   "떡실신되다",
+   "뻗다"
+  ],
+  "note": "'파김치가 되다' and '녹초가 되다' are classic idiomatic ways to express feeling thoroughly drained."
+ },
+ "bet": {
+  "equivalent": "콜",
+  "literal": "kol (call, from poker)",
+  "synonyms": [
+   "인정",
+   "ㅇㅋ",
+   "좋아",
+   "당연하지"
+  ],
+  "note": "Borrowed from card gaming, '콜' is universally used in texts and casual chats to emphatically seal a deal or say 'you're on.'"
+ },
+ "bevvy": {
+  "equivalent": "술 한잔",
+  "literal": "sul hanjan ('a glass of liquor')",
+  "synonyms": [
+   "한잔",
+   "알콜 충전",
+   "술자리"
+  ],
+  "note": "Universally employed to invite friends out for social beers, soju, or a relaxed evening round."
+ },
+ "big-whoop": {
+  "equivalent": "어쩌라고",
+  "literal": "eojjeorago (so what / what do you want me to do about it)",
+  "synonyms": [
+   "대단도 하다",
+   "알 게 뭐야",
+   "그래서 뭐",
+   "참 나"
+  ],
+  "note": "A blunt, mildly dismissive reaction showing complete indifference to someone's boast."
+ },
+ "bikkie": {
+  "equivalent": "까까",
+  "literal": "kkakka (snack/biscuit, originally baby talk)",
+  "synonyms": [
+   "과자",
+   "쿠키",
+   "비스킷",
+   "주전부리"
+  ],
+  "note": "Originally child-directed speech, adults often use it affectionately to refer to biscuits, chips, or dry snacks."
+ },
+ "bite-the-bullet": {
+  "equivalent": "눈 딱 감다",
+  "literal": "nun ttak gamda (to close one's eyes tightly)",
+  "synonyms": [
+   "이를 악물다",
+   "독한 맘 먹다",
+   "총대 메다",
+   "각오하다"
+  ],
+  "note": "Used when decisively tackling an uncomfortable task, vividly evoking closing one's eyes tight and diving in."
+ },
+ "bits-and-bobs": {
+  "equivalent": "잡동사니",
+  "literal": "japdongsani ('miscellaneous bric-a-brac')",
+  "synonyms": [
+   "자질구레한 것들",
+   "짜잘한 일거리",
+   "이것저것"
+  ],
+  "note": "Refers to an assortment of petty items or minor errands that lack a cohesive category."
+ },
+ "blimey": {
+  "equivalent": "헐",
+  "literal": "heol (exclamation of shock or disbelief)",
+  "synonyms": [
+   "세상에",
+   "어머나",
+   "대박"
+  ],
+  "note": "A ubiquitous, multi-purpose exclamation expressing mild shock, disbelief, or astonishment in casual Korean conversation."
+ },
+ "bloke": {
+  "equivalent": "아저씨",
+  "literal": "ajeossi (middle-aged man / guy)",
+  "synonyms": [
+   "총각",
+   "사내",
+   "남정네"
+  ],
+  "note": "특별할 것 없는 평범한 남성을 친근하게 부를 때 사용하는 말입니다."
+ },
+ "bludger": {
+  "equivalent": "월급루팡",
+  "literal": "wolgeup lupang (salary thief)",
+  "synonyms": [
+   "날라리",
+   "게으름뱅이",
+   "무임승차자",
+   "땡땡이꾼"
+  ],
+  "note": "A popular modern slang specifically referring to an employee who slacks off at work while collecting their paycheck."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "그러면 끝!",
+  "literal": "Geureomyeon kkeut! (And then, done!)",
+  "synonyms": [
+   "그걸로 끝이야",
+   "순식간이지",
+   "식은 죽 먹기지",
+   "게임 끝이지"
+  ],
+  "note": "Delivered with an upbeat, snappy tone right after explaining a straightforward process to emphasize how effortless the final outcome is."
+ },
+ "bodge": {
+  "equivalent": "야매로 때우다",
+  "literal": "yame-ro ttae-uda ('to patch up illegitimately/roughly')",
+  "synonyms": [
+   "대충 때우다",
+   "날림으로 하다",
+   "임기응변으로 막다"
+  ],
+  "note": "Carries a strong tone of using an unofficial, sloppy shortcut rather than fixing something properly."
+ },
+ "bonkers": {
+  "equivalent": "정신 나간",
+  "literal": "jeongsin nagan (spirit/mind has departed)",
+  "synonyms": [
+   "미친",
+   "골 때리는",
+   "얼탱이 없는"
+  ],
+  "note": "'골 때리는' captures that playful sense of something being utterly wild, absurd, or headache-inducingly eccentric."
+ },
+ "bottle-o": {
+  "equivalent": "주류점",
+  "literal": "juryujeom (alcohol store)",
+  "synonyms": [
+   "보틀숍",
+   "와인앤모어",
+   "주류판매점"
+  ],
+  "note": "Dedicated alcohol shops are increasingly referred to using the English loanword '보틀숍' (bottle shop) in modern urban Korea."
+ },
+ "bougie": {
+  "equivalent": "등골 브레이커",
+  "literal": "deunggol beureikeo (spine breaker / fancy lifestyle)",
+  "synonyms": [
+   "골방 귀족",
+   "된장남",
+   "사치스러운"
+  ],
+  "note": "지나치게 고급스럽고 세련된 취향을 가졌다고 장난스럽게 놀릴 때 씁니다."
+ },
+ "brain-rot": {
+  "equivalent": "도파민 중독",
+  "literal": "dopamin jungdok (dopamine addiction)",
+  "synonyms": [
+   "뇌빼기",
+   "뇌절",
+   "쇼츠 중독",
+   "멍때리기"
+  ],
+  "note": "Widely used by Gen Z to describe the state of zoning out over endless reels and trivial algorithmic content."
+ },
+ "break-a-leg": {
+  "equivalent": "파이팅",
+  "literal": "paiting ('fighting!')",
+  "synonyms": [
+   "화이팅",
+   "잘하고 와",
+   "대박 나길",
+   "힘내"
+  ],
+  "note": "Koreans rarely invoke superstitions like wishing misfortune for good luck, instead relying universally on the cheer '파이팅' before a big performance."
+ },
+ "brekkie": {
+  "equivalent": "아침밥",
+  "literal": "achim-bap (morning rice/meal)",
+  "synonyms": [
+   "조식",
+   "아점",
+   "모닝밥",
+   "조반"
+  ],
+  "note": "The standard everyday colloquial term for breakfast, reflecting the staple status of rice in daily meals."
+ },
+ "brew": {
+  "equivalent": "차 한잔",
+  "literal": "cha hanjan ('a cup of tea')",
+  "synonyms": [
+   "따뜻한 차",
+   "녹차 한잔",
+   "티타임"
+  ],
+  "note": "While coffee culture dominates Korean daily life, suggesting '차 한잔' still invites a cozy, quiet chat."
+ },
+ "broke": {
+  "equivalent": "거지",
+  "literal": "geoji (beggar)",
+  "synonyms": [
+   "텅장",
+   "빈털터리",
+   "무일푼",
+   "돈 한 푼 없다"
+  ],
+  "note": "Young Koreans constantly joke '나 완전 거지야' (I'm a total beggar) or mourn their 'teongjang' (empty bank account) before payday."
+ },
+ "brolly": {
+  "equivalent": "우산",
+  "literal": "usan (rain shade/umbrella)",
+  "synonyms": [
+   "비우산",
+   "양우산"
+  ],
+  "note": "Korean does not possess an affectionate slang term for an umbrella, so speakers simply use the standard word '우산'."
+ },
+ "brownie-points": {
+  "equivalent": "점수 따기",
+  "literal": "jeomsu ttagi (picking up/earning points)",
+  "synonyms": [
+   "눈도장 찍기",
+   "환심 사기",
+   "아부"
+  ],
+  "note": "Commonly phrased as '점수 따다' when doing favors or behaving exceptionally well to get on someone's good side."
+ },
+ "buck": {
+  "equivalent": "장",
+  "literal": "jang (sheet/bill, meaning 10,000 KRW in casual contexts)",
+  "synonyms": [
+   "원",
+   "푼",
+   "만원"
+  ],
+  "note": "In conversational Korean slang, '한 장' (one sheet) typically refers directly to a ten-thousand-won bill."
+ },
+ "bucket-list": {
+  "equivalent": "버킷리스트",
+  "literal": "beokitriseuteu (loanword: bucket list)",
+  "synonyms": [
+   "평생 소원",
+   "죽기 전에 꼭 해볼 일",
+   "소원 목록",
+   "위시리스트"
+  ],
+  "note": "The English loanword is universally understood and used in everyday conversation, media, and marketing."
+ },
+ "bummed": {
+  "equivalent": "현타 오다",
+  "literal": "hyeonta oda (a hit of reality arrives)",
+  "synonyms": [
+   "풀죽다",
+   "기운 빠지다",
+   "시무룩하다",
+   "우울타다"
+  ],
+  "note": "Describes a sudden deflation of spirits, disappointment, or existential disillusionment."
+ },
+ "bummer": {
+  "equivalent": "아쉽다",
+  "literal": "aswipda (it feels regrettable/a shame)",
+  "synonyms": [
+   "안타깝다",
+   "깝비",
+   "속상하다",
+   "김새다"
+  ],
+  "note": "The ultimate friendly exclamation to commiserate over dropped plans or minor bad luck without dampening the whole mood."
+ },
+ "bussin": {
+  "equivalent": "존맛탱",
+  "literal": "jonmattaeng (f***ing delicious thing)",
+  "synonyms": [
+   "꿀맛",
+   "미친맛",
+   "존맛",
+   "극락 가는 맛"
+  ],
+  "note": "Often shortened to 'JMT' in text, this is the definitive modern slang exclamation for outrageously good food."
+ },
+ "butty": {
+  "equivalent": "토스트",
+  "literal": "toseuteu (toast)",
+  "synonyms": [
+   "길거리 토스트",
+   "샌드위치",
+   "빵쪼가리"
+  ],
+  "note": "In Korea, simple hot handheld sandwiches sold at street stalls or diners are ubiquitously referred to as toast."
+ },
+ "buzzkill": {
+  "equivalent": "분위기 깨는 사람",
+  "literal": "bunwigi kkaeneun saram (mood-breaking person)",
+  "synonyms": [
+   "갑분싸",
+   "초치는 사람",
+   "찬물 끼얹는 사람"
+  ],
+  "note": "'갑분싸' describes the mood suddenly going cold; '초치는 사람' is the person who ruins it."
+ },
+ "call-shotgun": {
+  "equivalent": "조수석 찜",
+  "literal": "josuseok jjim (claiming the passenger seat)",
+  "synonyms": [
+   "앞자리는 내꺼",
+   "조수석 예약",
+   "내가 앞자리"
+  ],
+  "note": "자동차 조수석에 먼저 앉겠다고 재빨리 선언할 때 쓰는 일상어입니다."
+ },
+ "cark-it": {
+  "equivalent": "골로 가다",
+  "literal": "gollo gada (to go into the valley / to meet one's end)",
+  "synonyms": [
+   "맛탱이 가다",
+   "뻗다",
+   "숨을 거두다",
+   "사망하다"
+  ],
+  "note": "Slang idiom used casually for someone dying, or colloquially extended to machines completely breaking down."
+ },
+ "cash-cow": {
+  "equivalent": "효자 상품",
+  "literal": "hyoja sangpum (filial son product)",
+  "synonyms": [
+   "돈줄",
+   "캐시카우",
+   "황금알을 낳는 거위"
+  ],
+  "note": "Korean corporate culture poetically compares reliable top-earning items to a dutiful son who loyally provides for his parents."
+ },
+ "caught-in-4k": {
+  "equivalent": "박제",
+  "literal": "bakje (taxidermy/stuffing)",
+  "synonyms": [
+   "빼박",
+   "현행범",
+   "증거 확보",
+   "딱 걸림"
+  ],
+  "note": "Originally an internet term for screenshotting undeniable evidence so the offender cannot delete or deny it."
+ },
+ "cheeky": {
+  "equivalent": "앙큼하다",
+  "literal": "ang-keumhada (cleverly mischievous/saucy)",
+  "synonyms": [
+   "잔망스럽다",
+   "얄밉다",
+   "능구렁이 같다",
+   "장난기 넘치다"
+  ],
+  "note": "'잔망스럽다' and '앙큼하다' capture that specific blend of playful sauciness and irresistible charm without malice."
+ },
+ "cheerio": {
+  "equivalent": "잘 가",
+  "literal": "jal ga (go well)",
+  "synonyms": [
+   "또 봐",
+   "들어가",
+   "바이바이",
+   "다음에 봐"
+  ],
+  "note": "Casual peer-to-peer parting phrases like '잘 가' or '들어가' carry the breezy warmth of an everyday British 'cheerio'."
+ },
+ "cheesed-off": {
+  "equivalent": "짜증 나다",
+  "literal": "jjajeung nada (irritation arises)",
+  "synonyms": [
+   "빡치다",
+   "열받다",
+   "답답하다",
+   "지긋지긋하다"
+  ],
+  "note": "While '짜증 나다' is the most ubiquitous expression for feeling annoyed or fed up, informal youth slang like '빡치다' carries a much stronger, punchier sense of irritation."
+ },
+ "cheesy": {
+  "equivalent": "오글거리다",
+  "literal": "ogeulgeorida (curling up from cringe)",
+  "synonyms": [
+   "유치하다",
+   "손발이 오그라들다",
+   "느끼하다"
+  ],
+  "note": "A vivid sensory slang term describing the involuntary cringing and curling of hands and feet caused by excessive sentimentality."
+ },
+ "chefs-kiss": {
+  "equivalent": "갓벽",
+  "literal": "gatbyeok (God-level perfection)",
+  "synonyms": [
+   "존맛탱",
+   "극락",
+   "예술이다",
+   "완벽 그 자체"
+  ],
+  "note": "A blend of 'God' and 'perfection' used across food, aesthetics, and pop culture to express flawless satisfaction."
+ },
+ "cheugy": {
+  "equivalent": "촌스럽다",
+  "literal": "chonseureopda (countrified / unstylish)",
+  "synonyms": [
+   "옛날 감성",
+   "유행 지난 느낌",
+   "올드하다",
+   "싸이월드 감성"
+  ],
+  "note": "Captures things that feel just slightly out of fashion or trapped in a specific early-to-mid 2010s aesthetic."
+ },
+ "chill": {
+  "equivalent": "느긋하다",
+  "literal": "neugeuthada (laid-back / unhurried)",
+  "synonyms": [
+   "칠하다",
+   "여유롭다",
+   "쉬엄쉬엄하다",
+   "널널하다"
+  ],
+  "note": "Koreans increasingly adopt the English loanword '칠(chill)하다' to mean laid-back or relaxing."
+ },
+ "chill-out": {
+  "equivalent": "진정해",
+  "literal": "jinjeonghae (calm down)",
+  "synonyms": [
+   "마음 좀 가라앉혀",
+   "릴랙스해",
+   "숨 좀 돌려",
+   "워워"
+  ],
+  "note": "Can be said soothingly or playfully with gestures like 'whoa whoa' ('워워') when a friend gets too worked up."
+ },
+ "chinwag": {
+  "equivalent": "수다",
+  "literal": "suda (chatter/talkativeness)",
+  "synonyms": [
+   "노가리",
+   "입털기",
+   "썰풀기",
+   "잡담"
+  ],
+  "note": "Commonly paired with the verb 떨다 (tteolda) as '수다 떨다' to describe leisurely catching up, while '노가리 까다' offers an even more casual, slightly cheeky slang flavor."
+ },
+ "chock-a-block": {
+  "equivalent": "만원",
+  "literal": "manwon (full of people)",
+  "synonyms": [
+   "콩나물시루",
+   "바글바글",
+   "꽉 찬"
+  ],
+  "note": "사람이나 물건이 공간에 빈틈없이 꽉 들어차 있을 때 쓰는 표현입니다."
+ },
+ "chockers": {
+  "equivalent": "바글바글하다",
+  "literal": "bageulbageulhada (swarming or boiling over)",
+  "synonyms": [
+   "꽉 차다",
+   "미어터지다",
+   "빽빽하다",
+   "득실거리다"
+  ],
+  "note": "Mimetic word used to vividly describe a venue or transit vehicle packed wall-to-wall with people."
+ },
+ "chook": {
+  "equivalent": "통닭",
+  "literal": "tongdak (whole chicken)",
+  "synonyms": [
+   "치느님",
+   "닭",
+   "꼬꼬",
+   "치킨"
+  ],
+  "note": "'통닭' refers to roasted or whole fried chicken, while internet slang '치느님' playfully treats chicken as a deity."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "꾀병 부리다",
+  "literal": "kkoebyeong burida (to fake an illness)",
+  "synonyms": [
+   "가라 치다",
+   "땡땡이 치다",
+   "공쳐먹다",
+   "사칭 결근"
+  ],
+  "note": "Describes feigning sickness to ditch obligations or skip work, with '땡땡이 치다' often used for playing truant."
+ },
+ "chuffed": {
+  "equivalent": "뿌듯하다",
+  "literal": "ppudeuthada (feeling full of pride and satisfaction)",
+  "synonyms": [
+   "기분 째지다",
+   "흡족하다",
+   "흐뭇하다",
+   "날아갈 것 같다"
+  ],
+  "note": "Conveys that glowing internal pride and deep contentment when something you did pays off wonderfully."
+ },
+ "chump-change": {
+  "equivalent": "껌값",
+  "literal": "kkeomgap (the price of chewing gum)",
+  "synonyms": [
+   "푼돈",
+   "새발의 피",
+   "코 묻은 돈"
+  ],
+  "note": "'껌값' is the classic everyday expression used to dismiss an insignificant sum of money as pocket change."
+ },
+ "clap-back": {
+  "equivalent": "사이다 반박",
+  "literal": "sa-ida banbak (refreshing cider-like counterargument)",
+  "synonyms": [
+   "팩폭",
+   "맞받아치기",
+   "일침",
+   "사이다 발언"
+  ],
+  "note": "Korean netizens describe a sharp, deeply satisfying retort as 'cider' because it relieves conversational frustration like a bubbly drink."
+ },
+ "cool-beans": {
+  "equivalent": "나이스",
+  "literal": "na-i-seu (nice)",
+  "synonyms": [
+   "좋았어",
+   "개이득",
+   "굿",
+   "오예"
+  ],
+  "note": "Loanwords like '나이스' (nice) or '굿' (good) serve as quick, playful expressions of approval."
+ },
+ "cop-out": {
+  "equivalent": "발 빼기",
+  "literal": "bal ppaegi (pulling one's foot out)",
+  "synonyms": [
+   "핑계",
+   "뺌질",
+   "꼬리 자르기"
+  ],
+  "note": "Describes withdrawing or wriggling out of a commitment or sticky situation to dodge accountability."
+ },
+ "couch-potato": {
+  "equivalent": "집돌이/집순이",
+  "literal": "jipdori / jipsuni (homeboy / homegirl)",
+  "synonyms": [
+   "방콕족",
+   "침대 일체형",
+   "이불 밖은 위험해족"
+  ],
+  "note": "A massively popular, fond label for someone whose favorite leisure activity is holing up at home doing nothing."
+ },
+ "cozzie": {
+  "equivalent": "수영복",
+  "literal": "suyeongbok (swimming clothes)",
+  "synonyms": [
+   "래시가드",
+   "모노키니",
+   "비키니",
+   "물옷"
+  ],
+  "note": "While standard for swimwear, specific trendy items like 'rash guards' (래시가드) are exceptionally popular everyday terms at Korean beaches."
+ },
+ "cracking": {
+  "equivalent": "끝내주다",
+  "literal": "kkeutnae-juda (to finish things off completely / amazing)",
+  "synonyms": [
+   "지리다",
+   "죽이다",
+   "대박이다"
+  ],
+  "note": "A versatile, positive slang verb used to praise anything that is overwhelmingly good, thrilling, or satisfying."
+ },
+ "cram": {
+  "equivalent": "벼락치기",
+  "literal": "byeorakchigi (lightning-striking)",
+  "synonyms": [
+   "날밤 까기",
+   "벼락치기하다",
+   "밤샘 공부"
+  ],
+  "note": "An omnipresent campus term vividly likening frantic last-minute exam prep to a bolt of lightning."
+ },
+ "crash": {
+  "equivalent": "뻗다",
+  "literal": "ppeotda (to stretch out / pass out)",
+  "synonyms": [
+   "기절하다",
+   "떡실신하다",
+   "곯아떨어지다",
+   "자빠져 자다"
+  ],
+  "note": "'뻗다' vividly depicts collapsing into a dead sleep the moment your head hits the bed."
+ },
+ "cream-crackered": {
+  "equivalent": "녹초",
+  "literal": "nokcho (melted candle / utterly exhausted state)",
+  "synonyms": [
+   "파김치",
+   "방전",
+   "개피곤"
+  ],
+  "note": "Commonly used in the phrase '녹초가 되다' to convey being completely drained of energy."
+ },
+ "cringe": {
+  "equivalent": "오글거리다",
+  "literal": "ogeulgeorida (to shrivel or curl up)",
+  "synonyms": [
+   "손발이 오그라들다",
+   "수치스럽다",
+   "민망하다",
+   "항마력 딸리다"
+  ],
+  "note": "Evokes fingers and toes curling up in unbearable secondhand embarrassment at overly cheesy or awkward behavior."
+ },
+ "crook": {
+  "equivalent": "골골대다",
+  "literal": "golgol-daeda (to be sickly/frail)",
+  "synonyms": [
+   "비실비실하다",
+   "몸이 찌뿌둥하다",
+   "컨디션 난조",
+   "빌빌거리다"
+  ],
+  "note": "An onomatopoeic colloquialism describing someone feeling chronically weak, sickly, or physically run-down."
+ },
+ "crunch-time": {
+  "equivalent": "막판 스퍼트",
+  "literal": "makpan seupeoteu (final-stage sprint)",
+  "synonyms": [
+   "고비",
+   "결전의 순간",
+   "벼락치기 시즌"
+  ],
+  "note": "Borrowing the sports term 'spurt', this captures the frantic high-pressure push just before a major deadline."
+ },
+ "cuppa": {
+  "equivalent": "차 한잔",
+  "literal": "cha hanjan (a cup of tea)",
+  "synonyms": [
+   "커피 한잔",
+   "모닝커피",
+   "티타임"
+  ],
+  "note": "While '차 한잔' directly matches tea, Koreans very often propose '커피 한잔' (a cup of coffee) for the exact same social ritual."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "본론만 말해",
+  "literal": "bonronman malhae ('speak only the main point')",
+  "synonyms": [
+   "핵심만 말해",
+   "군더더기 빼고",
+   "단도직입적으로 말해"
+  ],
+  "note": "Commonly tossed at friends or colleagues when someone is dragging out a story."
+ },
+ "daggy": {
+  "equivalent": "촌티 나다",
+  "literal": "chonti nada (to give off a rustic/provincial air)",
+  "synonyms": [
+   "촌스럽다",
+   "후줄근하다",
+   "너드미 있다",
+   "허접하다"
+  ],
+  "note": "Used to describe fashion or a vibe that is unfashionable, unpolished, or charmingly out-of-date."
+ },
+ "deadset": {
+  "equivalent": "진짜로",
+  "literal": "jinjjaro (truly / for real)",
+  "synonyms": [
+   "레알",
+   "완전",
+   "찐으로",
+   "정말로"
+  ],
+  "note": "'찐으로' and '레알' are hugely popular modern slang equivalents to ask or assert whether something is truly authentic."
+ },
+ "debbie-downer": {
+  "equivalent": "분위기 메이커의 반대말",
+  "literal": "bunwigi meikeo-ui bandaemal (the opposite of a mood maker)",
+  "synonyms": [
+   "초치는 사람",
+   "찬물 끼얹는 사람",
+   "갑분싸 유발자",
+   "진지충"
+  ],
+  "note": "'초치는 사람' refers to someone who 'throws vinegar' on a good atmosphere, instantly killing the mood."
+ },
+ "delulu": {
+  "equivalent": "망상회로 돌리다",
+  "literal": "mangsanghoero dollida (to run the delusion circuit)",
+  "synonyms": [
+   "행복회로 돌리다",
+   "김칫국 마시다",
+   "혼자 망상하다"
+  ],
+  "note": "Korean internet slang for imagining wildly unrealistic outcomes, especially about a crush."
+ },
+ "devo": {
+  "equivalent": "멘붕",
+  "literal": "menbung (mental breakdown)",
+  "synonyms": [
+   "억장 와르르",
+   "충격과 공포",
+   "망연자실",
+   "가슴 찢어짐"
+  ],
+  "note": "Portmanteau of 'mental' and 'collapse' widely used for feeling utterly devastated or overwhelmed by bad news."
+ },
+ "dibs": {
+  "equivalent": "찜",
+  "literal": "jjim ('steaming' / marked for possession)",
+  "synonyms": [
+   "내 거",
+   "선점",
+   "찜콩"
+  ],
+  "note": "Often shouted out as '찜!' or combined with verbs like '찜하다' to quickly stake a claim on a treat or seat."
+ },
+ "diss": {
+  "equivalent": "디스하다",
+  "literal": "diseuhada (to diss)",
+  "synonyms": [
+   "까다",
+   "저격하다",
+   "돌려까다"
+  ],
+  "note": "Adopted directly from hip-hop culture into mainstream Korean, along with the blunter native slang '까다' (to peel/tear into)."
+ },
+ "dodgy": {
+  "equivalent": "구리다",
+  "literal": "gurida (smelly / foul-smelling)",
+  "synonyms": [
+   "수상하다",
+   "의심스럽다",
+   "싸하다",
+   "영 꽝이다"
+  ],
+  "note": "A staple slang adjective applied to anything that smells fishy, looks counterfeit, or simply performs terribly."
+ },
+ "dogs-dinner": {
+  "equivalent": "개판",
+  "literal": "gaepan (dog mess / total chaos)",
+  "synonyms": [
+   "난장판",
+   "엉망진창",
+   "폭망"
+  ],
+  "note": "Refers colloquially to any chaotic situation, botched job, or disastrously messy presentation."
+ },
+ "doomscrolling": {
+  "equivalent": "부정적 뉴스 중독",
+  "literal": "bujeongjeok nyuseu jungdok (addiction to negative news)",
+  "synonyms": [
+   "우울한 피드 넘기기",
+   "배드뉴스 정주행",
+   "눈팅 지옥",
+   "새벽 폰질"
+  ],
+  "note": "While often borrowed via loanwords, netizens casually refer to the destructive late-night scroll spiral as '새벽 폰질' or getting stuck in negative news feeds."
+ },
+ "doona": {
+  "equivalent": "솜이불",
+  "literal": "som-ibul (cotton duvet/quilt)",
+  "synonyms": [
+   "이불",
+   "차렵이불",
+   "구스이불",
+   "포근이"
+  ],
+  "note": "'차렵이불' and '솜이불' refer to the thick, plush quilts standard on Korean beds and heated floor bedding."
+ },
+ "dope": {
+  "equivalent": "대박",
+  "literal": "daebak (jackpot / huge hit)",
+  "synonyms": [
+   "쩔다",
+   "지린다",
+   "간지나다",
+   "오지다"
+  ],
+  "note": "'쩔다' and '대박' are quintessential everyday Korean slang for anything remarkably impressive."
+ },
+ "drongo": {
+  "equivalent": "허당",
+  "literal": "heodang (an empty frame / clumsy person)",
+  "synonyms": [
+   "멍청이",
+   "바보",
+   "얼뜨기",
+   "모지리"
+  ],
+  "note": "A gentle, affectionate colloquial term for someone clumsy, easily tricked, or a bit slow on the uptake."
+ },
+ "drop-the-ball": {
+  "equivalent": "헛발질하다",
+  "literal": "heot-baljil-hada ('to kick at empty air/miss a kick')",
+  "synonyms": [
+   "죽 쑤다",
+   "실수 연발하다",
+   "말아먹다"
+  ],
+  "note": "A sports metaphor that carries the sense of making an avoidable blunder on something you should have handled."
+ },
+ "dude": {
+  "equivalent": "야",
+  "literal": "ya (hey / you)",
+  "synonyms": [
+   "형씨",
+   "친구야",
+   "임마",
+   "이 자식"
+  ],
+  "note": "'야' serves both as a casual address among peers and as a knee-jerk exclamation of disbelief."
+ },
+ "dumpster-fire": {
+  "equivalent": "난장판",
+  "literal": "nanjangpan (chaotic mess / brawl scene)",
+  "synonyms": [
+   "개판",
+   "혼돈의 카오스",
+   "아수라장",
+   "망조"
+  ],
+  "note": "Used to describe an utterly disorganized, hopelessly botched situation or event."
+ },
+ "dunny": {
+  "equivalent": "뒷간",
+  "literal": "dwitgan (rear room / traditional outhouse)",
+  "synonyms": [
+   "변소",
+   "해우소",
+   "통시",
+   "측간"
+  ],
+  "note": "A rustic, old-fashioned term directly mirroring the traditional rural backyard outhouse implied by 'dunny'."
+ },
+ "earbashing": {
+  "equivalent": "귀에 못이 박히다",
+  "literal": "gwie mosi bakhida (to have a nail hammered into one's ear)",
+  "synonyms": [
+   "바가지 긁히다",
+   "폭풍 잔소리",
+   "귀가 닳다",
+   "구설수"
+  ],
+  "note": "Idiomatic expression describing the feeling of hearing relentless nagging, scolding, or non-stop talking."
+ },
+ "easy-peasy": {
+  "equivalent": "식은 죽 먹기",
+  "literal": "sigeun juk meokgi (eating cold porridge)",
+  "synonyms": [
+   "누워서 떡 먹기",
+   "땅 짚고 헤엄치기",
+   "껌이지"
+  ],
+  "note": "A classic everyday idiom indicating a task so effortless that anyone could pull it off."
+ },
+ "ends": {
+  "equivalent": "우리 동네",
+  "literal": "uri dongne ('our neighborhood')",
+  "synonyms": [
+   "나와바리",
+   "홈그라운드",
+   "구역"
+  ],
+  "note": "'나와바리' (derived from Japanese) is often used colloquially among men and youth to denote one's home turf or territory."
+ },
+ "era": {
+  "equivalent": "시기",
+  "literal": "sigi (time period/season)",
+  "synonyms": [
+   "시절",
+   "모드",
+   "시즌",
+   "타임"
+  ],
+  "note": "Often paired with loanwords or nouns like '힐링 모드' (healing mode) or '갓생 시즌' to describe a personal lifestyle chapter."
+ },
+ "esky": {
+  "equivalent": "아이스박스",
+  "literal": "aiseubakseu (ice box)",
+  "synonyms": [
+   "쿨러",
+   "보랭백",
+   "냉장박스"
+  ],
+  "note": "Konglish standard term derived from 'ice box' and understood universally across camping and beach settings."
+ },
+ "extra": {
+  "equivalent": "오바스럽다",
+  "literal": "obaseureopda (being overly over-the-top)",
+  "synonyms": [
+   "투머치하다",
+   "호들갑 떨다",
+   "뇌절이다",
+   "오버한다"
+  ],
+  "note": "Derived from the Konglish '오바' (over), it critiques someone making an excessive scene or styling themselves too dramatically."
+ },
+ "faff-around": {
+  "equivalent": "어물쩍거리다",
+  "literal": "eomuljjeokgeorida (to dawdle / act vaguely)",
+  "synonyms": [
+   "뭉개다",
+   "빈둥거리다",
+   "늑장 부리다",
+   "시간 끌다"
+  ],
+  "note": "Perfect for describing someone wasting precious time dithering around instead of getting down to business."
+ },
+ "fair-dinkum": {
+  "equivalent": "찐",
+  "literal": "jjin (the real deal / authentic)",
+  "synonyms": [
+   "진짜배기",
+   "레알",
+   "진심",
+   "순도 100%"
+  ],
+  "note": "'찐' is dominant modern slang describing unquestionable authenticity or asking 'Seriously?' when startled."
+ },
+ "fair-go": {
+  "equivalent": "공평한 기회",
+  "literal": "gongpyeonghan gihoe (a fair opportunity)",
+  "synonyms": [
+   "정당한 기회",
+   "제대로 된 기회",
+   "동등한 기회"
+  ],
+  "note": "While Korean lacks a punchy single slang idiom matching the uniquely cultural weight of 'fair go', this phrase directly captures the core demand for equal, unrigged chances."
+ },
+ "fam": {
+  "equivalent": "패밀리",
+  "literal": "paemilli (family)",
+  "synonyms": [
+   "식구",
+   "친구들",
+   "팸",
+   "절친들"
+  ],
+  "note": "Often shortened colloquially to '팸' (fam) or called '식구' to refer to a tight-knit circle of trusted friends."
+ },
+ "fender-bender": {
+  "equivalent": "접촉 사고",
+  "literal": "jeopchok sago (contact accident)",
+  "synonyms": [
+   "살짝 긁힘",
+   "가벼운 추돌",
+   "단순 사고",
+   "쿵사고"
+  ],
+  "note": "The standard yet conversational term for minor vehicular scrapes with no major injuries."
+ },
+ "finna": {
+  "equivalent": "~각 잡다",
+  "literal": "~gak japda (to take the angle / set up to do something)",
+  "synonyms": [
+   "~할 필",
+   "~하기 일보 직전",
+   "발동 걸리다",
+   "~각이다"
+  ],
+  "note": "Popular youth slang indicating you are priming yourself or setting the stage to immediately do an action."
+ },
+ "fit": {
+  "equivalent": "존잘 / 존예",
+  "literal": "jonjal / jon-ye (insanely handsome / insanely pretty)",
+  "synonyms": [
+   "훈남/훈녀",
+   "비주얼 깡패",
+   "얼짱"
+  ],
+  "note": "These ubiquitous modern slang terms directly highlight striking physical attractiveness."
+ },
+ "fixer-upper": {
+  "equivalent": "손볼 데 많은 집",
+  "literal": "sonbol de maneun jip (a house with a lot of places needing touching up)",
+  "synonyms": [
+   "구옥",
+   "낡은 집",
+   "리모델링용 집",
+   "올수리 필요 매물"
+  ],
+  "note": "Koreans typically refer directly to the need for full repairs (올수리) rather than using a single snappy noun."
+ },
+ "flake": {
+  "equivalent": "바람맞히다",
+  "literal": "barammat-hida (to let the wind hit someone / stand someone up)",
+  "synonyms": [
+   "잠수 타다",
+   "노쇼하다",
+   "파토내다",
+   "펑크내다"
+  ],
+  "note": "As a verb, '펑크내다' (to cause a flat tire / puncture an appointment) captures dropping out last-minute."
+ },
+ "flat-out": {
+  "equivalent": "정신없이 바쁘다",
+  "literal": "jeongsin-eopsi bappeuda (to be mind-numbingly busy)",
+  "synonyms": [
+   "눈코 뜰 새 없다",
+   "빡세게 달리다",
+   "정신줄 놓을 지경이다",
+   "숨 돌릴 틈도 없다"
+  ],
+  "note": "Commonly invoked by students and office workers across Korea to convey drowning in urgent work without a spare breath."
+ },
+ "flex": {
+  "equivalent": "플렉스하다",
+  "literal": "peulleksehada (to flex)",
+  "synonyms": [
+   "자랑질하다",
+   "가오 잡다",
+   "으스대다",
+   "과시하다"
+  ],
+  "note": "Popularized by Korean hip-hop and youth culture, this loanword specifically emphasizes ostentatious spending or showing off pricey purchases on social media."
+ },
+ "fomo": {
+  "equivalent": "소외 불안증",
+  "literal": "so-oe buranjeung (alienation anxiety syndrome)",
+  "synonyms": [
+   "포모 증후군",
+   "나만 빼고 다",
+   "따돌림 공포",
+   "트렌드 이탈 불안"
+  ],
+  "note": "'포모 증후군' (FOMO syndrome) is heavily referenced in Korea, especially concerning real estate, stocks, and crypto trends."
+ },
+ "footy": {
+  "equivalent": "공놀이",
+  "literal": "gongnori (ball play / kicking the ball)",
+  "synonyms": [
+   "축구",
+   "풋살",
+   "조기축구",
+   "볼"
+  ],
+  "note": "Informal and playful way to refer to playing or watching football with friends, often linked to amateur morning leagues."
+ },
+ "freak-out": {
+  "equivalent": "멘붕 오다",
+  "literal": "menbung oda (mental breakdown comes)",
+  "synonyms": [
+   "식겁하다",
+   "패닉에 빠지다",
+   "기겁하다",
+   "뚜껑 열리다"
+  ],
+  "note": "'멘붕' (mental collapse) is ubiquitous for suddenly becoming overwhelmingly panicky or shocked."
+ },
+ "full-of-beans": {
+  "equivalent": "텐션 높다",
+  "literal": "tensyeon nopda (high tension)",
+  "synonyms": [
+   "에너자이저",
+   "깨발랄하다",
+   "흥 넘치다"
+  ],
+  "note": "Konglish 'high tension' is widely used by younger generations to describe someone bursting with lively energy."
+ },
+ "gaff": {
+  "equivalent": "아지트",
+  "literal": "ajiteu (hideout / hangout pad)",
+  "synonyms": [
+   "자취방",
+   "우리 집",
+   "소굴"
+  ],
+  "note": "While '자취방' denotes one's own flat, '아지트' captures the social hangout vibe of a mate's gaff."
+ },
+ "gatekeeping": {
+  "equivalent": "나만 알기",
+  "literal": "naman algi (only me knowing)",
+  "synonyms": [
+   "나만 알고 싶은 맛집",
+   "텃세 부리기",
+   "독점하기",
+   "정보 감추기"
+  ],
+  "note": "Commonly phrased as '나만 알고 싶은 ~' (a place/song only I want to know), capturing both the selfish secrecy and the possessive gatekeeping of cool things."
+ },
+ "gday": {
+  "equivalent": "안뇽",
+  "literal": "annyong (cute/casual hello)",
+  "synonyms": [
+   "안녕",
+   "하이",
+   "반가워",
+   "잘 지냈어?"
+  ],
+  "note": "A casual, affectionate shortening of the standard informal greeting '안녕', used among close friends."
+ },
+ "ghosting": {
+  "equivalent": "잠수",
+  "literal": "jamsu (diving underwater)",
+  "synonyms": [
+   "잠수 타기",
+   "읽씹",
+   "안읽씹",
+   "증발"
+  ],
+  "note": "Commonly phrased as '잠수 타다' (to submerge like a submarine), vividly capturing sudden total radiosilence."
+ },
+ "give-it-some-welly": {
+  "equivalent": "풀악셀 밟다",
+  "literal": "pul-aksel balpda (step on full accelerator)",
+  "synonyms": [
+   "빡세게 하다",
+   "힘 빡 주다",
+   "전력투구하다"
+  ],
+  "note": "Borrowing from driving, this denotes putting maximum muscle, speed, or gusto into an action."
+ },
+ "glow-up": {
+  "equivalent": "용 됐다",
+  "literal": "yong dwaetda (became a dragon)",
+  "synonyms": [
+   "환골탈태",
+   "미모 포텐 터지다",
+   "폭풍 성장",
+   "정변"
+  ],
+  "note": "A classic Korean idiom meaning someone transformed from an ugly duckling into something stunningly impressive."
+ },
+ "gnarly": {
+  "equivalent": "쩔어",
+  "literal": "jjeoreo ('steeped in / soaked in / epic')",
+  "synonyms": [
+   "대박이다",
+   "살벌하다",
+   "미쳤다"
+  ],
+  "note": "A versatile youth slang term that can mean intensely awesome or sheerly overwhelming and extreme depending on tone."
+ },
+ "go-getter": {
+  "equivalent": "열정맨",
+  "literal": "yeoljeongmaen (passion man)",
+  "synonyms": [
+   "행동파",
+   "불도저",
+   "능력자",
+   "추진력 갑"
+  ],
+  "note": "'불도저' (bulldozer) or '열정맨' captures an intensely driven person who aggressively pushes projects forward."
+ },
+ "go-pear-shaped": {
+  "equivalent": "스텝이 꼬이다",
+  "literal": "seutebi kkoida (lit. for one's dance steps to get tangled)",
+  "synonyms": [
+   "죽 쑤다",
+   "말아먹다",
+   "일이 틀어지다",
+   "판이 깨지다"
+  ],
+  "note": "Borrowed from ballroom dancing, this vivid everyday idiom refers to plans or sequences falling into complete disarray after an unexpected initial blunder."
+ },
+ "goat": {
+  "equivalent": "올타임 레전드",
+  "literal": "ol-taim rejeondeu (all-time legend)",
+  "synonyms": [
+   "본좌",
+   "역대급",
+   "원탑",
+   "신"
+  ],
+  "note": "While 'GOAT' is transliterated in internet communities, '원탑' (one-top) and '본좌' (master) are authentic native terms for undisputed greatness."
+ },
+ "gobby": {
+  "equivalent": "입만 산",
+  "literal": "ipman san (only the mouth is alive)",
+  "synonyms": [
+   "나불대는",
+   "입방정 떠는",
+   "주둥이 털기 좋아하는"
+  ],
+  "note": "Used to describe someone who runs their mouth loudly, cheekily, or recklessly without backing it up."
+ },
+ "gobsmacked": {
+  "equivalent": "어안이 벙벙하다",
+  "literal": "eoeani beongbeonghada (tongue-tied and dumbfounded)",
+  "synonyms": [
+   "멘붕 오다",
+   "턱 빠지다",
+   "말문이 막히다",
+   "기절초풍하다"
+  ],
+  "note": "A colorful idiom capturing the physical sensation of being left totally slack-jawed and speechless from astonishment."
+ },
+ "gormless": {
+  "equivalent": "얼빠진",
+  "literal": "eolppajin (lacking wit or alertness)",
+  "synonyms": [
+   "멍때리는",
+   "맹한",
+   "얼어붙은"
+  ],
+  "note": "정신을 놓고 있거나 상황 파악을 못 하는 멍한 상태를 꼬집을 때 씁니다."
+ },
+ "grog": {
+  "equivalent": "술",
+  "literal": "sul (alcohol/liquor)",
+  "synonyms": [
+   "알코올",
+   "맥주",
+   "한잔",
+   "곡차"
+  ],
+  "note": "While standard for alcohol, Koreans often use '한잔' (a drink) colloquially to refer to gathering for grog."
+ },
+ "grub": {
+  "equivalent": "밥",
+  "literal": "bap (cooked rice / meal)",
+  "synonyms": [
+   "먹거리",
+   "끼니",
+   "먹을 거"
+  ],
+  "note": "Broadly used for any casual fuel or everyday meal in Korean life."
+ },
+ "gutted": {
+  "equivalent": "멘붕 오다",
+  "literal": "menbung oda (mental breakdown arrives)",
+  "synonyms": [
+   "속상하다",
+   "현타 오다",
+   "가슴이 찢어지다"
+  ],
+  "note": "Slang blend of 'mental' and 'collapse', expressing the utter shock, hollow disappointment, or despair after a letdown."
+ },
+ "hang-out": {
+  "equivalent": "놀다",
+  "literal": "nolda (to play/have fun)",
+  "synonyms": [
+   "어울리다",
+   "시간 때우다",
+   "마실 나가다"
+  ],
+  "note": "Unlike English where 'play' implies children, '놀다' is universally used by adults in Korea to mean hanging out or spending leisure time together."
+ },
+ "hangry": {
+  "equivalent": "배고파서 예민하다",
+  "literal": "baegopaseo yeminhada (sensitive/irritable because hungry)",
+  "synonyms": [
+   "혈당 떨어져 까칠하다",
+   "당 떨어져 폭발하다",
+   "배고파서 짜증 폭발",
+   "공복 분노"
+  ],
+  "note": "Koreans often attribute this hunger-fueled crankiness directly to dropping blood sugar levels ('당 떨어진다')."
+ },
+ "hard-yakka": {
+  "equivalent": "노가다",
+  "literal": "nogada (manual labor/tough grunt work)",
+  "synonyms": [
+   "빡센 일",
+   "생고생",
+   "개고생",
+   "중노동"
+  ],
+  "note": "Originally referring to grueling day labor in construction, it is now widely applied to any exhausting or tedious effort."
+ },
+ "have-a-butchers": {
+  "equivalent": "눈팅하다",
+  "literal": "nuntinghada (to eye-chat / browse without participating)",
+  "synonyms": [
+   "한번 쓱 보다",
+   "훑어보다",
+   "기웃거리다",
+   "흘끔보다"
+  ],
+  "note": "Originally internet slang for lurking or browsing without posting, now widely used colloquially to mean taking a quick casual look."
+ },
+ "have-a-gander": {
+  "equivalent": "구경하다",
+  "literal": "gugyeonghada (to sightsee / look around)",
+  "synonyms": [
+   "눈팅하다",
+   "흘끔 보다",
+   "훑어보다"
+  ],
+  "note": "Casually browsing or having a nosy peek is often expressed via '구경' or online slang '눈팅'."
+ },
+ "head-scratcher": {
+  "equivalent": "의문투성이",
+  "literal": "uimuntuseongi (full of questions/doubts)",
+  "synonyms": [
+   "아리송한 일",
+   "알쏭달쏭한 것",
+   "난제"
+  ],
+  "note": "Refers to a puzzling or confusing situation that leaves everyone tilting their heads in bewilderment."
+ },
+ "heaps": {
+  "equivalent": "완전",
+  "literal": "wanjeon (completely / fully)",
+  "synonyms": [
+   "개-",
+   "엄청",
+   "대박",
+   "겁나"
+  ],
+  "note": "Used flexibly as an all-purpose intensifier preceding adjectives and verbs in casual Korean youth speech."
+ },
+ "hella": {
+  "equivalent": "개",
+  "literal": "gae (dog / extreme intensifier prefix)",
+  "synonyms": [
+   "엄청",
+   "완전",
+   "짱"
+  ],
+  "note": "형용사나 부사 앞에 붙여 그 정도가 지나치게 심함을 강조하는 말입니다."
+ },
+ "hen-do": {
+  "equivalent": "브라이덜 샤워",
+  "literal": "beura-ideo-syaweo ('bridal shower')",
+  "synonyms": [
+   "처녀 파티",
+   "예신 파티",
+   "아가씨 파티"
+  ],
+  "note": "In contemporary South Korea, the English loanword '브라이덜 샤워' is by far the most ubiquitous term for a pre-wedding gathering among female friends."
+ },
+ "high-key": {
+  "equivalent": "대놓고",
+  "literal": "daenoko (openly / blatantly to one's face)",
+  "synonyms": [
+   "대놓고 말해서",
+   "대놓고 인정",
+   "대놓고 찐으로",
+   "대놓고 좋아함"
+  ],
+  "note": "Widely used by younger Koreans to emphasize admitting, liking, or doing something completely in the open with zero attempt to hide it."
+ },
+ "hit-the-road": {
+  "equivalent": "출발하다",
+  "literal": "chulbalhada (to depart)",
+  "synonyms": [
+   "뜨다",
+   "길을 나서다",
+   "슬슬 가보다"
+  ],
+  "note": "The slangy verb '뜨다' or casually saying '슬슬 가보자' captures the relaxed intent to get moving."
+ },
+ "hit-the-sack": {
+  "equivalent": "기절하러 가다",
+  "literal": "gijeol-hareo gada (lit. going to faint/pass out)",
+  "synonyms": [
+   "뻗다",
+   "잠수타다",
+   "눈붙이다",
+   "자빠져 자다"
+  ],
+  "note": "Used playfully among close friends when someone is utterly drained and heading straight to bed."
+ },
+ "hit-up": {
+  "equivalent": "콜때리다",
+  "literal": "kol-ddaerida ('to strike a call')",
+  "synonyms": [
+   "연락 때리다",
+   "카톡 날리다",
+   "한번 찌르다"
+  ],
+  "note": "Punchy informal slang used among friends for dropping someone a text, phone ring, or online ping."
+ },
+ "hold-your-horses": {
+  "equivalent": "진정해",
+  "literal": "jinjeonghae (calm down)",
+  "synonyms": [
+   "워워",
+   "잠깐만",
+   "보채지 마"
+  ],
+  "note": "'워워' (wo-wo) is the literal sound used by handlers to calm horses and is commonly used colloquially among friends to say 'whoa, slow down'."
+ },
+ "hooroo": {
+  "equivalent": "뿅",
+  "literal": "ppyong (poof/disappearing sound)",
+  "synonyms": [
+   "빠이",
+   "ㅃ2",
+   "갈게",
+   "나 간다"
+  ],
+  "note": "A playful, cute, and casual way to sign off among close friends, mimicking the sound of disappearing into thin air."
+ },
+ "innit": {
+  "equivalent": "그치",
+  "literal": "geuchi (contraction of 'geureochi', meaning 'right?')",
+  "synonyms": [
+   "인정?",
+   "맞제",
+   "그렇잖아",
+   "ㅇㅈ"
+  ],
+  "note": "Widely tacked onto the end of sentences among friends to reflexively prompt affirmation, closely mimicking the universal tag function of 'innit'."
+ },
+ "its-giving": {
+  "equivalent": "~ 느낌 낭낭하다",
+  "literal": "~ neukkim nangnanghada (abundantly giving ~ vibe)",
+  "synonyms": [
+   "~ 재질이다",
+   "~ 바이브다",
+   "~ 삘이다",
+   "~ 각이다"
+  ],
+  "note": "Online slang often combines specific nouns with '재질' (material/essence) or '느낌 낭낭하다' to capture an exact aesthetic or energy."
+ },
+ "iykyk": {
+  "equivalent": "알 사람은 다 앎",
+  "literal": "al sarameun da am (lit. people who know all know)",
+  "synonyms": [
+   "아는 사람만 앎",
+   "알잘딱깔센",
+   "재질 알지",
+   "너도 알지"
+  ],
+  "note": "Commonly used on social media or in group chats to reference inside jokes or niche cultural references."
+ },
+ "jammy": {
+  "equivalent": "운빨",
+  "literal": "unppal (luck momentum / raw luck)",
+  "synonyms": [
+   "얻어걸리다",
+   "소 뒷걸음질",
+   "잭팟 터진"
+  ],
+  "note": "Usually refers dismissively or playfully to someone succeeding purely through dumb luck rather than effort."
+ },
+ "jiggery-pokery": {
+  "equivalent": "꼼수",
+  "literal": "kkomsu (petty trick / underhand scheme)",
+  "synonyms": [
+   "잔머리",
+   "수작",
+   "농간"
+  ],
+  "note": "Describes slick, slightly shady tactics or deceitful maneuvers used to gain an unfair advantage."
+ },
+ "jinx": {
+  "equivalent": "징크스",
+  "literal": "jingkeuseu (loanword jinx)",
+  "synonyms": [
+   "불운아",
+   "마가 끼다",
+   "액운",
+   "찌찌뽕"
+  ],
+  "note": "While '징크스' covers unlucky patterns, the vocal game of speaking at once is universally called '찌찌뽕' (jjijjippong)."
+ },
+ "jonesing": {
+  "equivalent": "땡기다",
+  "literal": "ddaenggida ('to pull / to feel drawn to')",
+  "synonyms": [
+   "환장하다",
+   "당기다",
+   "눈에 밟히다"
+  ],
+  "note": "Frequently heard in everyday speech when someone suddenly craves ramyeon, a cold beer, or sweet coffee."
+ },
+ "kerfuffle": {
+  "equivalent": "소동",
+  "literal": "sodong (small commotion / commotion)",
+  "synonyms": [
+   "난리",
+   "소란",
+   "북새통",
+   "야단법석"
+  ],
+  "note": "While '난리' is used constantly in everyday speech for any chaotic overreaction, '소동' or '해프닝' captures the trivial, quickly resolved nature of a kerfuffle."
+ },
+ "kick-back": {
+  "equivalent": "뒹굴거리다",
+  "literal": "dwinggulgeorida (to roll around lazily)",
+  "synonyms": [
+   "빈둥거리다",
+   "쉬엄쉬엄하다",
+   "늘어지다"
+  ],
+  "note": "Evokes relaxing at home with no particular agenda, often lying down or lounging around lazily."
+ },
+ "kip": {
+  "equivalent": "쪽잠",
+  "literal": "jjokjam (snatch a nap)",
+  "synonyms": [
+   "낮잠",
+   "눈 붙이기",
+   "단잠"
+  ],
+  "note": "바쁜 일상 중에 잠깐 눈을 붙이며 취하는 짧은 휴식을 뜻합니다."
+ },
+ "knackered": {
+  "equivalent": "피질하다",
+  "literal": "pijilhada (lit. totally drained to exhaustion)",
+  "synonyms": [
+   "녹초가 되다",
+   "파김치가 되다",
+   "탈탈 털리다",
+   "방전되다"
+  ],
+  "note": "Describes deep mental or physical depletion, often after a brutal day of overtime work or studying."
+ },
+ "knees-up": {
+  "equivalent": "광란의 밤",
+  "literal": "gwangranui bam (night of frenzy)",
+  "synonyms": [
+   "술판",
+   "파티",
+   "회식"
+  ],
+  "note": "신나게 마시고 놀며 즐기는 흥겨운 모임을 뜻합니다."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "대박 치다",
+  "literal": "daebak chida (to hit a jackpot/huge success)",
+  "synonyms": [
+   "찢었다",
+   "제대로 터뜨리다",
+   "홈런 치다"
+  ],
+  "note": "'찢었다' (literally 'tore it up') has become extremely trendy youth slang for completely owning or crushing a performance."
+ },
+ "knock-off": {
+  "equivalent": "칼퇴하다",
+  "literal": "kaltwehada (leave work sharp like a knife)",
+  "synonyms": [
+   "퇴근하다",
+   "마감하다",
+   "손 털다"
+  ],
+  "note": "The ultimate goal of every Korean worker: clocking out precisely on the dot at the end of a shift."
+ },
+ "kudos": {
+  "equivalent": "리스펙",
+  "literal": "riseupek (respect)",
+  "synonyms": [
+   "인정",
+   "칭찬",
+   "치하",
+   "엄지척"
+  ],
+  "note": "Young Koreans borrow 'respect' (리스펙) or simply shout '인정' (in-jeong, meaning 'acknowledged') to give props."
+ },
+ "lame": {
+  "equivalent": "노잼",
+  "literal": "nojaem (no fun / no entertainment)",
+  "synonyms": [
+   "시시하다",
+   "별로다",
+   "짜친다"
+  ],
+  "note": "'노잼' combines the English 'no' with the Korean word for fun (jaemi) to describe anything dull or uncool, while '짜친다' describes something cheap or pathetic."
+ },
+ "leg-it": {
+  "equivalent": "튀다",
+  "literal": "twida (lit. to bounce / splatter / spring off)",
+  "synonyms": [
+   "줄행랑치다",
+   "토끼다",
+   "도망치다",
+   "째다"
+  ],
+  "note": "A very common informal slang verb used among peers to mean sprinting off, ditching a place, or making a quick escape."
+ },
+ "legit": {
+  "equivalent": "찐",
+  "literal": "jjin (short for jjin-jja, 'real' or 'genuine')",
+  "synonyms": [
+   "진또배기",
+   "레알",
+   "진짜",
+   "오리지널"
+  ],
+  "note": "A hugely popular slang prefix attached to nouns to indicate authentic, top-tier, or legitimate quality."
+ },
+ "let-him-cook": {
+  "equivalent": "냅둬봐",
+  "literal": "naepdwo-bwa (lit. just leave them be and see)",
+  "synonyms": [
+   "지켜보자",
+   "각 나온다",
+   "판 깔아줘라",
+   "가만히 둬봐"
+  ],
+  "note": "Said when someone is cooking up an unexpected plan or momentum and you want others to let them work."
+ },
+ "lit": {
+  "equivalent": "분위기 찢었다",
+  "literal": "bunwigi jjijeotda (the atmosphere tore it up)",
+  "synonyms": [
+   "핫하다",
+   "불타오르다",
+   "분위기 미쳤다",
+   "물 좋다"
+  ],
+  "note": "Used to describe a party or gathering where the hype and energy are off the charts."
+ },
+ "loaded": {
+  "equivalent": "돈방석에 앉다",
+  "literal": "donbangseoge anta (to sit on a money cushion)",
+  "synonyms": [
+   "갑부",
+   "부르주아",
+   "돈이 썩어나다"
+  ],
+  "note": "Used casually among friends to tease someone who clearly has a ton of cash to spend."
+ },
+ "loo": {
+  "equivalent": "해우소",
+  "literal": "haewuso (sorrow-relieving place, Buddhist term for toilet)",
+  "synonyms": [
+   "화장실",
+   "뒷간",
+   "변소"
+  ],
+  "note": "While '화장실' is the standard polite term, '해우소' is often used humorously or poetically among adults to refer to the loo."
+ },
+ "lost-the-plot": {
+  "equivalent": "멘붕 오다",
+  "literal": "menbung oda (mental breakdown arrives)",
+  "synonyms": [
+   "맛이 가다",
+   "이성 잃다",
+   "정신줄 놓다"
+  ],
+  "note": "Captures both being utterly confused and becoming irrational under pressure or fury."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "거저먹기",
+  "literal": "geojeomeokgi (lit. eating for free / effortless gain)",
+  "synonyms": [
+   "누워서 떡 먹기",
+   "날로 먹기",
+   "꿀빨기",
+   "식은 죽 먹기"
+  ],
+  "note": "Refers to straightforward tasks or targets that require very little effort to complete successfully."
+ },
+ "low-key": {
+  "equivalent": "은근",
+  "literal": "eungeun (lit. subtly / slyly)",
+  "synonyms": [
+   "은근히",
+   "괜히",
+   "묘하게",
+   "살짝"
+  ],
+  "note": "Frequently used before adjectives or verbs to express an unexpected, slight, or understated feeling."
+ },
+ "lush": {
+  "equivalent": "끝내주다",
+  "literal": "kkeutnae-juda (to finish it off / to be amazing)",
+  "synonyms": [
+   "대박이다",
+   "쥑이다",
+   "지리다"
+  ],
+  "note": "Widely used as an emphatic adjective across ages to describe delicious food, attractive people, or splendid weather."
+ },
+ "maccas": {
+  "equivalent": "맥날",
+  "literal": "maengnal (short for Maekdonaldeu)",
+  "synonyms": [
+   "맥도",
+   "맥도날드",
+   "맥도널드"
+  ],
+  "note": "A very common clipping of McDonald's used by Korean students and young adults."
+ },
+ "main-character": {
+  "equivalent": "주인공병",
+  "literal": "juingong-byeong (lit. protagonist disease)",
+  "synonyms": [
+   "연예인병",
+   "세상의 중심",
+   "센터병",
+   "관종"
+  ],
+  "note": "Often carries a humorous, mildly mocking tone toward someone acting overly dramatic or theatrical in public."
+ },
+ "mardy": {
+  "equivalent": "삐돌이",
+  "literal": "ppidori (lit. a boy/guy who constantly pouts or sulks)",
+  "synonyms": [
+   "삐순이",
+   "토라쟁이",
+   "뾰로통하다",
+   "투덜이"
+  ],
+  "note": "Commonly used in playful or mildly exasperated contexts to tease someone (use '삐순이' for females) who is acting petulant or sulking over trivial matters."
+ },
+ "mate": {
+  "equivalent": "친구",
+  "literal": "chingu (friend)",
+  "synonyms": [
+   "절친",
+   "찐친",
+   "베프"
+  ],
+  "note": "Young Koreans say '찐친' (real friend) or '베프' (best friend) for their closest mates."
+ },
+ "mates-rates": {
+  "equivalent": "지인 할인",
+  "literal": "jiin harin (acquaintance discount)",
+  "synonyms": [
+   "우정 가격",
+   "특혜가",
+   "인맥 찬스"
+  ],
+  "note": "Widely understood phrasing for a special discount extended exclusively to personal contacts or buddies."
+ },
+ "mid": {
+  "equivalent": "애매하다",
+  "literal": "aemaehada (lit. ambiguous / vague / lukewarm)",
+  "synonyms": [
+   "그저 그렇다",
+   "노잼이다",
+   "별로다",
+   "평타치다"
+  ],
+  "note": "Standard casual way to describe movies, food, or experiences that fail to live up to the surrounding hype."
+ },
+ "miffed": {
+  "equivalent": "삐치다",
+  "literal": "ppichida (to sulk / be petulant)",
+  "synonyms": [
+   "뾰로통하다",
+   "토라지다",
+   "심통나다"
+  ],
+  "note": "Perfect for minor, slightly pouty sulks or passive annoyance over small slights."
+ },
+ "mint": {
+  "equivalent": "쩐다",
+  "literal": "jjeonda (to be soaked / to be deeply awesome)",
+  "synonyms": [
+   "대박",
+   "지린다",
+   "오지다"
+  ],
+  "note": "Very common youth slang expressing that something looks, tastes, or feels exceptionally cool."
+ },
+ "minted": {
+  "equivalent": "돈방석에 앉다",
+  "literal": "don-bang-seog-e an-da (to sit on a cushion of money)",
+  "synonyms": [
+   "떼부자",
+   "금수저",
+   "돈이 썩어나다",
+   "재벌급"
+  ],
+  "note": "Widely used to describe someone who has struck it rich or is rolling in cash, carrying an envious and lively colloquial tone."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "훈수꾼",
+  "literal": "hunsu-kkun ('spectator giving unsolicited moves in board games')",
+  "synonyms": [
+   "뒤늦은 간섭쟁이",
+   "입만 산 사람",
+   "뒤끝 비평가"
+  ],
+  "note": "Rooted in traditional games like baduk, it targets anyone offering armchair expertise only after the dust settles."
+ },
+ "mooch": {
+  "equivalent": "빈대",
+  "literal": "bindae (bedbug)",
+  "synonyms": [
+   "벼룩",
+   "거지",
+   "빌붙는 놈",
+   "기생충"
+  ],
+  "note": "Comparing freeloaders to bedbugs (빈대) or fleas is the standard Korean metaphor for parasitic freeloading."
+ },
+ "moreish": {
+  "equivalent": "중독성 있다",
+  "literal": "jung-dok-seong itda (to have addictiveness)",
+  "synonyms": [
+   "자꾸 손이 가다",
+   "마약 같다",
+   "당기다"
+  ],
+  "note": "Frequently applied to snacks, street food, and spicy dishes that you simply cannot stop eating."
+ },
+ "mozzie": {
+  "equivalent": "모기",
+  "literal": "mogi (mosquito)",
+  "synonyms": [
+   "모가새",
+   "흡혈충",
+   "모기새끼"
+  ],
+  "note": "Korean typically relies on the standard word with casual phrasing, or adds colorful curses when annoyed by bites."
+ },
+ "mug": {
+  "equivalent": "호구",
+  "literal": "ho-gu (tiger's mouth / gullible pushover)",
+  "synonyms": [
+   "호갱",
+   "봉",
+   "팔랑귀"
+  ],
+  "note": "Originally from Baduk (Go), this is the quintessential everyday term for an easily exploited chump."
+ },
+ "my-bad": {
+  "equivalent": "내 잘못",
+  "literal": "nae jalmot (my fault)",
+  "synonyms": [
+   "미안",
+   "실수",
+   "쏘리"
+  ],
+  "note": "가벼운 실수를 저질렀을 때 쿨하고 가볍게 인정하는 사과 표현입니다."
+ },
+ "my-two-cents": {
+  "equivalent": "지극히 개인적인 생각",
+  "literal": "jigeukhi gaeinjeogin saenggak (purely personal thought)",
+  "synonyms": [
+   "뇌피셜",
+   "개취",
+   "사견",
+   "내 생각엔"
+  ],
+  "note": "Commonly prefaced online as '지극히 개인적인 생각이지만' to politely soften unsolicited opinions or hot takes."
+ },
+ "naff": {
+  "equivalent": "촌스럽다",
+  "literal": "chon-sseu-reop-da (rustic / country-like)",
+  "synonyms": [
+   "구리다",
+   "허접하다",
+   "모양 빠지다",
+   "후지다"
+  ],
+  "note": "While '촌스럽다' is the standard way to describe something unstylish or cheesy, harsher street slang like '구리다' or '후지다' captures the blunt disdain of 'naff' among younger speakers."
+ },
+ "nerd-out": {
+  "equivalent": "덕질하다",
+  "literal": "deokjilhada (to engage deeply in otaku/geek interests)",
+  "synonyms": [
+   "과몰입하다",
+   "오타쿠짓 하다",
+   "열변을 토하다"
+  ],
+  "note": "Derived from the loanword 'otaku' (덕후), this describes passionately obsessing over, discussing, or enjoying a specific fandom or niche topic."
+ },
+ "nick": {
+  "equivalent": "슬쩍하다",
+  "literal": "seuljjeok-hada (to do stealthily / to swipe)",
+  "synonyms": [
+   "삥치다",
+   "훔치다",
+   "쓱싹하다"
+  ],
+  "note": "Captures the petty, surreptitious theft of small items rather than grand armed robbery."
+ },
+ "nitty-gritty": {
+  "equivalent": "핵심 디테일",
+  "literal": "haeksim diteil (core details)",
+  "synonyms": [
+   "알맹이",
+   "실질적인 부분",
+   "본론",
+   "속사정"
+  ],
+  "note": "Often referred to conversationally as getting straight to the '알맹이' (substance/kernel) rather than surface fluff."
+ },
+ "no-biggie": {
+  "equivalent": "별거 아니야",
+  "literal": "byeolgeo aniya (it is not a special thing)",
+  "synonyms": [
+   "신경 쓰지 마",
+   "아무것도 아니야",
+   "대수롭지 않아"
+  ],
+  "note": "A warm and casual way to wave off an apology or downplay a favor among friends."
+ },
+ "no-cap": {
+  "equivalent": "진심",
+  "literal": "jinsim (lit. sincerity / really)",
+  "synonyms": [
+   "ㄹㅇ",
+   "구라 아니고",
+   "찐으로",
+   "진짜로"
+  ],
+  "note": "Heavily utilized online and in person by youth to emphasize absolute veracity and zero exaggeration."
+ },
+ "no-dramas": {
+  "equivalent": "별거 아냐",
+  "literal": "byeolgeo anya (it's nothing special)",
+  "synonyms": [
+   "신경 쓰지 마",
+   "괜찮아",
+   "별말씀을요",
+   "문제없어"
+  ],
+  "note": "A relaxed, friendly response used among peers to shrug off favors or say 'don't worry about it'."
+ },
+ "no-worries": {
+  "equivalent": "별말씀을요",
+  "literal": "byeol-malsseum-eullyo (lit. don't mention it)",
+  "synonyms": [
+   "괜찮아",
+   "신경 쓰지 마",
+   "별거 아니야",
+   "아무것도 아니야"
+  ],
+  "note": "A warm, stress-free dismissal of thanks or minor apologies among peers or colleagues."
+ },
+ "nosh": {
+  "equivalent": "먹거리",
+  "literal": "meokgeori (eating stuff / bites)",
+  "synonyms": [
+   "군것질거리",
+   "요깃거리",
+   "밥"
+  ],
+  "note": "A comfortable, colloquial term that covers snacks, street bites, and casual meals."
+ },
+ "npc": {
+  "equivalent": "병풍",
+  "literal": "byeongpung (folding screen / background decoration)",
+  "synonyms": [
+   "엑스트라",
+   "투명인간",
+   "배경"
+  ],
+  "note": "While the loanword 'NPC' is also widely understood by Gen Z, '병풍' is the traditional colloquial term for someone blending passively into the scenery."
+ },
+ "on-the-fence": {
+  "equivalent": "갈팡질팡하다",
+  "literal": "galpangjilpanghada (to waver back and forth)",
+  "synonyms": [
+   "결정장애",
+   "간 보다",
+   "고민 중이다",
+   "망설이다"
+  ],
+  "note": "Expresses hesitating between two options; Koreans also playfully cite having '결정장애' (decision paralysis)."
+ },
+ "out-of-left-field": {
+  "equivalent": "뜬금없이",
+  "literal": "tteungeum-eopsi ('without context/out of nowhere')",
+  "synonyms": [
+   "갑툭튀",
+   "난데없이",
+   "뜬금포"
+  ],
+  "note": "Widely used when someone blurts out an unrelated thought or when something hits completely unannounced."
+ },
+ "out-of-whack": {
+  "equivalent": "맛탱이 가다",
+  "literal": "mattaengi gada (to lose one's taste/sense, to go bust)",
+  "synonyms": [
+   "삐걱거리다",
+   "틀어지다",
+   "고장 나다",
+   "어그러지다"
+  ],
+  "note": "Widely used when gadgets, schedules, or physical conditions are broken or completely out of balance."
+ },
+ "over-the-moon": {
+  "equivalent": "날아갈 듯이 기쁘다",
+  "literal": "naragal deusi gippeuda ('happy as if about to fly')",
+  "synonyms": [
+   "기절할 정도로 좋다",
+   "세상을 다 가진 기분이다",
+   "텐션 폭발하다"
+  ],
+  "note": "Standard idiomatic Korean for intense euphoria, often intensified colloquially with modern slang like '텐션 터지다'."
+ },
+ "pants": {
+  "equivalent": "구리다",
+  "literal": "gurida (to reek / to be foul)",
+  "synonyms": [
+   "별로다",
+   "망작이다",
+   "똥망이다"
+  ],
+  "note": "A slightly coarse everyday slang word describing things that are shoddy, uncool, or disappointing."
+ },
+ "parky": {
+  "equivalent": "쌀쌀하다",
+  "literal": "ssalssalhada (to be chilly)",
+  "synonyms": [
+   "썰렁하다",
+   "서늘하다",
+   "싸늘하다"
+  ],
+  "note": "Describes that brisk, biting chill in the air that makes you button up a jacket."
+ },
+ "peak": {
+  "equivalent": "개망했다",
+  "literal": "gae-mang-haetda ('dog-ruined / utterly doomed')",
+  "synonyms": [
+   "폭망이다",
+   "에바다",
+   "대참사다"
+  ],
+  "note": "Exclaimed in frustration when a situation turns disastrous or extraordinarily unlucky."
+ },
+ "peckish": {
+  "equivalent": "출출하다",
+  "literal": "chulchulhada (to feel a bit empty in the stomach)",
+  "synonyms": [
+   "입이 심심하다",
+   "허기지다",
+   "배가 촐촐하다",
+   "군것질 땡기다"
+  ],
+  "note": "Commonly used in the late afternoon or late night to suggest getting a light snack or street food rather than sitting down for a proper meal."
+ },
+ "peeps": {
+  "equivalent": "우리 애들",
+  "literal": "uri aedeul (our kids / my guys)",
+  "synonyms": [
+   "무리",
+   "패거리",
+   "친구들",
+   "인맥"
+  ],
+  "note": "Informally used to refer to one's squad, friends, or crew regardless of their actual ages."
+ },
+ "peng": {
+  "equivalent": "존예",
+  "literal": "jon-ye ('insanely pretty')",
+  "synonyms": [
+   "존잘",
+   "핵존맛",
+   "비주얼 깡패"
+  ],
+  "note": "Depending on whether it describes people or food, youth slang combines the emphatic prefix '존-' to mean drop-dead gorgeous or outrageously good."
+ },
+ "periodt": {
+  "equivalent": "반박 불가",
+  "literal": "banbak bulga (refutation impossible)",
+  "synonyms": [
+   "반박시 네 말이 맞음",
+   "이상 끝",
+   "말모",
+   "종결"
+  ],
+  "note": "Often contracted online to '반박불가' or accompanied by '반박시 네 말이 다 맞음' to cut off further argument emphatically."
+ },
+ "pig-out": {
+  "equivalent": "폭식하다",
+  "literal": "poksikhada (to binge-eat)",
+  "synonyms": [
+   "폭풍 흡입하다",
+   "먹부림 부리다",
+   "처먹다"
+  ],
+  "note": "'폭풍 흡입하다' (literally 'to inhale like a storm') is very popular colloquial phrasing for devouring massive quantities of food."
+ },
+ "play-hooky": {
+  "equivalent": "땡땡이치다",
+  "literal": "ttaengttaeng-ichida (to ring bells / play hooky)",
+  "synonyms": [
+   "째다",
+   "도망치다",
+   "월담하다"
+  ],
+  "note": "'땡땡이치다' is the quintessential Korean idiom for ditching class or work, while '째다' is slightly edgier youth slang."
+ },
+ "plonker": {
+  "equivalent": "멍청이",
+  "literal": "meongcheongi (a dull or foolish person)",
+  "synonyms": [
+   "바보",
+   "허당",
+   "모지리"
+  ],
+  "note": "Used playfully among friends or affectionately toward someone acting goofy and clueless."
+ },
+ "proper": {
+  "equivalent": "제대로다",
+  "literal": "jedaeroda (it is proper / done properly)",
+  "synonyms": [
+   "진국이다",
+   "찐이다",
+   "참이다"
+  ],
+  "note": "Often used to praise food, parties, or efforts that are authentic and done without cutting corners."
+ },
+ "pukka": {
+  "equivalent": "찐이다",
+  "literal": "jjin-ida (it is the real deal)",
+  "synonyms": [
+   "오리지널이다",
+   "진또배기다",
+   "확실하다"
+  ],
+  "note": "Modern internet and youth slang derived from 'jinjja' to mean 100% authentic, top-tier, or legit."
+ },
+ "pumped": {
+  "equivalent": "신나다",
+  "literal": "sinnada (to feel excited/elated)",
+  "synonyms": [
+   "텐션 오르다",
+   "각성하다",
+   "텐션 터지다"
+  ],
+  "note": "Modern Korean slang frequently uses '텐션' (tension) positively to describe high energy, excitement, or enthusiasm."
+ },
+ "quid": {
+  "equivalent": "장",
+  "literal": "jang (lit. sheet / counter for bills)",
+  "synonyms": [
+   "푼",
+   "푼돈",
+   "천원짜리",
+   "짤짤이"
+  ],
+  "note": "In Korean colloquial monetary terms, '장' denotes paper notes (typically 10,000 KRW bills in casual talk)."
+ },
+ "quids-in": {
+  "equivalent": "개이득",
+  "literal": "gae-ideuk (huge profit / super gain)",
+  "synonyms": [
+   "땡잡았다",
+   "이득",
+   "떡상"
+  ],
+  "note": "Modern internet slang using the intensifier 'gae-' to describe landing an unexpected windfall or coming out way ahead."
+ },
+ "rack-off": {
+  "equivalent": "저리 가",
+  "literal": "jeori ga (go over there)",
+  "synonyms": [
+   "꺼져",
+   "가라",
+   "비켜",
+   "냅둬"
+  ],
+  "note": "A straightforward and mildly dismissive brush-off telling someone to back away or leave."
+ },
+ "rain-check": {
+  "equivalent": "다음 기회에",
+  "literal": "da-eum gihoe-e (on the next opportunity)",
+  "synonyms": [
+   "다음에 보자",
+   "다음에 꼭 가자",
+   "다음으로 미루자"
+  ],
+  "note": "The standard polite and warm way to turn down social plans while genuinely keeping the door open for next time."
+ },
+ "rank": {
+  "equivalent": "역겹다",
+  "literal": "yeok-gyeopda (nauseating / revolting)",
+  "synonyms": [
+   "구역질나다",
+   "썩었다",
+   "더럽다"
+  ],
+  "note": "Conveys intense visceral disgust toward foul smells, rotten rubbish, or gross scenes."
+ },
+ "rapt": {
+  "equivalent": "개신남",
+  "literal": "gaesinnam (dog-excited / intensely thrilled)",
+  "synonyms": [
+   "완전 신남",
+   "존좋",
+   "극락",
+   "기분 째짐"
+  ],
+  "note": "The intensifier '개-' (dog-) is standard youth slang attached to adjectives to express extreme delight."
+ },
+ "ratio": {
+  "equivalent": "답글 테러",
+  "literal": "dapgeul tereo (reply terror)",
+  "synonyms": [
+   "역관광",
+   "화력 차이",
+   "댓글 압살"
+  ],
+  "note": "Used when commenters overwhelmingly gang up on a bad take to utterly overwhelm the original poster in likes and replies."
+ },
+ "receipts": {
+  "equivalent": "박제",
+  "literal": "bakje (taxidermy / preserved specimen)",
+  "synonyms": [
+   "캡처본",
+   "빼박 증거",
+   "인증샷",
+   "증거 자료"
+  ],
+  "note": "Refers to saving permanent screenshots of someone's embarrassing, deleted, or incriminating online statements to bring out later."
+ },
+ "reckon": {
+  "equivalent": "~같음",
+  "literal": "~gateum (lit. seems like / think so)",
+  "synonyms": [
+   "내 생각엔",
+   "보기에",
+   "그럴걸",
+   "~인 듯"
+  ],
+  "note": "Affixed to sentences casually to soft-pedal an opinion or voice an intuitive deduction."
+ },
+ "red-flag": {
+  "equivalent": "거를 타선",
+  "literal": "georeul taseon (lineup to skip)",
+  "synonyms": [
+   "지뢰",
+   "비호감",
+   "손절각",
+   "탈락"
+  ],
+  "note": "Used to describe clear warning signs or toxic traits in people that mean you should immediately avoid or drop them."
+ },
+ "rellie": {
+  "equivalent": "친척",
+  "literal": "chincheok (relative)",
+  "synonyms": [
+   "일가친척",
+   "가족",
+   "친척집 식구들"
+  ],
+  "note": "Korean tends to refer to relatives broadly or by specific generational titles rather than an affectionate diminutive slang."
+ },
+ "rent-free": {
+  "equivalent": "뇌내재생",
+  "literal": "noenae-jaesaeng (lit. playing inside the brain)",
+  "synonyms": [
+   "머릿속에 맴돌다",
+   "자꾸 생각나다",
+   "귀에 박히다",
+   "무한반복되다"
+  ],
+  "note": "Describes catchy hooks, memes, or memorable embarrassments replaying endlessly in one's head."
+ },
+ "ride-or-die": {
+  "equivalent": "찐친",
+  "literal": "jji-nchin ('real/genuine friend')",
+  "synonyms": [
+   "불알친구",
+   "평생 친구",
+   "의리파"
+  ],
+  "note": "A modern blended word used everywhere from social media captions to casual banter for someone who always has your back."
+ },
+ "rip-off": {
+  "equivalent": "바가지",
+  "literal": "bagaji (gourd bowl / an overcharge)",
+  "synonyms": [
+   "날강도",
+   "호갱",
+   "눈탱이 맞다"
+  ],
+  "note": "Commonly phrased as '바가지 쓰다' (to get ripped off); '눈탱이 맞다' is a punchier slang alternative meaning to get blindsided by an unfair price."
+ },
+ "ripper": {
+  "equivalent": "대박",
+  "literal": "daebak (jackpot / huge hit)",
+  "synonyms": [
+   "쩐다",
+   "지린다",
+   "개쩐다",
+   "미쳤다"
+  ],
+  "note": "Ubiquitous slang exclamation used whenever something turns out amazingly well or awesome."
+ },
+ "rizz": {
+  "equivalent": "끼부림",
+  "literal": "kkiburim (flaunting charm / flirtatiousness)",
+  "synonyms": [
+   "플러팅",
+   "꼬시기 스킬",
+   "끼쟁이",
+   "조련질"
+  ],
+  "note": "Refers to the talent of exuding irresistible charisma or playfully deploying flirtatious energy."
+ },
+ "rug-rat": {
+  "equivalent": "꼬맹이",
+  "literal": "kkomaengi (little squirt / kiddo)",
+  "synonyms": [
+   "꼬마",
+   "코흘리개",
+   "어린것",
+   "핏덩이"
+  ],
+  "note": "An affectionate, everyday colloquialism for little toddlers running or crawling around."
+ },
+ "salty": {
+  "equivalent": "삐지다",
+  "literal": "ppijida (to sulk or pout)",
+  "synonyms": [
+   "토라지다",
+   "뾰로통하다",
+   "부루퉁하다",
+   "심통 부리다"
+  ],
+  "note": "Commonly used among friends to tease someone who is visibly pouting or petty after taking a minor loss or joke too personally."
+ },
+ "sanger": {
+  "equivalent": "샌드위치",
+  "literal": "saendeuwichi (sandwich)",
+  "synonyms": [
+   "토스트",
+   "이삭토스트",
+   "샌드"
+  ],
+  "note": "Korean speakers usually keep the loanword or refer affectionately to Korean street-style griddled toasties."
+ },
+ "scran": {
+  "equivalent": "먹거리",
+  "literal": "meokgeori (things to eat / grub)",
+  "synonyms": [
+   "밥",
+   "먹을거리",
+   "먹부림",
+   "안줏거리"
+  ],
+  "note": "Commonly used in casual spoken Korean to refer broadly to hearty food, snacks, or a decent meal."
+ },
+ "screw-up": {
+  "equivalent": "말아먹다",
+  "literal": "marameokda (to roll up and eat soup, i.e., to ruin completely)",
+  "synonyms": [
+   "삽질하다",
+   "망치다",
+   "헛발질하다",
+   "죽 쑤다"
+  ],
+  "note": "Conveys completely botching a task, examination, or business venture through reckless blunders."
+ },
+ "sending-me": {
+  "equivalent": "빵터짐",
+  "literal": "ppang-teojim (bursting out laughing)",
+  "synonyms": [
+   "개웃김",
+   "배꼽 빠짐",
+   "극락",
+   "웃겨 죽음"
+  ],
+  "note": "Refers to erupting in uncontrollable laughter at an absurd or hilarious post or situation."
+ },
+ "servo": {
+  "equivalent": "주유소",
+  "literal": "juyuso (fueling station)",
+  "synonyms": [
+   "휴게소",
+   "편의점",
+   "알뜰주유소"
+  ],
+  "note": "Unlike Australian servos, Korean urban petrol stations rarely serve as full-blown snack hubs, which Koreans usually seek out at standalone 24-hour convenience stores."
+ },
+ "shady": {
+  "equivalent": "수상쩍다",
+  "literal": "susangjjeokda (suspicious-looking)",
+  "synonyms": [
+   "구리다",
+   "음흉하다",
+   "꿍꿍이가 있다",
+   "의심스럽다"
+  ],
+  "note": "The slang word '구리다' (literally smelly) is very commonly used for sketchy, dishonest behavior."
+ },
+ "shambles": {
+  "equivalent": "난장판",
+  "literal": "nanjangpan (disorderly market/scene)",
+  "synonyms": [
+   "개판",
+   "아수라장",
+   "엉망진창",
+   "쑥대밭"
+  ],
+  "note": "Used to describe a chaotic room, an event gone completely wrong, or total organizational disarray."
+ },
+ "shattered": {
+  "equivalent": "녹초가 되다",
+  "literal": "nokchoga doeda (to turn into melting greens / completely worn out)",
+  "synonyms": [
+   "기진맥진하다",
+   "떡실신하다",
+   "방전되다",
+   "파김치가 되다"
+  ],
+  "note": "A vivid everyday idiom expressing utter physical depletion after work or intense activity."
+ },
+ "shell-be-right": {
+  "equivalent": "어떻게든 되겠지",
+  "literal": "eotteohkedeun doegessji (it will work out somehow)",
+  "synonyms": [
+   "다 잘 될 거야",
+   "별일 없을 거야",
+   "괜찮아지겠지",
+   "알아서 풀리겠지"
+  ],
+  "note": "Encapsulates a familiar fatalistic optimism used to reassure anxious friends not to overthink a bumpy situation."
+ },
+ "shook": {
+  "equivalent": "멘붕 왔다",
+  "literal": "menbung watda (mental breakdown has arrived)",
+  "synonyms": [
+   "동공지진 일어났다",
+   "충격과 공포다",
+   "말문이 막혔다",
+   "어안이 벙벙하다"
+  ],
+  "note": "Reflects the dizzying, paralyzing sensation of being totally blindsided or disoriented by shock."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "노가리 까다",
+  "literal": "nogari kkada (to shell dried young pollock / to chat aimlessly)",
+  "synonyms": [
+   "잡담하다",
+   "이빨 털다",
+   "수다 떨다"
+  ],
+  "note": "A gritty and humorous colloquialism favored among close friends for shooting the breeze over drinks or coffee."
+ },
+ "shout": {
+  "equivalent": "한턱내다",
+  "literal": "hanteongnaeda (to give a treat/treat someone)",
+  "synonyms": [
+   "쏘다",
+   "내가 내다",
+   "골든벨 울리다",
+   "한턱 쏘다"
+  ],
+  "note": "'내가 쏠게' (I'll shoot/buy) is the exact everyday equivalent of 'my shout' among friends."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "억장이 무너지다",
+  "literal": "eokjang-i muneojida ('one\\'s ten-foot chest wall collapses')",
+  "synonyms": [
+   "멘붕 오다",
+   "폭망해서 쓰라리다",
+   "피눈물 나다"
+  ],
+  "note": "Used when devastating disappointment or a crushing failure completely drains one's morale."
+ },
+ "side-quest": {
+  "equivalent": "딴짓",
+  "literal": "ttanjit (doing something else / unrelated distraction)",
+  "synonyms": [
+   "샛길로 새기",
+   "돌발 행동",
+   "외도",
+   "서브 퀘스트"
+  ],
+  "note": "While young gamers directly say '서브 퀘' (sub-quest), '딴짓' or '샛길로 새다' naturally describes getting whimsically sidetracked from the primary objective."
+ },
+ "situationship": {
+  "equivalent": "썸",
+  "literal": "sseom (from 'something')",
+  "synonyms": [
+   "삼귀다",
+   "어장관리",
+   "애매한 사이"
+  ],
+  "note": "While '썸' often leans more innocent and hopeful than 'situationship', it encompasses ambiguous romantic dynamics before commitment."
+ },
+ "sketchy": {
+  "equivalent": "쎄하다",
+  "literal": "ssehada ('giving off an unsettling vibe/chill')",
+  "synonyms": [
+   "수상쩍다",
+   "미심쩍다",
+   "영 찜찜하다"
+  ],
+  "note": "Captures that intuitive gut feeling when a person, venue, or deal just feels subtly off or untrustworthy."
+ },
+ "skint": {
+  "equivalent": "거지 되다",
+  "literal": "geoji doeda (to become a beggar)",
+  "synonyms": [
+   "텅장이다",
+   "빈털터리",
+   "돈 쪼들리다"
+  ],
+  "note": "'텅장' (empty bankbook, a pun on '통장') is modern youth slang for being completely broke before payday."
+ },
+ "skive": {
+  "equivalent": "땡땡이치다",
+  "literal": "ttaengttaeng-i-chida ('to play hooky/ring the bell')",
+  "synonyms": [
+   "째다",
+   "농땡이 피우다",
+   "월급루팡하다"
+  ],
+  "note": "Widely used by students skipping class as well as workers shirking responsibilities."
+ },
+ "slam-dunk": {
+  "equivalent": "따 놓은 당상",
+  "literal": "tta noeun dangsang (a guaranteed official rank already secured)",
+  "synonyms": [
+   "따놓은 밥상",
+   "누워서 떡 먹기",
+   "확정",
+   "식은 죽 먹기"
+  ],
+  "note": "An idiom derived from imperial civil-service ranks, referring to a victory or success that is 100% in the bag."
+ },
+ "slay": {
+  "equivalent": "찢었다",
+  "literal": "jjijeotda (lit. tore it up)",
+  "synonyms": [
+   "뿌셨다",
+   "레전드 찍었다",
+   "하드캐리했다",
+   "미쳤다"
+  ],
+  "note": "Expresses intense admiration when an idol, friend, or creator crushes a performance or look."
+ },
+ "smoko": {
+  "equivalent": "담배 타임",
+  "literal": "dambae taim (cigarette time)",
+  "synonyms": [
+   "흡연 시간",
+   "담탐",
+   "쉬는 시간",
+   "커피 타임"
+  ],
+  "note": "Often shortened to '담탐' (dam-tam) in workplace culture, literally mirroring the cigarette-break origin of smoko."
+ },
+ "snag": {
+  "equivalent": "소세지",
+  "literal": "soseji (sausage)",
+  "synonyms": [
+   "소시지",
+   "비엔나",
+   "프랑크"
+  ],
+  "note": "Usually refers to a grilled frankfurt or sausage snack, popularized in street food and school lunch menus."
+ },
+ "snail-mail": {
+  "equivalent": "손편지",
+  "literal": "sonpyeonji (hand letter)",
+  "synonyms": [
+   "일반 우편",
+   "종이 편지",
+   "아날로그 편지"
+  ],
+  "note": "While '일반 우편' is standard postal mail, Koreans warmly contrast fast digital messaging with handwritten snail mail using '손편지'."
+ },
+ "sods-law": {
+  "equivalent": "머피의 법칙",
+  "literal": "meopi-ui beopchik (Murphy's law)",
+  "synonyms": [
+   "엎친 데 덮친 격",
+   "설상가상",
+   "가는 날이 장날"
+  ],
+  "note": "Koreans universally use this loan phrase to lament when unfortunate coincidences strike at the worst possible time."
+ },
+ "sorted": {
+  "equivalent": "해결 완료",
+  "literal": "haegyeol wanryo (lit. resolution complete)",
+  "synonyms": [
+   "끝났다",
+   "클리어",
+   "정리됐다",
+   "마무리됐다"
+  ],
+  "note": "Used in personal tasks or workplace messaging to confirm an issue has been fully tidied up."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "고춧가루를 뿌리다",
+  "literal": "gochutgaru-reul ppurida ('to scatter red pepper powder')",
+  "synonyms": [
+   "초를 치다",
+   "훼방 놓다",
+   "파토 내다"
+  ],
+  "note": "A classic Korean idiom describing spoiling a smooth plan or ruining someone else's enjoyment at the last minute."
+ },
+ "spill-the-tea": {
+  "equivalent": "썰 풀다",
+  "literal": "sseol pulda (unravel a story/yarn)",
+  "synonyms": [
+   "입 털다",
+   "비하인드 풀다",
+   "폭로하다"
+  ],
+  "note": "Widely used among younger Koreans to mean dishing juicy stories, workplace gossip, or behind-the-scenes drama."
+ },
+ "spit-the-dummy": {
+  "equivalent": "심술부리다",
+  "literal": "simsul-burida (to throw a petulant tantrum / act cranky)",
+  "synonyms": [
+   "생떼 쓰다",
+   "투정 부리다",
+   "발작 버튼 눌리다",
+   "삐지다"
+  ],
+  "note": "Used playfully or critically to describe someone acting childishly upset over a trivial frustration."
+ },
+ "spitballing": {
+  "equivalent": "아무 말 대잔치",
+  "literal": "amu mal daejanchi ('grand festival of saying whatever')",
+  "synonyms": [
+   "막 던지기",
+   "뇌피셜 털기",
+   "의식의 흐름대로 말하기"
+  ],
+  "note": "Humorously describes freely tossing out wild notions without overthinking or filtering them first."
+ },
+ "splash-out": {
+  "equivalent": "지르다",
+  "literal": "jireuda (to shoot out / impulsively buy)",
+  "synonyms": [
+   "플렉스하다",
+   "돈을 펑펑 쓰다",
+   "한턱내다",
+   "탕진하다"
+  ],
+  "note": "A hugely popular slang verb for splurging or treating oneself to an expensive item or meal."
+ },
+ "stan": {
+  "equivalent": "덕질하다",
+  "literal": "deokjilhada (to engage in otaku/fandom activities)",
+  "synonyms": [
+   "입덕하다",
+   "파다",
+   "빨다",
+   "팬질하다"
+  ],
+  "note": "Derived from the loanword 'otaku' (via the Korean prefix 'deok-'), it is the standard, warm colloquial verb for passionately being a fan of someone or something online."
+ },
+ "stoked": {
+  "equivalent": "개신나다",
+  "literal": "gaesin-nada (dog-excited / intensely exhilarated)",
+  "synonyms": [
+   "텐션 터지다",
+   "기립박수 치다",
+   "날아갈 것 같다"
+  ],
+  "note": "Using the slang intensifier '개-' (gae-) expresses extreme, hyped-up excitement among friends."
+ },
+ "strewth": {
+  "equivalent": "헐",
+  "literal": "heol (exclamation expressing shock/disbelief)",
+  "synonyms": [
+   "대박",
+   "세상에",
+   "어머나",
+   "말도 안 돼"
+  ],
+  "note": "The quintessential modern Korean interjection expressing sudden bewilderment, shock, or dismay."
+ },
+ "strop": {
+  "equivalent": "심통",
+  "literal": "simtong (grumpy temperament / sulkiness)",
+  "synonyms": [
+   "삐짐",
+   "투정",
+   "토라짐",
+   "성질"
+  ],
+  "note": "Often paired with verbs like '부리다' (burida) to describe someone petulantly sulking or throwing a minor tantrum."
+ },
+ "stubby": {
+  "equivalent": "작은 병맥주",
+  "literal": "jageun byeongmaekju (small bottled beer)",
+  "synonyms": [
+   "소병 맥주",
+   "미니 맥주",
+   "병맥",
+   "쇼티 맥주"
+  ],
+  "note": "Standard Korean beer culture centers on large 500ml bottles or cans, so small 330-375ml bottles are casually specified this way."
+ },
+ "sunnies": {
+  "equivalent": "선글",
+  "literal": "seongeul (short for seongeullaseu)",
+  "synonyms": [
+   "선글라스",
+   "썬구리",
+   "썬글"
+  ],
+  "note": "'썬구리' (sseonguri) is a playful, slightly retro slang term for sunglasses."
+ },
+ "sus": {
+  "equivalent": "의심스럽다",
+  "literal": "uisimseureopda (be doubtful/suspicious)",
+  "synonyms": [
+   "쎄하다",
+   "각이 수상하다",
+   "냄새가 나다"
+  ],
+  "note": "The slang adjective '쎄하다' (ssehada) is especially popular for describing that intuitive feeling that something is off or suspicious."
+ },
+ "swamped": {
+  "equivalent": "일 폭탄 맞다",
+  "literal": "il poktan matda (to get hit by a bomb of work)",
+  "synonyms": [
+   "눈코 뜰 새 없다",
+   "정신없다",
+   "파묻히다",
+   "바빠 죽겠다"
+  ],
+  "note": "Expresses being completely besieged by incoming tasks in demanding Korean workplace culture."
+ },
+ "sweet": {
+  "equivalent": "나이스",
+  "literal": "naiseu (nice)",
+  "synonyms": [
+   "개이득",
+   "굿",
+   "아싸"
+  ],
+  "note": "Borrowed from English, '나이스' or the internet slang '개이득' (huge win) are naturally blurted out when good fortune strikes."
+ },
+ "swot": {
+  "equivalent": "공부벌레",
+  "literal": "gongbubeolle (study bug)",
+  "synonyms": [
+   "모범생",
+   "책벌레",
+   "학구파"
+  ],
+  "note": "Affectionately or teasingly applied to someone who spends excessive time buried in textbooks."
+ },
+ "ta": {
+  "equivalent": "땡큐",
+  "literal": "ttaengkyu (thank you)",
+  "synonyms": [
+   "고마워",
+   "감사",
+   "ㄳ"
+  ],
+  "note": "Very short and casual among close friends, text chats, or informal social situations."
+ },
+ "take-a-hike": {
+  "equivalent": "꺼져",
+  "literal": "kkeojyeo (turn off / blow out, i.e., disappear)",
+  "synonyms": [
+   "가라",
+   "비켜",
+   "저리 가",
+   "사라져"
+  ],
+  "note": "A blunt and aggressive imperative telling someone to get lost immediately."
+ },
+ "take-the-biscuit": {
+  "equivalent": "압권이다",
+  "literal": "apgwon-ida ('takes the highlight/takes the cake')",
+  "synonyms": [
+   "선 넘네",
+   "레전드 찍다",
+   "기가 차다"
+  ],
+  "note": "While '압권' originally means the crowning peak, Koreans often use sarcastic phrasing like '진짜 선 넘네' when annoyance reaches its peak."
+ },
+ "take-the-l": {
+  "equivalent": "의문의 1패",
+  "literal": "uimun-ui ilpae (unintentional 1 loss)",
+  "synonyms": [
+   "패배 인정",
+   "완패",
+   "처참한 패배",
+   "흑역사 적립"
+  ],
+  "note": "Used when accepting an unexpected loss, humiliation, or taking an embarrassing hit in stride."
+ },
+ "taking-the-mick": {
+  "equivalent": "약올리다",
+  "literal": "yang-ollida (raise one's temper / tease)",
+  "synonyms": [
+   "놀려먹다",
+   "골탕 먹이다",
+   "장난치다"
+  ],
+  "note": "Describes playful ribbing as well as deliberately winding someone up to get an annoyed reaction."
+ },
+ "telly": {
+  "equivalent": "티비",
+  "literal": "tibi (TV)",
+  "synonyms": [
+   "텔레비전",
+   "브라운관",
+   "상자"
+  ],
+  "note": "The universal colloquial shortening for television or TV broadcasts in everyday Korean conversation."
+ },
+ "tenner": {
+  "equivalent": "만원짜리",
+  "literal": "man-won-jjari (ten-thousand-won bill)",
+  "synonyms": [
+   "만원",
+   "일만원권",
+   "배춧잎"
+  ],
+  "note": "The standard everyday bill denomination in Korea that mirrors the pocket-money feel of a tenner."
+ },
+ "the-bomb": {
+  "equivalent": "대박",
+  "literal": "daebak (jackpot / huge hit)",
+  "synonyms": [
+   "쩐다",
+   "미쳤다",
+   "끝내준다"
+  ],
+  "note": "Originally meaning a huge jackpot, '대박' is ubiquitous Korean slang for expressing that something is mind-blowingly awesome."
+ },
+ "the-full-monty": {
+  "equivalent": "풀코스",
+  "literal": "pul-koseu ('full course')",
+  "synonyms": [
+   "풀패키지",
+   "영혼까지 탈탈 털어 넣은 것"
+  ],
+  "note": "Refers to getting the comprehensive, all-inclusive treatment or version of something."
+ },
+ "the-ick": {
+  "equivalent": "정떨어지다",
+  "literal": "jeongtteoreojida (affection drops off / detaches)",
+  "synonyms": [
+   "깬다",
+   "확 깬다",
+   "환상 와장창",
+   "갑자기 식다"
+  ],
+  "note": "'깬다' (shattering the fantasy) captures the exact instantaneous disgust felt from an unappealing micro-behavior."
+ },
+ "the-lurgy": {
+  "equivalent": "개판 오 분 전",
+  "literal": "gaepan o bun jeon (metaphorical illness of the office)",
+  "synonyms": [
+   "몸살",
+   "감기기운",
+   "시름시름"
+  ],
+  "note": "주변에 유행하는 가벼운 감기나 몸살 기운을 재치 있게 표현할 때 씁니다."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "풀코스",
+  "literal": "pul-koseu ('full course')",
+  "synonyms": [
+   "전부 다",
+   "풀세트",
+   "싹 다"
+  ],
+  "note": "Borrowed from dining, it is broadly applied to getting or doing everything possible from start to finish."
+ },
+ "thongs": {
+  "equivalent": "쪼리",
+  "literal": "jjori (thong sandal / zori)",
+  "synonyms": [
+   "플립플랍",
+   "슬리퍼",
+   "삼디다스"
+  ],
+  "note": "Derived from the traditional footwear name, '쪼리' specifically denotes flip-flops with the Y-strap between the toes."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "뚜껑이 열리다",
+  "literal": "ttukkeungi yeolrida (the lid opens / lose one's temper)",
+  "synonyms": [
+   "버럭하다",
+   "열폭하다",
+   "눈이 뒤집히다"
+  ],
+  "note": "사소한 일에도 감정을 주체하지 못하고 화를 버럭 낼 때 쓰는 생생한 표현입니다."
+ },
+ "tickety-boo": {
+  "equivalent": "순항 중",
+  "literal": "sunhang jung ('smooth sailing')",
+  "synonyms": [
+   "만사형통",
+   "순조롭다",
+   "이상 무"
+  ],
+  "note": "Often used in workplace or daily contexts to indicate that everything is proceeding without any hitches."
+ },
+ "tl-dr": {
+  "equivalent": "세 줄 요약",
+  "literal": "se jul yoyak (three-line summary)",
+  "synonyms": [
+   "요약본",
+   "스킵",
+   "한 줄 요약",
+   "핵심만"
+  ],
+  "note": "Korean internet culture standardized forum summaries into strict 'three-line' condensations placed either at the very top or bottom."
+ },
+ "touch-grass": {
+  "equivalent": "현생 살다",
+  "literal": "hyeonsaeng salda (live your real life)",
+  "synonyms": [
+   "햇빛 좀 쬐다",
+   "넷상에서 나오다",
+   "바람 좀 쐬다"
+  ],
+  "note": "A very popular modern Korean phrase telling someone hyper-fixated on online forums or fandoms to return to reality."
+ },
+ "trackies": {
+  "equivalent": "츄리닝 바지",
+  "literal": "churining baji (training pants)",
+  "synonyms": [
+   "트레이닝 바지",
+   "조거 팬츠",
+   "스웻팬츠",
+   "운동복 바지"
+  ],
+  "note": "Common everyday term derived from the English word 'training' used for any casual sweatpants or tracksuit bottoms."
+ },
+ "tradie": {
+  "equivalent": "기술자",
+  "literal": "gisulja (skilled technician/tradesperson)",
+  "synonyms": [
+   "현장 기술자",
+   "기사님",
+   "현장직",
+   "반장님"
+  ],
+  "note": "In everyday speech, people usually address an individual tradesman with the respectful colloquial title '기사님' (technician-nim)."
+ },
+ "twee": {
+  "equivalent": "오글거리다",
+  "literal": "ogeulgeorida (to cringe / curl up from excessive cheese or cuteness)",
+  "synonyms": [
+   "귀척하다",
+   "손발이 오그라들다",
+   "느끼하다"
+  ],
+  "note": "Captures the exact embarrassing or overly precious vibe that makes the onlooker cringe."
+ },
+ "twenty-four-seven": {
+  "equivalent": "밤낮으로",
+  "literal": "bamnajeuro (night and day)",
+  "synonyms": [
+   "주야장천",
+   "24시간 내내",
+   "쉬지 않고",
+   "시도 때도 없이"
+  ],
+  "note": "Used naturally to emphasize that something occurs relentlessly without a single break."
+ },
+ "understood-the-assignment": {
+  "equivalent": "의도 파악 제대로 했다",
+  "literal": "uydo pa-ak jedaero haetda (grasped the intention properly)",
+  "synonyms": [
+   "찰떡같이 살렸다",
+   "취향 저격했다",
+   "정답을 냈다",
+   "센스 터졌다"
+  ],
+  "note": "Commonly used in fandom and fashion contexts when someone captures a concept with absolute perfection."
+ },
+ "ute": {
+  "equivalent": "용달차",
+  "literal": "yongdalcha (small cargo truck/delivery vehicle)",
+  "synonyms": [
+   "포터",
+   "화물차",
+   "픽업트럭",
+   "일톤 트럭"
+  ],
+  "note": "Commonly evokes small utility trucks like the Hyundai Porter, the ubiquitous workhorse vehicle of South Korea."
+ },
+ "vibe-check": {
+  "equivalent": "분위기 파악",
+  "literal": "bunwigi paak (grasping the atmosphere)",
+  "synonyms": [
+   "눈치 살피다",
+   "텐션 체크",
+   "공기 읽기"
+  ],
+  "note": "Refers to assessing group energy, often closely tied to the deeply ingrained cultural concept of reading '눈치' (nunchi)."
+ },
+ "vibes": {
+  "equivalent": "감성",
+  "literal": "gamseong (sensibility / emotional vibe)",
+  "synonyms": [
+   "느낌",
+   "분위기",
+   "삘",
+   "무드"
+  ],
+  "note": "'감성' captures aesthetic atmosphere, emotional resonance, and trendy photographic moods in modern Korean culture."
+ },
+ "waffle": {
+  "equivalent": "횡설수설하다",
+  "literal": "hoengseolsuseolhada (to talk horizontally and vertically / rambling)",
+  "synonyms": [
+   "말을 빙빙 돌리다",
+   "중언부언하다",
+   "쓸데없는 소리 늘어놓다",
+   "헛소리하다"
+  ],
+  "note": "Describes speaking or writing incoherently, pointlessly, or without ever arriving at the main point."
+ },
+ "wally": {
+  "equivalent": "허당",
+  "literal": "heodang (empty air / clumsy person)",
+  "synonyms": [
+   "멍충이",
+   "바보",
+   "얼뜨기",
+   "모지리"
+  ],
+  "note": "A playful, affectionate term for someone silly, scatterbrained, or prone to harmless blunders."
+ },
+ "wangle": {
+  "equivalent": "구워삶다",
+  "literal": "guwosalmda (to roast and boil someone / to sweet-talk or manipulate)",
+  "synonyms": [
+   "어물쩍 넘기다",
+   "슬쩍 빼돌리다",
+   "구슬리다",
+   "요령껏 챙기다"
+  ],
+  "note": "Used when someone cleverly persuades or maneuvers things smoothly to secure an advantage."
+ },
+ "whatever": {
+  "equivalent": "어쩌라고",
+  "literal": "eojjeorago (what do you want me to do about it?)",
+  "synonyms": [
+   "알빠임?",
+   "그러든가",
+   "알게 뭐야",
+   "눼눼"
+  ],
+  "note": "A bluntly dismissive, somewhat combative retort indicating complete indifference or mild annoyance."
+ },
+ "wind-someone-up": {
+  "equivalent": "약올리다",
+  "literal": "yagollida (to tease / make bitter)",
+  "synonyms": [
+   "골탕 먹이다",
+   "놀려먹다",
+   "어그로 끌다",
+   "장난치다"
+  ],
+  "note": "Commonly used among friends to describe playfully provoking someone or trying to push their buttons."
+ },
+ "wingman": {
+  "equivalent": "바람잡이",
+  "literal": "baramjabi (wind catcher / hype person)",
+  "synonyms": [
+   "흑기사",
+   "도우미",
+   "서포터"
+  ],
+  "note": "Commonly used for a friend who helps set the romantic mood or hypes someone up during group blind dates (팅)."
+ },
+ "wiped-out": {
+  "equivalent": "녹초가 되다",
+  "literal": "nokchoga doeda (to become melting grass/candle wax)",
+  "synonyms": [
+   "파김치가 되다",
+   "방전되다",
+   "떡실신하다"
+  ],
+  "note": "Expressions describing exhaustion in Korean vividly liken the body to wilted green onion kimchi ('파김치') or a drained battery ('방전')."
+ },
+ "wonky": {
+  "equivalent": "삐딱하다",
+  "literal": "ppittakhada (crooked / skewed)",
+  "synonyms": [
+   "삐뚤빼뚤하다",
+   "헐렁거리다",
+   "어설프다",
+   "삐거덕거리다"
+  ],
+  "note": "Used for physical objects that are slanted, off-kilter, unstable, or not operating smoothly."
+ },
+ "woop-woop": {
+  "equivalent": "오지",
+  "literal": "oji (remote backwoods/hinterland)",
+  "synonyms": [
+   "깡촌",
+   "두메산골",
+   "산골짜기",
+   "시골구석"
+  ],
+  "note": "Refers to inaccessible, undeveloped hinterlands; terms like '깡촌' add a colloquial, earthy sense of isolated countryside."
+ },
+ "yall": {
+  "equivalent": "너네",
+  "literal": "neone ('you guys')",
+  "synonyms": [
+   "너희들",
+   "얘들아",
+   "니들"
+  ],
+  "note": "The standard casual way to address a group of close peers or younger acquaintances."
+ },
+ "yeah-nah": {
+  "equivalent": "그렇긴 한데 됐어",
+  "literal": "geureokin hande dwaesseo (that is true, but forget it / no thanks)",
+  "synonyms": [
+   "맞긴 한데 아니",
+   "좋긴 한데 패스",
+   "아니 괜찮아"
+  ],
+  "note": "Captures the polite acknowledgement of an offer or point followed immediately by a gentle refusal."
+ }
+}

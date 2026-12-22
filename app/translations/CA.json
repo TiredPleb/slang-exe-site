@@ -1,0 +1,3069 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "two-a-penny",
+  "literal": "very common",
+  "synonyms": [
+   "common as muck",
+   "run of the mill",
+   "ten a penny"
+  ],
+  "note": "Used to describe anything lacking uniqueness due to overabundance."
+ },
+ "a-doddle": {
+  "equivalent": "a breeze",
+  "literal": "something as effortless as a gentle wind",
+  "synonyms": [
+   "piece of cake",
+   "cinch",
+   "no sweat"
+  ],
+  "note": "This is a widespread North American expression for a task that requires very little effort."
+ },
+ "ace": {
+  "equivalent": "nail",
+  "literal": "succeed brilliantly",
+  "synonyms": [
+   "ace",
+   "pass with flying colours",
+   "hammer",
+   "crush"
+  ],
+  "note": "Often used in academic contexts when someone completely dominates an exam."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "all talk",
+  "literal": "someone who boasts without action",
+  "synonyms": [
+   "big talker",
+   "blowhard",
+   "hot air"
+  ],
+  "note": "Canadians use the much simpler and direct phrase all talk."
+ },
+ "all-nighter": {
+  "equivalent": "all-nighter",
+  "synonyms": [
+   "pulling an all-nighter",
+   "study marathon",
+   "burning the midnight oil"
+  ],
+  "note": "Everyday Canadian."
+ },
+ "ankle-biter": {
+  "equivalent": "rugrat",
+  "literal": "a small child",
+  "synonyms": [
+   "munchkin",
+   "kiddo",
+   "snot-goblin"
+  ],
+  "note": "This term is commonly used across Canada with affectionate or mildly humorous undertones."
+ },
+ "arvo": {
+  "equivalent": "afternoon",
+  "synonyms": [
+   "this afternoon",
+   "after lunch",
+   "later today"
+  ],
+  "note": "Canadians just say 'afternoon'."
+ },
+ "ate": {
+  "equivalent": "went hard",
+  "literal": "performed exceptionally well",
+  "synonyms": [
+   "crushed it",
+   "cooked",
+   "popped off"
+  ],
+  "note": "Commonly used among Canadian youth to praise an impressive outfit or accomplishment."
+ },
+ "aura": {
+  "equivalent": "vibe",
+  "literal": "an atmosphere or energy",
+  "synonyms": [
+   "energy",
+   "presence",
+   "cool factor"
+  ],
+  "note": "Used playfully among younger Canadians to describe someone's overall coolness."
+ },
+ "avo": {
+  "equivalent": "avocado",
+  "literal": "the green pear-shaped fruit",
+  "synonyms": [
+   "avocado",
+   "guac fruit"
+  ],
+  "note": "While shortened slang like this is common, Canadians usually just say the full word or 'guac' for guacamole."
+ },
+ "bail": {
+  "equivalent": "bail",
+  "literal": "to depart or cancel unexpectedly",
+  "synonyms": [
+   "flake",
+   "ditched",
+   "ghost"
+  ],
+  "note": "Canceling plans at the last minute is universally referred to as bailing or flaking in Canada."
+ },
+ "ballpark-figure": {
+  "equivalent": "rough estimate",
+  "literal": "an approximate numerical calculation",
+  "synonyms": [
+   "guesstimate",
+   "ballpark",
+   "approximation"
+  ],
+  "note": "This common business and casual phrase is widely understood across Canada for an approximate number."
+ },
+ "banter": {
+  "equivalent": "chirping",
+  "synonyms": [
+   "chirps",
+   "ribbing",
+   "joking around"
+  ],
+  "note": "'Chirping' is Canadian (hockey) slang for trash talk and teasing."
+ },
+ "barbie": {
+  "equivalent": "barbeque",
+  "literal": "outdoor grill party",
+  "synonyms": [
+   "BBQ",
+   "cookout",
+   "grill-out"
+  ],
+  "note": "Canadians typically shorten it to BBQ rather than the Australian barbie."
+ },
+ "bare": {
+  "equivalent": "hella",
+  "literal": "very or a lot of",
+  "synonyms": [
+   "loads of",
+   "tons of",
+   "super"
+  ],
+  "note": "Using loads of or tons of is much more natural in Canadian English to express quantity."
+ },
+ "basic": {
+  "equivalent": "basic",
+  "literal": "mainstream and unoriginal",
+  "synonyms": [
+   "vanilla",
+   "cookie-cutter",
+   "generic"
+  ],
+  "note": "Used to gently rib someone for having predictable mainstream tastes."
+ },
+ "beat": {
+  "equivalent": "bagged",
+  "synonyms": [
+   "pooped",
+   "wiped",
+   "beat"
+  ],
+  "note": "'I'm bagged' means exhausted in Canada. 'Knackered' is British."
+ },
+ "bet": {
+  "equivalent": "fer sure",
+  "synonyms": [
+   "sounds good",
+   "word",
+   "for real"
+  ],
+  "note": "Bet is a quick confirmation used heavily in modern Canadian text slang."
+ },
+ "bevvy": {
+  "equivalent": "cold one",
+  "literal": "alcoholic beverage",
+  "synonyms": [
+   "brew",
+   "pint",
+   "liq"
+  ],
+  "note": "Canadians usually opt for 'cold one' or 'brew' rather than the British 'bevvy' when heading to the pub."
+ },
+ "big-whoop": {
+  "equivalent": "big deal",
+  "literal": "insignificant matter",
+  "synonyms": [
+   "whoop-de-doo",
+   "whatever",
+   "big whoop-de-doo"
+  ],
+  "note": "Delivered with a heavy dose of sarcastic eye-rolling across the country."
+ },
+ "bikkie": {
+  "equivalent": "cookie",
+  "literal": "a sweet baked biscuit",
+  "synonyms": [
+   "cookie",
+   "biscuit",
+   "cracker"
+  ],
+  "note": "Canadians follow the American pattern of calling sweet baked treats 'cookies', reserving 'biscuit' for the soft, savory bread."
+ },
+ "bite-the-bullet": {
+  "equivalent": "suck it up",
+  "literal": "accept a hard situation",
+  "synonyms": [
+   "deal with it",
+   "bite the bullet",
+   "tough it out"
+  ],
+  "note": "Canadians use this idiom commonly when facing an inevitable chore."
+ },
+ "bits-and-bobs": {
+  "equivalent": "bits and pieces",
+  "literal": "various small items",
+  "synonyms": [
+   "odds and ends",
+   "knick-knacks",
+   "stuff"
+  ],
+  "note": "Odds and ends or bits and pieces are the standard ways to describe miscellaneous items."
+ },
+ "blimey": {
+  "equivalent": "holy smokes",
+  "literal": "expression of surprise",
+  "synonyms": [
+   "geez",
+   "holy moly",
+   "oh man"
+  ],
+  "note": "Holy smokes is a mild, widely understood exclamation of surprise in Canada."
+ },
+ "bloke": {
+  "equivalent": "guy",
+  "literal": "an ordinary man",
+  "synonyms": [
+   "fellow",
+   "dude",
+   "chap"
+  ],
+  "note": "Guy is the standard, everyday Canadian term for an ordinary man."
+ },
+ "bludger": {
+  "equivalent": "slacker",
+  "literal": "lazy person",
+  "synonyms": [
+   "freeloader",
+   "loafer",
+   "couch potato"
+  ],
+  "note": "A slacker is someone who avoids hard work, much like the Australian equivalent."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "there you go",
+  "literal": "the task is complete",
+  "synonyms": [
+   "boom",
+   "job's a good'un",
+   "easy peasy",
+   "and presto"
+  ],
+  "note": "Though originally British, older generations in Canada sometimes use this idiom."
+ },
+ "bodge": {
+  "equivalent": "rig",
+  "literal": "to make a makeshift fix",
+  "synonyms": [
+   "jury-rig",
+   "cobble together",
+   "hack"
+  ],
+  "note": "A makeshift repair is often called a rigged job or a cobble in Canada."
+ },
+ "bonkers": {
+  "equivalent": "nuts",
+  "synonyms": [
+   "cuckoo",
+   "off the rails",
+   "bananas"
+  ],
+  "note": "Everyday Canadian for crazy."
+ },
+ "bottle-o": {
+  "equivalent": "the liquor store",
+  "synonyms": [
+   "the LCBO",
+   "the Beer Store",
+   "the SAQ"
+  ],
+  "note": "Canadians name the provincial chains, e.g. the LCBO in Ontario."
+ },
+ "bougie": {
+  "equivalent": "bougie",
+  "literal": "exhibiting upper-class tastes",
+  "synonyms": [
+   "fancy",
+   "high-end",
+   "pretentious"
+  ],
+  "note": "This borrowed slang is used playfully in Canada to describe anything overly upscale or trendy."
+ },
+ "brain-rot": {
+  "equivalent": "brain rot",
+  "literal": "mental deterioration from internet content",
+  "synonyms": [
+   "doomscrolling fatigue",
+   "online overload",
+   "frybrain"
+  ],
+  "note": "Used to describe the glazed-over feeling after spending too much time on TikTok."
+ },
+ "break-a-leg": {
+  "equivalent": "break a leg",
+  "literal": "good luck on stage",
+  "synonyms": [
+   "good luck",
+   "knock em dead",
+   "do your best"
+  ],
+  "note": "Standard theatrical and performance idiom used widely across Canada."
+ },
+ "brekkie": {
+  "equivalent": "breakfast",
+  "literal": "the first meal of the day",
+  "synonyms": [
+   "morning meal",
+   "breakfast"
+  ],
+  "note": "Shortened meal names are less common in Canada compared to Australia or the UK."
+ },
+ "brew": {
+  "equivalent": "cuppa",
+  "literal": "cup of tea",
+  "synonyms": [
+   "hot one",
+   "tea",
+   "joe"
+  ],
+  "note": "Canadians typically say 'cuppa tea' or a 'fresh pot' rather than the northern English 'brew'."
+ },
+ "broke": {
+  "equivalent": "broke",
+  "synonyms": [
+   "tapped out",
+   "strapped",
+   "flat broke"
+  ],
+  "note": "'Skint' and 'brassic' are British."
+ },
+ "brolly": {
+  "equivalent": "umbrella",
+  "synonyms": [
+   "umbrella",
+   "rain gear",
+   "parasol"
+  ],
+  "note": "Canadians just say 'umbrella'."
+ },
+ "brownie-points": {
+  "equivalent": "brownie points",
+  "literal": "earned favour",
+  "synonyms": [
+   "good guy points",
+   "extra credit",
+   "approval stamps"
+  ],
+  "note": "Slightly cheeky way to describe sucking up to authority figures."
+ },
+ "buck": {
+  "equivalent": "a loonie",
+  "synonyms": [
+   "a buck",
+   "a dollar",
+   "one dollar"
+  ],
+  "note": "A 'loonie' is Canada's one-dollar coin; a 'toonie' is two."
+ },
+ "bucket-list": {
+  "equivalent": "bucket list",
+  "literal": "A list of goals before dying",
+  "synonyms": [
+   "life goals",
+   "someday list"
+  ],
+  "note": "A standard term used by Canadians planning big adventures or retirement dreams."
+ },
+ "bummed": {
+  "equivalent": "bummed",
+  "literal": "Feeling down or disappointed",
+  "synonyms": [
+   "gutted",
+   "dissed",
+   "down in the dumps"
+  ],
+  "note": "Canadians frequently say bummed out when plans fall through due to bad weather."
+ },
+ "bummer": {
+  "equivalent": "tough break",
+  "synonyms": [
+   "that sucks",
+   "rough ride",
+   "shame"
+  ],
+  "note": "A bummer is a universally relatable disappointment, often met with an empathetic sympathy."
+ },
+ "bussin": {
+  "equivalent": "tops",
+  "literal": "exceptionally delicious",
+  "synonyms": [
+   "fire",
+   "slaps",
+   "so good"
+  ],
+  "note": "Used by younger Canadians to describe top-tier food."
+ },
+ "butty": {
+  "equivalent": "sandwich",
+  "literal": "A quick meal between bread slices.",
+  "synonyms": [
+   "sando",
+   "sub",
+   "club"
+  ],
+  "note": "Canadians usually just say sandwich or grab a quick bite rather than using a special word for it."
+ },
+ "buzzkill": {
+  "equivalent": "buzzkill",
+  "synonyms": [
+   "party pooper",
+   "wet blanket",
+   "killjoy"
+  ],
+  "note": "Everyday Canadian."
+ },
+ "call-shotgun": {
+  "equivalent": "call shotgun",
+  "literal": "claiming the front passenger seat",
+  "synonyms": [
+   "front seat",
+   "riding shotgun"
+  ],
+  "note": "The universal North American tradition of claiming the front seat by shouting the phrase remains identical in Canada."
+ },
+ "cark-it": {
+  "equivalent": "kick the bucket",
+  "literal": "die or break",
+  "synonyms": [
+   "bite the dust",
+   "croak",
+   "pack it in"
+  ],
+  "note": "Kick the bucket or give up the ghost are traditional idioms used similarly in Canada."
+ },
+ "cash-cow": {
+  "equivalent": "cash cow",
+  "literal": "reliable profit maker",
+  "synonyms": [
+   "money maker",
+   "goldmine",
+   "milker",
+   "printer"
+  ],
+  "note": "Commonly used in business banter across Canadian corporate offices."
+ },
+ "caught-in-4k": {
+  "equivalent": "busted dead to rights",
+  "literal": "caught with undeniable evidence",
+  "synonyms": [
+   "dead to rights",
+   "on blast",
+   "exposed"
+  ],
+  "note": "Used when someone is caught doing something ridiculous with absolute proof."
+ },
+ "cheeky": {
+  "equivalent": "cheeky",
+  "literal": "playfully bold",
+  "synonyms": [
+   "salty",
+   "saucy",
+   "fresh"
+  ],
+  "note": "Used in Canada to describe mildly mischievous behavior."
+ },
+ "cheerio": {
+  "equivalent": "take care",
+  "literal": "goodbye",
+  "synonyms": [
+   "see ya",
+   "later",
+   "bye"
+  ],
+  "note": "Cheerio sounds quite British in Canada; locals prefer take care or see ya."
+ },
+ "cheesed-off": {
+  "equivalent": "pissed off",
+  "literal": "annoyed or frustrated",
+  "synonyms": [
+   "fed up",
+   "bothered",
+   "aggravated",
+   " ticked off"
+  ],
+  "note": "Canadians use 'pissed off' or 'ticked off' to describe everyday frustrations."
+ },
+ "cheesy": {
+  "equivalent": "corny",
+  "literal": "overly sentimental or unoriginal",
+  "synonyms": [
+   " hokey",
+   " cringey",
+   " tacky",
+   " cheesy"
+  ],
+  "note": "Frequently applied to overly romantic gestures or cheesy holiday movies."
+ },
+ "chefs-kiss": {
+  "equivalent": "chef's kiss",
+  "literal": "perfection gesture",
+  "synonyms": [
+   "spot on",
+   "immaculate",
+   "nailed it"
+  ],
+  "note": "Used casually across Canada to praise anything from a great meal to a clever comeback."
+ },
+ "cheugy": {
+  "equivalent": "basic",
+  "synonyms": [
+   "cringe",
+   "corny",
+   "dated"
+  ],
+  "note": "Basic is the classic Canadian equivalent for pointing out unironic, mainstream trends from a few years ago."
+ },
+ "chill": {
+  "equivalent": "laid-back",
+  "literal": "relaxed",
+  "synonyms": [
+   "mellow",
+   "easygoing",
+   "ace"
+  ],
+  "note": "Being 'chill' is a high compliment in Canadian social circles."
+ },
+ "chill-out": {
+  "equivalent": "take it easy",
+  "synonyms": [
+   "kick back",
+   "relax",
+   "decompress"
+  ],
+  "note": "To chill out means to unwind, matching Canada's generally laid-back social vibe."
+ },
+ "chinwag": {
+  "equivalent": "chat",
+  "literal": "a friendly conversation",
+  "synonyms": [
+   "gab",
+   "visit",
+   "chew the fat",
+   "shoot the breeze"
+  ],
+  "note": "Canadians often prefer simpler terms like chat or gab for a casual catch-up."
+ },
+ "chock-a-block": {
+  "equivalent": "packed",
+  "literal": "completely filled to capacity",
+  "synonyms": [
+   "jam-packed",
+   "slammed",
+   "stacked"
+  ],
+  "note": "Canadians typically describe crowded places or busy schedules as packed or slammed."
+ },
+ "chockers": {
+  "equivalent": "packed",
+  "literal": "completely full",
+  "synonyms": [
+   "jam-packed",
+   "stuffed",
+   "packed to the rafters"
+  ],
+  "note": "Canadians typically describe crowded places as 'jam-packed' or 'packed'."
+ },
+ "chook": {
+  "equivalent": "chicken",
+  "literal": "the bird or its meat",
+  "synonyms": [
+   "chicken",
+   "bird"
+  ],
+  "note": "The term 'chook' is distinctly Australian and not used in Canadian English."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "pull a sickie",
+  "literal": "fake illness for time off",
+  "synonyms": [
+   "play hooky",
+   "take a mental health day",
+   "call in sick"
+  ],
+  "note": "Play hooky is often used for school, while calling in sick applies to work."
+ },
+ "chuffed": {
+  "equivalent": "stoked",
+  "literal": "very pleased",
+  "synonyms": [
+   "pumped",
+   "thrilled",
+   "happy"
+  ],
+  "note": "Stoked or happy are much more common in Canadian English than chuffed."
+ },
+ "chump-change": {
+  "equivalent": "peanuts",
+  "literal": "insignificant amount of money",
+  "synonyms": [
+   " pocket change",
+   " small beer",
+   " chicken feed"
+  ],
+  "note": "Used to dismiss an offensively low payout or price."
+ },
+ "clap-back": {
+  "equivalent": "roast",
+  "synonyms": [
+   "burn",
+   "comeback",
+   "snark"
+  ],
+  "note": "A clap-back is a quick, sharp retort used to shut down online shade or teasing."
+ },
+ "cool-beans": {
+  "equivalent": "right on",
+  "literal": "awesome",
+  "synonyms": [
+   "sweet",
+   "neat",
+   "awesome"
+  ],
+  "note": "A slightly retro expression that still brings a nostalgic smile in casual chat."
+ },
+ "cop-out": {
+  "equivalent": "cop-out",
+  "literal": "avoiding responsibility",
+  "synonyms": [
+   "weasel out",
+   " chickening out",
+   " taking the easy way"
+  ],
+  "note": "A handy callout when someone dodges a difficult task."
+ },
+ "couch-potato": {
+  "equivalent": "couch potato",
+  "synonyms": [
+   "homebody",
+   "vegging out",
+   "lazybones"
+  ],
+  "note": "Canadians use 'couch potato'. 'Telly' is British."
+ },
+ "cozzie": {
+  "equivalent": "swimsuit",
+  "literal": "swimming attire",
+  "synonyms": [
+   "bathing suit",
+   "trunks",
+   "bikini"
+  ],
+  "note": "Bathing suit is very common across Canada, though swimsuit is also widely used."
+ },
+ "cracking": {
+  "equivalent": "solid",
+  "literal": "remarkably good",
+  "synonyms": [
+   "top-notch",
+   "stellar",
+   "sweet"
+  ],
+  "note": "Canadians often use 'solid' or 'sweet' to praise something of high quality."
+ },
+ "cram": {
+  "equivalent": "pull an all-nighter",
+  "synonyms": [
+   "jam",
+   "bone up",
+   "study hard"
+  ],
+  "note": "Students across Canada regularly cram for exams when deadlines sneak up on them."
+ },
+ "crash": {
+  "equivalent": "pass out",
+  "literal": "fall asleep fast",
+  "synonyms": [
+   "crash out",
+   "hit the hay",
+   "doze off"
+  ],
+  "note": "Often used by university students after pulling an all-nighter."
+ },
+ "cream-crackered": {
+  "equivalent": "pooped",
+  "literal": "Extremely exhausted.",
+  "synonyms": [
+   "gassed",
+   "zonked",
+   "beat"
+  ],
+  "note": "When a long Canadian winter day finally gets to you, you are completely pooped."
+ },
+ "cringe": {
+  "equivalent": "cringe",
+  "literal": "awkward reaction",
+  "synonyms": [
+   "awkward",
+   "painful",
+   "embarrassing"
+  ],
+  "note": "Extremely common slang among Canadians of all ages for awkward moments."
+ },
+ "crook": {
+  "equivalent": "sick",
+  "literal": "unwell",
+  "synonyms": [
+   "under the weather",
+   "gross",
+   "unwell"
+  ],
+  "note": "Canadians usually say under the weather or just sick rather than crook."
+ },
+ "crunch-time": {
+  "equivalent": "crunch time",
+  "literal": "high pressure period",
+  "synonyms": [
+   "down to the wire",
+   " squeaker",
+   " final stretch"
+  ],
+  "note": "Evokes the frantic final weeks of a hockey playoff series or project deadline."
+ },
+ "cuppa": {
+  "equivalent": "double-double",
+  "literal": "coffee with two creams and two sugars",
+  "synonyms": [
+   "java",
+   "cup of joe",
+   "brew"
+  ],
+  "note": "In Canada, a warm drink is usually referred to specifically by order style, like a double-double."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "get to the point",
+  "literal": "skip preamble",
+  "synonyms": [
+   "spit it out",
+   "stop beating around the bush",
+   "get down to brass tacks"
+  ],
+  "note": "Canadians appreciate polite efficiency, so this is commonly used to politely prompt someone to hurry up."
+ },
+ "daggy": {
+  "equivalent": "dorky",
+  "literal": "unfashionable or goofy",
+  "synonyms": [
+   "geeky",
+   "nerdy",
+   "uncool"
+  ],
+  "note": "Canadians might use 'dorky' or 'geeky' to describe someone with unfashionable or awkward habits."
+ },
+ "deadset": {
+  "equivalent": "for real",
+  "literal": "completely true or serious",
+  "synonyms": [
+   "seriously",
+   "no kidding",
+   "legit"
+  ],
+  "note": "Canadians frequently use 'for real' or 'legit' to emphasize truth or agreement."
+ },
+ "debbie-downer": {
+  "equivalent": "buzzkill",
+  "literal": "Someone who ruins the mood",
+  "synonyms": [
+   "party pooper",
+   "wet blanket",
+   "downer"
+  ],
+  "note": "Canadians often prefer 'buzzkill' to describe someone bringing negative energy to a gathering."
+ },
+ "delulu": {
+  "equivalent": "delulu",
+  "literal": "Playfully delusional",
+  "synonyms": [
+   "unrealistic",
+   "dreaming",
+   "out to lunch"
+  ],
+  "note": "A playful internet slang term adopted by Canadian youth for unrealistic crush expectations."
+ },
+ "devo": {
+  "equivalent": "devastated",
+  "literal": "extremely upset",
+  "synonyms": [
+   "bummed",
+   "gutted",
+   "crushed"
+  ],
+  "note": "Bummed out is a very common casual Canadian way to express strong disappointment."
+ },
+ "dibs": {
+  "equivalent": "dibs",
+  "literal": "first claim",
+  "synonyms": [
+   "firsts",
+   "calling it",
+   "mine"
+  ],
+  "note": "Universally used among friends and family to claim the last timbit or front passenger seat."
+ },
+ "diss": {
+  "equivalent": "chirp",
+  "synonyms": [
+   "diss",
+   "burn",
+   "rip on"
+  ],
+  "note": "'Chirp' means mock or insult in Canadian slang."
+ },
+ "dodgy": {
+  "equivalent": "sketchy",
+  "literal": "suspicious or unreliable",
+  "synonyms": [
+   "shady",
+   "sketch",
+   "iffy"
+  ],
+  "note": "Sketchy is the quintessential Canadian term for anything unreliable or suspicious."
+ },
+ "dogs-dinner": {
+  "equivalent": "gong show",
+  "synonyms": [
+   "hot mess",
+   "trainwreck",
+   "dog's breakfast"
+  ],
+  "note": "'Gong show' is classic Canadian for a chaotic mess."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "literal": "scrolling bad news",
+  "synonyms": [
+   "news-scrolling",
+   "scroll-loop",
+   "infinite scroll"
+  ],
+  "note": "A globally understood digital age term used casually in Canada."
+ },
+ "doona": {
+  "equivalent": "duvet",
+  "literal": "a soft quilted blanket",
+  "synonyms": [
+   "duvet",
+   "comforter",
+   "quilt"
+  ],
+  "note": "Canadians usually call this bedding a 'comforter' or 'duvet'."
+ },
+ "dope": {
+  "equivalent": "sick",
+  "literal": "very good",
+  "synonyms": [
+   "fire",
+   "mint",
+   "solid"
+  ],
+  "note": "Canadians also frequently use 'mint' to describe something in pristine, top-tier condition."
+ },
+ "drongo": {
+  "equivalent": " goof",
+  "literal": "a foolish person",
+  "synonyms": [
+   "jerk",
+   "goofball",
+   "numbskull"
+  ],
+  "note": "This specific Australian insult is virtually unknown in Canada, where 'goof' or 'knucklehead' might be used instead."
+ },
+ "drop-the-ball": {
+  "equivalent": " blow it",
+  "literal": "make a careless error",
+  "synonyms": [
+   "mess up",
+   "screw up",
+   "drop the puck"
+  ],
+  "note": "While standard across North America, sports metaphors involving pucks or balls are everyday casual currency."
+ },
+ "dude": {
+  "equivalent": "bud",
+  "literal": "friend or guy",
+  "synonyms": [
+   "buddy",
+   "man",
+   "guy"
+  ],
+  "note": "Using 'bud' or 'buddy' is a quintessential Canadian staple for addressing acquaintances."
+ },
+ "dumpster-fire": {
+  "equivalent": "gong show",
+  "synonyms": [
+   "trainwreck",
+   "hot mess",
+   "disaster"
+  ],
+  "note": "'Gong show' is classic Canadian for a chaotic mess."
+ },
+ "dunny": {
+  "equivalent": "washroom",
+  "literal": "toilet",
+  "synonyms": [
+   "bathroom",
+   "loo",
+   "john"
+  ],
+  "note": "Washroom is the standard polite Canadian term, while bathroom is also ubiquitous."
+ },
+ "earbashing": {
+  "equivalent": "earful",
+  "literal": "lengthy reprimand",
+  "synonyms": [
+   "lecture",
+   "nagging",
+   "talking my ear off"
+  ],
+  "note": "Giving someone an earful describes receiving a long, unwanted lecture."
+ },
+ "easy-peasy": {
+  "equivalent": "easy-peasy",
+  "literal": "Childishly simple.",
+  "synonyms": [
+   "a breeze",
+   "piece of cake",
+   "child's play"
+  ],
+  "note": "This cheerful rhyming phrase is widely understood across Canada by all generations."
+ },
+ "ends": {
+  "equivalent": "hood",
+  "literal": "one's local neighborhood",
+  "synonyms": [
+   "stomping grounds",
+   "neighborhood",
+   "block"
+  ],
+  "note": "Using hood or stomping grounds refers to the local area where someone grew up."
+ },
+ "era": {
+  "equivalent": "phase",
+  "literal": "a distinct period or stage",
+  "synonyms": [
+   "chapter",
+   "mood",
+   "vibe"
+  ],
+  "note": "Canadians readily adopt this internet slang to describe any temporary lifestyle choice."
+ },
+ "esky": {
+  "equivalent": "cooler",
+  "literal": "a portable ice chest",
+  "synonyms": [
+   "cooler",
+   "ice box"
+  ],
+  "note": "Canadians universally call a portable insulated drink container a 'cooler'."
+ },
+ "extra": {
+  "equivalent": "extra",
+  "literal": "over-the-top behavior",
+  "synonyms": [
+   "dramatic",
+   "doing the most",
+   "overkill"
+  ],
+  "note": "Describes someone who is being unnecessarily dramatic or theatrical."
+ },
+ "faff-around": {
+  "equivalent": "mess around",
+  "literal": "waste time",
+  "synonyms": [
+   "tarry",
+   "fiddle around",
+   "waste time"
+  ],
+  "note": "Canadians usually say mess around or goof off instead of faff around."
+ },
+ "fair-dinkum": {
+  "equivalent": "for real",
+  "literal": "genuinely true",
+  "synonyms": [
+   "no kidding",
+   "seriously",
+   "legit"
+  ],
+  "note": "Fair dinkum is exclusively Australian; Canadians would say for real or no kidding."
+ },
+ "fair-go": {
+  "equivalent": "square deal",
+  "synonyms": [
+   "fair shake",
+   "even break",
+   "straight shoot"
+  ],
+  "note": "Canadians appreciate fairness, so asking for a square deal is a common way to demand a reasonable chance."
+ },
+ "fam": {
+  "equivalent": "buds",
+  "literal": "close friends or associates",
+  "synonyms": [
+   "folks",
+   "boys",
+   "crew"
+  ],
+  "note": "While Toronto has its own specific slang roots, Canadians generally use this informally for close circles."
+ },
+ "fender-bender": {
+  "equivalent": "fender bender",
+  "synonyms": [
+   "bump",
+   "tap",
+   "minor collision"
+  ],
+  "note": "Canadians use 'fender bender'. 'Prang' is British/Aussie."
+ },
+ "finna": {
+  "equivalent": "fixing to",
+  "literal": "Preparing to do something",
+  "synonyms": [
+   "bout to",
+   "gonna",
+   "fixing to"
+  ],
+  "note": "While borrowed from internet slang, traditional Canadians might just say 'fixin to' or 'fixing to' in rural areas."
+ },
+ "fit": {
+  "equivalent": "babe",
+  "literal": "An attractive person.",
+  "synonyms": [
+   "hottie",
+   "good-looking",
+   "fox"
+  ],
+  "note": "Canadians typically use terms like hottie or just say someone looks great instead of fit."
+ },
+ "fixer-upper": {
+  "equivalent": "handyman special",
+  "synonyms": [
+   "tear-down",
+   "project house",
+   "reno project"
+  ],
+  "note": "Commonly used in real estate circles across the country."
+ },
+ "flake": {
+  "equivalent": "bail",
+  "literal": "cancel plans",
+  "synonyms": [
+   "blow off",
+   "ghost",
+   "bunk"
+  ],
+  "note": "If someone backs out last minute, they are said to have 'bailed'."
+ },
+ "flat-out": {
+  "equivalent": "flat out",
+  "synonyms": [
+   "balls to the wall",
+   "full tilt",
+   "pedal to the metal"
+  ],
+  "note": "Canadians use flat out to describe working at maximum speed or being completely overwhelmed."
+ },
+ "flex": {
+  "equivalent": "flex",
+  "literal": "to show off",
+  "synonyms": [
+   "show off",
+   "brag",
+   "pimp",
+   "stunt"
+  ],
+  "note": "Commonly used across Canada by youth and online to describe showing off wealth or status."
+ },
+ "fomo": {
+  "equivalent": "FOMO",
+  "literal": "Fear of missing out",
+  "synonyms": [
+   "fear of missing out",
+   "left-out feeling"
+  ],
+  "note": "A ubiquitous modern slang term used by younger Canadians scrolling through social media."
+ },
+ "footy": {
+  "equivalent": "hockey",
+  "literal": "ice hockey",
+  "synonyms": [
+   "hockey",
+   "football",
+   "soccer"
+  ],
+  "note": "In Canada, 'footy' isn't a thing; the undisputed national sport shorthand is just 'hockey'."
+ },
+ "freak-out": {
+  "equivalent": "lose it",
+  "literal": "panic or get angry",
+  "synonyms": [
+   "flip out",
+   "stress",
+   "melt down"
+  ],
+  "note": "Describes a sudden and intense emotional reaction to stress."
+ },
+ "full-of-beans": {
+  "equivalent": "juiced",
+  "literal": "Bursting with energy.",
+  "synonyms": [
+   "hyper",
+   "peppy",
+   "wired"
+  ],
+  "note": "After a double-double coffee, many office workers are suddenly bouncing off the walls."
+ },
+ "gaff": {
+  "equivalent": "pad",
+  "literal": "Someone's home or apartment.",
+  "synonyms": [
+   "place",
+   "crib",
+   "digs"
+  ],
+  "note": "Inviting friends over to your place for drinks is a Canadian weekend staple."
+ },
+ "gatekeeping": {
+  "equivalent": "gatekeeping",
+  "literal": "hoarding access to trends or hobbies",
+  "synonyms": [
+   "being selfish with info",
+   "hiding spots",
+   "elitisim"
+  ],
+  "note": "Frowned upon in Canadian culture, which values sharing local spots and tips."
+ },
+ "gday": {
+  "equivalent": "hey",
+  "literal": "hello",
+  "synonyms": [
+   "hi",
+   "hello",
+   "sup"
+  ],
+  "note": "While Canadians are famous for 'eh', they say 'hey' or 'hi' for everyday greetings rather than the Australian 'g'day'."
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "literal": "disappearing on someone",
+  "synonyms": [
+   "airing",
+   "shutting out",
+   "cutting off"
+  ],
+  "note": "Part of standard modern Canadian dating and social slang."
+ },
+ "give-it-some-welly": {
+  "equivalent": "give'r",
+  "synonyms": [
+   "floor it",
+   "step on it",
+   "go hard"
+  ],
+  "note": "'Give'r' is classic Canadian for go all out."
+ },
+ "glow-up": {
+  "equivalent": "glow-up",
+  "literal": "A dramatic positive transformation",
+  "synonyms": [
+   "makeover",
+   "level up",
+   "transformation"
+  ],
+  "note": "Used widely across Canada to describe someone improving their style and confidence."
+ },
+ "gnarly": {
+  "equivalent": "gnarly",
+  "literal": "extreme or rough",
+  "synonyms": [
+   "wild",
+   "rough",
+   "intense"
+  ],
+  "note": "Used by surfers in British Columbia and skiers in the Rockies to describe tough weather or epic conditions."
+ },
+ "go-getter": {
+  "equivalent": "keener",
+  "literal": "overly enthusiastic person",
+  "synonyms": [
+   "hustler",
+   "workaholic",
+   "driver"
+  ],
+  "note": "In Canada, an enthusiastic achiever is often affectionately called a 'keener'."
+ },
+ "go-pear-shaped": {
+  "equivalent": "go sideways",
+  "literal": "deteriorate unexpectedly",
+  "synonyms": [
+   "tank",
+   "go south",
+   "fall apart",
+   "blow up"
+  ],
+  "note": "Canadians frequently use 'go sideways' or 'go south' when plans fail."
+ },
+ "goat": {
+  "equivalent": "GOAT",
+  "literal": "Greatest of all time",
+  "synonyms": [
+   "legend",
+   "top dog",
+   "best ever"
+  ],
+  "note": "Frequently used in Canadian hockey circles to describe exceptional players."
+ },
+ "gobby": {
+  "equivalent": "loudmouth",
+  "literal": "Someone who talks too much or too boldly.",
+  "synonyms": [
+   "brash",
+   "cheeky",
+   "motor-mouth"
+  ],
+  "note": "Someone who never knows when to quiet down is often called a loudmouth."
+ },
+ "gobsmacked": {
+  "equivalent": "blown away",
+  "literal": "shocked",
+  "synonyms": [
+   "flabbergasted",
+   "shocked",
+   "stunned"
+  ],
+  "note": "Blown away or shocked are much more natural in Canada than gobsmacked."
+ },
+ "gormless": {
+  "equivalent": "clueless",
+  "literal": "lacking understanding or awareness",
+  "synonyms": [
+   "spacey",
+   "dense",
+   "scatterbrained"
+  ],
+  "note": "Clueless is a common way to describe someone who seems vacant or unaware of their surroundings."
+ },
+ "grog": {
+  "equivalent": "booze",
+  "literal": "Alcohol or liquor",
+  "synonyms": [
+   "brew",
+   "cold ones",
+   "hooch"
+  ],
+  "note": "Canadians typically say 'booze' or grab a 'cold one' when talking about beer."
+ },
+ "grub": {
+  "equivalent": "chow",
+  "literal": "Casual food or meals.",
+  "synonyms": [
+   "munchies",
+   "food",
+   "bite"
+  ],
+  "note": "Heading out for some cheap eats usually means looking for good grub."
+ },
+ "gutted": {
+  "equivalent": "bummed",
+  "literal": "deeply disappointed",
+  "synonyms": [
+   "dissed",
+   "crushed",
+   "burned"
+  ],
+  "note": "Bummed or bummed out is the standard Canadian way to express mild to moderate disappointment."
+ },
+ "hang-out": {
+  "equivalent": "hang out",
+  "literal": "to spend time together casually",
+  "synonyms": [
+   "chill",
+   "loiter",
+   "kick back",
+   "socialize"
+  ],
+  "note": "This is widely used across Canada just like in the US, often referring to a favorite local spot as a hangout."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "literal": "hungry and angry",
+  "synonyms": [
+   "irritable",
+   "grumpy",
+   "starve-cranky"
+  ],
+  "note": "A popular portmanteau used frequently in casual Canadian conversation."
+ },
+ "hard-yakka": {
+  "equivalent": "the grind",
+  "synonyms": [
+   "heavy sledding",
+   "hard slog",
+   "back-breaking work"
+  ],
+  "note": "'Heavy sledding' means tough going in Canada."
+ },
+ "have-a-butchers": {
+  "equivalent": "take a gander",
+  "literal": "to have a look",
+  "synonyms": [
+   "have a look-see",
+   "peep",
+   "check it out"
+  ],
+  "note": "This is a common colloquial way to invite someone to observe something."
+ },
+ "have-a-gander": {
+  "equivalent": "take a gander",
+  "literal": "To inspect something briefly.",
+  "synonyms": [
+   "have a look",
+   "check it out",
+   "take a squint"
+  ],
+  "note": "You might ask a buddy to take a gander under the hood of your truck."
+ },
+ "head-scratcher": {
+  "equivalent": "mind-boggler",
+  "literal": "something that causes confusion",
+  "synonyms": [
+   "mystery",
+   "puzzler",
+   "tough nut to crack",
+   "conundrum"
+  ],
+  "note": "Canadians use this informally when facing a bizarre situation or confusing news story."
+ },
+ "heaps": {
+  "equivalent": "tons",
+  "literal": "a large amount",
+  "synonyms": [
+   "lots",
+   "loads",
+   "oodles"
+  ],
+  "note": "Canadians usually say tons or loads rather than heaps."
+ },
+ "hella": {
+  "equivalent": "super",
+  "literal": "used as a degree intensifier",
+  "synonyms": [
+   "really",
+   "wicked",
+   "so"
+  ],
+  "note": "While 'hella' originates from the US West Coast, Canadians more commonly use 'super' or 'so' as intensifiers."
+ },
+ "hen-do": {
+  "equivalent": "stagette",
+  "synonyms": [
+   "bachelorette",
+   "hen party",
+   "girls' night out"
+  ],
+  "note": "'Stagette' is the Canadian word for a bachelorette party."
+ },
+ "high-key": {
+  "equivalent": "right out",
+  "literal": "openly and strongly",
+  "synonyms": [
+   "big time",
+   "deadass",
+   "totally",
+   "seriously"
+  ],
+  "note": "Used heavily in Canadian youth slang to emphasize a strong, undeniable preference or truth."
+ },
+ "hit-the-road": {
+  "equivalent": "get moving",
+  "literal": "to depart or start travelling",
+  "synonyms": [
+   "take off",
+   "head out",
+   "bounce",
+   "roll"
+  ],
+  "note": "A common casual way to announce your departure before facing the Canadian weather outside."
+ },
+ "hit-the-sack": {
+  "equivalent": "hit the hay",
+  "synonyms": [
+   "hit the sheets",
+   "turn in",
+   "crash"
+  ],
+  "note": "Canadians use this classic expression just as comfortably as Americans when it is time for bed."
+ },
+ "hit-up": {
+  "equivalent": "hit up",
+  "literal": "contact someone",
+  "synonyms": [
+   "give a shout",
+   "reach out",
+   "drop a line"
+  ],
+  "note": "A standard casual expression for sending a text or calling a friend."
+ },
+ "hold-your-horses": {
+  "equivalent": "pump the brakes",
+  "literal": "to slow down and wait",
+  "synonyms": [
+   "hang on",
+   "hold on a sec",
+   "easy does it",
+   "wait a minute"
+  ],
+  "note": "Canadians are generally polite, so this is used lightheartedly to ask someone to be patient."
+ },
+ "hooroo": {
+  "equivalent": "take care",
+  "literal": "Farewell expression",
+  "synonyms": [
+   "later",
+   "see ya",
+   "peace out"
+  ],
+  "note": "While 'see ya' is common, Canadians might also use casual goodbyes like 'take care'."
+ },
+ "innit": {
+  "equivalent": "eh",
+  "literal": "isn't it",
+  "synonyms": [
+   "right",
+   "no?",
+   "you know",
+   "true dat"
+  ],
+  "note": "While Brits use 'innit', Canadians rely on the classic stereotype 'eh' for seeking agreement."
+ },
+ "its-giving": {
+  "equivalent": "giving",
+  "literal": "evoking a specific vibe",
+  "synonyms": [
+   "got those vibes",
+   "serving",
+   "looks like"
+  ],
+  "note": "Popularized by internet culture and widely used in casual Canadian slang to describe an aesthetic."
+ },
+ "iykyk": {
+  "equivalent": "IYKYK",
+  "synonyms": [
+   "if you know, you know",
+   "real talk",
+   "you get it"
+  ],
+  "note": "Widely used across Canadian social media and casual texting to highlight shared experiences."
+ },
+ "jammy": {
+  "equivalent": "lucky",
+  "literal": "Benefiting from unearned fortune.",
+  "synonyms": [
+   "blessed",
+   "chancy",
+   "four-leaf-clover"
+  ],
+  "note": "Hitting every green light in downtown traffic makes you feel pretty lucky."
+ },
+ "jiggery-pokery": {
+  "equivalent": "hanky-panky",
+  "literal": "Suspicious or sneaky behavior.",
+  "synonyms": [
+   "shenanigans",
+   "monkey business",
+   "skullduggery"
+  ],
+  "note": "Any mild trickery or office mischief is usually dismissed as shenanigans."
+ },
+ "jinx": {
+  "equivalent": "jinx",
+  "synonyms": [
+   "hex",
+   "curse",
+   "double"
+  ],
+  "note": "Used identically to the US version, including shouting it when saying the same thing simultaneously."
+ },
+ "jonesing": {
+  "equivalent": "crying out for",
+  "literal": "strong desire",
+  "synonyms": [
+   "dying for",
+   "hankering",
+   "craving"
+  ],
+  "note": "Often used playfully when craving a double-double coffee on a freezing morning."
+ },
+ "kerfuffle": {
+  "equivalent": "fuss",
+  "literal": "a minor commotion",
+  "synonyms": [
+   "hassle",
+   "ruckus",
+   "hullabaloo",
+   "to-do"
+  ],
+  "note": "Canadians enjoy using this quirky word to describe harmless bureaucratic or social friction."
+ },
+ "kick-back": {
+  "equivalent": "chill out",
+  "literal": "to relax completely",
+  "synonyms": [
+   "unwind",
+   "take it easy",
+   "loaf",
+   "laze"
+  ],
+  "note": "Perfect for describing a quiet weekend at the cottage."
+ },
+ "kip": {
+  "equivalent": "catnap",
+  "literal": "a short sleep",
+  "synonyms": [
+   "shut-eye",
+   "nap",
+   "power nap"
+  ],
+  "note": "Canadians use these terms to describe grabbing a quick rest during the day."
+ },
+ "knackered": {
+  "equivalent": "pooped",
+  "synonyms": [
+   "gonzo",
+   "fried",
+   "burned out"
+  ],
+  "note": "While borrowed British slang is understood, Canadians typically reach for words like pooped or fried when exhausted."
+ },
+ "knees-up": {
+  "equivalent": "house party",
+  "literal": "a social gathering at a residence",
+  "synonyms": [
+   "bash",
+   "get-together",
+   "shindig"
+  ],
+  "note": "A lively social gathering with drinks and music is commonly called a house party or a get-together."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "nailed it",
+  "literal": "to perform exceptionally well",
+  "synonyms": [
+   "crush it",
+   "kill it",
+   "ace it",
+   "hit a home run"
+  ],
+  "note": "Borrowed from sports culture, Canadians use this to praise a job well done."
+ },
+ "knock-off": {
+  "equivalent": "knock off",
+  "literal": "Cease working for the day.",
+  "synonyms": [
+   "call it a day",
+   "punch out",
+   "wrap up"
+  ],
+  "note": "At five o'clock sharp, construction crews are ready to call it a day."
+ },
+ "kudos": {
+  "equivalent": "props",
+  "synonyms": [
+   "cudos",
+   "mad props",
+   "credit"
+  ],
+  "note": "A casual way to acknowledge someone's hard work or achievement."
+ },
+ "lame": {
+  "equivalent": "hokey",
+  "literal": "unimpressive or cheesy",
+  "synonyms": [
+   "weak",
+   "corny",
+   "wack",
+   "bogus"
+  ],
+  "note": "Often used to describe a dull event or an unexciting idea."
+ },
+ "leg-it": {
+  "equivalent": "bail",
+  "literal": "to run away fast",
+  "synonyms": [
+   "beat it",
+   "split",
+   "tear out",
+   "scoot"
+  ],
+  "note": "Canadians are more likely to say 'bail' or 'jet' when needing to leave in a hurry."
+ },
+ "legit": {
+  "equivalent": "legit",
+  "synonyms": [
+   "on the up and up",
+   "authentic",
+   "solid"
+  ],
+  "note": "Extremely common in casual conversation to mean genuine or genuinely good."
+ },
+ "let-him-cook": {
+  "equivalent": "let him cook",
+  "synonyms": [
+   "trust the process",
+   "let him work",
+   "stand back"
+  ],
+  "note": "Popularized online and adopted eagerly by Canadian youth to praise someone's creative focus."
+ },
+ "lit": {
+  "equivalent": "sick",
+  "literal": "cool or exciting",
+  "synonyms": [
+   "rad",
+   "fire",
+   "hype"
+  ],
+  "note": "A staple across Canada to describe an amazing party or event."
+ },
+ "loaded": {
+  "equivalent": "rolling in it",
+  "literal": "having an abundance of wealth",
+  "synonyms": [
+   "flush",
+   "filthy rich",
+   "well-off",
+   "balling"
+  ],
+  "note": "Used informally among friends to describe someone with deep pockets."
+ },
+ "loo": {
+  "equivalent": "washroom",
+  "literal": "room with a washing basin and toilet",
+  "synonyms": [
+   "bathroom",
+   "washroom",
+   "john"
+  ],
+  "note": "Canadians almost universally say 'washroom' instead of 'loo', 'restroom', or 'toilet' in polite conversation."
+ },
+ "lost-the-plot": {
+  "equivalent": "lost it",
+  "literal": "Gone crazy or lost control.",
+  "synonyms": [
+   "flipped out",
+   "lost the thread",
+   "gone off the rails"
+  ],
+  "note": "When someone completely overreacting at the grocery store, locals say they lost it."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "low-hanging fruit",
+  "synonyms": [
+   "easy win",
+   "cherry picking",
+   "quick fix"
+  ],
+  "note": "Common in Canadian workplaces as much as in global corporate circles."
+ },
+ "low-key": {
+  "equivalent": "low-key",
+  "synonyms": [
+   "subtly",
+   "secretly",
+   "kinda"
+  ],
+  "note": "A staple of casual Canadian conversation for expressing restrained approval or a mild admission."
+ },
+ "lush": {
+  "equivalent": "sweet",
+  "literal": "wonderful or very appealing",
+  "synonyms": [
+   "sick",
+   "rad",
+   "awesome",
+   "gnarly"
+  ],
+  "note": "While Canadians might use 'sweet' for something great, 'lush' in this sense is rarely used locally."
+ },
+ "maccas": {
+  "equivalent": "McDonald's",
+  "literal": "The fast food restaurant",
+  "synonyms": [
+   "Mickey D's",
+   "The Golden Arches"
+  ],
+  "note": "Canadians usually shorten McDonald's to 'Mickey D's' rather than the Aussie 'Maccas'."
+ },
+ "main-character": {
+  "equivalent": "main character energy",
+  "synonyms": [
+   "big energy",
+   "starring role",
+   "ego trip"
+  ],
+  "note": "Used playfully among Canadians to describe someone acting a bit too dramatic or overly confident."
+ },
+ "mardy": {
+  "equivalent": "grumpy",
+  "literal": "sulky and irritable",
+  "synonyms": [
+   "grouchy",
+   "cranky",
+   "pouty",
+   "snappy"
+  ],
+  "note": "Mardy is distinctly British; Canadians will default to 'grumpy' or 'cranky'."
+ },
+ "mate": {
+  "equivalent": "buddy",
+  "literal": "friend or companion",
+  "synonyms": [
+   "bud",
+   "pal",
+   "guy",
+   "fella"
+  ],
+  "note": "Buddy or bud is the quintessential Canadian way to address friends and strangers alike."
+ },
+ "mates-rates": {
+  "equivalent": "friend's discount",
+  "literal": "special cheap price",
+  "synonyms": [
+   "buddy deal",
+   "hookup",
+   "family discount"
+  ],
+  "note": "Getting the hookup is a popular slang term for receiving special insider pricing."
+ },
+ "mid": {
+  "equivalent": "mid",
+  "synonyms": [
+   "subpar",
+   "basic",
+   "meh"
+  ],
+  "note": "A quick dismissal used by Canadians of all ages to label anything thoroughly mediocre."
+ },
+ "miffed": {
+  "equivalent": "pissed off",
+  "literal": "annoyed or upset",
+  "synonyms": [
+   "bothered",
+   "bent out of shape",
+   " ticked",
+   " annoyed"
+  ],
+  "note": "Canadians tend to use 'pissed' or 'ticked' to describe being mildly annoyed."
+ },
+ "mint": {
+  "equivalent": "beauty",
+  "synonyms": [
+   "sick",
+   "solid",
+   "awesome"
+  ],
+  "note": "'Beauty' (or 'beaut') means excellent in Canadian slang."
+ },
+ "minted": {
+  "equivalent": "loaded",
+  "literal": "very wealthy",
+  "synonyms": [
+   "rolling in it",
+   "flush",
+   "flush with cash",
+   "rich"
+  ],
+  "note": "While 'minted' is strictly UK, Canadians readily use 'loaded' or 'rolling in it'."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "Monday-morning quarterback",
+  "literal": "retrospective critic",
+  "synonyms": [
+   "armchair critic",
+   "second-guesser",
+   "backseat driver"
+  ],
+  "note": "A hockey-loving nation naturally adopts sports analogies for people who judge decisions after the fact."
+ },
+ "mooch": {
+  "equivalent": "freeloader",
+  "synonyms": [
+   "sponger",
+   "parasite",
+   "scrounger"
+  ],
+  "note": "Describes someone who habitually relies on others for free food or drinks."
+ },
+ "moreish": {
+  "equivalent": "addictive",
+  "literal": "hard to stop eating",
+  "synonyms": [
+   "scrumptious",
+   "darn good",
+   "habit-forming",
+   "tasty"
+  ],
+  "note": "Canadian English lacks a direct equivalent to 'moreish', so people usually just say it tastes too good to put down."
+ },
+ "mozzie": {
+  "equivalent": "mosquito",
+  "literal": "A small biting insect",
+  "synonyms": [
+   "skeeter",
+   "bug"
+  ],
+  "note": "In Canada, these pesky summer bugs are universally shortened to 'skeeters'."
+ },
+ "mug": {
+  "equivalent": " sucker",
+  "literal": "someone easily fooled",
+  "synonyms": [
+   "chump",
+   "fall guy",
+   "mark",
+   "dupe"
+  ],
+  "note": "Calling someone a sucker is widely understood across Canada for a gullible person."
+ },
+ "my-bad": {
+  "equivalent": "my bad",
+  "literal": "an informal admission of error",
+  "synonyms": [
+   "my fault",
+   "oops",
+   "sorry about that"
+  ],
+  "note": "A standard, casual apology used among friends and acquaintances for minor mistakes."
+ },
+ "my-two-cents": {
+  "equivalent": "my two cents",
+  "literal": "An opinion or viewpoint",
+  "synonyms": [
+   "my take",
+   "my two bits",
+   "my input"
+  ],
+  "note": "This is widely used across Canada just like in the US to offer a polite opinion."
+ },
+ "naff": {
+  "equivalent": "cheesy",
+  "literal": "tackily uncool",
+  "synonyms": [
+   "tacky",
+   "lame",
+   "corny",
+   "barfy"
+  ],
+  "note": "Canadians typically reach for 'tacky' or 'cheesy' rather than the distinctly British 'naff'."
+ },
+ "nerd-out": {
+  "equivalent": "geek out",
+  "literal": "to indulge enthusiastically in a specific interest",
+  "synonyms": [
+   "fangirl",
+   "fanboy",
+   "obsess",
+   "dive deep"
+  ],
+  "note": "Great for expressing genuine enthusiasm over hockey stats, sci-fi, or tech."
+ },
+ "nick": {
+  "equivalent": "swipe",
+  "literal": "to steal quickly",
+  "synonyms": [
+   "lift",
+   "pinch",
+   "rip off",
+   "boost"
+  ],
+  "note": "Canadians frequently use 'swipe' or 'lift' informally when talking about petty theft."
+ },
+ "nitty-gritty": {
+  "equivalent": "nuts and bolts",
+  "synonyms": [
+   "brass tacks",
+   "core",
+   "heart of the matter"
+  ],
+  "note": "Gets straight to the practical aspects of any discussion."
+ },
+ "no-biggie": {
+  "equivalent": "no worries",
+  "literal": "it is of no consequence",
+  "synonyms": [
+   "all good",
+   "no sweat",
+   "fuhgeddaboudit",
+   "not a problem"
+  ],
+  "note": "Reflects the easygoing and polite conversational style common across Canada."
+ },
+ "no-cap": {
+  "equivalent": "no word of a lie",
+  "synonyms": [
+   "straight up",
+   "for real",
+   "deadass"
+  ],
+  "note": "While younger Canadians use internet slang like no cap, older generations lean towards expressions like no word of a lie."
+ },
+ "no-dramas": {
+  "equivalent": "no worries",
+  "literal": "no trouble",
+  "synonyms": [
+   "no problem",
+   "all good",
+   "sure thing"
+  ],
+  "note": "No worries is a casual staple in Canadian English just as much as in Australia."
+ },
+ "no-worries": {
+  "equivalent": "no worries",
+  "synonyms": [
+   "all good",
+   "no problem",
+   "forget about it"
+  ],
+  "note": "An absolute Canadian conversational reflex, used constantly to keep interactions polite and relaxed."
+ },
+ "nosh": {
+  "equivalent": "munchies",
+  "literal": "snack food",
+  "synonyms": [
+   "snack",
+   "grub",
+   "bite",
+   "nibbles"
+  ],
+  "note": "Canadians typically refer to food as grub or just grab a quick bite."
+ },
+ "npc": {
+  "equivalent": "NPC",
+  "literal": "non-player character",
+  "synonyms": [
+   "zombie",
+   "background character",
+   "autopilot"
+  ],
+  "note": "Used affectionately or mockingly to describe someone acting without noticeable originality."
+ },
+ "on-the-fence": {
+  "equivalent": "on the fence",
+  "literal": "Undecided between options",
+  "synonyms": [
+   "torn",
+   "undecided",
+   "on the bubble"
+  ],
+  "note": "A very common idiomatic expression used casually in conversations coast to coast."
+ },
+ "out-of-left-field": {
+  "equivalent": "outta left field",
+  "literal": "unexpected origin",
+  "synonyms": [
+   "out of nowhere",
+   "right out of the blue",
+   "out of thin air"
+  ],
+  "note": "Borrowed from baseball terminology, it is widely understood across Canada to describe sudden surprises."
+ },
+ "out-of-whack": {
+  "equivalent": "out of whack",
+  "synonyms": [
+   "on the fritz",
+   "wonky",
+   "screwed up"
+  ],
+  "note": "Equally at home describing machinery that is acting up or a feeling of bodily imbalance."
+ },
+ "over-the-moon": {
+  "equivalent": "stoked",
+  "literal": "extremely happy or excited",
+  "synonyms": [
+   "psyched",
+   "pumped",
+   "thrilled"
+  ],
+  "note": "Stoked or pumped are common casual expressions for feeling extremely happy about something."
+ },
+ "pants": {
+  "equivalent": " garbage",
+  "literal": "worthless or terrible",
+  "synonyms": [
+   "trash",
+   "lame",
+   "whack",
+   "subpar"
+  ],
+  "note": "Unlike in the UK, calling something 'pants' in Canada would just sound confusing since pants are trousers here."
+ },
+ "parky": {
+  "equivalent": "chilly",
+  "literal": "unpleasantly cold weather",
+  "synonyms": [
+   "nippy",
+   "brisk",
+   "bitter",
+   "raw"
+  ],
+  "note": "Canadians love talking about the weather and usually call a cold day 'nippy' or ' brass monkey' weather."
+ },
+ "peak": {
+  "equivalent": "rough",
+  "literal": "unfortunate or harsh situation",
+  "synonyms": [
+   "brutal",
+   "sketchy",
+   "harsh"
+  ],
+  "note": "Calling a bad situation brutal or rough is very common Canadian colloquial speech."
+ },
+ "peckish": {
+  "equivalent": "hankering",
+  "literal": "mildly hungry",
+  "synonyms": [
+   "nibbly",
+   "starving-ish",
+   "ready for a snack",
+   "empty"
+  ],
+  "note": "A slightly old-fashioned term in Canada, though still easily understood."
+ },
+ "peeps": {
+  "equivalent": "folks",
+  "synonyms": [
+   "crew",
+   "buds",
+   "pals"
+  ],
+  "note": "A friendly, informal way to refer to your circle of friends."
+ },
+ "peng": {
+  "equivalent": "fire",
+  "literal": "very attractive or high quality",
+  "synonyms": [
+   "sick",
+   "gnarly",
+   "top-tier"
+  ],
+  "note": "Calling food or things fire is common Canadian youth slang."
+ },
+ "periodt": {
+  "equivalent": "end of story",
+  "literal": "final statement with no argument",
+  "synonyms": [
+   "full stop",
+   "period",
+   "nuff said"
+  ],
+  "note": "Used to emphasize an absolute truth, often written out with the emphatic 't'."
+ },
+ "pig-out": {
+  "equivalent": "gorge",
+  "literal": "to eat excessively",
+  "synonyms": [
+   "munch out",
+   "stuff your face",
+   "load up",
+   "hike into"
+  ],
+  "note": "Often used after a late-night run for poutine or comfort food."
+ },
+ "play-hooky": {
+  "equivalent": " skipping",
+  "literal": "absent without leave",
+  "synonyms": [
+   "skiving",
+   "playing truant",
+   " bunking off",
+   " pulling a sickie"
+  ],
+  "note": "A classic term for ditching school or work to enjoy a rare sunny afternoon."
+ },
+ "plonker": {
+  "equivalent": "hoser",
+  "synonyms": [
+   "goof",
+   "knob",
+   "knucklehead"
+  ],
+  "note": "'Hoser' and 'goof' are classic Canadian for a fool."
+ },
+ "proper": {
+  "equivalent": " wicked",
+  "literal": "truly or very",
+  "synonyms": [
+   "seriously",
+   "right",
+   "dead",
+   "hella"
+  ],
+  "note": "Adding 'right' as an intensifier (e.g., 'right good') is a staple of Canadian regional slang."
+ },
+ "pukka": {
+  "equivalent": " legit",
+  "literal": "authentic and top quality",
+  "synonyms": [
+   "the real deal",
+   "solid",
+   "prime",
+   "authentic"
+  ],
+  "note": "Canadians use 'legit' frequently to describe anything genuine and high quality."
+ },
+ "pumped": {
+  "equivalent": "stoked",
+  "literal": "filled with excitement",
+  "synonyms": [
+   "hyped",
+   "psyched",
+   "fired up",
+   "keen"
+  ],
+  "note": "Often heard when friends are getting ready for a weekend road trip or concert."
+ },
+ "quid": {
+  "equivalent": "bucks",
+  "synonyms": [
+   "loonies",
+   "toonies",
+   "smackers"
+  ],
+  "note": "Canadians use bucks instead of quid, often referring to a loonie or toonie for their dollar coins."
+ },
+ "quids-in": {
+  "equivalent": " in the money",
+  "literal": "financially ahead",
+  "synonyms": [
+   "flush",
+   " ahead of the game",
+   " winning",
+   " laughing"
+  ],
+  "note": "Canadians would typically say they made out well or came out ahead in a financial situation."
+ },
+ "rack-off": {
+  "equivalent": "beat it",
+  "literal": "go away",
+  "synonyms": [
+   "buzz off",
+   "take off",
+   "hike"
+  ],
+  "note": "Canadians love using 'take off' for a classic, easygoing dismissal."
+ },
+ "rain-check": {
+  "equivalent": "take a rain check",
+  "synonyms": [
+   "postpone",
+   "reschedule",
+   "catch you later"
+  ],
+  "note": "Taking a rain check is a polite, culturally standard way to decline an invite without closing the door."
+ },
+ "rank": {
+  "equivalent": " gross",
+  "literal": "disgusting or foul-smelling",
+  "synonyms": [
+   "nasty",
+   "foul",
+   "gnarly",
+   "revolting"
+  ],
+  "note": "Calling something 'gross' or 'nasty' is the standard Canadian way to express disgust."
+ },
+ "rapt": {
+  "equivalent": "stoked",
+  "literal": "Extremely pleased",
+  "synonyms": [
+   "pumped",
+   "thrilled",
+   "over the moon"
+  ],
+  "note": "Used casually to express genuine excitement or happiness about something."
+ },
+ "ratio": {
+  "equivalent": "ratioed",
+  "literal": "getting more replies than likes",
+  "synonyms": [
+   "L",
+   "owned",
+   "smoked"
+  ],
+  "note": "Refers to social media dynamics where a critical reply surpasses the original post in popularity."
+ },
+ "receipts": {
+  "equivalent": "receipts",
+  "literal": "proof or evidence",
+  "synonyms": [
+   "proof",
+   "screenshots",
+   "evidence"
+  ],
+  "note": "Essential internet slang used when bringing out undeniable proof of someone's actions."
+ },
+ "reckon": {
+  "equivalent": "figure",
+  "synonyms": [
+   "guess",
+   "suppose",
+   "think"
+  ],
+  "note": "While Canadians sometimes use reckon, you are far more likely to hear I figure in daily chat."
+ },
+ "red-flag": {
+  "equivalent": "red flag",
+  "literal": "a warning indicator",
+  "synonyms": [
+   "major yikes",
+   "dealbreaker",
+   "sketchy move"
+  ],
+  "note": "Commonly used in dating conversations across Canada to spot toxic behaviour early."
+ },
+ "rellie": {
+  "equivalent": "relatives",
+  "synonyms": [
+   "family",
+   "folks",
+   "the fam"
+  ],
+  "note": "Canadians just say 'relatives' or 'the fam'."
+ },
+ "rent-free": {
+  "equivalent": "living rent-free in my head",
+  "synonyms": [
+   "stuck in my head",
+   "on loop",
+   "brainworm"
+  ],
+  "note": "A very common Canadian colloquialism for a catchy tune or embarrassing memory that won't leave you alone."
+ },
+ "ride-or-die": {
+  "equivalent": "down",
+  "literal": "committed or loyal",
+  "synonyms": [
+   "solid",
+   "tight",
+   "reliable"
+  ],
+  "note": "Often used to describe a trusted friend who has your back through harsh winters and tough times."
+ },
+ "rip-off": {
+  "equivalent": "ripoff",
+  "literal": "an overpriced item or scam",
+  "synonyms": [
+   "gouge",
+   "highway robbery",
+   "scam",
+   "fleecing"
+  ],
+  "note": "Frequently invoked when complaining about high cell phone bills or taxes in Canada."
+ },
+ "ripper": {
+  "equivalent": "beauty",
+  "literal": "Something outstanding",
+  "synonyms": [
+   "sweet",
+   "awesome",
+   "killer"
+  ],
+  "note": "Canadians might call a great moment a 'beauty' or just say 'sweet!'."
+ },
+ "rizz": {
+  "equivalent": "rizz",
+  "literal": "Romantic charm or charisma",
+  "synonyms": [
+   "charm",
+   "game",
+   "smoothness"
+  ],
+  "note": "A staple of Gen Z Canadian slang used when talking about dating prowess."
+ },
+ "rug-rat": {
+  "equivalent": "ankle-biter",
+  "synonyms": [
+   "kiddie",
+   "munchkin",
+   "tater tot"
+  ],
+  "note": "A lighthearted, slightly cheeky term for a young child."
+ },
+ "salty": {
+  "equivalent": "salty",
+  "literal": "bitter or resentful",
+  "synonyms": [
+   "bitter",
+   "sour",
+   "grumpy",
+   "bent out of shape"
+  ],
+  "note": "Widely used in Canada to describe someone holding a petty grudge over a minor annoyance."
+ },
+ "sanger": {
+  "equivalent": "sando",
+  "synonyms": [
+   "sub",
+   "wich",
+   "bagel"
+  ],
+  "note": "Sando is a trendy yet casual way Canadians refer to any kind of sandwich."
+ },
+ "scran": {
+  "equivalent": "grub",
+  "literal": "food or a meal",
+  "synonyms": [
+   "chow",
+   "eats",
+   "munchies"
+  ],
+  "note": "Canadians frequently use grub or chow to refer to a casual meal or snack."
+ },
+ "screw-up": {
+  "equivalent": "major fumble",
+  "synonyms": [
+   "botch",
+   "mess-up",
+   "blunder"
+  ],
+  "note": "Used to describe both the error itself and the person who caused it."
+ },
+ "sending-me": {
+  "equivalent": "dying",
+  "literal": "experiencing extreme amusement",
+  "synonyms": [
+   "dead",
+   "screaming",
+   "rolling"
+  ],
+  "note": "A staple reaction among Canadians online when something is just too hilarious."
+ },
+ "servo": {
+  "equivalent": "gas bar",
+  "synonyms": [
+   "gas station",
+   "petro-can",
+   "service station"
+  ],
+  "note": "Canadians typically refer to a petrol station as a gas station or gas bar."
+ },
+ "shady": {
+  "equivalent": "sketchy",
+  "synonyms": [
+   "fishy",
+   "dodgy",
+   "shifty"
+  ],
+  "note": "The go-to Canadian term for anyone or anything that feels untrustworthy."
+ },
+ "shambles": {
+  "equivalent": "gong show",
+  "synonyms": [
+   "hot mess",
+   "trainwreck",
+   "fiasco"
+  ],
+  "note": "'Gong show' is classic Canadian for a chaotic mess."
+ },
+ "shattered": {
+  "equivalent": "burned out",
+  "literal": "exhausted from overwork or stress",
+  "synonyms": [
+   "pooped",
+   "beat",
+   "trashed"
+  ],
+  "note": "Canadians often say they are completely beat after a long shift at work."
+ },
+ "shell-be-right": {
+  "equivalent": "it'll buff out",
+  "synonyms": [
+   "no worries",
+   "all good",
+   "no biggie"
+  ],
+  "note": "This casual phrase reassures someone that a minor mistake or scrape will easily be resolved."
+ },
+ "shook": {
+  "equivalent": "mind-blown",
+  "literal": "deeply shocked",
+  "synonyms": [
+   "floored",
+   "spun out",
+   "wild"
+  ],
+  "note": "Expresses genuine surprise or disbelief in casual conversation."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "schmooze",
+  "literal": "to chat idly",
+  "synonyms": [
+   "chat",
+   "gossip",
+   "chew the fat",
+   "gab"
+  ],
+  "note": "Describes friendly, casual banter while waiting for the bus or running errands."
+ },
+ "shout": {
+  "equivalent": "my treat",
+  "literal": "I am paying",
+  "synonyms": [
+   "my round",
+   "on me",
+   "I've got this"
+  ],
+  "note": "When at a Canadian pub, offering to get the round is usually phrased as 'I've got this' or 'my treat'."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "bummed",
+  "literal": "extremely disappointed",
+  "synonyms": [
+   "bummed out",
+   "gutted",
+   "disappointed"
+  ],
+  "note": "Being bummed out captures that heavy feeling of letting down after a loss."
+ },
+ "side-quest": {
+  "equivalent": "side quest",
+  "literal": "minor unplanned detour",
+  "synonyms": [
+   "detour",
+   "random errand",
+   "tangent"
+  ],
+  "note": "Used to describe getting sidetracked by a completely unexpected activity."
+ },
+ "situationship": {
+  "equivalent": "situationship",
+  "literal": "undefined romantic arrangement",
+  "synonyms": [
+   "thing",
+   "ambiguous dating",
+   "hanging out"
+  ],
+  "note": "A widespread term in Canada for modern dating grey areas."
+ },
+ "sketchy": {
+  "equivalent": "sketchy",
+  "literal": "suspicious or shady",
+  "synonyms": [
+   "shady",
+   "shifty",
+   "dodgy"
+  ],
+  "note": "A ubiquitous term for anything that feels unsafe, dubious, or legally questionable."
+ },
+ "skint": {
+  "equivalent": "broke",
+  "literal": "having no money",
+  "synonyms": [
+   "skint",
+   "strapped",
+   "flat broke"
+  ],
+  "note": "Broke is the universal term used across Canada when funds have run completely dry."
+ },
+ "skive": {
+  "equivalent": "skip out",
+  "synonyms": [
+   "play hooky",
+   "goof off",
+   "skip class"
+  ],
+  "note": "Canadian for dodging work or school."
+ },
+ "slam-dunk": {
+  "equivalent": "sure thing",
+  "synonyms": [
+   "breeze",
+   "walk in the park",
+   "cinch"
+  ],
+  "note": "Indicates an outcome that is guaranteed to succeed."
+ },
+ "slay": {
+  "equivalent": "slay",
+  "synonyms": [
+   "crush it",
+   "nail it",
+   "serve"
+  ],
+  "note": "Used enthusiastically in Canadian pop culture to praise someone's exceptional outfit or success."
+ },
+ "smoko": {
+  "equivalent": "coffee break",
+  "literal": "A short workplace rest",
+  "synonyms": [
+   "smoke break",
+   "breather",
+   "tea break"
+  ],
+  "note": "A quick pause in the workday to grab a coffee or step outside."
+ },
+ "snag": {
+  "equivalent": "smokie",
+  "synonyms": [
+   "hot dog",
+   "wiener",
+   "sausage"
+  ],
+  "note": "A 'smokie' is a Canadian smoked sausage, often grilled."
+ },
+ "snail-mail": {
+  "equivalent": "snail mail",
+  "literal": "traditional postal service",
+  "synonyms": [
+   "regular mail",
+   "Canada Post",
+   "paper mail"
+  ],
+  "note": "Even with digital communication, Canadians still use this term to affectionately or jokingly refer to physical letters."
+ },
+ "sods-law": {
+  "equivalent": "Murphy's Law",
+  "literal": "the principle that if anything can go wrong, it will",
+  "synonyms": [
+   "bad timing",
+   "typical",
+   "figures"
+  ],
+  "note": "While Murphy's Law is North American, Canadians will often just shrug and say it figures when things go wrong."
+ },
+ "sorted": {
+  "equivalent": "all sorted out",
+  "synonyms": [
+   "handled",
+   "dialed",
+   "gasket"
+  ],
+  "note": "Canadians love this tidy phrase when letting someone know a messy situation has been fixed."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "wrench in the gears",
+  "literal": "a disruption to a plan",
+  "synonyms": [
+   "monkey wrench",
+   "glitch",
+   "hurdle"
+  ],
+  "note": "North Americans typically throw a monkey wrench into plans rather than a spanner."
+ },
+ "spill-the-tea": {
+  "equivalent": "dish",
+  "literal": "to share gossip",
+  "synonyms": [
+   "give the dirt",
+   "talk turkey",
+   "let the cat out of the bag"
+  ],
+  "note": "Canadians use this casual slang to invite someone to share the latest juicy gossip."
+ },
+ "spit-the-dummy": {
+  "equivalent": "lose your cool",
+  "literal": "To throw a tantrum",
+  "synonyms": [
+   "flip out",
+   "have a cow",
+   "blow a gasket"
+  ],
+  "note": "Used when someone overreacts or gets unreasonably angry over a minor issue."
+ },
+ "spitballing": {
+  "equivalent": "brainstorming",
+  "literal": "throwing ideas around",
+  "synonyms": [
+   "throwing things at the wall",
+   "kickin' around ideas",
+   "shooting the breeze"
+  ],
+  "note": "Common in casual office environments from coast to coast when tossing out rough concepts."
+ },
+ "splash-out": {
+  "equivalent": "treat yourself",
+  "literal": "to indulge in a luxury",
+  "synonyms": [
+   "break the bank",
+   "drop some cash",
+   "go all out"
+  ],
+  "note": "Treating yourself is a popular cultural phrase for buying an expensive little extra."
+ },
+ "stan": {
+  "equivalent": "huge fan",
+  "literal": "obsessive supporter",
+  "synonyms": [
+   "superfan",
+   "ride-or-die",
+   "groupie",
+   "devotee"
+  ],
+  "note": "Used by Canadians of all ages to express enthusiastic and dedicated support for a public figure."
+ },
+ "stoked": {
+  "equivalent": "pumped",
+  "literal": "very excited",
+  "synonyms": [
+   "stoked",
+   "buzzing",
+   "keen"
+  ],
+  "note": "Pumped is widely used across Canada to express genuine excitement about an upcoming event."
+ },
+ "strewth": {
+  "equivalent": "holy crap",
+  "literal": "expression of shock",
+  "synonyms": [
+   "geez",
+   "holy cow",
+   "oh man"
+  ],
+  "note": "Holy crap or jeez are common everyday expressions of surprise in Canada."
+ },
+ "strop": {
+  "equivalent": "bad mood",
+  "literal": "an irritable state of mind",
+  "synonyms": [
+   "huff",
+   "tantrum",
+   "grump"
+  ],
+  "note": "Saying someone is in a huff captures that same childish sulkiness."
+ },
+ "stubby": {
+  "equivalent": "stubby",
+  "synonyms": [
+   "cold one",
+   "brewski",
+   "a two-four"
+  ],
+  "note": "Canada used 'stubby' beer bottles; a 'two-four' is a case of 24."
+ },
+ "sunnies": {
+  "equivalent": "shades",
+  "literal": "Eyewear protecting against the sun",
+  "synonyms": [
+   "sunglasses",
+   "glares"
+  ],
+  "note": "A standard casual term for sunglasses across Canada."
+ },
+ "sus": {
+  "equivalent": "sketchy",
+  "literal": "suspicious or shady",
+  "synonyms": [
+   "shady",
+   "fishy",
+   "dodgy"
+  ],
+  "note": "Sketchy is the classic Canadian term for anything or anyone that feels untrustworthy."
+ },
+ "swamped": {
+  "equivalent": "booked solid",
+  "synonyms": [
+   "slammed",
+   "snowed under",
+   "buried"
+  ],
+  "note": "Particularly resonant during the heavy winter months or busy work periods."
+ },
+ "sweet": {
+  "equivalent": "sweet",
+  "literal": "great or cool",
+  "synonyms": [
+   "right on",
+   "beauty",
+   "sick",
+   "solid"
+  ],
+  "note": "A versatile expression of approval widely used coast to coast."
+ },
+ "swot": {
+  "equivalent": "nerd",
+  "literal": "someone who studies excessively",
+  "synonyms": [
+   "keener",
+   "teacher's pet",
+   "bookworm"
+  ],
+  "note": "A keener is a specifically Canadian term for an eager beaver student who loves school."
+ },
+ "ta": {
+  "equivalent": "thanks",
+  "literal": "a short expression of gratitude",
+  "synonyms": [
+   "thx",
+   "cheers",
+   "appreciate it"
+  ],
+  "note": "Saying thanks is universal, though cheers is also popular in Canadian casual speech."
+ },
+ "take-a-hike": {
+  "equivalent": "take off",
+  "synonyms": [
+   "get lost",
+   "beat it",
+   "hit the road"
+  ],
+  "note": "A classic, mildly retro dismissal."
+ },
+ "take-the-biscuit": {
+  "equivalent": "take the cake",
+  "literal": "to be the most outrageous",
+  "synonyms": [
+   "beat all",
+   "capping it off",
+   "take the prize"
+  ],
+  "note": "To take the cake is the classic North American equivalent for something that tops all others."
+ },
+ "take-the-l": {
+  "equivalent": "take the L",
+  "literal": "accept a loss",
+  "synonyms": [
+   "hold the L",
+   "own the loss",
+   "take the hit"
+  ],
+  "note": "Widely understood in Canadian pop culture and gaming circles alike."
+ },
+ "taking-the-mick": {
+  "equivalent": "pulling your leg",
+  "literal": "teasing someone playfully",
+  "synonyms": [
+   "put-on",
+   "messing with you",
+   "joshing"
+  ],
+  "note": "Pulling someone's leg is the standard friendly way to describe harmless teasing in Canada."
+ },
+ "telly": {
+  "equivalent": "tv",
+  "literal": "television",
+  "synonyms": [
+   "tube",
+   "boob tube",
+   "set"
+  ],
+  "note": "Most Canadians just say TV or the tube when referring to the television."
+ },
+ "tenner": {
+  "equivalent": "ten bucks",
+  "synonyms": [
+   "a ten",
+   "ten-spot",
+   "a ten-dollar bill"
+  ],
+  "note": "Canadians say 'ten bucks'."
+ },
+ "the-bomb": {
+  "equivalent": "solid",
+  "literal": "very good",
+  "synonyms": [
+   "top notch",
+   "wicked",
+   "prime",
+   "outta sight"
+  ],
+  "note": "While older slang like the bomb exists, Canadians often opt for understated praise like solid or wicked."
+ },
+ "the-full-monty": {
+  "equivalent": "the whole nine yards",
+  "literal": "everything that is needed",
+  "synonyms": [
+   "the works",
+   "all the bells and whistles",
+   "everything bagel"
+  ],
+  "note": "The whole nine yards is the standard Canadian idiom for getting the complete package."
+ },
+ "the-ick": {
+  "equivalent": "the ick",
+  "literal": "Sudden loss of attraction",
+  "synonyms": [
+   "the creeps",
+   "turn-off",
+   "cringe"
+  ],
+  "note": "Popularized by dating app culture and widely understood by urban Canadian daters."
+ },
+ "the-lurgy": {
+  "equivalent": "the bug",
+  "literal": "a common illness circulating",
+  "synonyms": [
+   "a cold",
+   "the flu",
+   "sniffles"
+  ],
+  "note": "When a cold or flu sweeps through the office, Canadians usually refer to it simply as catching a bug."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "the whole shebang",
+  "literal": "everything included",
+  "synonyms": [
+   "the full meal deal",
+   "lock, stock, and barrel",
+   "the works"
+  ],
+  "note": "Canadians love the phrase 'the full meal deal' as a quirky local alternative for getting everything included."
+ },
+ "thongs": {
+  "equivalent": "flip-flops",
+  "literal": "Rubber beach sandals",
+  "synonyms": [
+   "sandals",
+   "slides",
+   "zories"
+  ],
+  "note": "In Canada, calling them 'thongs' would cause great confusion with underwear; they are 'flip-flops'."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "flip out",
+  "literal": "to lose control of one's temper",
+  "synonyms": [
+   "blow a gasket",
+   "have a meltdown",
+   "lose it"
+  ],
+  "note": "To suddenly become very upset or angry is frequently described as flipping out or blowing a gasket."
+ },
+ "tickety-boo": {
+  "equivalent": "hunky-dory",
+  "literal": "everything is going well",
+  "synonyms": [
+   "peachy",
+   "solid",
+   "sweet"
+  ],
+  "note": "While slightly dated, hunky-dory or just saying everything is all good is widely understood."
+ },
+ "tl-dr": {
+  "equivalent": "long story short",
+  "literal": "too long; didn't read",
+  "synonyms": [
+   "in a nutshell",
+   "bottom line",
+   "summary"
+  ],
+  "note": "Used frequently in Canadian text messages to offer a quick recap."
+ },
+ "touch-grass": {
+  "equivalent": "get outside",
+  "literal": "step away from the screen",
+  "synonyms": [
+   "touch some grass",
+   "log off",
+   "go for a walk"
+  ],
+  "note": "Canadians often use this literal outdoor nudge to tell terminally online folks to disconnect."
+ },
+ "trackies": {
+  "equivalent": "sweatpants",
+  "literal": "casual trousers",
+  "synonyms": [
+   "track pants",
+   "joggers",
+   "sweats"
+  ],
+  "note": "Most Canadians use sweatpants or track pants for comfortable casual trousers."
+ },
+ "tradie": {
+  "equivalent": "tradesperson",
+  "literal": "A skilled manual worker",
+  "synonyms": [
+   "handyman",
+   "contractor",
+   "blue-collar worker"
+  ],
+  "note": "Refers to skilled professionals like electricians, plumbers, and carpenters."
+ },
+ "twee": {
+  "equivalent": "cheesy",
+  "literal": "overly sentimental or corny",
+  "synonyms": [
+   "cutesy",
+   "saccharine",
+   "corny"
+  ],
+  "note": "Calling something cutesy or cheesy hits that exact same note of annoying sweetness."
+ },
+ "twenty-four-seven": {
+  "equivalent": "twenty-four-seven",
+  "literal": "Constantly, all the time",
+  "synonyms": [
+   "around the clock",
+   "all day every day",
+   "non-stop"
+  ],
+  "note": "Used identically in Canada to describe convenience stores or constant hard work."
+ },
+ "understood-the-assignment": {
+  "equivalent": "nailed the brief",
+  "literal": "completely understood the requirements",
+  "synonyms": [
+   "aced it",
+   "delivered",
+   "hit the nail on the head"
+  ],
+  "note": "Used to commend someone who perfectly matched the expectations of a specific moment."
+ },
+ "ute": {
+  "equivalent": "pickup truck",
+  "literal": "utility vehicle",
+  "synonyms": [
+   "truck",
+   "pickup",
+   "box truck"
+  ],
+  "note": "Canadians typically call utility vehicles pickups or simply trucks."
+ },
+ "vibe-check": {
+  "equivalent": "read the room",
+  "literal": "assess the mood",
+  "synonyms": [
+   "check the vibe",
+   "get the read",
+   "gauge the mood"
+  ],
+  "note": "This is commonly used in Canadian casual speech to evaluate the social atmosphere."
+ },
+ "vibes": {
+  "equivalent": "vibes",
+  "literal": "Atmosphere or mood",
+  "synonyms": [
+   "energy",
+   "atmosphere",
+   "mood"
+  ],
+  "note": "Canadians love checking the 'vibes' of a room, patio, or hockey arena."
+ },
+ "waffle": {
+  "equivalent": "ramble",
+  "synonyms": [
+   "yammer",
+   "babble",
+   "go on and on"
+  ],
+  "note": "Canadians 'ramble' or 'go on and on'."
+ },
+ "wally": {
+  "equivalent": "hoser",
+  "synonyms": [
+   "goof",
+   "dummy",
+   "knucklehead"
+  ],
+  "note": "'Hoser' and 'goof' are classic Canadian for a fool."
+ },
+ "wangle": {
+  "equivalent": "finagle",
+  "literal": "to obtain by clever means",
+  "synonyms": [
+   "swing",
+   "talk your way into",
+   "scam"
+  ],
+  "note": "To swing something means to manage to arrange or obtain it through persuasion."
+ },
+ "whatever": {
+  "equivalent": "whatever",
+  "literal": "Dismissive indifference",
+  "synonyms": [
+   "right",
+   "sure",
+   "like whatever"
+  ],
+  "note": "Often delivered with a classic Canadian shrug when someone wants to drop an argument."
+ },
+ "wind-someone-up": {
+  "equivalent": "mess with someone",
+  "literal": "to tease or bother someone",
+  "synonyms": [
+   "pull someone's leg",
+   "give someone a hard time",
+   "ride someone"
+  ],
+  "note": "Canadians often use this casually among friends to mean lighthearted teasing."
+ },
+ "wingman": {
+  "equivalent": "wingman",
+  "literal": "supportive friend",
+  "synonyms": [
+   "ride or die",
+   "backup",
+   "support troop"
+  ],
+  "note": "A standard term borrowed across North America for a trusted friend helping you socialize."
+ },
+ "wiped-out": {
+  "equivalent": "bagged",
+  "synonyms": [
+   "wiped",
+   "pooped",
+   "beat"
+  ],
+  "note": "'Bagged' means exhausted in Canada."
+ },
+ "wonky": {
+  "equivalent": "wonky",
+  "literal": "crooked or malfunctioning",
+  "synonyms": [
+   "out of whack",
+   "screwy",
+   "sketchy"
+  ],
+  "note": "Wonky is actually quite well understood in Canada, alongside out of whack for broken things."
+ },
+ "woop-woop": {
+  "equivalent": "the middle of nowhere",
+  "synonyms": [
+   "the boonies",
+   "the sticks",
+   "out in the bush"
+  ],
+  "note": "'Out in the bush' means very remote in Canada."
+ },
+ "yall": {
+  "equivalent": "you guys",
+  "literal": "plural you",
+  "synonyms": [
+   "you folks",
+   "you lot",
+   "everyone"
+  ],
+  "note": "Unlike the American South, Canadians typically default to 'you guys' regardless of gender when addressing a group."
+ },
+ "yeah-nah": {
+  "equivalent": "yeah no",
+  "literal": "A conversational filler meaning no",
+  "synonyms": [
+   "no yeah",
+   "sort of",
+   "kinda"
+  ],
+  "note": "Canadians share this linguistic habit of starting a response with 'yeah no' to soften a negative."
+ }
+}

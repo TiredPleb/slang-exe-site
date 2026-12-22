@@ -1,0 +1,3272 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "ありふれた",
+  "literal": "arifureta ('commonplace')",
+  "synonyms": [
+   "掃いて捨てるほどある",
+   "いくらでもある",
+   "ありきたりな",
+   "平凡な"
+  ],
+  "note": "The idiom '掃いて捨てるほど' ('so numerous you could sweep them up and dump them') conveys the exact dismissive tone of 'a dime a dozen'."
+ },
+ "a-doddle": {
+  "equivalent": "朝飯前",
+  "literal": "asahaimae (before breakfast)",
+  "synonyms": [
+   "楽勝",
+   "お茶の子さいさい",
+   "余裕"
+  ],
+  "note": "Denotes something exceptionally easy to accomplish without effort."
+ },
+ "ace": {
+  "equivalent": "満点を取る",
+  "literal": "manten o toru ('to get a perfect score')",
+  "synonyms": [
+   "完璧にキメる",
+   "余裕でクリアする",
+   "大成功させる",
+   "無双する"
+  ],
+  "note": "When referencing tests or exams, students focus on getting full marks ('満点を取る'), while '無双する' is used colloquially for dominating any challenge effortlessly."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "口先だけ",
+  "literal": "kuchisaki dake (only the tip of the mouth)",
+  "synonyms": [
+   "ビッグマウス",
+   "口だけ男",
+   "能書き垂れ",
+   "見かけ倒し"
+  ],
+  "note": "Casually describes someone who boasts grandiose plans or skills but never delivers or takes action."
+ },
+ "all-nighter": {
+  "equivalent": "徹夜",
+  "literal": "tetsuya ('staying up all night')",
+  "synonyms": [
+   "完徹",
+   "オール",
+   "夜明かし",
+   "徹夜作業"
+  ],
+  "note": "'オール' is universal youth slang for partying or studying all night, while '完徹' refers specifically to completing a night without a wink of sleep."
+ },
+ "ankle-biter": {
+  "equivalent": "ちびっ子",
+  "literal": "chibikko (tiny child)",
+  "synonyms": [
+   "おちびちゃん",
+   "ガキンチョ",
+   "ちびすけ",
+   "小僧"
+  ],
+  "note": "A playful, affectionate way to refer to energetic little kids or toddlers."
+ },
+ "arvo": {
+  "equivalent": "昼下がり",
+  "literal": "hirusagari (early afternoon)",
+  "synonyms": [
+   "午後イチ",
+   "昼過ぎ",
+   "午後から"
+  ],
+  "note": "While Japanese lacks a direct slang contraction like 'arvo', '午後イチ' (first thing in the afternoon) or casual phrasings like '昼過ぎ' are commonly used to coordinate casual plans."
+ },
+ "ate": {
+  "equivalent": "優勝",
+  "literal": "yūshō (victory / winning)",
+  "synonyms": [
+   "大優勝",
+   "神がかってる",
+   "無双してる",
+   "ビジュ大爆発"
+  ],
+  "note": "Commonly used on Japanese social media to praise someone whose visuals, outfit, or performance completely dominated the competition."
+ },
+ "aura": {
+  "equivalent": "オーラ",
+  "literal": "ōra ('aura / presence')",
+  "synonyms": [
+   "覇気",
+   "存在感",
+   "カリスマ性",
+   "色気"
+  ],
+  "note": "Borrowed from English, 'aura' is used in Japanese to denote an overwhelming vibe of coolness, prominence, or intimidation."
+ },
+ "avo": {
+  "equivalent": "アボカド",
+  "literal": "abokado (avocado)",
+  "synonyms": [
+   "ワニナシ",
+   "アボガド"
+  ],
+  "note": "While Japanese doesn't shorten avocado colloquially, people often colloquially mispronounce it as 'アボガド'."
+ },
+ "bail": {
+  "equivalent": "ドタキャンする",
+  "literal": "dotakyansuru (canceling at the very last minute)",
+  "synonyms": [
+   "トンズラする",
+   "逃げる",
+   "サボる"
+  ],
+  "note": "Commonly used when someone abruptly cancels plans or bails out."
+ },
+ "ballpark-figure": {
+  "equivalent": "概算",
+  "literal": "gaisan (rough estimate)",
+  "synonyms": [
+   "だいたいの数",
+   "目処",
+   "推計"
+  ],
+  "note": "Used in business and daily life for a practical, approximate estimate."
+ },
+ "banter": {
+  "equivalent": "軽口",
+  "literal": "karuguchi (light talk)",
+  "synonyms": [
+   "冗談",
+   "しゃべり",
+   "茶化し"
+  ],
+  "note": "Used to describe playful or teasing conversation between friends."
+ },
+ "barbie": {
+  "equivalent": "バーベキュー",
+  "literal": "bābekyū (barbecue)",
+  "synonyms": [
+   "焼肉パーティー",
+   "アウトドア焼肉",
+   "炭火焼き"
+  ],
+  "note": "Japanese has no clipped form in common use; people just say 'バーベキュー' or write BBQ."
+ },
+ "bare": {
+  "equivalent": "めっちゃ",
+  "literal": "metcha (very / excessively)",
+  "synonyms": [
+   "超",
+   "鬼のように",
+   "死ぬほど",
+   "ガチで"
+  ],
+  "note": "The universal colloquial intensifier across Japan, roughly matching UK 'bare' in both frequency and youthful tone."
+ },
+ "basic": {
+  "equivalent": "量産型",
+  "literal": "ryōsankata (mass-produced type)",
+  "synonyms": [
+   "テンプレ",
+   "ミーハー",
+   "ベタ",
+   "個性迷子"
+  ],
+  "note": "Often describes people who strictly wear the prevailing trendy fashion and makeup styles, making them look identical to thousands of others."
+ },
+ "beat": {
+  "equivalent": "くたくた",
+  "literal": "kutakuta (completely worn out/boiled soft)",
+  "synonyms": [
+   "へとへと",
+   "バテバテ",
+   "死にそう",
+   "ヘロヘロ"
+  ],
+  "note": "A mimetic everyday word used when you are thoroughly drained of energy."
+ },
+ "bet": {
+  "equivalent": "りょ",
+  "literal": "ryo (clipped from ryōkai)",
+  "synonyms": [
+   "了解",
+   "オッケー",
+   "任せて"
+  ],
+  "note": "Ultra-short texting shorthand for 'understood' that perfectly matches the single-beat efficiency of 'bet'."
+ },
+ "bevvy": {
+  "equivalent": "一杯",
+  "literal": "ippai (one drink / glass)",
+  "synonyms": [
+   "酒",
+   "アルコール",
+   "ビール",
+   "お冷や"
+  ],
+  "note": "'一杯いこう' (let's grab a glass) is the classic informal way to propose getting alcoholic drinks with mates."
+ },
+ "big-whoop": {
+  "equivalent": "それがどうした",
+  "literal": "sore ga dō shita (so what about that?)",
+  "synonyms": [
+   "だから何",
+   "大したことない",
+   "あっそ",
+   "知らんがな"
+  ],
+  "note": "Delivered with a shrug or flat tone to deflate someone's boast."
+ },
+ "bikkie": {
+  "equivalent": "クッキー",
+  "literal": "kukkī (cookie)",
+  "synonyms": [
+   "ビスケット",
+   "焼き菓子",
+   "サブレ"
+  ],
+  "note": "In Japan, 'ビスケット' and 'クッキー' are legally distinct confectionery standards, but colloquially used interchangeably for sweet biscuits."
+ },
+ "bite-the-bullet": {
+  "equivalent": "腹をくくる",
+  "literal": "hara o kukuru (to bind one's belly)",
+  "synonyms": [
+   "覚悟を決める",
+   "重い腰を上げる",
+   "意を決する"
+  ],
+  "note": "A classic idiomatic expression indicating that one has accepted an inevitable, unpleasant reality and resolved to face it."
+ },
+ "bits-and-bobs": {
+  "equivalent": "あれこれ",
+  "literal": "arekore (this and that)",
+  "synonyms": [
+   "細々したもの",
+   "ガラクタ",
+   "こまごま",
+   "雑多なもの"
+  ],
+  "note": "A friendly way to refer to odd, trivial items or petty errands scattered throughout the day."
+ },
+ "blimey": {
+  "equivalent": "うわっ",
+  "literal": "uwa! (gasp / sudden cry of surprise)",
+  "synonyms": [
+   "まじかよ",
+   "ゲッ",
+   "うへえ",
+   "ありゃま"
+  ],
+  "note": "An instinctive, mildly bewildered exclamation uttered when caught off guard by unexpected news or sights."
+ },
+ "bloke": {
+  "equivalent": "おっさん",
+  "literal": "ossan (middle-aged man or regular guy)",
+  "synonyms": [
+   "野郎",
+   "奴",
+   "男"
+  ],
+  "note": "A casual term for an ordinary guy or fellow."
+ },
+ "bludger": {
+  "equivalent": "怠け者",
+  "literal": "namakemono (lazy person)",
+  "synonyms": [
+   "サボり魔",
+   "ぐうたら",
+   "穀つぶし"
+  ],
+  "note": "'サボり魔' specifically echoes the habit of dodging duties, derived from 'sabotage'."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "これでいっちょあがり",
+  "literal": "Kore de itcho agari (With this, one batch is done)",
+  "synonyms": [
+   "ハイ終わり",
+   "これでバッチリ",
+   "ちょちょいのちょい",
+   "はい完成"
+  ],
+  "note": "Originally from cooking or craftsmanship, it is used casually to announce that a short, simple task is neatly wrapped up."
+ },
+ "bodge": {
+  "equivalent": "やっつけ仕事",
+  "literal": "yattsuke shigoto (rough-and-ready task)",
+  "synonyms": [
+   "手抜き工事",
+   "雑な修理",
+   "張り子の虎",
+   "ごまかし補修"
+  ],
+  "note": "Captures a rushed, sloppy repair or task executed without proper care or quality."
+ },
+ "bonkers": {
+  "equivalent": "ぶっ飛んでる",
+  "literal": "buttonderu (flown off / completely out there)",
+  "synonyms": [
+   "イカれてる",
+   "トチ狂ってる",
+   "ヤバすぎる",
+   "クレイジー"
+  ],
+  "note": "Used affectionately or mockingly to describe plans, ideas, or personalities that are wild and totally eccentric."
+ },
+ "bottle-o": {
+  "equivalent": "酒屋",
+  "literal": "sakaya (liquor store)",
+  "synonyms": [
+   "酒屋のオヤジの店",
+   "リカーショップ",
+   "やまや",
+   "カクヤス"
+  ],
+  "note": "While 'sakaya' is the traditional term, major discount retail names like 'Kakuyasu' or 'Yamaya' are often used colloquially as catch-all terms for booze runs."
+ },
+ "bougie": {
+  "equivalent": "お高くとまった",
+  "literal": "otakatomatta (acting snobby or high-class)",
+  "synonyms": [
+   "セレブ風",
+   "気取った",
+   "リッチな"
+  ],
+  "note": "Describes someone showing off expensive tastes in a slightly mocking way."
+ },
+ "brain-rot": {
+  "equivalent": "脳死",
+  "literal": "nōshi ('brain-dead / thoughtless state')",
+  "synonyms": [
+   "ネット中毒",
+   "頭溶ける",
+   "思考停止",
+   "スマホ中毒"
+  ],
+  "note": "Originally clinical, 'nōshi' is widely used by netizens to describe mindlessly consuming short-form video content without critical thought."
+ },
+ "break-a-leg": {
+  "equivalent": "頑張ってね",
+  "literal": "ganbatte ne (do your best)",
+  "synonyms": [
+   "応援してるよ",
+   "ファイト",
+   "気楽にいこう"
+  ],
+  "note": "Japanese theatre tradition lacks an anti-jinx phrase like 'break a leg', preferring warm encouragement such as '頑張ってね' or stage greetings like 'ご武運を'."
+ },
+ "brekkie": {
+  "equivalent": "朝飯",
+  "literal": "asameshi (morning meal)",
+  "synonyms": [
+   "朝ごはん",
+   "あさごはん",
+   "モーニング"
+  ],
+  "note": "'朝飯' has a rough, informal masculine nuance, while '朝ごはん' is casual and universal."
+ },
+ "brew": {
+  "equivalent": "お茶",
+  "literal": "ocha (tea)",
+  "synonyms": [
+   "茶",
+   "日本茶",
+   "ティー",
+   "一服"
+  ],
+  "note": "While 'お茶' covers all tea and casual tea breaks, '一服' (ippuku) poetically emphasizes stopping to enjoy a single refreshing cup."
+ },
+ "broke": {
+  "equivalent": "金欠",
+  "literal": "kinketsu (money deficiency)",
+  "synonyms": [
+   "すっからかん",
+   "ピーピー",
+   "一文無し"
+  ],
+  "note": "Extremely common among students and young adults when turning down costly plans or awaiting payday."
+ },
+ "brolly": {
+  "equivalent": "傘",
+  "literal": "kasa (umbrella)",
+  "synonyms": [
+   "置き傘",
+   "ビニ傘",
+   "折り畳み傘",
+   "雨傘"
+  ],
+  "note": "Japanese relies heavily on compound abbreviations like 'bini-gasa' (convenience store vinyl umbrellas) rather than a cute universal pet name for an umbrella."
+ },
+ "brownie-points": {
+  "equivalent": "点数稼ぎ",
+  "literal": "tensū-kasegi ('point-scoring')",
+  "synonyms": [
+   "ゴマすり",
+   "好感度アップ",
+   "媚び売り",
+   "株を上げる"
+  ],
+  "note": "Carries a slightly cynical nuance referring to deliberate actions meant to flatter a superior or romantic partner."
+ },
+ "buck": {
+  "equivalent": "円",
+  "literal": "en (yen)",
+  "synonyms": [
+   "コイン",
+   "ワンコイン",
+   "小銭"
+  ],
+  "note": "While Japan lacks an exact slang token like 'buck', 'ワンコイン' (one coin) often carries the same snappy monetary shorthand."
+ },
+ "bucket-list": {
+  "equivalent": "死ぬまでにやりたいことリスト",
+  "literal": "shinu made ni yaritai koto risuto ('list of things I want to do before dying')",
+  "synonyms": [
+   "バケットリスト",
+   "やりたいことリスト",
+   "人生で達成したいこと"
+  ],
+  "note": "The literal Japanese descriptive phrase is standard, though the loanword 'バケットリスト' is also widely understood due to the movie."
+ },
+ "bummed": {
+  "equivalent": "へこむ",
+  "literal": "hekomu ('to be dented / crushed')",
+  "synonyms": [
+   "萎える",
+   "落ち込む",
+   "ショック",
+   "テンション下がる"
+  ],
+  "note": "Describes a visibly deflated mood after hearing bad news or experiencing a minor letdown."
+ },
+ "bummer": {
+  "equivalent": "残念",
+  "literal": "zannen (regrettable)",
+  "synonyms": [
+   "萎える",
+   "ガッカリ",
+   "ついてない",
+   "ショック"
+  ],
+  "note": "'萎える' (naeru) is modern youth slang capturing that deflated feeling when bad or disappointing news hits."
+ },
+ "bussin": {
+  "equivalent": "うま過ぎて飛ぶ",
+  "literal": "umasugite tobu (so delicious I'm flying)",
+  "synonyms": [
+   "神の味",
+   "鬼うまい",
+   "うんまい",
+   "秒で消える"
+  ],
+  "note": "Inspired by the viral food reaction phrase 'tobuzo' (you'll fly), this represents food that is overwhelmingly and mind-blowingly tasty."
+ },
+ "butty": {
+  "equivalent": "サンド",
+  "literal": "sando (short for sandwich)",
+  "synonyms": [
+   "総菜パン",
+   "コッペパン",
+   "カツサンド"
+  ],
+  "note": "Japanese lacks a precise counterpart for British hot butties, so casual short forms like 'sando' or filled bready snacks like 'souzai-pan' serve a similar everyday role."
+ },
+ "buzzkill": {
+  "equivalent": "場を白けさせる人",
+  "literal": "ba o shirakesaseru hito (person who freezes the room)",
+  "synonyms": [
+   "シラケ屋",
+   "空気読めないやつ",
+   "水を差すやつ",
+   "興ざめ"
+  ],
+  "note": "Used for someone whose negative comment or presence suddenly kills the party atmosphere."
+ },
+ "call-shotgun": {
+  "equivalent": "助手席取る",
+  "literal": "joshuseki toru (claiming the passenger seat)",
+  "synonyms": [
+   "助手席キープ",
+   "一番乗り",
+   "前席確保"
+  ],
+  "note": "The universal rush to claim the front passenger seat in a vehicle."
+ },
+ "cark-it": {
+  "equivalent": "逝く",
+  "literal": "iku (to pass on / to go)",
+  "synonyms": [
+   "くたばる",
+   "おシャカになる",
+   "息の根が止まる"
+  ],
+  "note": "'おシャカになる' is the go-to idiomatic slang for machines breaking permanently, while 'くたばる' fits living things dying."
+ },
+ "cash-cow": {
+  "equivalent": "ドル箱",
+  "literal": "doru-bako ('dollar box')",
+  "synonyms": [
+   "稼ぎ頭",
+   "金のなる木",
+   "ドル箱コンテンツ",
+   "大黒柱"
+  ],
+  "note": "Widely used in business, entertainment, and marketing to describe a reliable blockbuster product or service that generates steady revenue."
+ },
+ "caught-in-4k": {
+  "equivalent": "動かぬ証拠",
+  "literal": "ugokanu shōko ('irrefutable evidence')",
+  "synonyms": [
+   "現行犯",
+   "決定的瞬間",
+   "魚拓取られた",
+   "確証"
+  ],
+  "note": "While 'gyotaku' (taking a webpage snapshot) is popular for online blunders, 'ugokanu shōko' and 'genkōhan' denote catching someone red-handed with unquestionable proof."
+ },
+ "cheeky": {
+  "equivalent": "小生意気",
+  "literal": "konaamaiki (a little cheeky/cocky)",
+  "synonyms": [
+   "お茶目",
+   "ちゃっかり",
+   "あざとい"
+  ],
+  "note": "Used affectionately for cute or mildly audacious behavior, while 'ちゃっかり' captures the sense of sneaking an impromptu treat."
+ },
+ "cheerio": {
+  "equivalent": "じゃあね",
+  "literal": "jaa ne (see you then)",
+  "synonyms": [
+   "またね",
+   "バイバイ",
+   "それじゃ"
+  ],
+  "note": "A friendly, breezy sign-off common among friends and close colleagues in casual settings."
+ },
+ "cheesed-off": {
+  "equivalent": "うんざり",
+  "literal": "unzari (fed up, thoroughly sick of)",
+  "synonyms": [
+   "イライラ",
+   "げんなり",
+   "嫌気がさす",
+   "ブチギレ手前"
+  ],
+  "note": "A very common everyday expression to describe being thoroughly sick and tired of a situation, used often as 'うんざりする' (unzari suru)."
+ },
+ "cheesy": {
+  "equivalent": "クサい",
+  "literal": "kusai ('stinky')",
+  "synonyms": [
+   "ベタな",
+   "安っぽい",
+   "キザな"
+  ],
+  "note": "Frequently applied to over-the-top romantic lines, melodramatic TV plots, or embarrassingly cliché behavior."
+ },
+ "chefs-kiss": {
+  "equivalent": "優勝",
+  "literal": "yūshō ('victory / championship')",
+  "synonyms": [
+   "満点",
+   "神",
+   "至高",
+   "大優勝"
+  ],
+  "note": "Youth slang frequently uses 'yūshō' (or 'dai-yūshō') to declare that a combination of flavors, aesthetics, or moments is unbeatable perfection."
+ },
+ "cheugy": {
+  "equivalent": "一昔前のノリ",
+  "literal": "hitomukashi mae no nori (vibe from a decade ago)",
+  "synonyms": [
+   "ダサい",
+   "時代遅れ",
+   "古臭い",
+   "量産型"
+  ],
+  "note": "Captures the cringey yet nostalgic feeling of clinging to slightly outdated lifestyle or social media aesthetics."
+ },
+ "chill": {
+  "equivalent": "まったりする",
+  "literal": "mattari suru (to be rich/mellow and relaxed)",
+  "synonyms": [
+   "チルする",
+   "のんびりする",
+   "ダラダラする",
+   "落ち着く"
+  ],
+  "note": "The loanword 'チルする' is trendy among youth, but 'まったり' is standard across generations."
+ },
+ "chill-out": {
+  "equivalent": "まったりする",
+  "literal": "mattari suru (to be mellow / relaxed)",
+  "synonyms": [
+   "のんびりする",
+   "チルする",
+   "落ち着く",
+   "息抜きする"
+  ],
+  "note": "'チルする' (chiru suru) directly imports 'chill' among Gen Z, while 'まったりする' remains a cozy, timeless staple."
+ },
+ "chinwag": {
+  "equivalent": "駄弁る",
+  "literal": "daberu (to talk casually / chat idly)",
+  "synonyms": [
+   "おしゃべり",
+   "雑談",
+   "女子会トーク",
+   "だべり"
+  ],
+  "note": "Commonly used among friends to describe killing time with aimless, cozy chatter over tea or hanging out."
+ },
+ "chock-a-block": {
+  "equivalent": "満杯",
+  "literal": "manpai (full capacity)",
+  "synonyms": [
+   "ぎゅうぎゅう",
+   "満員",
+   "パンパン"
+  ],
+  "note": "Used when spaces or venues are packed tightly with people or things."
+ },
+ "chockers": {
+  "equivalent": "ぎゅうぎゅう",
+  "literal": "gyūgyū (packed tightly)",
+  "synonyms": [
+   "パンパン",
+   "満杯",
+   "すし詰め"
+  ],
+  "note": "Mimetic words like 'ぎゅうぎゅう' and 'パンパン' are the go-to expressions for trains or rooms packed to the brim."
+ },
+ "chook": {
+  "equivalent": "チキン",
+  "literal": "chikin (chicken)",
+  "synonyms": [
+   "鶏肉",
+   "かしわ",
+   "ニワトリ"
+  ],
+  "note": "'チキン' is widely used for prepared chicken dishes, while 'かしわ' is a dialectal colloquial term in western Japan."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "仮病を使う",
+  "literal": "kebyou o tsukau (to use a feigned illness)",
+  "synonyms": [
+   "ずる休みする",
+   "サボる",
+   "バックれる"
+  ],
+  "note": "'ずる休み' (slyly taking off) or '仮病' precisely mirror calling in sick without genuine illness."
+ },
+ "chuffed": {
+  "equivalent": "ドヤ顔",
+  "literal": "doyagao (smug/triumphant face)",
+  "synonyms": [
+   "ホクホク",
+   "ご満悦",
+   "ニヤニヤが止まらない"
+  ],
+  "note": "While 'ホクホク' reflects quiet, cozy delight, 'ご満悦' or being visibly proud humorously mirrors the smug self-satisfaction of being chuffed."
+ },
+ "chump-change": {
+  "equivalent": "すずめの涙",
+  "literal": "suzume no namida ('a sparrow\\'s tears')",
+  "synonyms": [
+   "小銭",
+   "端金",
+   "はした金",
+   "微々たる額"
+  ],
+  "note": "A poetic yet everyday idiomatic phrase highlighting an amount so meager it feels negligible or almost insulting."
+ },
+ "clap-back": {
+  "equivalent": "言い返す",
+  "literal": "iikaesu (to say back / retaliate verbally)",
+  "synonyms": [
+   "論破する",
+   "やり返す",
+   "反論する",
+   "痛烈な返し"
+  ],
+  "note": "'論破する' (ronpa suru) brings out the sharp, internet-debate nuance of decisively rebutting someone."
+ },
+ "cool-beans": {
+  "equivalent": "いいね",
+  "literal": "ii ne (that's good)",
+  "synonyms": [
+   "最高",
+   "ええやん",
+   "ナイス",
+   "バッチリ"
+  ],
+  "note": "Casual, cheerful acknowledgement matching the lighthearted vibe of 'cool beans'."
+ },
+ "cop-out": {
+  "equivalent": "言い訳",
+  "literal": "iiwake ('excuse')",
+  "synonyms": [
+   "逃げ",
+   "責任逃れ",
+   "お茶を濁すこと",
+   "保身"
+  ],
+  "note": "'逃げ' (escape) is commonly used among peers to label a lazy creative decision or dodging a confrontation."
+ },
+ "couch-potato": {
+  "equivalent": "ゴロゴロ星人",
+  "literal": "gorogoro seijin (alien who lounges around)",
+  "synonyms": [
+   "引きこもり",
+   "寝たきり休日",
+   "出不精"
+  ],
+  "note": "'ゴロゴロする' evokes the sound and image of rolling lazily on tatami or a sofa all day long."
+ },
+ "cozzie": {
+  "equivalent": "水着",
+  "literal": "mizugi (water clothes)",
+  "synonyms": [
+   "スイムウェア",
+   "海パン",
+   "ビキニ"
+  ],
+  "note": "Standard Japanese uses '水着' across the board, with '海パン' commonly specifying men's swim trunks."
+ },
+ "cracking": {
+  "equivalent": "最高かよ",
+  "literal": "saikō kayo (is this the greatest or what?)",
+  "synonyms": [
+   "神がかってる",
+   "めちゃくちゃいい",
+   "イケてる",
+   "バチクソいい"
+  ],
+  "note": "An enthusiastic, contemporary exclamation of sheer approval for a stellar goal, joke, or moment."
+ },
+ "cram": {
+  "equivalent": "一夜漬け",
+  "literal": "ichiyazuke (overnight pickling)",
+  "synonyms": [
+   "詰め込み勉強",
+   "付け焼き刃",
+   "追い込み"
+  ],
+  "note": "A clever culinary metaphor comparing last-minute cramming to quickly pickled vegetables prepared overnight."
+ },
+ "crash": {
+  "equivalent": "爆睡する",
+  "literal": "bakusui suru (to explosive-sleep)",
+  "synonyms": [
+   "バタンキューする",
+   "寝落ちする",
+   "泊まる",
+   "ぶっ倒れる"
+  ],
+  "note": "'爆睡' highlights dead-tired, heavy sleeping, while 'バタンキュー' conveys collapsing into bed."
+ },
+ "cream-crackered": {
+  "equivalent": "クタクタ",
+  "literal": "kutakuta (completely worn out/limp)",
+  "synonyms": [
+   "ヘトヘト",
+   "バテバテ",
+   "死にそう"
+  ],
+  "note": "Mimetic words like 'kutakuta' and 'hetoheto' are the quintessential informal Japanese way to express total physical exhaustion."
+ },
+ "cringe": {
+  "equivalent": "共感性羞恥",
+  "literal": "kyōkansei shūchi (empathetic embarrassment)",
+  "synonyms": [
+   "痛い",
+   "見てられない",
+   "黒歴史"
+  ],
+  "note": "'共感性羞恥' captures vicarious awkwardness, while describing someone or their actions as '痛い' (painful) is the most common internet slang equivalent."
+ },
+ "crook": {
+  "equivalent": "具合が悪い",
+  "literal": "guai ga warui (condition is bad)",
+  "synonyms": [
+   "調子が狂った",
+   "体調不良",
+   "ポンコツ"
+  ],
+  "note": "To say a body or machine is acting up, '調子が悪い' or colloquial 'ポンコツ' fits the broken/ill nuance well."
+ },
+ "crunch-time": {
+  "equivalent": "正念場",
+  "literal": "shōnenba ('the critical moment')",
+  "synonyms": [
+   "土壇場",
+   "山場",
+   "ここぞという時",
+   "追い込み時期"
+  ],
+  "note": "Derives from a classic Kabuki term indicating the dramatic peak of a scene, now applied to project deadlines or decisive sporting moments."
+ },
+ "cuppa": {
+  "equivalent": "お茶一杯",
+  "literal": "ocha ippai (a cup of tea)",
+  "synonyms": [
+   "一服",
+   "お茶タイム",
+   "茶しばく",
+   "ティーブレイク"
+  ],
+  "note": "'Cha shibaku' is famous Kansai slang for grabbing a casual cuppa or coffee with someone."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "本題に入る",
+  "literal": "hondai ni hairu (to enter the main topic)",
+  "synonyms": [
+   "単刀直入に言う",
+   "要点だけ言う",
+   "核心を突く",
+   "前置きは省く"
+  ],
+  "note": "Commonly used in both casual and semi-formal conversations when urging someone to drop pleasantries and get right to the point."
+ },
+ "daggy": {
+  "equivalent": "ダサい",
+  "literal": "dasai (uncool/tacky)",
+  "synonyms": [
+   "野暮ったい",
+   "イモっぽい",
+   "垢抜けない"
+  ],
+  "note": "'ダサい' captures that unfashionable, dorky vibe, often softened into endearing affection when describing a friend or comfortable loungewear."
+ },
+ "deadset": {
+  "equivalent": "ガチで",
+  "literal": "gachi de (for real)",
+  "synonyms": [
+   "マジで",
+   "本当に",
+   "本気で"
+  ],
+  "note": "Modern youth slang used both as an intensifier ('totally/genuinely') and as an incredulous question ('Seriously?')."
+ },
+ "debbie-downer": {
+  "equivalent": "場の空気を冷ます人",
+  "literal": "ba no kūki o samasu hito ('person who cools down the room's atmosphere')",
+  "synonyms": [
+   "空気クラッシャー",
+   "盛り下げ役",
+   "水を差す人"
+  ],
+  "note": "Often called '水を差す' (throwing cold water on the mood) when someone needlessly deflates a cheerful gathering."
+ },
+ "delulu": {
+  "equivalent": "お花畑",
+  "literal": "ohanabatake (flower field in your head)",
+  "synonyms": [
+   "妄想癖",
+   "夢見がち",
+   "脳内お花畑"
+  ],
+  "note": "Said of someone whose hopes are wildly out of touch with reality, often about a crush."
+ },
+ "devo": {
+  "equivalent": "へこむ",
+  "literal": "hekomu (to be dented / crushed)",
+  "synonyms": [
+   "ショック",
+   "落ち込む",
+   "ガッカリ"
+  ],
+  "note": "Used when one's spirits are visibly crushed or dented following bad news."
+ },
+ "dibs": {
+  "equivalent": "キープ",
+  "literal": "kīpu (keep / reserve)",
+  "synonyms": [
+   "取った",
+   "いただき",
+   "予約"
+  ],
+  "note": "Shouting 'キープ！' or 'これ取った！' is the standard way to claim the last bite of food or a preferred seat among friends."
+ },
+ "diss": {
+  "equivalent": "ディスる",
+  "literal": "disuru ('to diss')",
+  "synonyms": [
+   "けなす",
+   "叩く",
+   "クサす",
+   "煽る"
+  ],
+  "note": "A prime example of Japanese slang incorporating an English loanword and conjugating it as a regular godan verb, ubiquitous among youth and on social media."
+ },
+ "dodgy": {
+  "equivalent": "怪しい",
+  "literal": "ayashii (suspicious/doubtful)",
+  "synonyms": [
+   "胡散臭い",
+   "やばい",
+   "ポンコツ"
+  ],
+  "note": "'胡散臭い' specifically conveys questionable intent or dishonesty, while '怪しい' applies flexibly to shady people, unreliable tech, or sketchy food."
+ },
+ "dogs-dinner": {
+  "equivalent": "ボロボロ",
+  "literal": "boroboro (tattered, falling apart, disastrous)",
+  "synonyms": [
+   "めちゃくちゃ",
+   "ぐちゃぐちゃ",
+   "惨憺たる有り様"
+  ],
+  "note": "Used informally to describe a situation, plan, or physical appearance that has turned into an utter mess."
+ },
+ "doomscrolling": {
+  "equivalent": "鬱スクロール",
+  "literal": "utsu sukurōru (depression scrolling)",
+  "synonyms": [
+   "バッドエンド漁り",
+   "ネット徘徊",
+   "病み垢巡り"
+  ],
+  "note": "A modern net loan-blend combining '鬱' (depression/gloomy) and 'スクロール' (scrolling) to describe the compulsive late-night intake of grim news."
+ },
+ "doona": {
+  "equivalent": "羽毛布団",
+  "literal": "umōbuton (feather quilt)",
+  "synonyms": [
+   "掛け布団",
+   "布団",
+   "お布団"
+  ],
+  "note": "'掛け布団' is the generic top blanket/quilt, while '羽毛布団' specifically denotes a fluffy down duvet."
+ },
+ "dope": {
+  "equivalent": "ヤバい",
+  "literal": "yabai (dangerous/awesome)",
+  "synonyms": [
+   "イケてる",
+   "エグい",
+   "神",
+   "激アツ"
+  ],
+  "note": "The ultimate versatile modern Japanese slang word used to praise something as deeply cool or impressive."
+ },
+ "drongo": {
+  "equivalent": "ポンコツ",
+  "literal": "ponkotsu (clunker/piece of junk)",
+  "synonyms": [
+   "うっかり屋",
+   "ドジ",
+   "天然"
+  ],
+  "note": "'ポンコツ' playfully describes an endearing, hopelessly clumsy or useless person without crossing into cruel insults."
+ },
+ "drop-the-ball": {
+  "equivalent": "やらかす",
+  "literal": "yarakasu (to commit a blunder)",
+  "synonyms": [
+   "ポカをやらかす",
+   "チョンボする",
+   "ドジを踏む"
+  ],
+  "note": "A very common colloquial verb used to describe messing up a responsibility or making a preventable mistake."
+ },
+ "dude": {
+  "equivalent": "お前",
+  "literal": "omae (you)",
+  "synonyms": [
+   "あいつ",
+   "野郎",
+   "兄ちゃん",
+   "おい"
+  ],
+  "note": "Depending on intonation, it serves as a casual address between male friends or an exasperated exclamation."
+ },
+ "dumpster-fire": {
+  "equivalent": "カオス",
+  "literal": "kaosu (chaos)",
+  "synonyms": [
+   "大炎上",
+   "修羅場",
+   "ぐちゃぐちゃ",
+   "崩壊状態"
+  ],
+  "note": "Commonly used in casual conversation and online to describe a completely uncontrolled, messy situation."
+ },
+ "dunny": {
+  "equivalent": "便所",
+  "literal": "benjo (excrement place)",
+  "synonyms": [
+   "厠",
+   "お手洗い",
+   "トイレット"
+  ],
+  "note": "'便所' carries the rustic, unvarnished tone of an old-fashioned toilet like an outhouse."
+ },
+ "earbashing": {
+  "equivalent": "小言",
+  "literal": "kogoto (nagging / petty talk)",
+  "synonyms": [
+   "説教",
+   "マシンガントーク",
+   "愚痴の嵐"
+  ],
+  "note": "'説教' (lecture) captures the reprimand aspect, while 'マシンガントーク' mirrors endless, relentless talking."
+ },
+ "easy-peasy": {
+  "equivalent": "朝飯前",
+  "literal": "asameshimae (before breakfast)",
+  "synonyms": [
+   "お茶の子さいさい",
+   "余裕のよっちゃん",
+   "へっちゃら"
+  ],
+  "note": "'Asameshimae' is the standard colloquial term for a total breeze, while 'ochanoko saisai' carries a playful, singsong tone similar to 'easy peasy'."
+ },
+ "ends": {
+  "equivalent": "地元",
+  "literal": "jimoto (local origin / home ground)",
+  "synonyms": [
+   "縄張り",
+   "シマ",
+   "ホーム",
+   "マイタウン"
+  ],
+  "note": "Carries deep emotional pride and familiarity with the specific neighborhood or territory where one grew up."
+ },
+ "era": {
+  "equivalent": "〜期",
+  "literal": "-ki ('period / phase')",
+  "synonyms": [
+   "ブーム",
+   "マイブーム",
+   "〜モード",
+   "旬"
+  ],
+  "note": "Attaching the suffix '期' to almost any noun or adjective is the standard Japanese way to declare you are in a specific personal phase."
+ },
+ "esky": {
+  "equivalent": "クーラーボックス",
+  "literal": "kūrā bokkusu (cooler box)",
+  "synonyms": [
+   "保冷温ボックス",
+   "保冷箱",
+   "クーラーバッグ"
+  ],
+  "note": "The Japanese wasei-eigo 'クーラーボックス' is the universal everyday term for an insulated picnic icebox."
+ },
+ "extra": {
+  "equivalent": "盛りすぎ",
+  "literal": "mori-sugi (over-exaggerated / heaped up too much)",
+  "synonyms": [
+   "クセが強い",
+   "やりすぎ",
+   "自己主張が激しい",
+   "圧が強い"
+  ],
+  "note": "Used affectionately or teasingly for someone whose dramatic flair, behavior, or fashion is clearly over the top."
+ },
+ "faff-around": {
+  "equivalent": "ぐだぐだする",
+  "literal": "gudaguda suru (to be sluggish/idle)",
+  "synonyms": [
+   "もたもたする",
+   "だらだらする",
+   "グズグズする"
+  ],
+  "note": "'もたもたする' emphasizes inefficient hesitation, whereas 'ぐだぐだする' leans toward aimless dawdling and wasting time."
+ },
+ "fair-dinkum": {
+  "equivalent": "マジで",
+  "literal": "maji de (seriously/for real)",
+  "synonyms": [
+   "ガチで",
+   "本気で",
+   "嘘偽りなく"
+  ],
+  "note": "Used as an intensifier or question to confirm authenticity and seriousness in everyday conversational slang."
+ },
+ "fair-go": {
+  "equivalent": "平等なチャンス",
+  "literal": "byōdō na chansu (equal chance)",
+  "synonyms": [
+   "公平な扱い",
+   "ちゃんとした機会",
+   "フェアな勝負"
+  ],
+  "note": "While Japanese lacks a single punchy idiom with the cultural weight of 'fair go', this phrase conveys the same call for impartial treatment."
+ },
+ "fam": {
+  "equivalent": "メンツ",
+  "literal": "mentsu ('members / inner circle')",
+  "synonyms": [
+   "いつメン",
+   "マブダチ",
+   "ダチ",
+   "身内"
+  ],
+  "note": "'Itsumen' (short for 'usual members') or 'mentsu' captures the intimate, everyday squad dynamic of 'fam'."
+ },
+ "fender-bender": {
+  "equivalent": "物損事故",
+  "literal": "busson jiko (property damage accident)",
+  "synonyms": [
+   "ちょい事故",
+   "こすり傷",
+   "自損",
+   "接触事故"
+  ],
+  "note": "Commonly described colloquially as '接触事故' (minor contact accident) or having 'こすった' (scratched the car)."
+ },
+ "finna": {
+  "equivalent": "今から〜するとこ",
+  "literal": "ima kara ~ suru toko ('just about to do ~ right now')",
+  "synonyms": [
+   "これから〜する",
+   "〜しかけ",
+   "〜する気配",
+   "もうすぐ〜する"
+  ],
+  "note": "Functions as a colloquial immediate future marker used right before kicking off an action."
+ },
+ "fit": {
+  "equivalent": "イケてる",
+  "literal": "iketeru (looking good / hot / cool)",
+  "synonyms": [
+   "ビジュがいい",
+   "ドタイプ",
+   "色気がある"
+  ],
+  "note": "'Iketeru' conveys physical attractiveness and cool vibes, while modern youth slang also uses 'biju ga ii' (great visuals)."
+ },
+ "fixer-upper": {
+  "equivalent": "ボロ家",
+  "literal": "boroya (tattered/worn-out house)",
+  "synonyms": [
+   "古民家",
+   "リノベベース",
+   "訳あり物件",
+   "手入れが必要な家"
+  ],
+  "note": "While 'boroya' is bluntly colloquial, phrases highlighting renovation potential are popular among modern DIY buyers."
+ },
+ "flake": {
+  "equivalent": "ドタキャンする",
+  "literal": "dotakyan suru (last-minute cancel)",
+  "synonyms": [
+   "ブッチする",
+   "すっぽかす",
+   "バックれる",
+   "リスケ魔"
+  ],
+  "note": "'ドタキャン' is universally used for bailing on plans at the eleventh hour."
+ },
+ "flat-out": {
+  "equivalent": "フル回転",
+  "literal": "furu kaiten (full rotation)",
+  "synonyms": [
+   "てんてこ舞い",
+   "猫の手も借りたい",
+   "大忙し",
+   "バタバタ"
+  ],
+  "note": "Describes operating at peak capacity or rushing frantically without a moment to pause."
+ },
+ "flex": {
+  "equivalent": "ドヤる",
+  "literal": "doyaru (to strike a smug face / show off)",
+  "synonyms": [
+   "自慢する",
+   "見せびらかす",
+   "イキる",
+   "ドヤ顔する"
+  ],
+  "note": "Derived from the smug expression 'doya-gao' ('how's that?!' face), it conveys flaunting an achievement, status, or luxury item with evident self-satisfaction."
+ },
+ "fomo": {
+  "equivalent": "取り残され不安",
+  "literal": "torinokosare fuan ('anxiety of being left behind')",
+  "synonyms": [
+   "乗り遅れ恐怖",
+   "置いてけぼり感",
+   "仲間外れ感"
+  ],
+  "note": "Often discussed in context with social media fatigue and the dread of missing out on trending experiences."
+ },
+ "footy": {
+  "equivalent": "サッカー",
+  "literal": "sakkā (soccer)",
+  "synonyms": [
+   "蹴球",
+   "フットサル",
+   "フットボール"
+  ],
+  "note": "Because association football dominates in Japan, colloquial references to football invariably mean 'サッカー'."
+ },
+ "freak-out": {
+  "equivalent": "パニくる",
+  "literal": "panikuru (to enter panic mode)",
+  "synonyms": [
+   "テンパる",
+   "発狂する",
+   "ブチギレる",
+   "取り乱す"
+  ],
+  "note": "A very common portmanteau blending 'panic' with the verb 'kuru', capturing sudden distress or loss of control."
+ },
+ "full-of-beans": {
+  "equivalent": "元気モリモリ",
+  "literal": "genki morimori (heaping with vitality)",
+  "synonyms": [
+   "テンション高め",
+   "ピンピンしている",
+   "活発"
+  ],
+  "note": "A cheerful, colloquial expression describing someone brimming over with boundless energy and good spirits."
+ },
+ "gaff": {
+  "equivalent": "アジト",
+  "literal": "ajito (hideout / secret base)",
+  "synonyms": [
+   "家",
+   "マイルーム",
+   "巣窟"
+  ],
+  "note": "While 'uchi' or 'ie' mean home, 'ajito' is often used jokingly among friends to refer to someone's hangout pad or flat."
+ },
+ "gatekeeping": {
+  "equivalent": "囲い込み",
+  "literal": "kakoikomi (fencing in / corralling)",
+  "synonyms": [
+   "教えないムーブ",
+   "古参マウント",
+   "独占欲",
+   "ファン層の私物化"
+  ],
+  "note": "Describes senior fans aggressively keeping newcomers out or gatekeeping niche spots, aesthetics, and artists to preserve exclusivity."
+ },
+ "gday": {
+  "equivalent": "ちわっす",
+  "literal": "chiwassu (slurred contraction of konnichiwa)",
+  "synonyms": [
+   "うぃーす",
+   "おっす",
+   "ちわ"
+  ],
+  "note": "A relaxed, heavily slurred daytime greeting among peers that carries the friendly, informal spirit of 'g'day'."
+ },
+ "ghosting": {
+  "equivalent": "音信不通にする",
+  "literal": "onshin futsū ni suru (to cut off communication)",
+  "synonyms": [
+   "自然消滅",
+   "既読スルー",
+   "消える"
+  ],
+  "note": "'既読スルー' (leaving on 'read') or intentionally causing a '自然消滅' (natural fade-out) are the primary conversational terms for vanishing without a trace."
+ },
+ "give-it-some-welly": {
+  "equivalent": "気合を入れる",
+  "literal": "kiai o ireru (put spirit/energy into it)",
+  "synonyms": [
+   "アクセル全開にする",
+   "本気を出す",
+   "ガッツリいく"
+  ],
+  "note": "Commonly used when urging someone to push harder, step on the gas, or commit total effort."
+ },
+ "glow-up": {
+  "equivalent": "垢抜け",
+  "literal": "akanuke ('becoming refined / losing country awkwardness')",
+  "synonyms": [
+   "激変",
+   "大変身",
+   "化けた",
+   "大進化"
+  ],
+  "note": "The quintessential social media term for shedding awkwardness and leveling up in style and attractiveness."
+ },
+ "gnarly": {
+  "equivalent": "ヤバい",
+  "literal": "yabai (dangerous / extreme)",
+  "synonyms": [
+   "エグい",
+   "半端ない",
+   "エグ味がある"
+  ],
+  "note": "'ヤバい' and 'エグい' both perfectly mirror the dual nature of 'gnarly', meaning either insanely awesome or sickeningly intense."
+ },
+ "go-getter": {
+  "equivalent": "行動派",
+  "literal": "kōdōha (action faction)",
+  "synonyms": [
+   "やり手",
+   "肉食系",
+   "バリバリ働く人",
+   "バイタリティの塊"
+  ],
+  "note": "Compliments an ambitious, proactive person who takes immediate initiative."
+ },
+ "go-pear-shaped": {
+  "equivalent": "おじゃんになる",
+  "literal": "ojan ni naru (lit. to become an 'ojan' / fire bell ring, meaning all is lost)",
+  "synonyms": [
+   "水泡に帰す",
+   "パァになる",
+   "ポシャる",
+   "狂いが生じる"
+  ],
+  "note": "A very common conversational expression used when a plan, deal, or project falls apart completely and has to be abandoned."
+ },
+ "goat": {
+  "equivalent": "神",
+  "literal": "kami ('god / deity')",
+  "synonyms": [
+   "最強",
+   "レジェンド",
+   "天下無双",
+   "トップオブトップ"
+  ],
+  "note": "Calling someone or something '神' (god) is the supreme youth-slang compliment for unrivaled greatness."
+ },
+ "gobby": {
+  "equivalent": "生意気",
+  "literal": "namaiki (cheeky, mouthy)",
+  "synonyms": [
+   "口が減らない",
+   "口だけ番長",
+   "うるさい"
+  ],
+  "note": "Describes someone loud and mouthy who talks back or brags."
+ },
+ "gobsmacked": {
+  "equivalent": "開いた口が塞がらない",
+  "literal": "aita kuchi ga fusagaranai (cannot close one's open mouth)",
+  "synonyms": [
+   "絶句する",
+   "ぽかんとする",
+   "腰を抜かす"
+  ],
+  "note": "A vivid idiom describing someone being so utterly stunned or dumbfounded that their mouth hangs wide open."
+ },
+ "gormless": {
+  "equivalent": "ぼうっとしている",
+  "literal": "boutoshiteiru (spacing out)",
+  "synonyms": [
+   "抜けている",
+   "とぼけた",
+   "間が抜けた"
+  ],
+  "note": "Describes someone acting vacant, clueless, or lacking common sense."
+ },
+ "grog": {
+  "equivalent": "酒",
+  "literal": "sake (alcohol)",
+  "synonyms": [
+   "お酒",
+   "アルコール",
+   "ポン酒"
+  ],
+  "note": "While 'sake' specifically means rice wine overseas, in Japanese it casually refers to all alcoholic beverages, just like 'grog'."
+ },
+ "grub": {
+  "equivalent": "メシ",
+  "literal": "meshi (rice / meal / grub)",
+  "synonyms": [
+   "ご飯",
+   "エサ",
+   "腹ごしらえ"
+  ],
+  "note": "'Meshi' is the quintessential informal Japanese word for food or a meal among friends and peers."
+ },
+ "gutted": {
+  "equivalent": "凹む",
+  "literal": "hekomu (to be dented / emotionally deflated)",
+  "synonyms": [
+   "ショック死寸前",
+   "立ち直れない",
+   "ガッカリ",
+   "メンブレ"
+  ],
+  "note": "Evokes a deep, physical feeling of deflation and disappointment after taking a harsh emotional hit."
+ },
+ "hang-out": {
+  "equivalent": "だらだらする",
+  "literal": "daradara suru (to act sluggishly or idly)",
+  "synonyms": [
+   "のんびりする",
+   "ブラブラする",
+   "チルする",
+   "暇をつぶす"
+  ],
+  "note": "When referring to spending unstructured, casual time with friends, this verb perfectly captures the relaxed, idle vibe."
+ },
+ "hangry": {
+  "equivalent": "腹減りイライラ",
+  "literal": "haraheri iraira (empty-belly irritation)",
+  "synonyms": [
+   "空腹で機嫌が悪い",
+   "腹減りすぎてキレそう",
+   "お腹空いてピリピリ"
+  ],
+  "note": "Japanese expresses this concept descriptively by coupling hunger ('腹減り' or '空腹') with irritability ('イライラ' or 'キレそう')."
+ },
+ "hard-yakka": {
+  "equivalent": "重労働",
+  "literal": "jū-rōdō (heavy labor)",
+  "synonyms": [
+   "肉体労働",
+   "しんどい仕事",
+   "ハードワーク",
+   "力仕事"
+  ],
+  "note": "Colloquially, phrases like 'shindoi shigoto' or 'chikara-shigoto' capture the grueling, sweaty reality of hard yakka."
+ },
+ "have-a-butchers": {
+  "equivalent": "チラ見する",
+  "literal": "chira-mi suru (to glance at)",
+  "synonyms": [
+   "覗く",
+   "拝見する",
+   "見てみる"
+  ],
+  "note": "Casual everyday phrasing for taking a quick peek or glance at something."
+ },
+ "have-a-gander": {
+  "equivalent": "チラ見する",
+  "literal": "chira-mi suru (to take a quick glance)",
+  "synonyms": [
+   "覗き見する",
+   "ちょい見する",
+   "拝見する"
+  ],
+  "note": "Combines the mimetic 'chira' (glance) with 'miru' (to see) to mean casually peeking or taking a quick look."
+ },
+ "head-scratcher": {
+  "equivalent": "意味不明",
+  "literal": "imi fumei (meaning unclear)",
+  "synonyms": [
+   "わけわかめ",
+   "謎すぎる",
+   "不可解",
+   "ちんぷんかんぷん"
+  ],
+  "note": "Commonly used in casual speech and online when encountering a baffling situation or bewildering logic."
+ },
+ "heaps": {
+  "equivalent": "めっちゃ",
+  "literal": "metcha (extremely/very)",
+  "synonyms": [
+   "超",
+   "山ほど",
+   "ガッツリ"
+  ],
+  "note": "Originally Kansai dialect, 'めっちゃ' is now the ubiquitous, all-purpose national intensifier for amounts, degrees, and informal emphasis."
+ },
+ "hella": {
+  "equivalent": "めっちゃ",
+  "literal": "metcha (super / extremely)",
+  "synonyms": [
+   "すごく",
+   "超",
+   "激"
+  ],
+  "note": "A trendy intensifier used before adjectives to mean 'very'."
+ },
+ "hen-do": {
+  "equivalent": "女子旅",
+  "literal": "joshi tabi (girls' trip)",
+  "synonyms": [
+   "女子会",
+   "バチェロレッテ・パーティー",
+   "前夜祭",
+   "独身最後の女子会"
+  ],
+  "note": "While loanword 'バチェロレッテ・パーティー' is known, casual gatherings often simply fall under pre-wedding '女子会' or '女子旅'."
+ },
+ "high-key": {
+  "equivalent": "ガチで",
+  "literal": "gachi de (seriously / legitimately / openly)",
+  "synonyms": [
+   "普通に",
+   "堂々と",
+   "マジで",
+   "オープンに"
+  ],
+  "note": "Commonly used by youth to state an intense feeling or clear fact openly and without hesitation, capturing the unapologetic emphasis of 'high-key'."
+ },
+ "hit-the-road": {
+  "equivalent": "出発する",
+  "literal": "shuppatsu suru (to depart)",
+  "synonyms": [
+   "ドロンする",
+   "そろそろ出る",
+   "ずらかる",
+   "おいとまする"
+  ],
+  "note": "In everyday speech, 'そろそろ出る' (sorosoro deru) or playfully 'ずらかる' are common ways to signal taking off."
+ },
+ "hit-the-sack": {
+  "equivalent": "布団に入る",
+  "literal": "futon ni hairu (to crawl into the futon)",
+  "synonyms": [
+   "寝落ちする",
+   "バタンキュー",
+   "ドロンする"
+  ],
+  "note": "Commonly phrased as just crashing for the night, with casual expressions like 'バタンキュー' highlighting total exhaustion."
+ },
+ "hit-up": {
+  "equivalent": "連絡する",
+  "literal": "renraku suru (to contact)",
+  "synonyms": [
+   "声かける",
+   "突撃する",
+   "凸る"
+  ],
+  "note": "For messaging someone, 'LINEする' or '声かける' is everyday slang, while '凸る' (totsuru) is slang for dropping by or contacting unexpectedly."
+ },
+ "hold-your-horses": {
+  "equivalent": "ちょい待ち",
+  "literal": "choimachi (a little wait)",
+  "synonyms": [
+   "ちょっと待って",
+   "落ち着け",
+   "焦るな",
+   "待った"
+  ],
+  "note": "A colloquial and slightly humorous way to tell a friend to pause and take a breath."
+ },
+ "hooroo": {
+  "equivalent": "じゃあね",
+  "literal": "jā ne (see ya)",
+  "synonyms": [
+   "またね",
+   "バイバイ",
+   "ほなね",
+   "じゃ"
+  ],
+  "note": "A relaxed, informal parting phrase shared among friends, with 'hona ne' offering a Kansai equivalent to the Aussie laid-back vibe."
+ },
+ "innit": {
+  "equivalent": "じゃん",
+  "literal": "jan (short for dewa nai ka / isn't it)",
+  "synonyms": [
+   "ね",
+   "だろ",
+   "しょ",
+   "やん"
+  ],
+  "note": "Ubiquitous in casual conversation across eastern Japan to invite instant agreement or soften a declaration, functioning just like London tag questions."
+ },
+ "its-giving": {
+  "equivalent": "感ある",
+  "literal": "kan aru (has a feeling/vibe of)",
+  "synonyms": [
+   "っぽさある",
+   "味がある",
+   "みがある",
+   "バイブス出てる"
+  ],
+  "note": "Appended after nouns or descriptors to capture the subtle vibe, energy, or aesthetic an object or person gives off."
+ },
+ "iykyk": {
+  "equivalent": "知る人ぞ知る",
+  "literal": "shiru hito zo shiru (those who know, know)",
+  "synonyms": [
+   "オタクには伝わる",
+   "刺さる人には刺さる",
+   "界隈ネタ"
+  ],
+  "note": "While '知る人ぞ知る' is a traditional idiom, internet slang often specifies '刺さる人には刺さる' to highlight niche appeal."
+ },
+ "jammy": {
+  "equivalent": "ツイてる",
+  "literal": "tsuiteru (luck is attached)",
+  "synonyms": [
+   "ラッキーなやつ",
+   "運がいい",
+   "持ってる"
+  ],
+  "note": "Casually used to call out someone who just enjoyed an undeserved or effortless stroke of good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "イカサマ",
+  "literal": "ikasama (shady trick / fraud)",
+  "synonyms": [
+   "インチキ",
+   "小細工",
+   "ごまかし"
+  ],
+  "note": "Perfect for informal situations involving suspicious craftiness, cheating, or underhand maneuvering."
+ },
+ "jinx": {
+  "equivalent": "疫病神",
+  "literal": "yakubyōgami (god of pestilence / harbinger of bad luck)",
+  "synonyms": [
+   "ジンクス",
+   "縁起が悪い",
+   "ハッピーアイスクリーム",
+   "不吉な予感"
+  ],
+  "note": "For the superstition, 'yakubyōgami' refers to a bringer of misfortune, while 'happī aisukurīmu' is the playful shout when speaking simultaneously."
+ },
+ "jonesing": {
+  "equivalent": "禁断症状",
+  "literal": "kindan shōjō (withdrawal symptoms)",
+  "synonyms": [
+   "欲しくてたまらない",
+   "無性に食べたい",
+   "〜切れ"
+  ],
+  "note": "Jokingly used for a strong craving, e.g. 'コーヒーの禁断症状'."
+ },
+ "kerfuffle": {
+  "equivalent": "ひと悶着",
+  "literal": "hitomonchaku (a round of entanglement/trouble)",
+  "synonyms": [
+   "ゴタゴタ",
+   "バタバタ",
+   "揉め事",
+   "すったもんだ"
+  ],
+  "note": "Commonly used in everyday conversation to describe a minor dispute, confusion, or brief hassle that creates a stir without causing lasting damage."
+ },
+ "kick-back": {
+  "equivalent": "まったりする",
+  "literal": "mattari suru (to be mellow and chilled out)",
+  "synonyms": [
+   "くつろぐ",
+   "チルる",
+   "ゴロゴロする",
+   "のんびり過ごす"
+  ],
+  "note": "Originally Kansai slang, this widely accepted term captures a slow, cozy, and thoroughly lazy atmosphere."
+ },
+ "kip": {
+  "equivalent": "ひと眠り",
+  "literal": "hitonemuri (a nap)",
+  "synonyms": [
+   "仮眠",
+   "昼寝",
+   "ウトウト"
+  ],
+  "note": "Refers to taking a quick, short sleep during the day."
+ },
+ "knackered": {
+  "equivalent": "ヘトヘト",
+  "literal": "hetoheto (completely exhausted / drained)",
+  "synonyms": [
+   "くたくた",
+   "バテバテ",
+   "虫の息",
+   "限界"
+  ],
+  "note": "Mimetic words like 'ヘトヘト' and 'くたくた' are the default casual ways to express being drained of all energy."
+ },
+ "knees-up": {
+  "equivalent": "飲み会",
+  "literal": "nomikai (drinking gathering)",
+  "synonyms": [
+   "宴会",
+   "コンパ",
+   "パーティー"
+  ],
+  "note": "Refers to a lively social gathering featuring food and drinks."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "大成功を収める",
+  "literal": "daiseikou o osameru (to reap great success)",
+  "synonyms": [
+   "大ヒットする",
+   "バチッと決める",
+   "かます",
+   "大ウケする"
+  ],
+  "note": "Slang like 'バチッと決める' or '大ヒット' reflects the triumphant feeling of nailing an endeavor."
+ },
+ "knock-off": {
+  "equivalent": "お開きにする",
+  "literal": "ohiraki ni suru (to conclude/wrap up a gathering)",
+  "synonyms": [
+   "切り上げる",
+   "店じまいする",
+   "上がる"
+  ],
+  "note": "In a workplace context, casual verbs like 'agaru' or 'kiriageru' mean clocking off and packing it in for the day."
+ },
+ "kudos": {
+  "equivalent": "お見事",
+  "literal": "omigoto (splendid / admirable)",
+  "synonyms": [
+   "あっぱれ",
+   "ナイス",
+   "さすが",
+   "拍手"
+  ],
+  "note": "Used informally among peers to offer swift, casual praise for a job well done."
+ },
+ "lame": {
+  "equivalent": "ダサい",
+  "literal": "dasai (uncool / tacky)",
+  "synonyms": [
+   "しょぼい",
+   "イマイチ",
+   "イケてない",
+   "萎える"
+  ],
+  "note": "The quintessential Japanese slang word for anything unstylish, disappointing, or deeply unimpressive."
+ },
+ "leg-it": {
+  "equivalent": "ダッシュする",
+  "literal": "dasshu suru (to do a dash)",
+  "synonyms": [
+   "猛ダッシュする",
+   "ずらかる",
+   "全力疾走する",
+   "ドロンする"
+  ],
+  "note": "Commonly used among friends when rushing to catch a train or making a fast getaway from an awkward situation."
+ },
+ "legit": {
+  "equivalent": "ガチ",
+  "literal": "gachi (short for 'gachinko', genuine/serious)",
+  "synonyms": [
+   "本物",
+   "マジ",
+   "本格派",
+   "リアル"
+  ],
+  "note": "An ubiquitous youth slang term meaning genuine, authentic, or seriously impressive."
+ },
+ "let-him-cook": {
+  "equivalent": "一旦見守ろう",
+  "literal": "ittan mimamorou (let's watch over it for a moment)",
+  "synonyms": [
+   "好きにやらせてみて",
+   "ちょっと待って",
+   "見極めよう"
+  ],
+  "note": "Japanese net culture often expresses this via phrases asking others not to interrupt someone on a roll."
+ },
+ "lit": {
+  "equivalent": "激アツ",
+  "literal": "gekiatsu (super hot / burning hot)",
+  "synonyms": [
+   "アツい",
+   "ブチ上がり",
+   "治安悪い",
+   "バチバチに盛り上がってる"
+  ],
+  "note": "Pachinko slang that became widespread youth slang to describe events, atmospheres, or parties that are at peak energy and excitement."
+ },
+ "loaded": {
+  "equivalent": "金持ち",
+  "literal": "kanemochi (money holder)",
+  "synonyms": [
+   "セレブ",
+   "富豪",
+   "裕福",
+   "ガチの大富豪"
+  ],
+  "note": "Casual speakers often use 'セレブ' (celeb) loosely to describe someone who clearly has serious cash."
+ },
+ "loo": {
+  "equivalent": "トイレ",
+  "literal": "toire (toilet)",
+  "synonyms": [
+   "お手洗い",
+   "便所"
+  ],
+  "note": "'トイレ' is the universal informal standard, while 'お手洗い' is polite and '便所' is quite rough."
+ },
+ "lost-the-plot": {
+  "equivalent": "頭おかしくなった",
+  "literal": "atama okashiku natta (head went strange)",
+  "synonyms": [
+   "血迷った",
+   "壊れた",
+   "正気を失った"
+  ],
+  "note": "Said when someone starts acting irrationally or completely loses it."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "朝飯前",
+  "literal": "asameshimae (before breakfast)",
+  "synonyms": [
+   "お茶の子さいさい",
+   "イージーモード",
+   "楽勝な案件"
+  ],
+  "note": "Refers to a breeze of a task, though in business contexts loanwords like 'クイックウィン' are also used."
+ },
+ "low-key": {
+  "equivalent": "地味に",
+  "literal": "jimi ni (plainly / discreetly)",
+  "synonyms": [
+   "密かに",
+   "何気に",
+   "ぶっちゃけ"
+  ],
+  "note": "Used as an adverb to describe mild, understated, or secretly held feelings just like low-key."
+ },
+ "lush": {
+  "equivalent": "最高",
+  "literal": "saikou (the highest / best)",
+  "synonyms": [
+   "神",
+   "たまらん",
+   "ええ感じ",
+   "極上"
+  ],
+  "note": "Extremely versatile in daily conversation to describe anything from delicious food to gorgeous weather or attractive people."
+ },
+ "maccas": {
+  "equivalent": "マック",
+  "literal": "makku (Mac)",
+  "synonyms": [
+   "マクド",
+   "マクダーナル",
+   "ナルド"
+  ],
+  "note": "In eastern Japan it is called 'Makku', whereas people in the Kansai region staunchly insist on calling it 'Makudo'."
+ },
+ "main-character": {
+  "equivalent": "主人公補正",
+  "literal": "shujinkō hosei (protagonist plot armor/buff)",
+  "synonyms": [
+   "主人公感",
+   "主役気取り",
+   "無敵モード"
+  ],
+  "note": "Rooted in anime culture, it captures both cinematic confidence and the slightly exaggerated self-importance of acting like a lead role."
+ },
+ "mardy": {
+  "equivalent": "拗ねる",
+  "literal": "suneru (to sulk or pout)",
+  "synonyms": [
+   "ふてくされる",
+   "むくれる",
+   "いじける",
+   "ごねる"
+  ],
+  "note": "Commonly used for childish pouting or passive-aggressive sulking when someone doesn't get their way."
+ },
+ "mate": {
+  "equivalent": "ダチ",
+  "literal": "dachi (short for tomodachi, friend)",
+  "synonyms": [
+   "ツレ",
+   "仲間",
+   "お前",
+   "相棒"
+  ],
+  "note": "Japanese rarely uses direct vocatives like 'mate' with strangers, but 'ダチ' or 'ツレ' captures the casual, down-to-earth peer relationship."
+ },
+ "mates-rates": {
+  "equivalent": "友達価格",
+  "literal": "tomodachi kakaku (friends' price)",
+  "synonyms": [
+   "ダチ割",
+   "知り合い価格",
+   "身内価格"
+  ],
+  "note": "'ダチ割' is a punchy casual abbreviation for friendship discounts, frequently heard in casual commerce."
+ },
+ "mid": {
+  "equivalent": "微妙",
+  "literal": "bimyō (subtle / underwhelming / middling)",
+  "synonyms": [
+   "ビミョい",
+   "パッとしない",
+   "普通以下"
+  ],
+  "note": "Extremely frequent everyday slang used politely or bluntly to say something fell short of the hype."
+ },
+ "miffed": {
+  "equivalent": "モヤモヤする",
+  "literal": "moyamoya suru (to feel hazy / dissatisfied)",
+  "synonyms": [
+   "地味にイラつく",
+   "ムッとする",
+   "カチンとくる",
+   "モヤる"
+  ],
+  "note": "Perfect for that subtle, lingering annoyance over a minor slight or awkward situation."
+ },
+ "mint": {
+  "equivalent": "イケてる",
+  "literal": "iketeru (looking cool / going well)",
+  "synonyms": [
+   "ヤバい",
+   "バリいい",
+   "激アツ",
+   "かっけえ"
+  ],
+  "note": "Casual and stylish slang used to praise anything cool, desirable, or exceptionally well done."
+ },
+ "minted": {
+  "equivalent": "金持ち",
+  "literal": "kanemochi (holding money / rich person)",
+  "synonyms": [
+   "セレブ",
+   "富豪",
+   "成金",
+   "資産家"
+  ],
+  "note": "While '金持ち' (or casual variants like 'かねもち') is standard, in youth slang words like 'セレブ' (celeb) or jokingly calling someone '富豪' (tycoon) capture the punchy, exaggerated vibe of being 'minted'."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "後出しジャンケン",
+  "literal": "atodashi janken (throwing rock-paper-scissors late)",
+  "synonyms": [
+   "結果論者",
+   "後から言う人",
+   "岡目八目"
+  ],
+  "note": "Evokes the image of playing your hand in rock-paper-scissors after seeing the other person's move to criticize unfairly in hindsight."
+ },
+ "mooch": {
+  "equivalent": "たかる",
+  "literal": "takaru (to swarm around / to scrounge off someone)",
+  "synonyms": [
+   "おごらせる",
+   "すねかじり",
+   "たかり屋",
+   "せびる"
+  ],
+  "note": "Often used among friends to tease someone who constantly freeloads or asks for free food."
+ },
+ "moreish": {
+  "equivalent": "やみつき",
+  "literal": "yamitsuki (addictive habit / hooked)",
+  "synonyms": [
+   "手が止まらない",
+   "無限にいける",
+   "クセになる",
+   "後を引く"
+  ],
+  "note": "Widely used in food marketing and casual chats for savory snacks or sweets you cannot stop eating."
+ },
+ "mozzie": {
+  "equivalent": "蚊",
+  "literal": "ka (mosquito)",
+  "synonyms": [
+   "カッパ",
+   "ヤブカ",
+   "ボウフラ"
+  ],
+  "note": "Japanese doesn't have a widespread diminutive for mosquitoes, but the sharp monosyllabic 'ka' is uttered with equal annoyance."
+ },
+ "mug": {
+  "equivalent": "カモ",
+  "literal": "kamo (duck / easy target)",
+  "synonyms": [
+   "チョロい奴",
+   "お人好し",
+   "いいカモ",
+   "カモられ役"
+  ],
+  "note": "Originates from a duck being easy hunting prey, perfectly matching the British idea of someone easily conned or taken for a ride."
+ },
+ "my-bad": {
+  "equivalent": "悪りぃ",
+  "literal": "warii (my bad / oops)",
+  "synonyms": [
+   "すまん",
+   "ごめん",
+   "失礼"
+  ],
+  "note": "A very casual, brief acknowledgment of a minor personal mistake."
+ },
+ "my-two-cents": {
+  "equivalent": "個人的な意見だけど",
+  "literal": "kojin-tekina iken dakedo ('just my personal opinion, but')",
+  "synonyms": [
+   "私見だけど",
+   "あくまで私見ですが",
+   "個人的には",
+   "一応言っておくと"
+  ],
+  "note": "Commonly used in casual chats and online discussions to soften an opinion and avoid sounding overly assertive."
+ },
+ "naff": {
+  "equivalent": "ダサい",
+  "literal": "dasai (unfashionable/uncool)",
+  "synonyms": [
+   "イモい",
+   "野暮ったい",
+   "安っぽい",
+   "微妙"
+  ],
+  "note": "Widely used by all age groups to describe clothes, designs, or behavior that completely lack coolness or aesthetic taste."
+ },
+ "nerd-out": {
+  "equivalent": "オタク語りする",
+  "literal": "otaku-gatari suru (to do otaku-style rambling talk)",
+  "synonyms": [
+   "熱く語る",
+   "早口になる",
+   "語彙力が崩壊する",
+   "推し語りする"
+  ],
+  "note": "Describes getting animated and diving deep into one's specialized fandom or niche interest with zero restraint."
+ },
+ "nick": {
+  "equivalent": "パクる",
+  "literal": "pakuru (to snatch / steal / arrest)",
+  "synonyms": [
+   "くすねる",
+   "ネコババする",
+   "かっぱらう",
+   "持ち去る"
+  ],
+  "note": "Remarkably parallels 'nick' by slangily meaning both to pilfer petty items and to get busted by the police."
+ },
+ "nitty-gritty": {
+  "equivalent": "核心",
+  "literal": "kakushin (core / heart of the matter)",
+  "synonyms": [
+   "本質",
+   "肝心なところ",
+   "泥臭い部分",
+   "要点"
+  ],
+  "note": "Colloquially, 'kanjin na tokoro' or 'kakushin' captures the essential, granular practical details of a project."
+ },
+ "no-biggie": {
+  "equivalent": "全然平気",
+  "literal": "zenzen heiki (totally fine / unaffected)",
+  "synonyms": [
+   "大したことない",
+   "気にすんな",
+   "問題なし",
+   "ノープロブレム"
+  ],
+  "note": "A reassuring response to apologies or minor trouble, making light of any perceived inconvenience."
+ },
+ "no-cap": {
+  "equivalent": "マジで",
+  "literal": "maji de (seriously / for real)",
+  "synonyms": [
+   "ガチで",
+   "盛ってない",
+   "嘘抜きで"
+  ],
+  "note": "'マジで' and 'ガチで' remain the quintessential youth expressions to affirm absolute truth or lack of exaggeration."
+ },
+ "no-dramas": {
+  "equivalent": "全然平気",
+  "literal": "zenzen heiki (totally fine)",
+  "synonyms": [
+   "ノープロブレム",
+   "問題ないよ",
+   "気にしないで"
+  ],
+  "note": "Casually dismisses apologies or thanks, reassuring the listener that there is zero trouble."
+ },
+ "no-worries": {
+  "equivalent": "全然大丈夫",
+  "literal": "zenzen daijōbu (totally fine)",
+  "synonyms": [
+   "気にしないで",
+   "平気平気",
+   "どうってことない"
+  ],
+  "note": "A friendly, ultra-common way to decline an apology or brush off gratitude effortlessly."
+ },
+ "nosh": {
+  "equivalent": "メシ",
+  "literal": "meshi (cooked rice / meal)",
+  "synonyms": [
+   "エサ",
+   "めし処",
+   "腹ごしらえ",
+   "ごはん"
+  ],
+  "note": "A blunt, casual, everyday term for hearty food or chow, commonly used among friends."
+ },
+ "npc": {
+  "equivalent": "モブ",
+  "literal": "mobu (mob character / background character)",
+  "synonyms": [
+   "量産型",
+   "モブキャラ",
+   "エキストラ",
+   "有象無象"
+  ],
+  "note": "Derives from anime and video game terminology referring to faceless crowd characters with no personal identity or main-character presence."
+ },
+ "on-the-fence": {
+  "equivalent": "決めかねてる",
+  "literal": "kimekaneteru ('struggling to decide')",
+  "synonyms": [
+   "迷ってる",
+   "どっちつかず",
+   "決めきれない",
+   "保留中"
+  ],
+  "note": "Used when weighing two options equally and reluctant to commit to either."
+ },
+ "out-of-left-field": {
+  "equivalent": "斜め上",
+  "literal": "naname ue (diagonally upward / completely unforeseen trajectory)",
+  "synonyms": [
+   "青天の霹靂",
+   "予想外",
+   "突拍子もない",
+   "藪から棒"
+  ],
+  "note": "Originally net slang, '斜め上' conveys an outcome or statement that came from an eccentric, entirely unexpected angle."
+ },
+ "out-of-whack": {
+  "equivalent": "狂っている",
+  "literal": "kurutte iru (out of order / malfunctioning)",
+  "synonyms": [
+   "調子が悪い",
+   "ズレている",
+   "おかしくなっている",
+   "ガタが来ている"
+  ],
+  "note": "Refers easily to machinery, internal schedules, or body clocks that are not running smoothly."
+ },
+ "over-the-moon": {
+  "equivalent": "有頂天",
+  "literal": "uchōten (highest heaven / ecstasy)",
+  "synonyms": [
+   "天にも昇る気持ち",
+   "テンション爆上がり",
+   "歓喜乱舞",
+   "ウハウハ"
+  ],
+  "note": "Conveys uncontainable joy and wild excitement, with 'テンション爆上がり' being popular youth slang."
+ },
+ "pants": {
+  "equivalent": "ビミョー",
+  "literal": "bimyou (delicate / iffy / lackluster)",
+  "synonyms": [
+   "クソゲー",
+   "しょぼい",
+   "イマイチ",
+   "ショボい"
+  ],
+  "note": "Conveys a sense of mild, disappointing let-down rather than outright offense."
+ },
+ "parky": {
+  "equivalent": "肌寒い",
+  "literal": "hadasamui (chilly to the skin)",
+  "synonyms": [
+   "底冷えする",
+   "ヒンヤリする",
+   "さみー",
+   "冷え込む"
+  ],
+  "note": "Evokes a sharp, nippy chill in the air, especially in late autumn or early spring."
+ },
+ "peak": {
+  "equivalent": "ついてない",
+  "literal": "tsuitenai (having no luck)",
+  "synonyms": [
+   "最悪",
+   "ついてなさすぎ",
+   "オワタ",
+   "運の尽き"
+  ],
+  "note": "Used as an empathetic sigh when encountering bad luck or an embarrassing, miserable situation."
+ },
+ "peckish": {
+  "equivalent": "小腹が空いた",
+  "literal": "kobara ga suita (small belly has emptied)",
+  "synonyms": [
+   "小腹が減った",
+   "口寂しい",
+   "ちょっとお腹空いた",
+   "腹八分目"
+  ],
+  "note": "Commonly used in everyday conversation and snack commercials to describe wanting a light bite rather than a full meal."
+ },
+ "peeps": {
+  "equivalent": "イツメン",
+  "literal": "itsumen (short for 'itsu mo no menbā', the usual crew)",
+  "synonyms": [
+   "仲間",
+   "連中",
+   "ダチ",
+   "メンツ"
+  ],
+  "note": "Youth slang for your usual circle of close friends or hang-out buddies."
+ },
+ "peng": {
+  "equivalent": "イケてる",
+  "literal": "iketeru (looking good / cool)",
+  "synonyms": [
+   "激ウマ",
+   "眼福",
+   "超タイプ",
+   "ビジュがいい"
+  ],
+  "note": "Covers both extreme physical attractiveness ('ビジュがいい') and delicious food ('激ウマ') depending on context."
+ },
+ "periodt": {
+  "equivalent": "これに尽きる",
+  "literal": "kore ni tsukiru ('it all comes down to this')",
+  "synonyms": [
+   "異論は認めない",
+   "以上",
+   "これな",
+   "結論"
+  ],
+  "note": "The internet phrase 'iron wa mitomenai' (no objections allowed) perfectly mimics the definitive, debate-ending slam of 'periodt'."
+ },
+ "pig-out": {
+  "equivalent": "ドカ食いする",
+  "literal": "dokagui suru (to binge eat)",
+  "synonyms": [
+   "爆食いする",
+   "大食いする",
+   "たらふく食べる",
+   "がっつく"
+  ],
+  "note": "Evokes eating an excessive, uninhibited amount of food, often used self-deprecatingly by young people."
+ },
+ "play-hooky": {
+  "equivalent": "サボる",
+  "literal": "saboru (to commit sabotage / skip out)",
+  "synonyms": [
+   "バックれる",
+   "ズル休みする",
+   "エスケープする",
+   "授業をトブ"
+  ],
+  "note": "Formed in the early 20th century from the French word 'sabotage', it is the standard colloquial term for skipping work or school."
+ },
+ "plonker": {
+  "equivalent": "アホ",
+  "literal": "aho (fool / silly person)",
+  "synonyms": [
+   "おバカ",
+   "ドジ",
+   "天然",
+   "マヌケ"
+  ],
+  "note": "Particularly in Kansai dialects, 'アホ' functions as an affectionate, teasing rebuke toward a harmlessly foolish friend."
+ },
+ "proper": {
+  "equivalent": "ガチで",
+  "literal": "gachi de (in earnest / truly)",
+  "synonyms": [
+   "マジで",
+   "筋金入り",
+   "本気で",
+   "本格的な"
+  ],
+  "note": "Used as an intensifier meaning 'seriously' or 'genuinely authentic', matching northern British usage."
+ },
+ "pukka": {
+  "equivalent": "本物",
+  "literal": "honmono (the genuine article)",
+  "synonyms": [
+   "バッチリ",
+   "ガチモン",
+   "ピカイチ",
+   "間違いなし"
+  ],
+  "note": "Denotes solid authenticity, undeniable reliability, and top-notch craftsmanship."
+ },
+ "pumped": {
+  "equivalent": "テンション上がる",
+  "literal": "tenshon agaru (tension rises, meaning excitement rises)",
+  "synonyms": [
+   "アガる",
+   "胸熱",
+   "気合が入る",
+   "ワクワクする"
+  ],
+  "note": "In Japanese wasei-eigo, 'tension' indicates energy and excitement rather than stress or strain."
+ },
+ "quid": {
+  "equivalent": "ポンド",
+  "literal": "pondo (pound)",
+  "synonyms": [
+   "ペニー",
+   "コイン",
+   "小銭"
+  ],
+  "note": "Japanese uses direct currency units, but in casual contexts money amounts are simply stated bluntly without slang units."
+ },
+ "quids-in": {
+  "equivalent": "丸儲け",
+  "literal": "marumouke (all profit / clean sweep)",
+  "synonyms": [
+   "黒字確定",
+   "儲けもの",
+   "ウハウハ",
+   "ボロ儲け"
+  ],
+  "note": "Conveys the joyful surprise of ending up comfortably in profit or coming out well ahead."
+ },
+ "rack-off": {
+  "equivalent": "あっち行け",
+  "literal": "acchi ike (go over there)",
+  "synonyms": [
+   "失せろ",
+   "邪魔すんな",
+   "どっか行け",
+   "ほっといて"
+  ],
+  "note": "A blunt, colloquial brush-off telling someone to beat it or leave you alone."
+ },
+ "rain-check": {
+  "equivalent": "また今度",
+  "literal": "mata kondo (another time)",
+  "synonyms": [
+   "リスケ",
+   "次の機会に",
+   "仕切り直し"
+  ],
+  "note": "'リスケ' (short for reschedule) is popular in professional and casual settings, while 'また今度' is the polite standard."
+ },
+ "rank": {
+  "equivalent": "キモい",
+  "literal": "kimoi (gross)",
+  "synonyms": [
+   "くさい",
+   "気持ち悪い",
+   "オエッ"
+  ],
+  "note": "Casual Japanese for something disgusting or foul-smelling."
+ },
+ "rapt": {
+  "equivalent": "テンション爆上がり",
+  "literal": "tenshon baku-agari (tension exploding upward)",
+  "synonyms": [
+   "超うれしい",
+   "最高",
+   "ブチ上がり",
+   "歓喜"
+  ],
+  "note": "A youthful, enthusiastic slang term indicating excitement and unbridled joy."
+ },
+ "ratio": {
+  "equivalent": "引用でフルボッコ",
+  "literal": "in'yō de furubokko (completely beat down in the quote reposts)",
+  "synonyms": [
+   "リプ欄大荒れ",
+   "袋叩き",
+   "炎上",
+   "返信欄でボコボコ"
+  ],
+  "note": "Since Japanese internet culture rarely uses 'ratio' directly, getting heavily dragged via quote reposts and contentious replies conveys this exact dynamic."
+ },
+ "receipts": {
+  "equivalent": "証拠スクショ",
+  "literal": "shōko sukushō (evidence screenshot)",
+  "synonyms": [
+   "魚拓",
+   "ログ",
+   "確証",
+   "裏取り"
+  ],
+  "note": "Points specifically to the screenshots, archives, or saved chat logs brought forth on Japanese social media to expose wrongdoing."
+ },
+ "reckon": {
+  "equivalent": "〜と思う",
+  "literal": "~ to omou (I think that ~)",
+  "synonyms": [
+   "〜っぽい",
+   "気がする",
+   "じゃね？"
+  ],
+  "note": "Casual sentence endings like '〜な気がする' or '〜じゃね？' convey the conversational estimation of 'reckon'."
+ },
+ "red-flag": {
+  "equivalent": "地雷",
+  "literal": "jirai ('landmine')",
+  "synonyms": [
+   "要注意人物",
+   "危険信号",
+   "ヤバい兆候",
+   "地雷臭"
+  ],
+  "note": "Originally referring to hidden landmines, 'jirai' widely denotes warning signs or toxic traits in romance and interpersonal relationships."
+ },
+ "rellie": {
+  "equivalent": "親戚",
+  "literal": "shinseki (relatives)",
+  "synonyms": [
+   "身内",
+   "親族",
+   "身内の者"
+  ],
+  "note": "'Miuchi' is especially colloquial and warmly groups immediate family and extended relatives together."
+ },
+ "rent-free": {
+  "equivalent": "頭から離れない",
+  "literal": "atama kara hanarenai (won't leave my head)",
+  "synonyms": [
+   "脳内再生",
+   "無限ループ",
+   "こびりつく"
+  ],
+  "note": "Frequently applied to catchy jingles, internet memes, or lingering comments that loop involuntarily."
+ },
+ "ride-or-die": {
+  "equivalent": "ズッ友",
+  "literal": "zuttomo (contraction of 'friends forever')",
+  "synonyms": [
+   "マブダチ",
+   "心友",
+   "生死を共にする仲間"
+  ],
+  "note": "'ズッ友' originates in youth culture, while 'マブダチ' carries a punchy retro vibe for an unshakeable bond."
+ },
+ "rip-off": {
+  "equivalent": "ぼったくり",
+  "literal": "bottakuri (extortionate overcharging)",
+  "synonyms": [
+   "ボリすぎ",
+   "パクリ",
+   "高すぎる",
+   "詐欺まがい"
+  ],
+  "note": "Commonly applied to overpriced bars or services, as well as outrageously expensive low-quality products."
+ },
+ "ripper": {
+  "equivalent": "最高",
+  "literal": "saikō (the best)",
+  "synonyms": [
+   "ヤバい",
+   "神",
+   "すげえ",
+   "めちゃいい"
+  ],
+  "note": "Exclaiming 'Saikō!' matches the spontaneous celebratory punch of shouting 'Ripper!'."
+ },
+ "rizz": {
+  "equivalent": "モテ力",
+  "literal": "mote-ryoku ('allure / popularity power')",
+  "synonyms": [
+   "コミュ力",
+   "口説きスキル",
+   "モテ仕草",
+   "たらし力"
+  ],
+  "note": "Combines natural charm, conversational finesse, and magnetic flirting appeal."
+ },
+ "rug-rat": {
+  "equivalent": "ちびっ子",
+  "literal": "chibikko (little kid)",
+  "synonyms": [
+   "悪ガキ",
+   "チビ",
+   "小僧",
+   "わらし"
+  ],
+  "note": "An affectionate, slightly cheeky term used to refer to toddlers or energetic little kids."
+ },
+ "salty": {
+  "equivalent": "ピキる",
+  "literal": "pikiru (to snap or twitch with irritation)",
+  "synonyms": [
+   "不貞腐れる",
+   "拗ねる",
+   "ムキになる",
+   "イラつく"
+  ],
+  "note": "Originally popular in gaming and internet communities, 'pikiru' captures the sudden, visible irritation of someone getting tilted or acting petty over a minor loss or tease."
+ },
+ "sanger": {
+  "equivalent": "サンド",
+  "literal": "sando (clipped from sandoitchi)",
+  "synonyms": [
+   "サンドイッチ",
+   "ホットサンド",
+   "カツサンド"
+  ],
+  "note": "A ubiquitous casual truncation of 'sandwich' used in menus, cafes, and daily banter."
+ },
+ "scran": {
+  "equivalent": "めし",
+  "literal": "meshi (cooked rice / meal)",
+  "synonyms": [
+   "エサ",
+   "ガッツリ飯",
+   "メシ"
+  ],
+  "note": "Casual and down-to-earth term for everyday food, commonly used among friends or peers."
+ },
+ "screw-up": {
+  "equivalent": "やらかす",
+  "literal": "yarakasu (to mess up / commit a blunder)",
+  "synonyms": [
+   "ミスる",
+   "ポカする",
+   "しくじる",
+   "ドジを踏む"
+  ],
+  "note": "A very common modern colloquial verb used when someone commits an embarrassing or careless error."
+ },
+ "sending-me": {
+  "equivalent": "ツボる",
+  "literal": "tsuboru ('to hit one's funny bone')",
+  "synonyms": [
+   "腹筋崩壊",
+   "草生える",
+   "しんどい",
+   "爆笑"
+  ],
+  "note": "Derives from hitting an acupuncture point (tsubo) and is used when something is uncontrollably hilarious."
+ },
+ "servo": {
+  "equivalent": "ガソスタ",
+  "literal": "gasosuta (clipped from gasorin sutando)",
+  "synonyms": [
+   "スタンド",
+   "給油所",
+   "エネオス"
+  ],
+  "note": "A classic Japanese portmanteau blending 'gasoline' and 'stand' used universally in conversation."
+ },
+ "shady": {
+  "equivalent": "怪しい",
+  "literal": "ayashii (suspicious / dubious)",
+  "synonyms": [
+   "うさんくさい",
+   "キナ臭い",
+   "グレーな",
+   "胡散臭い"
+  ],
+  "note": "'Usankusai' specifically carries the nuance of smelling fishy or being untrustworthy."
+ },
+ "shambles": {
+  "equivalent": "カオス",
+  "literal": "kaosu (chaos)",
+  "synonyms": [
+   "ぐちゃぐちゃ",
+   "めちゃくちゃ",
+   "崩壊状態"
+  ],
+  "note": "Widely borrowed from English 'chaos' and used casually to describe an utter mess or disarray."
+ },
+ "shattered": {
+  "equivalent": "へとへと",
+  "literal": "hetoheto (completely exhausted)",
+  "synonyms": [
+   "くたくた",
+   "バテバテ",
+   "虫の息"
+  ],
+  "note": "Expresses physical depletion after intense work, exercise, or a draining day."
+ },
+ "shell-be-right": {
+  "equivalent": "なんとかなる",
+  "literal": "nantoka naru (it will somehow work out)",
+  "synonyms": [
+   "大丈夫っしょ",
+   "案ずるより産むが易し",
+   "ケンチャナ"
+  ],
+  "note": "The quintessential optimistic shrug off adversity, widely spoken to ease someone's anxiety."
+ },
+ "shook": {
+  "equivalent": "情緒狂う",
+  "literal": "jōcho kuru-u (emotions going haywire / losing sanity)",
+  "synonyms": [
+   "無理しんどい",
+   "腰抜けた",
+   "脳が追いつかない",
+   "鳥肌立った"
+  ],
+  "note": "Youth and fandom slang describing the state of being so overwhelmed, rattled, or astonished that one can barely process what just happened."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "駄弁る",
+  "literal": "daberu (to chatter idly)",
+  "synonyms": [
+   "油を売る",
+   "雑談する",
+   "世間話をする",
+   "くだを巻く"
+  ],
+  "note": "Refers to killing time by engaging in carefree, inconsequential chit-chat with friends."
+ },
+ "shout": {
+  "equivalent": "奢る",
+  "literal": "ogoru (to treat)",
+  "synonyms": [
+   "ごちそうする",
+   "おごり",
+   "持つ",
+   "ごちる"
+  ],
+  "note": "Commonly heard in social drinking settings, where announcing '俺の奢り' mirrors 'my shout'."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "大ショック",
+  "literal": "dai-shokku (huge shock)",
+  "synonyms": [
+   "ガッカリ",
+   "意気消沈",
+   "目の前が真っ暗",
+   "打ちひしがれる"
+  ],
+  "note": "Often expressed colloquially as being totally devastated ('凹む' or '大ショック') after a bitter loss or missed chance."
+ },
+ "side-quest": {
+  "equivalent": "寄り道",
+  "literal": "yorimichi (detour / dropping by along the way)",
+  "synonyms": [
+   "脱線",
+   "サブイベ回収",
+   "寄り道クエスト",
+   "横道にそれる"
+  ],
+  "note": "While 'yorimichi' is the standard everyday word for playful diversions, modern youth frequently sprinkle in the RPG gamer phrase 'sub-event'."
+ },
+ "situationship": {
+  "equivalent": "友達以上恋人未満",
+  "literal": "tomodachi ijō koibito miman (more than friends, less than lovers)",
+  "synonyms": [
+   "キープ",
+   "都合のいい関係",
+   "セフレ以上恋人未満",
+   "曖昧な関係"
+  ],
+  "note": "A classic everyday idiom that accurately covers an undefined, emotionally or physically intimate relationship without romantic commitment."
+ },
+ "sketchy": {
+  "equivalent": "怪しい",
+  "literal": "ayashii (suspicious / questionable)",
+  "synonyms": [
+   "うさんくさい",
+   "きな臭い",
+   "アヤシイ",
+   "胡散臭い"
+  ],
+  "note": "'うさんくさい' and '怪しい' are the quintessential terms for people, offers, or places that set off warning bells."
+ },
+ "skint": {
+  "equivalent": "金欠",
+  "literal": "kinketsu (money shortage / financial anemia)",
+  "synonyms": [
+   "すっからかん",
+   "財布が氷河期",
+   "すっぴん財布",
+   "ピーピー"
+  ],
+  "note": "Widely used by students and workers alike to complain about having an empty wallet right before payday."
+ },
+ "skive": {
+  "equivalent": "サボる",
+  "literal": "saboru (from French 'sabotage')",
+  "synonyms": [
+   "ふける",
+   "ズル休みする",
+   "バックれる",
+   "雲隠れする"
+  ],
+  "note": "Common everyday slang derived from the French word 'sabotage' used universally by students and office workers alike."
+ },
+ "slam-dunk": {
+  "equivalent": "朝飯前",
+  "literal": "asameshimae (done before breakfast / a piece of cake)",
+  "synonyms": [
+   "お手の物",
+   "余裕",
+   "勝ち確",
+   "鉄板"
+  ],
+  "note": "'Kachikaku' (short for certain victory) is popular slang for a guaranteed, effortless win."
+ },
+ "slay": {
+  "equivalent": "優勝",
+  "literal": "yūshō (victory / championship win)",
+  "synonyms": [
+   "大優勝",
+   "神ってる",
+   "無双してる"
+  ],
+  "note": "Young speakers frequently use '優勝' (victory) to praise someone looking phenomenal or delivering an unbeatable moment."
+ },
+ "smoko": {
+  "equivalent": "一服",
+  "literal": "ippuku (one puff / a short tea/smoke break)",
+  "synonyms": [
+   "小休止",
+   "タバコ休憩",
+   "茶の湯",
+   "ブレイク"
+  ],
+  "note": "Directly mirroring smoko's tobacco origins, 'ippuku' literally refers to a smoke or tea break on a job site."
+ },
+ "snag": {
+  "equivalent": "ソーセージ",
+  "literal": "sōsēji (sausage)",
+  "synonyms": [
+   "ウインナー",
+   "フランクフルト",
+   "シャウエッセン"
+  ],
+  "note": "In casual barbecue contexts, Japanese speakers often reach for 'winnā' or specific iconic brand names like 'Schau Essen'."
+ },
+ "snail-mail": {
+  "equivalent": "カタツムリ便",
+  "literal": "katatsumuri-bin ('snail delivery')",
+  "synonyms": [
+   "普通郵便",
+   "紙の手紙",
+   "エアメール"
+  ],
+  "note": "While often translated directly as a humorous calque in tech circles, Japanese speakers more commonly contrast digital messaging by explicitly saying '普通郵便' (regular mail)."
+ },
+ "sods-law": {
+  "equivalent": "マーフィーの法則",
+  "literal": "Māfī no hōsoku (Murphy's law)",
+  "synonyms": [
+   "ついてない",
+   "間の悪さ",
+   "よりによって"
+  ],
+  "note": "Commonly cited in Japan to wryly explain why things go wrong at the worst possible time."
+ },
+ "sorted": {
+  "equivalent": "バッチリ",
+  "literal": "bacchiri (perfectly done / all set)",
+  "synonyms": [
+   "解決",
+   "片付いた",
+   "段取り完了"
+  ],
+  "note": "Conveys smooth resolution and relief when a task or plan is entirely taken care of."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "横槍を入れる",
+  "literal": "yokoyari o ireru (to thrust in a side spear)",
+  "synonyms": [
+   "水を差す",
+   "足元をすくう",
+   "邪魔が入る",
+   "ちゃぶ台返し"
+  ],
+  "note": "A traditional metaphor depicting an unforeseen interruption or interference that derails a plan."
+ },
+ "spill-the-tea": {
+  "equivalent": "ぶっちゃける",
+  "literal": "bucchakeru (to speak candidly / lay bare)",
+  "synonyms": [
+   "暴露する",
+   "ぶっちゃけ話をする",
+   "ネタを投下する",
+   "裏話を明かす"
+  ],
+  "note": "Commonly used among friends to indicate dropping pretenses and dishing out the juicy, unfiltered truth."
+ },
+ "spit-the-dummy": {
+  "equivalent": "逆ギレ",
+  "literal": "gyaku-gire (reverse-snapping)",
+  "synonyms": [
+   "キレる",
+   "駄々をこねる",
+   "ブチギレる",
+   "むくれる"
+  ],
+  "note": "'Dada o koneru' mirrors throwing a childish tantrum, while 'kireru' conveys suddenly snapping over something petty."
+ },
+ "spitballing": {
+  "equivalent": "ブレスト",
+  "literal": "buresuto (brainstorming)",
+  "synonyms": [
+   "壁打ち",
+   "たたき台出し",
+   "アイデア出し",
+   "思いつきで言う"
+  ],
+  "note": "Casual business slang like 'ブレスト' or '壁打ち' (bouncing ideas off someone like a practice wall) fits perfectly for floating rough ideas."
+ },
+ "splash-out": {
+  "equivalent": "奮発する",
+  "literal": "funpatsu suru (to exert oneself / spend generously)",
+  "synonyms": [
+   "大盤振る舞いする",
+   "パーッと使う",
+   "贅沢する"
+  ],
+  "note": "Used when splurging on an expensive treat or treating others to a lavish meal."
+ },
+ "stan": {
+  "equivalent": "推す",
+  "literal": "osu (lit. to push forward, to support/recommend)",
+  "synonyms": [
+   "推し活する",
+   "リアコする",
+   "貢ぐ",
+   "沼る"
+  ],
+  "note": "Originally an idol fandom term, 'osu' is now widely used across Japanese social media to describe warmly supporting any creator, character, or celebrity."
+ },
+ "stoked": {
+  "equivalent": "テンション爆上がり",
+  "literal": "tenshon bakuagari (tension / hype exploding upward)",
+  "synonyms": [
+   "アガる",
+   "激アツ",
+   "最高潮",
+   "ブチ上がり"
+  ],
+  "note": "Expresses that surge of uncontainable excitement and pure hype about a good event or achievement."
+ },
+ "strewth": {
+  "equivalent": "うそでしょ",
+  "literal": "uso desho (you must be lying)",
+  "synonyms": [
+   "マジかよ",
+   "なんてこった",
+   "げっ"
+  ],
+  "note": "Common everyday exclamations of sheer disbelief or dismay in colloquial Japanese."
+ },
+ "strop": {
+  "equivalent": "すねる",
+  "literal": "suneru (to sulk / pout)",
+  "synonyms": [
+   "不機嫌になる",
+   "ふてくされる",
+   "むくれる"
+  ],
+  "note": "Describes acting sullen, moody, or childishly uncooperative after not getting one's way."
+ },
+ "stubby": {
+  "equivalent": "小瓶",
+  "literal": "kobin (small bottle)",
+  "synonyms": [
+   "瓶ビール",
+   "ワンカップ",
+   "ショート缶"
+  ],
+  "note": "In Japanese drinking culture, small 334 ml beer bottles are universally referred to as '小瓶'."
+ },
+ "sunnies": {
+  "equivalent": "グラサン",
+  "literal": "gurasan (short for sungurasu)",
+  "synonyms": [
+   "サングラス",
+   "色メガネ",
+   "シェード"
+  ],
+  "note": "Formed by flipping and clipping 'sangurasu', 'gurasan' is the classic casual street term for sunglasses."
+ },
+ "sus": {
+  "equivalent": "怪しい",
+  "literal": "ayashii (suspicious / doubtful)",
+  "synonyms": [
+   "うさんくさい",
+   "クロっぽい",
+   "キナ臭い",
+   "怪しさ満点"
+  ],
+  "note": "In casual talk and internet culture, saying someone or something is 'ayashii' perfectly matches the vibe of calling them sus."
+ },
+ "swamped": {
+  "equivalent": "手一杯",
+  "literal": "teippai (hands full)",
+  "synonyms": [
+   "キャパオーバー",
+   "忙殺されている",
+   "パンク寸前",
+   "てんてこ舞い"
+  ],
+  "note": "Often used in workplace contexts to politely but firmly express having zero remaining capacity."
+ },
+ "sweet": {
+  "equivalent": "最高",
+  "literal": "saikō ('highest/best')",
+  "synonyms": [
+   "いいね",
+   "神",
+   "やったね",
+   "激アツ"
+  ],
+  "note": "Extremely versatile and casual, used by all ages to react enthusiastically to good news or great situations."
+ },
+ "swot": {
+  "equivalent": "ガリ勉",
+  "literal": "gariben (study grind)",
+  "synonyms": [
+   "勉強の虫",
+   "秀才気取り",
+   "猛勉強する"
+  ],
+  "note": "Often carries a mild, teasing nuance toward someone who does little else besides hit the books."
+ },
+ "ta": {
+  "equivalent": "どうも",
+  "literal": "dōmo (thanks / hello)",
+  "synonyms": [
+   "サンキュー",
+   "あざす",
+   "ども"
+  ],
+  "note": "An effortless, everyday casual acknowledgment used among friends or service encounters."
+ },
+ "take-a-hike": {
+  "equivalent": "あっち行け",
+  "literal": "acchi ike (go over there)",
+  "synonyms": [
+   "消えろ",
+   "失せろ",
+   "邪魔するな",
+   "どっか行け"
+  ],
+  "note": "A blunt, dismissive command telling someone to scram or leave you alone."
+ },
+ "take-the-biscuit": {
+  "equivalent": "開いた口が塞がらない",
+  "literal": "aita kuchi ga fusagaranai (one's open mouth won't shut)",
+  "synonyms": [
+   "呆れてものも言えない",
+   "図々しさの極み",
+   "いい面の皮",
+   "度が過ぎる"
+  ],
+  "note": "Conveys utter bewilderment and exasperation at behaviour that goes beyond acceptable limits."
+ },
+ "take-the-l": {
+  "equivalent": "負けを認める",
+  "literal": "make o mitomeru ('admit defeat')",
+  "synonyms": [
+   "白旗を上げる",
+   "黒星",
+   "オワタ",
+   "爆死"
+  ],
+  "note": "In gaming and social media circles, internet slang like 'owata' (it's over for me) often accompanies accepting a complete loss."
+ },
+ "taking-the-mick": {
+  "equivalent": "いじる",
+  "literal": "ijiru (to tease / play around with someone)",
+  "synonyms": [
+   "茶化す",
+   "からかう",
+   "小馬鹿にする",
+   "ナメてる"
+  ],
+  "note": "Ranges from affectionate social banter among peers to borderline disrespectful mocking depending on tone."
+ },
+ "telly": {
+  "equivalent": "テレビ",
+  "literal": "terebi (television)",
+  "synonyms": [
+   "ブラウン管",
+   "受像機",
+   "番組"
+  ],
+  "note": "The universal everyday abbreviation of television in Japanese."
+ },
+ "tenner": {
+  "equivalent": "一万円札",
+  "literal": "ichiman'en-satsu (10,000-yen banknote)",
+  "synonyms": [
+   "万札",
+   "諭吉",
+   "栄一"
+  ],
+  "note": "The primary high-denomination bill in Japan, often affectionately nicknamed after the historical figure printed on it."
+ },
+ "the-bomb": {
+  "equivalent": "神",
+  "literal": "kami ('god')",
+  "synonyms": [
+   "ヤバい",
+   "最高",
+   "優勝",
+   "鬼リピ確定"
+  ],
+  "note": "Used as a casual slang adjective or noun prefix by younger generations to describe food, content, or experiences that are phenomenal."
+ },
+ "the-full-monty": {
+  "equivalent": "フルコース",
+  "literal": "furu kōsu (full course)",
+  "synonyms": [
+   "全部盛り",
+   "フル装備",
+   "てんこ盛り",
+   "コンプリート"
+  ],
+  "note": "'全部盛り' is the quintessential colloquial term, especially applied to food orders and all-inclusive packages."
+ },
+ "the-ick": {
+  "equivalent": "蛙化現象",
+  "literal": "kaeru-ka genshō ('frog-turning phenomenon')",
+  "synonyms": [
+   "百年の恋も冷める",
+   "一気に冷める",
+   "萎え落ち",
+   "ドン引き"
+  ],
+  "note": "A massive buzzword borrowed from 'The Frog Prince' fairy tale to describe suddenly losing all romantic attraction over tiny quirks."
+ },
+ "the-lurgy": {
+  "equivalent": "風邪気味",
+  "literal": "kazegimi (feeling slightly ill)",
+  "synonyms": [
+   "体調不良",
+   "お疲れ",
+   "微熱"
+  ],
+  "note": "Refers casually to a vague, passing illness like a minor cold."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "全部盛り",
+  "literal": "zenbumori (all toppings/components served together)",
+  "synonyms": [
+   "至れり尽くせり",
+   "ありとあらゆるもの",
+   "フルコース",
+   "何から何まで"
+  ],
+  "note": "Borrowed from restaurant jargon meaning 'all toppings included', it is widely used colloquially to mean including every conceivable extra."
+ },
+ "thongs": {
+  "equivalent": "ビーチサンダル",
+  "literal": "bīchi sandaru (beach sandals)",
+  "synonyms": [
+   "ビーサン",
+   "草履",
+   "ギョサン"
+  ],
+  "note": "'Bīsan' is the ubiquitous casual abbreviation, while 'gyosan' refers to durable non-slip fisherman flip-flops."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "キレる",
+  "literal": "kireru (to snap)",
+  "synonyms": [
+   "ブチ切れる",
+   "怒る",
+   "逆上する"
+  ],
+  "note": "Describes suddenly losing one's temper over a minor inconvenience."
+ },
+ "tickety-boo": {
+  "equivalent": "順風満帆",
+  "literal": "junpū manpan (smooth sailing with a full sail)",
+  "synonyms": [
+   "順調そのもの",
+   "ばっちり",
+   "トントン拍子"
+  ],
+  "note": "Used colloquially as 'ばっちり' or '順調そのもの' to signify that everything is running without any hiccups."
+ },
+ "tl-dr": {
+  "equivalent": "3行で",
+  "literal": "san-gyō de (summarize in three lines)",
+  "synonyms": [
+   "要約すると",
+   "つまり",
+   "長文失礼",
+   "結論から言うと"
+  ],
+  "note": "Famous internet forum slang used either to demand a concise summary of a text wall or to preface one's own condensed bullet points."
+ },
+ "touch-grass": {
+  "equivalent": "ネット断ちしろ",
+  "literal": "netto-dachi shiro (cut off internet / unplug)",
+  "synonyms": [
+   "外の空気を吸え",
+   "現実を見ろ",
+   "ログアウトしろ",
+   "外に出ろ"
+  ],
+  "note": "A blunt net-slang jab telling someone chronically online to disconnect and re-enter reality."
+ },
+ "trackies": {
+  "equivalent": "スウェットパンツ",
+  "literal": "suwetto pantsu (sweatpants)",
+  "synonyms": [
+   "ジャージのズボン",
+   "スウェット",
+   "部屋着"
+  ],
+  "note": "Often shortened to just 'スウェット', this refers universally to casual fleece or jersey loungewear bottoms."
+ },
+ "tradie": {
+  "equivalent": "職人",
+  "literal": "shokunin (craftsman / tradesperson)",
+  "synonyms": [
+   "職人さん",
+   "ガテン系",
+   "現場作業員",
+   "大工さん"
+  ],
+  "note": "'Gaten-kei' broadly describes the blue-collar, trade-worker culture and look in modern Japanese slang."
+ },
+ "twee": {
+  "equivalent": "あざとい",
+  "literal": "azatoi (calculated / overly precious)",
+  "synonyms": [
+   "ぶりっ子",
+   "甘ったるい",
+   "あざと可愛い"
+  ],
+  "note": "Describes something or someone affecting excessive cuteness in a transparent, slightly irritating manner."
+ },
+ "twenty-four-seven": {
+  "equivalent": "四六時中",
+  "literal": "shirokujichū ('four times six hours a day, constantly')",
+  "synonyms": [
+   "四六時中ずっと",
+   "四六時中いつでも",
+   "いつでも",
+   "年中無休で"
+  ],
+  "note": "A poetic yet everyday expression emphasizing relentless, round-the-clock frequency."
+ },
+ "understood-the-assignment": {
+  "equivalent": "解釈一致",
+  "literal": "kaishaku itchi (interpretation matches perfectly)",
+  "synonyms": [
+   "需要を分かりすぎてる",
+   "百点満点",
+   "仕事人すぎる",
+   "オタクのツボを心得てる"
+  ],
+  "note": "Originally an otaku culture term expressing that a portrayal, look, or action matches ideal expectations to absolute perfection."
+ },
+ "ute": {
+  "equivalent": "軽トラ",
+  "literal": "keitora (light truck)",
+  "synonyms": [
+   "ピックアップ",
+   "平ボディ",
+   "トラ"
+  ],
+  "note": "While 'ピックアップ' directly covers pickup trucks, the miniature flatbed '軽トラ' captures the quintessential practical utility role in everyday Japan."
+ },
+ "vibe-check": {
+  "equivalent": "空気読み",
+  "literal": "kuuki-yomi (reading the air / atmosphere)",
+  "synonyms": [
+   "ノリ確認",
+   "雰囲気チェック",
+   "空気を察する",
+   "場のノリ"
+  ],
+  "note": "Captures the intuitive social skill in Japan of sizing up the mood, dynamic, or emotional readiness of a group."
+ },
+ "vibes": {
+  "equivalent": "エモい雰囲気",
+  "literal": "emoi fun'iki ('emotionally evocative atmosphere')",
+  "synonyms": [
+   "空気感",
+   "ノリ",
+   "バイブス",
+   "世界観"
+  ],
+  "note": "Captures the intangible, often nostalgic or euphoric aesthetic feeling an environment or moment projects."
+ },
+ "waffle": {
+  "equivalent": "くだを巻く",
+  "literal": "kuda o maku (to reel yarn / babble)",
+  "synonyms": [
+   "だらだら話す",
+   "堂々巡りする",
+   "まとまりのない話をする"
+  ],
+  "note": "Captures rambly, repetitive, or unfocused speech that never reaches the core point."
+ },
+ "wally": {
+  "equivalent": "ドジ",
+  "literal": "doji (blunderer / clumsy person)",
+  "synonyms": [
+   "おまぬけ",
+   "とんま",
+   "うっかり屋"
+  ],
+  "note": "A gentle, affectionate way to describe someone prone to silly or clumsy mistakes."
+ },
+ "wangle": {
+  "equivalent": "うまく取り付ける",
+  "literal": "umaku toritsukeru (to successfully secure/arrange)",
+  "synonyms": [
+   "言いくるめる",
+   "手回しする",
+   "丸め込む"
+  ],
+  "note": "Used for pulling strings or using smooth talk to engineer an outcome in your favor."
+ },
+ "whatever": {
+  "equivalent": "どうでもいいし",
+  "literal": "dō demo ii shi ('it doesn't matter anyway')",
+  "synonyms": [
+   "あっそ",
+   "知らんがな",
+   "勝手にすれば",
+   "別にいいけど"
+  ],
+  "note": "Delivered with a flat tone or a shrug to show petty disinterest or mild annoyance."
+ },
+ "wind-someone-up": {
+  "equivalent": "からかう",
+  "literal": "karakau (to tease/banter)",
+  "synonyms": [
+   "煽る",
+   "いじる",
+   "おちょくる"
+  ],
+  "note": "Commonly used for playful teasing, whereas '煽る' (aoru) leans closer to intentionally getting a rise out of someone."
+ },
+ "wingman": {
+  "equivalent": "キューピッド役",
+  "literal": "kyūpiddo-yaku ('Cupid role')",
+  "synonyms": [
+   "アシスト役",
+   "恋のキューピッド",
+   "お膳立て役",
+   "介添え役"
+  ],
+  "note": "Japanese dating culture focuses on the friend acting as a matchmaker or helper ('Cupid') rather than an aviation-derived military metaphor."
+ },
+ "wiped-out": {
+  "equivalent": "ヘトヘト",
+  "literal": "heto-heto ('exhausted/limp')",
+  "synonyms": [
+   "バテバテ",
+   "力尽きた",
+   "クタクタ",
+   "瀕死"
+  ],
+  "note": "A mimetic word vividly portraying complete physical depletion, widely used across informal and semi-formal contexts."
+ },
+ "wonky": {
+  "equivalent": "いびつ",
+  "literal": "ibitsu (warped / crooked)",
+  "synonyms": [
+   "ガタが来ている",
+   "傾いている",
+   "調子が狂っている"
+  ],
+  "note": "Applies both to physical objects that are lopsided and systems or gadgets acting erratically."
+ },
+ "woop-woop": {
+  "equivalent": "ど田舎",
+  "literal": "do-inaka (extreme countryside)",
+  "synonyms": [
+   "秘境",
+   "陸の孤島",
+   "山奥"
+  ],
+  "note": "Prefixed with 'ど-', this slang describes extremely isolated, middle-of-nowhere backwaters."
+ },
+ "yall": {
+  "equivalent": "みんな",
+  "literal": "minna (everyone)",
+  "synonyms": [
+   "お前ら",
+   "あんたら",
+   "皆々様",
+   "連中"
+  ],
+  "note": "Tone depends heavily on formality, ranging from friendly 'みんな' to blunt, intimate forms like 'お前ら' or 'あんたら'."
+ },
+ "yeah-nah": {
+  "equivalent": "いや、まあね",
+  "literal": "iya, mā ne (no, well yes / well, actually)",
+  "synonyms": [
+   "うーん、違うかな",
+   "そうだけど、いや",
+   "ビミョー"
+  ],
+  "note": "Japanese conversational style frequently uses soft contradictions like 'iya, mā...' to cushion a disagreement."
+ }
+}

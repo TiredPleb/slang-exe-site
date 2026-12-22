@@ -1,0 +1,3059 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "ten a penny",
+  "literal": "Extremely common and cheap",
+  "synonyms": [
+   "two a penny",
+   "common as muck",
+   "everyday"
+  ],
+  "note": "Brits swap out dimes for pence in this classic idiom."
+ },
+ "a-doddle": {
+  "equivalent": "a breeze",
+  "synonyms": [
+   "piece of cake",
+   "cushy number",
+   "cinch",
+   "walk in the park"
+  ],
+  "note": "Commonly used to reassure someone that a task requires very little effort."
+ },
+ "ace": {
+  "equivalent": "smash",
+  "literal": "To succeed brilliantly",
+  "synonyms": [
+   "boss",
+   "nail",
+   "crush"
+  ],
+  "note": "Smashing an exam means you breezed through it with flying colours."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "all fur coat and no knickers",
+  "literal": "pretentious appearance without substance",
+  "synonyms": [
+   "blowhard",
+   "braggart",
+   "big talker"
+  ],
+  "note": "This colorful idiom neatly skewers anyone whose grand promises never translate into action."
+ },
+ "all-nighter": {
+  "equivalent": "all-nighter",
+  "literal": "Pulling an overnight study session",
+  "synonyms": [
+   "pulling a moody",
+   "late one",
+   "night shift"
+  ],
+  "note": "University students across the UK frequently use this term during exam season."
+ },
+ "ankle-biter": {
+  "equivalent": "rugrat",
+  "literal": "a small child",
+  "synonyms": [
+   "nipper",
+   "bairn",
+   "munchkin",
+   "tiddler"
+  ],
+  "note": "In British English, rugrat or nipper is often used affectionately for a cheeky young child."
+ },
+ "arvo": {
+  "equivalent": "afternoon",
+  "synonyms": [
+   "afters",
+   "aft",
+   "day"
+  ],
+  "note": "While Brits might occasionally clip words, 'arvo' is distinctly Australian, so Brits would simply say afternoon or the later part of the day."
+ },
+ "ate": {
+  "equivalent": "smashed it",
+  "literal": "achieved something brilliantly",
+  "synonyms": [
+   "nailed it",
+   "crushed it",
+   "slayed"
+  ],
+  "note": "Brits often use 'smashed it' to praise someone who has excelled at a task or looked fantastic."
+ },
+ "aura": {
+  "equivalent": "aura",
+  "synonyms": [
+   "presence",
+   "swagger",
+   "energy"
+  ],
+  "note": "British Gen Z say 'aura' as is, e.g. 'minus aura'."
+ },
+ "avo": {
+  "equivalent": "avocado",
+  "literal": "avocado",
+  "synonyms": [
+   "green pear",
+   "alligator pear"
+  ],
+  "note": "Even though the prompt specifies UK English, the source terms for avocado are Australian slang, so we provide standard British colloquial food terms."
+ },
+ "bail": {
+  "equivalent": "doing a runner",
+  "synonyms": [
+   "bailing out",
+   "corking it",
+   "ghosting",
+   "slinking off"
+  ],
+  "note": "Handy slang for when plans fall through because someone changed their mind."
+ },
+ "ballpark-figure": {
+  "equivalent": "rough guess",
+  "synonyms": [
+   "guesstimate",
+   "back of a fag packet",
+   "stab in the dark",
+   "round figure"
+  ],
+  "note": "Used in everyday British workplaces when an exact measurement isn't needed yet."
+ },
+ "banter": {
+  "equivalent": "bants",
+  "synonyms": [
+   "having a laugh",
+   "taking the piss",
+   "chipping",
+   "sparring"
+  ],
+  "note": "A staple of British social life, often used unironically among mates in the pub."
+ },
+ "barbie": {
+  "equivalent": "barbecue",
+  "literal": "outdoor grill party",
+  "synonyms": [
+   "cookout",
+   "grill",
+   "bbq",
+   "roast"
+  ],
+  "note": "In the UK, people often say barbecue or garden grill rather than barbie."
+ },
+ "bare": {
+  "equivalent": "loads",
+  "literal": "a large quantity",
+  "synonyms": [
+   "heaps",
+   "tons",
+   "oceans"
+  ],
+  "note": "An intensifier meaning 'very' or 'many', deeply rooted in urban British youth culture."
+ },
+ "basic": {
+  "equivalent": "mainstream",
+  "literal": "lacking originality",
+  "synonyms": [
+   "vanilla",
+   "cookie-cutter",
+   "ordinary"
+  ],
+  "note": "People whose tastes are unoriginal are often playfully called mainstream or vanilla."
+ },
+ "beat": {
+  "equivalent": " knackered",
+  "literal": "exhausted",
+  "synonyms": [
+   " shattered",
+   " knackered",
+   " shattered",
+   " stuffed"
+  ],
+  "note": "Knackered is the quintessential British way to express total exhaustion."
+ },
+ "bet": {
+  "equivalent": "right you are",
+  "synonyms": [
+   "spot on",
+   "done",
+   "no worries"
+  ],
+  "note": "A casual British affirmative that signals agreement or readiness to crack on."
+ },
+ "bevvy": {
+  "equivalent": "bevvy",
+  "literal": "an abbreviation for beverage, usually alcoholic",
+  "synonyms": [
+   "pint",
+   "wet",
+   "jar"
+  ],
+  "note": "A cornerstone of British social life, often invoked when asking mates out for a quick drink."
+ },
+ "big-whoop": {
+  "equivalent": "big deal",
+  "synonyms": [
+   "so what",
+   "whoop-de-doo",
+   "and?"
+  ],
+  "note": "Sarcastic British reply: 'big deal' or just 'and?'."
+ },
+ "bikkie": {
+  "equivalent": "biscuit",
+  "literal": "biscuit",
+  "synonyms": [
+   "digestive",
+   "hobnob",
+   "rich tea",
+   "cookie"
+  ],
+  "note": "In the UK, a biscuit is almost always baked and sweet, enjoyed with a cup of tea."
+ },
+ "bite-the-bullet": {
+  "equivalent": "get on with it",
+  "synonyms": [
+   "suck it up",
+   "face the music",
+   "grasp the nettle"
+  ],
+  "note": "Brits often prefer 'grasp the nettle' or just telling someone to crack on when facing something unpleasant."
+ },
+ "bits-and-bobs": {
+  "equivalent": "odds and ends",
+  "literal": "miscellaneous small items",
+  "synonyms": [
+   "knick-knacks",
+   "trinkets",
+   "stuff and nonsense"
+  ],
+  "note": "A cozy, rhythmic phrase for miscellaneous clutter or minor tasks."
+ },
+ "blimey": {
+  "equivalent": "blimey",
+  "literal": "expression of surprise",
+  "synonyms": [
+   "crikey",
+   "gorblimey",
+   "hells bells",
+   "gosh"
+  ],
+  "note": "A wonderfully nostalgic exclamation of mild shock across Britain."
+ },
+ "bloke": {
+  "equivalent": "chap",
+  "synonyms": [
+   "fella",
+   "lad",
+   "mate",
+   "codger"
+  ],
+  "note": "The quintessential word for an everyday man across the UK."
+ },
+ "bludger": {
+  "equivalent": "shirker",
+  "literal": "someone who avoids work",
+  "synonyms": [
+   "layabout",
+   "skiver",
+   "slacker",
+   "loafer"
+  ],
+  "note": "Calling someone a skiver is very common in British workplaces when someone avoids their duties."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "Bob's your uncle",
+  "synonyms": [
+   "jobs a goodun",
+   "there you go",
+   "sorted"
+  ],
+  "note": "This classic British idiom is deployed with cheerful satisfaction once a task is successfully completed."
+ },
+ "bodge": {
+  "equivalent": "cobble together",
+  "literal": "to make hastily",
+  "synonyms": [
+   "kludge",
+   "jury-rig",
+   "patch up"
+  ],
+  "note": "Often used affectionately or exasperatedly to describe a temporary DIY fix that barely holds together."
+ },
+ "bonkers": {
+  "equivalent": "bonkers",
+  "literal": "mad or eccentric",
+  "synonyms": [
+   "mad",
+   "daft",
+   "loopy",
+   "crackers"
+  ],
+  "note": "Used affectionately to describe anything delightfully crazy or irrational."
+ },
+ "bottle-o": {
+  "equivalent": "off-licence",
+  "literal": "liquor store",
+  "synonyms": [
+   "offie",
+   "bottle shop",
+   "wine shop",
+   "corner shop"
+  ],
+  "note": "Britons typically refer to this as the off-licence or simply the offie."
+ },
+ "bougie": {
+  "equivalent": "posh",
+  "synonyms": [
+   " swanky",
+   "flash",
+   "fancy",
+   "highfalutin"
+  ],
+  "note": "Used playfully to tease someone who insists on high-end comforts."
+ },
+ "brain-rot": {
+  "equivalent": "brain rot",
+  "synonyms": [
+   "brain fog",
+   "mush brain",
+   "fried"
+  ],
+  "note": "British Gen Z use 'brain rot' as is."
+ },
+ "break-a-leg": {
+  "equivalent": "break a leg",
+  "synonyms": [
+   "good luck",
+   "knock 'em dead",
+   "go smash it"
+  ],
+  "note": "Theatre superstition is universal in the UK, so this Americanism is completely at home in British English."
+ },
+ "brekkie": {
+  "equivalent": "breakfast",
+  "literal": "breakfast",
+  "synonyms": [
+   "full english",
+   "fry-up",
+   "mornings",
+   "first meal"
+  ],
+  "note": "A hearty 'fry-up' is the classic British weekend treatment for breakfast."
+ },
+ "brew": {
+  "equivalent": "cuppa",
+  "literal": "a cup of tea",
+  "synonyms": [
+   "cuppa tea",
+   "builder's tea",
+   "hot one"
+  ],
+  "note": "Essential across all social classes in Britain as the universal cure for any minor stress."
+ },
+ "broke": {
+  "equivalent": "skint",
+  "synonyms": [
+   "iless",
+   "stone broke",
+   "flat broke"
+  ],
+  "note": "Skint is the go-to British casual term for having absolutely no spare cash left until payday."
+ },
+ "brolly": {
+  "equivalent": "brolly",
+  "literal": "umbrella",
+  "synonyms": [
+   "umbrella",
+   "mac",
+   "rain gear",
+   "brolly"
+  ],
+  "note": "An essential British shortening you will hear whenever the weather turns grey."
+ },
+ "brownie-points": {
+  "equivalent": "brownie points",
+  "literal": "Favour with authority figures",
+  "synonyms": [
+   "grovelling",
+   "sucking up",
+   "favour"
+  ],
+  "note": "Though originally American, this phrase is widely used in British workplaces."
+ },
+ "buck": {
+  "equivalent": "quid",
+  "synonyms": [
+   "bob",
+   "pound",
+   "smacker"
+  ],
+  "note": "Quid is the standard British slang for pounds sterling, remaining unchanged in the plural."
+ },
+ "bucket-list": {
+  "equivalent": "bucket list",
+  "literal": "Same term used in British English.",
+  "synonyms": [
+   "before I kick the bucket list",
+   "lifetime goals",
+   "final wishes"
+  ],
+  "note": "The term is fully understood and commonly used in the UK just as in the US."
+ },
+ "bummed": {
+  "equivalent": "gutted",
+  "literal": "Extremely disappointed or devastated.",
+  "synonyms": [
+   "fed up",
+   "crestfallen",
+   " browned off"
+  ],
+  "note": "Brits prefer 'gutted' to express deep disappointment over bad news."
+ },
+ "bummer": {
+  "equivalent": "pain in the neck",
+  "synonyms": [
+   "shame",
+   "drag",
+   "pisser"
+  ],
+  "note": "A bummer in British English describes any annoying inconvenience or letdown."
+ },
+ "bussin": {
+  "equivalent": "bangin",
+  "literal": "exceptionally good or tasty",
+  "synonyms": [
+   "top tier",
+   "spot on",
+   "proper lush"
+  ],
+  "note": "Food that is exceptionally good is almost universally described as 'bangin' or 'proper lush' across the UK."
+ },
+ "butty": {
+  "equivalent": "sarnie",
+  "synonyms": [
+   "bap",
+   "cob",
+   "roll"
+  ],
+  "note": "A quintessentially British way to refer to a casual sandwich, especially one filled with comfort food."
+ },
+ "buzzkill": {
+  "equivalent": "wet blanket",
+  "literal": "someone who ruins fun",
+  "synonyms": [
+   "killjoy",
+   "party pooper",
+   " misery guts"
+  ],
+  "note": "Misery guts is a distinctively British term for someone dragging the mood down."
+ },
+ "call-shotgun": {
+  "equivalent": "shotgun",
+  "synonyms": [
+   "bagsy the front",
+   "bags the front",
+   "dibs on the front"
+  ],
+  "note": "British kids shout 'shotgun' or 'bagsy' for the front seat."
+ },
+ "cark-it": {
+  "equivalent": "kick the bucket",
+  "literal": "to die or break",
+  "synonyms": [
+   "pop your clogs",
+   "croak",
+   "pack up",
+   "give up the ghost"
+  ],
+  "note": "Popping your clogs is a delightfully quirky British idiom for dying."
+ },
+ "cash-cow": {
+  "equivalent": "cash cow",
+  "literal": "Reliable profit generator",
+  "synonyms": [
+   "moneymaker",
+   "earner",
+   "goldmine"
+  ],
+  "note": "Business slang is largely shared between the US and the UK."
+ },
+ "caught-in-4k": {
+  "equivalent": "bang to rights",
+  "literal": "Caught with undeniable proof",
+  "synonyms": [
+   "red-handed",
+   "dead to rights",
+   "sussed"
+  ],
+  "note": "Often used when someone is exposed doing something ridiculous."
+ },
+ "cheeky": {
+  "equivalent": "cheeky",
+  "synonyms": [
+   "saucy",
+   "naughty",
+   "impertinent"
+  ],
+  "note": "A quintessentially British term, especially famous for phrasing like 'a cheeky pint' or 'a cheeky Nando's'."
+ },
+ "cheerio": {
+  "equivalent": "cheerio",
+  "synonyms": [
+   "ta-ta",
+   "tara",
+   "buh-bye"
+  ],
+  "note": "A delightfully nostalgic and polite British sign-off that remains genuinely current in friendly interactions."
+ },
+ "cheesed-off": {
+  "equivalent": "cheesed off",
+  "synonyms": [
+   "fed up",
+   "pissed off",
+   "vexed"
+  ],
+  "note": "A slightly old-fashioned but wonderfully polite British way to express mild annoyance or boredom."
+ },
+ "cheesy": {
+  "equivalent": "corny",
+  "literal": "Cringe-worthy and sentimental",
+  "synonyms": [
+   "cringe",
+   "tacky",
+   "ppy"
+  ],
+  "note": "Brits love using cringe alongside cheesy to describe awkward sentimentality."
+ },
+ "chefs-kiss": {
+  "equivalent": "spot on",
+  "literal": "Precisely right or perfect",
+  "synonyms": [
+   "bang on",
+   "lovely",
+   "mint"
+  ],
+  "note": "Used to describe something that is executed to absolute perfection."
+ },
+ "cheugy": {
+  "equivalent": "cringe",
+  "synonyms": [
+   "basic",
+   "unironic",
+   "try-hard"
+  ],
+  "note": "Brits often lean on cringe to describe uncool or outdated trends with a slight eye-roll."
+ },
+ "chill": {
+  "equivalent": " laid-back",
+  "literal": " relaxed",
+  "synonyms": [
+   " mellow",
+   " easy-going",
+   " chilled"
+  ],
+  "note": "Chilled or laid-back describes someone who takes everything in their stride."
+ },
+ "chill-out": {
+  "equivalent": "wind down",
+  "synonyms": [
+   "put your feet up",
+   "relax",
+   "take it easy"
+  ],
+  "note": "Brits frequently use wind down or put your feet up to describe relaxing after a busy shift."
+ },
+ "chinwag": {
+  "equivalent": "chinwag",
+  "synonyms": [
+   "natter",
+   "chat",
+   "jaw"
+  ],
+  "note": "A very common and cosy British term for a friendly, unhurried conversation."
+ },
+ "chock-a-block": {
+  "equivalent": "chock-a-block",
+  "synonyms": [
+   "rammed",
+   "packed out",
+   "heaving"
+  ],
+  "note": "British phrase for crammed full."
+ },
+ "chockers": {
+  "equivalent": "rammed",
+  "synonyms": [
+   "chock-a-block",
+   "heaving",
+   "packed out"
+  ],
+  "note": "'Rammed' and 'heaving' mean very crowded in Britain."
+ },
+ "chook": {
+  "equivalent": "chicken",
+  "literal": "chicken",
+  "synonyms": [
+   "hen",
+   "bird",
+   "poultry",
+   "cock"
+  ],
+  "note": "While 'chook' is distinctly Australian, the British equivalent is simply calling the bird a chicken or hen."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "pull a sickie",
+  "literal": "take a fake sick day",
+  "synonyms": [
+   "swing the lead",
+   "play hooky",
+   "skive off",
+   "take a duffer"
+  ],
+  "note": "Swinging the lead is a classic British expression for feigning illness to get out of work."
+ },
+ "chuffed": {
+  "equivalent": "chuffed",
+  "synonyms": [
+   "well pleased",
+   "over the moon",
+   "buzzing",
+   "tickled pink"
+  ],
+  "note": "This classic British slang is the go-to way to express quiet, genuine satisfaction over good news."
+ },
+ "chump-change": {
+  "equivalent": "peanuts",
+  "synonyms": [
+   "pocket change",
+   "chicken feed",
+   "loose change"
+  ],
+  "note": "'Peanuts' means a tiny amount of money in Britain."
+ },
+ "clap-back": {
+  "equivalent": "comeback",
+  "synonyms": [
+   "quip",
+   "zinger",
+   "riposte"
+  ],
+  "note": "A sharp, witty verbal counterpunch delivered immediately after someone tries to put you down."
+ },
+ "cool-beans": {
+  "equivalent": " smashing",
+  "literal": " wonderful",
+  "synonyms": [
+   " lush",
+   " wizard",
+   " spot on"
+  ],
+  "note": "Spot on or brilliant are much more common in the UK than quirky American phrases."
+ },
+ "cop-out": {
+  "equivalent": "cop-out",
+  "literal": "An easy way out",
+  "synonyms": [
+   "chicken out",
+   "dodge",
+   "cop-line"
+  ],
+  "note": "It is a handy noun for when someone avoids facing the music."
+ },
+ "couch-potato": {
+  "equivalent": "telly addict",
+  "synonyms": [
+   "slouch",
+   "front-room hermit",
+   "lazybones"
+  ],
+  "note": "Though couch potato is understood, Brits might also playfully call someone a layabout."
+ },
+ "cozzie": {
+  "equivalent": "swimming costume",
+  "literal": "swimming costume",
+  "synonyms": [
+   "swimmies",
+   "trunks",
+   "bathers",
+   "cossie"
+  ],
+  "note": "Shorthand like cossie or swimwear varies widely by region across the UK."
+ },
+ "cracking": {
+  "equivalent": "cracking",
+  "literal": "exceptionally good",
+  "synonyms": [
+   "smashing",
+   "brilliant",
+   "top",
+   "wizard"
+  ],
+  "note": "A cheerful and warmly enthusiastic British nod of approval."
+ },
+ "cram": {
+  "equivalent": "swot up",
+  "synonyms": [
+   "revision session",
+   "bunk down with books",
+   " cram"
+  ],
+  "note": "British students traditionally talk about swotting up or doing heavy revision before exams."
+ },
+ "crash": {
+  "equivalent": " kip",
+  "literal": " sleep",
+  "synonyms": [
+   " doss",
+   " turn in",
+   " nod off"
+  ],
+  "note": "Kip is a classic British colloquialism for a quick sleep or crashing somewhere."
+ },
+ "cream-crackered": {
+  "equivalent": "knackered",
+  "synonyms": [
+   "zonked",
+   " shattered",
+   " knackered"
+  ],
+  "note": "This classic rhyming slang is commonly used across the UK to express absolute exhaustion after a long day."
+ },
+ "cringe": {
+  "equivalent": "cringe",
+  "synonyms": [
+   "making my toes curl",
+   "painful",
+   "embarrassing"
+  ],
+  "note": "Widely used across the UK, often expanded to describe someone or something as deeply 'cringe'."
+ },
+ "crook": {
+  "equivalent": " poorly",
+  "literal": "feeling unwell",
+  "synonyms": [
+   "under the weather",
+   "rough",
+   "unwell",
+   "knackered"
+  ],
+  "note": "Brits are more likely to say they feel rough or poorly rather than crook when sick."
+ },
+ "crunch-time": {
+  "equivalent": "crunch time",
+  "literal": "Critical deadline period",
+  "synonyms": [
+   "squeaky bum time",
+   "make or break",
+   "wire"
+  ],
+  "note": "Football manager phrase squeaky bum time is a colourful British alternative."
+ },
+ "cuppa": {
+  "equivalent": "cuppa",
+  "literal": "cup of tea",
+  "synonyms": [
+   "brew",
+   "cup of tea",
+   "cuppa tea",
+   "hot one"
+  ],
+  "note": "The universal British social lubricant offered in times of crisis or comfort."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "get to the point",
+  "literal": "to reach the main matter directly",
+  "synonyms": [
+   "come to the point",
+   "stop beating about the bush",
+   "spit it out"
+  ],
+  "note": "British speakers often pair this with telling someone to stop messing about."
+ },
+ "daggy": {
+  "equivalent": "scruffy",
+  "literal": "scruffy",
+  "synonyms": [
+   "geeky",
+   "unfashionable",
+   "quirky",
+   "charmless"
+  ],
+  "note": "Brits might call someone a bit unpolished or unstylish 'scruff' or 'damp'."
+ },
+ "deadset": {
+  "equivalent": "swear down",
+  "synonyms": [
+   "on my life",
+   "genuinely",
+   "no word of a lie"
+  ],
+  "note": "'Swear down' means honestly, I promise in British slang."
+ },
+ "debbie-downer": {
+  "equivalent": "wet blanket",
+  "literal": "Someone who spoils the fun.",
+  "synonyms": [
+   "miserable",
+   "party pooper",
+   "Moaning Myrtle"
+  ],
+  "note": "'Wet blanket' and 'Moaning Myrtle' are classic British ways to describe a killjoy."
+ },
+ "delulu": {
+  "equivalent": "delulu",
+  "literal": "Delusional in a playful way.",
+  "synonyms": [
+   "living in la-la land",
+   "having high hopes",
+   "dreaming"
+  ],
+  "note": "Internet slang embraced by UK youth culture for unrealistic romantic optimism."
+ },
+ "devo": {
+  "equivalent": "gutted",
+  "literal": "deeply disappointed",
+  "synonyms": [
+   "bummed",
+   "crestfallen",
+   "disappointed",
+   "dissed"
+  ],
+  "note": "Brits almost universally use gutted to describe intense disappointment or devastation."
+ },
+ "dibs": {
+  "equivalent": "bags I",
+  "literal": "calling claim to an item first",
+  "synonyms": [
+   "bagsies",
+   "shotgun",
+   "mine"
+  ],
+  "note": "Using 'bagsies' is a quintessential playground and casual adult way to claim first rights to something."
+ },
+ "diss": {
+  "equivalent": "slag off",
+  "literal": "To speak ill of someone",
+  "synonyms": [
+   "have a go",
+   "take the piss",
+   "dobbing"
+  ],
+  "note": "Slagging someone off is the standard British way to describe a verbal attack."
+ },
+ "dodgy": {
+  "equivalent": "dodgy",
+  "synonyms": [
+   "shady",
+   "sketchy",
+   "sus",
+   "ropy"
+  ],
+  "note": "A versatile British staple for anything slightly broken, legally dubious, or medically suspect."
+ },
+ "dogs-dinner": {
+  "equivalent": "a dog's dinner",
+  "synonyms": [
+   "a shambles",
+   "a pig's ear",
+   "a right mess"
+  ],
+  "note": "British phrase for a complete mess."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "synonyms": [
+   "scroll-rotting",
+   "infinite doom-loop"
+  ],
+  "note": "A modern global term used just as readily in British digital culture to describe late-night news despair."
+ },
+ "doona": {
+  "equivalent": "duvet",
+  "literal": "duvet",
+  "synonyms": [
+   "continental quilt",
+   "quilt",
+   "bed cover",
+   "blanket"
+  ],
+  "note": "The British standard term is 'duvet', borrowed from the French."
+ },
+ "dope": {
+  "equivalent": " mint",
+  "literal": " excellent",
+  "synonyms": [
+   " smashing",
+   " tidy",
+   " belter"
+  ],
+  "note": "Regional British slang like mint or belter is often used to describe top-tier quality."
+ },
+ "drongo": {
+  "equivalent": "berk",
+  "literal": "berk",
+  "synonyms": [
+   "muppet",
+   "plonker",
+   "twit",
+   "git"
+  ],
+  "note": "Calling someone a 'muppet' is a very common, mildly affectionate British insult for foolishness."
+ },
+ "drop-the-ball": {
+  "equivalent": "make a hash of it",
+  "literal": "to bungle or mess up a task",
+  "synonyms": [
+   "make a pig's ear of it",
+   "mess up",
+   "cock up"
+  ],
+  "note": "Colloquial British English has colorful ways to describe making a royal mistake."
+ },
+ "dude": {
+  "equivalent": " mate",
+  "literal": " friend",
+  "synonyms": [
+   " chap",
+   " pal",
+   " bloke"
+  ],
+  "note": "Mate is the universal British address for friends, strangers, and everyone in between."
+ },
+ "dumpster-fire": {
+  "equivalent": "shambles",
+  "synonyms": [
+   "trainwreck",
+   "car crash",
+   "clusterfuck",
+   "hot mess"
+  ],
+  "note": "In British English, a hopeless disaster is usually described as an absolute shambles."
+ },
+ "dunny": {
+  "equivalent": "loo",
+  "literal": "toilet",
+  "synonyms": [
+   "bog",
+   "lavatory",
+   "shithouse",
+   "privy"
+  ],
+  "note": "Loo is the most universally accepted polite slang term for a toilet in the UK."
+ },
+ "earbashing": {
+  "equivalent": "earache",
+  "literal": "a long scolding",
+  "synonyms": [
+   "bollocking",
+   "earful",
+   "talking to",
+   "dressing down"
+  ],
+  "note": "Getting a bollocking is the harsher British equivalent for a severe reprimand."
+ },
+ "easy-peasy": {
+  "equivalent": "easy-peasy",
+  "synonyms": [
+   "a doddle",
+   "piece of cake",
+   "piece of piss"
+  ],
+  "note": "British phrase for very easy."
+ },
+ "ends": {
+  "equivalent": "manor",
+  "literal": "home neighborhood",
+  "synonyms": [
+   "hood",
+   "patch",
+   "stomping ground"
+  ],
+  "note": "Refers with fierce loyalty to the specific housing estate, postcode, or area where you grew up."
+ },
+ "era": {
+  "equivalent": "phase",
+  "literal": "A temporary period or focus",
+  "synonyms": [
+   "mood",
+   "chapter",
+   "vibe"
+  ],
+  "note": "Britons often use this playfully to describe a temporary lifestyle obsession."
+ },
+ "esky": {
+  "equivalent": "cool box",
+  "literal": "cool box",
+  "synonyms": [
+   "ice box",
+   "cooler",
+   "chilly bin",
+   "cold chest"
+  ],
+  "note": "Brits pack their drinks and sandwiches into a 'cool box' for trips to the seaside."
+ },
+ "extra": {
+  "equivalent": "flash",
+  "literal": "showy or overly dramatic",
+  "synonyms": [
+   " OTT",
+   " dramatic",
+   "showy"
+  ],
+  "note": "Calling someone 'OTT' (over the top) is the classic British equivalent for being overly dramatic."
+ },
+ "faff-around": {
+  "equivalent": "faff around",
+  "synonyms": [
+   "mess about",
+   "potter about",
+   "muck about"
+  ],
+  "note": "A wonderfully expressive British idiom for wasting time on trivialities instead of getting down to business."
+ },
+ "fair-dinkum": {
+  "equivalent": "right",
+  "synonyms": [
+   "proper",
+   "legit",
+   "dead on",
+   "honest-to-god"
+  ],
+  "note": "This Australianism isn't used natively in the UK; Brits would usually say 'proper' or 'legit' instead."
+ },
+ "fair-go": {
+  "equivalent": "a fair crack of the whip",
+  "synonyms": [
+   "a fair shake",
+   "a square deal",
+   "a level playing field"
+  ],
+  "note": "British speakers often use this when appealing for sensible, equitable treatment in a dispute."
+ },
+ "fam": {
+  "equivalent": "mate",
+  "literal": "A close friend or buddy",
+  "synonyms": [
+   "chap",
+   "lad",
+   "bloke"
+  ],
+  "note": "While fam is used, mate remains the ultimate British staple for friends."
+ },
+ "fender-bender": {
+  "equivalent": " scrape",
+  "literal": " minor collision",
+  "synonyms": [
+   " prang",
+   " bump",
+   " tip"
+  ],
+  "note": "A minor car bump is almost universally called a prang or a scrape in the UK."
+ },
+ "finna": {
+  "equivalent": "gonna",
+  "literal": "Going to do something soon.",
+  "synonyms": [
+   "about to",
+   "fixin' to (regional US, rarely UK)",
+   "prepping to"
+  ],
+  "note": "British English does not use 'finna'; 'gonna' or 'about to' are the standard equivalents."
+ },
+ "fit": {
+  "equivalent": "fit",
+  "synonyms": [
+   "fit",
+   "hot",
+   "lush"
+  ],
+  "note": "A staple of British playground and pub slang used to describe someone's attractive appearance."
+ },
+ "fixer-upper": {
+  "equivalent": "doer-upper",
+  "synonyms": [
+   "project",
+   "renovation job",
+   "derelict"
+  ],
+  "note": "Britons affectionately refer to a run-down property that needs work as a doer-upper."
+ },
+ "flake": {
+  "equivalent": "bail",
+  "synonyms": [
+   "blow someone out",
+   "flake",
+   "cancel last-minute"
+  ],
+  "note": "British slang for dropping plans at the last minute."
+ },
+ "flat-out": {
+  "equivalent": "flat out",
+  "synonyms": [
+   "rushed off my feet",
+   "run ragged",
+   "at full pelt"
+  ],
+  "note": "'Rushed off my feet' means extremely busy in Britain."
+ },
+ "flex": {
+  "equivalent": "brag",
+  "synonyms": [
+   "show off",
+   "swank",
+   "flaunt"
+  ],
+  "note": "While 'flex' is understood in the UK via US media, Brits often prefer traditional terms like 'showing off' or 'swanking'."
+ },
+ "fomo": {
+  "equivalent": "FOMO",
+  "literal": "Fear of missing out.",
+  "synonyms": [
+   "left out",
+   "feeling excluded",
+   "missing out"
+  ],
+  "note": "Widely adopted by younger generations in the UK via social media."
+ },
+ "footy": {
+  "equivalent": "footy",
+  "literal": "footy",
+  "synonyms": [
+   "football",
+   "soccer",
+   "rugby",
+   "the match"
+  ],
+  "note": "In the UK, 'footy' almost exclusively refers to association football (soccer)."
+ },
+ "freak-out": {
+  "equivalent": "lose it",
+  "synonyms": [
+   "kick off",
+   "flip",
+   "have a wobbly"
+  ],
+  "note": "'Kick off' means get angry or panicky in British slang."
+ },
+ "full-of-beans": {
+  "equivalent": "bouncing",
+  "synonyms": [
+   "lively",
+   " buzzing",
+   " energetic"
+  ],
+  "note": "Usually applied to children or overly enthusiastic coworkers who just won't sit still."
+ },
+ "gaff": {
+  "equivalent": "gaff",
+  "synonyms": [
+   "pad",
+   "place",
+   "yard"
+  ],
+  "note": "'Gaff' is everyday British slang for someone's home."
+ },
+ "gatekeeping": {
+  "equivalent": "dog in the manger",
+  "literal": "withholding enjoyment from others",
+  "synonyms": [
+   "being selfish",
+   "hoarding",
+   "exclusive"
+  ],
+  "note": "While 'gatekeeping' is understood, older British idioms like 'dog in the manger' capture the same selfish vibe."
+ },
+ "gday": {
+  "equivalent": "hiya",
+  "literal": "hiya",
+  "synonyms": [
+   "all right",
+   "hello",
+   "morning",
+   "hey up"
+  ],
+  "note": "A cheerful 'hiya' or 'all right?' is the standard friendly British greeting."
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "synonyms": [
+   "mugging someone off",
+   "doing a runner"
+  ],
+  "note": "Adopted into standard British modern slang, especially among younger generations talking about dating apps."
+ },
+ "give-it-some-welly": {
+  "equivalent": "give it some laldy",
+  "synonyms": [
+   "put your foot down",
+   "step on it",
+   "boot it"
+  ],
+  "note": "Deriving from wellington boots, this phrase encourages maximum effort or acceleration."
+ },
+ "glow-up": {
+  "equivalent": "glow-up",
+  "literal": "A remarkable personal transformation.",
+  "synonyms": [
+   "transformation",
+   "major upgrade",
+   "sort out"
+  ],
+  "note": "Used to describe a dramatic improvement in looks, style, or confidence."
+ },
+ "gnarly": {
+  "equivalent": "mint",
+  "literal": "in excellent condition or wonderfully cool",
+  "synonyms": [
+   "lush",
+   "cracking",
+   "proper"
+  ],
+  "note": "While surf slang like gnarly exists in the UK, local slang prefers terms like cracking or lush."
+ },
+ "go-getter": {
+  "equivalent": " keen bean",
+  "literal": " enthusiastic person",
+  "synonyms": [
+   " high flyer",
+   " eager beaver",
+   " try-hard"
+  ],
+  "note": "Keen bean playfully pokes fun at someone trying just a bit too hard."
+ },
+ "go-pear-shaped": {
+  "equivalent": "go pear-shaped",
+  "synonyms": [
+   "go tits up",
+   "go wrong",
+   "come unstuck"
+  ],
+  "note": "A universally accepted British idiom for plans that have delightfully or disastrously derailed."
+ },
+ "goat": {
+  "equivalent": "GOAT",
+  "literal": "Greatest of all time.",
+  "synonyms": [
+   "top tier",
+   "legend",
+   "the gaffer"
+  ],
+  "note": "Commonly used in sports banter and pop culture discussions across Britain."
+ },
+ "gobby": {
+  "equivalent": " loud-mouthed",
+  "synonyms": [
+   "cheeky",
+   " brassy",
+   " bold"
+  ],
+  "note": "Used to describe someone who runs their mouth too much and lacks a proper filter."
+ },
+ "gobsmacked": {
+  "equivalent": "gobsmacked",
+  "synonyms": [
+   "flabbergasted",
+   "stunned",
+   "baffled",
+   "knocked for six"
+  ],
+  "note": "A wonderfully vivid piece of traditional British slang meaning to be hit in the mouth with astonishment."
+ },
+ "gormless": {
+  "equivalent": "pillock",
+  "synonyms": [
+   "dim",
+   "thick",
+   "numpty",
+   "muppet"
+  ],
+  "note": "Describes someone who has a vacant expression or is acting a bit clueless."
+ },
+ "grog": {
+  "equivalent": "booze",
+  "synonyms": [
+   "bevvy",
+   "pint",
+   "brew",
+   "juice"
+  ],
+  "note": "Commonly used to describe any alcoholic drink, particularly beer or cider at the pub."
+ },
+ "grub": {
+  "equivalent": "Nosh",
+  "synonyms": [
+   "scran",
+   "Eats",
+   " chow"
+  ],
+  "note": "A down-to-earth term for everyday food, perfect for when you are starving after the pub."
+ },
+ "gutted": {
+  "equivalent": "gutted",
+  "literal": "devastated or deeply disappointed",
+  "synonyms": [
+   "bummed",
+   "chisselled",
+   "deflated",
+   "crestfallen"
+  ],
+  "note": "Expresses a profound sense of personal letdown after bad news."
+ },
+ "hang-out": {
+  "equivalent": "hang out",
+  "synonyms": [
+   "chill",
+   "link up",
+   "kick about"
+  ],
+  "note": "'Link up' means meet up and hang out in British slang."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "synonyms": [
+   " crotchety",
+   "cranky",
+   " irritable"
+  ],
+  "note": "Though originally American, this portmanteau is fully understood and frequently used across modern Britain."
+ },
+ "hard-yakka": {
+  "equivalent": "hard graft",
+  "synonyms": [
+   "back-breaking work",
+   "heavy slog",
+   "shift",
+   "grind"
+  ],
+  "note": "Used by Brits to describe physically demanding labour or a tough task."
+ },
+ "have-a-butchers": {
+  "equivalent": "have a gander",
+  "literal": "to have a look",
+  "synonyms": [
+   "take a squint",
+   "have a dekko",
+   "have a peek",
+   "take a glimpse"
+  ],
+  "note": "This is a quintessential British expression often used when asking someone to look at something."
+ },
+ "have-a-gander": {
+  "equivalent": "have a squint",
+  "synonyms": [
+   "have a dekko",
+   "take a look",
+   "have a butcher's"
+  ],
+  "note": "An informal invitation to check something out, often used with a sense of casual curiosity."
+ },
+ "head-scratcher": {
+  "equivalent": "baffler",
+  "literal": "something that puzzles",
+  "synonyms": [
+   "puzzle",
+   "mystery",
+   "conundrum",
+   "facer"
+  ],
+  "note": "A 'facer' is a more traditional British colloquialism for a tough problem."
+ },
+ "heaps": {
+  "equivalent": "loads",
+  "synonyms": [
+   "bags of",
+   "masses of",
+   "oodles"
+  ],
+  "note": "While Australians love 'heaps', Brits naturally reach for 'loads' or 'masses' as all-purpose intensifiers."
+ },
+ "hella": {
+  "equivalent": "proper",
+  "synonyms": [
+   "dead",
+   "well",
+   "bare"
+  ],
+  "note": "'Proper', 'well' and London 'bare' all mean very."
+ },
+ "hen-do": {
+  "equivalent": "hen do",
+  "synonyms": [
+   "hen night",
+   "hen party",
+   "girls' weekend"
+  ],
+  "note": "British party for a bride-to-be. 'Stagette' is Canadian."
+ },
+ "high-key": {
+  "equivalent": "proper",
+  "synonyms": [
+   "well",
+   "massively",
+   "openly"
+  ],
+  "note": "British slang intensifiers like 'proper' or 'well'."
+ },
+ "hit-the-road": {
+  "equivalent": "head off",
+  "synonyms": [
+   "make tracks",
+   "be off",
+   "get going"
+  ],
+  "note": "'Make tracks' means leave in British English."
+ },
+ "hit-the-sack": {
+  "equivalent": "hit the hay",
+  "literal": "to go to sleep",
+  "synonyms": [
+   "hit the pit",
+   "off to bed",
+   "turn in",
+   "crash"
+  ],
+  "note": "While originally American, 'hit the hay' and simply saying 'turn in' are widely used across the UK alongside local bedtime slang."
+ },
+ "hit-up": {
+  "equivalent": "give a bell",
+  "literal": "to ring someone on the telephone",
+  "synonyms": [
+   "give a shout",
+   "drop a line",
+   "ring up"
+  ],
+  "note": "Giving someone a bell or a shout is classic British shorthand for initiating contact."
+ },
+ "hold-your-horses": {
+  "equivalent": "hold your horses",
+  "literal": "wait a moment",
+  "synonyms": [
+   "hang on a tick",
+   "hold on a sec",
+   "steady on",
+   "wait your turn"
+  ],
+  "note": "'Steady on' is a classic British way to ask someone to calm down or slow down."
+ },
+ "hooroo": {
+  "equivalent": "cheerio",
+  "synonyms": [
+   "ta-ra",
+   "later",
+   "see ya",
+   "bye"
+  ],
+  "note": "A cheerful and distinctly British way of saying goodbye."
+ },
+ "innit": {
+  "equivalent": "innit",
+  "synonyms": [
+   "right",
+   "eh",
+   "you know"
+  ],
+  "note": "A ubiquitous tag question in British youth and multicultural slang used to seek immediate agreement."
+ },
+ "its-giving": {
+  "equivalent": "giving off",
+  "literal": "emitting a specific vibe",
+  "synonyms": [
+   "giving vibes",
+   "reminiscent of",
+   "channeling"
+  ],
+  "note": "Used similarly to the global slang to describe the distinct atmosphere or aesthetic someone or something projects."
+ },
+ "iykyk": {
+  "equivalent": "IYKYK",
+  "literal": "if you know, you know",
+  "synonyms": [
+   "if you know",
+   "ykyk",
+   "inside job"
+  ],
+  "note": "Used identically in British digital and youth culture as an acronym for shared niche references."
+ },
+ "jammy": {
+  "equivalent": "fluky",
+  "synonyms": [
+   "lucky",
+   " fortunate",
+   " charmed"
+  ],
+  "note": "Often uttered with mild jealousy when someone wins a prize or gets away with something undeservedly."
+ },
+ "jiggery-pokery": {
+  "equivalent": "hanky-panky",
+  "synonyms": [
+   "monkey business",
+   " shenanigan",
+   " skulduggery"
+  ],
+  "note": "A delightfully old-fashioned British way to dismiss shady or mischievous behavior."
+ },
+ "jinx": {
+  "equivalent": "hex",
+  "synonyms": [
+   "bad luck charm",
+   "jinx",
+   "curse"
+  ],
+  "note": "While jinx is understood in the UK, kids often say touch wood or baggsy to reverse bad luck."
+ },
+ "jonesing": {
+  "equivalent": "gagging for",
+  "synonyms": [
+   "dying for",
+   "craving",
+   "itching for"
+  ],
+  "note": "'Gagging for' means desperate for in British slang."
+ },
+ "kerfuffle": {
+  "equivalent": "kerfuffle",
+  "synonyms": [
+   "fuss",
+   "to-do",
+   "hullabaloo"
+  ],
+  "note": "This delightfully silly-sounding word is used to describe minor, comical commotions."
+ },
+ "kick-back": {
+  "equivalent": "put your feet up",
+  "literal": "to relax completely",
+  "synonyms": [
+   "chill out",
+   "sit back",
+   "have a gander",
+   "take it easy"
+  ],
+  "note": "'Put your feet up' is widely used across the UK to suggest well-earned rest."
+ },
+ "kip": {
+  "equivalent": "forty winks",
+  "synonyms": [
+   "shuteye",
+   "doze",
+   "snooze",
+   "slumber"
+  ],
+  "note": "A very common term for a quick daytime nap after a long week."
+ },
+ "knackered": {
+  "equivalent": "knackered",
+  "literal": "exhausted or broken",
+  "synonyms": [
+   "shattered",
+   " knackered",
+   "zonked",
+   "done in"
+  ],
+  "note": "A quintessential Britishism used constantly in daily life to describe supreme exhaustion."
+ },
+ "knees-up": {
+  "equivalent": "knees-up",
+  "synonyms": [
+   "do",
+   "shindig",
+   "bash"
+  ],
+  "note": "British slang for a lively party."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "crush it",
+  "literal": "to achieve great success",
+  "synonyms": [
+   "smash it",
+   "nail it",
+   "do a blinding job",
+   "kill it"
+  ],
+  "note": "Brits frequently say 'smash it' or 'nail it' when someone does exceptionally well."
+ },
+ "knock-off": {
+  "equivalent": "clock off",
+  "synonyms": [
+   "finish up",
+   " pack it in",
+   " wind down"
+  ],
+  "note": "The sacred moment every worker waits for at the end of a shift."
+ },
+ "kudos": {
+  "equivalent": "props",
+  "synonyms": [
+   "fair play",
+   "credit",
+   "hat tip"
+  ],
+  "note": "Kudos is widely used in the UK, often paired with casual expressions like fair play."
+ },
+ "lame": {
+  "equivalent": "rubbish",
+  "literal": "poor quality or disappointing",
+  "synonyms": [
+   "porky",
+   "crappy",
+   "pants",
+   "naff"
+  ],
+  "note": "Calling something 'pants' is a uniquely British way to say it is terrible or disappointing."
+ },
+ "leg-it": {
+  "equivalent": "leg it",
+  "synonyms": [
+   "bolt",
+   "sprint",
+   "hook it"
+  ],
+  "note": "A distinctly British call to action when you need to make a sudden, hurried escape."
+ },
+ "legit": {
+  "equivalent": "proper",
+  "synonyms": [
+   "kosher",
+   "the real deal",
+   "spot on"
+  ],
+  "note": "Proper is a quintessentially British way to describe something genuine or high quality."
+ },
+ "let-him-cook": {
+  "equivalent": "let him cook",
+  "literal": "allow someone to work their magic",
+  "synonyms": [
+   "let him crack on",
+   "let him do his thing",
+   "let him go for it"
+  ],
+  "note": "The global internet phrase easily pairs with traditional British encouragement like 'let him crack on'."
+ },
+ "lit": {
+  "equivalent": "mint",
+  "literal": "excellent or fantastic",
+  "synonyms": [
+   "lively",
+   "proper",
+   "cracking"
+  ],
+  "note": "Brits prefer words like 'mint', 'cracking', or just 'good' over 'lit' for exciting events."
+ },
+ "loaded": {
+  "equivalent": "minted",
+  "synonyms": [
+   "rolling in it",
+   "loaded",
+   "flush"
+  ],
+  "note": "'Minted' means very rich in Britain."
+ },
+ "loo": {
+  "equivalent": "bog",
+  "literal": "bog",
+  "synonyms": [
+   "lavatory",
+   "convenience",
+   "john",
+   "thunderbox"
+  ],
+  "note": "While 'loo' is universally polite and common, 'bog' is a bit more casual and earthy."
+ },
+ "lost-the-plot": {
+  "equivalent": "lost the plot",
+  "synonyms": [
+   "gone round the bend",
+   "lost it",
+   "gone mental"
+  ],
+  "note": "British phrase for going mad or losing control."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "easy pickings",
+  "literal": "goals easily achieved",
+  "synonyms": [
+   "a gift",
+   "an easy win",
+   "straightforward"
+  ],
+  "note": "Used in British workplaces just as frequently to denote effortless tasks."
+ },
+ "low-key": {
+  "equivalent": "low-key",
+  "literal": "subtly or secretly",
+  "synonyms": [
+   "sub",
+   "on the quiet",
+   "secretly",
+   "a bit"
+  ],
+  "note": "Hugely popular in modern British youth slang to describe a muted preference or secret feeling."
+ },
+ "lush": {
+  "equivalent": "lovely",
+  "synonyms": [
+   "mint",
+   "belter",
+   "cracking"
+  ],
+  "note": "Often used in Wales and the West Country to describe exceptionally good food or appearance."
+ },
+ "maccas": {
+  "equivalent": "maccy ds",
+  "synonyms": [
+   "mcdonalds",
+   "the golden arches"
+  ],
+  "note": "The familiar colloquial shortening for the ubiquitous fast-food chain."
+ },
+ "main-character": {
+  "equivalent": "main character energy",
+  "literal": "behaving as the star of life",
+  "synonyms": [
+   "show-off",
+   "big ego",
+   "center of attention"
+  ],
+  "note": "Used in contemporary British slang to affectionately or ironically mock someone acting overly dramatic."
+ },
+ "mardy": {
+  "equivalent": "mardy",
+  "synonyms": [
+   "sulky",
+   "grumpy",
+   "peevish"
+  ],
+  "note": "Particularly popular in the Midlands and Northern England to describe someone in a childish, sulky mood."
+ },
+ "mate": {
+  "equivalent": "pal",
+  "synonyms": [
+   "chum",
+   "lad",
+   "bro"
+  ],
+  "note": "A ubiquitous term of address that can indicate genuine friendship or smooth over a casual street encounter."
+ },
+ "mates-rates": {
+  "equivalent": "mate's rates",
+  "literal": "discount for friends",
+  "synonyms": [
+   "friendly price",
+   "family discount",
+   "special price",
+   "cost price"
+  ],
+  "note": "This exact phrase is widely understood and used across Britain for informal discounts."
+ },
+ "mid": {
+  "equivalent": "mid",
+  "literal": "average or mediocre",
+  "synonyms": [
+   "rubbish",
+   "subpar",
+   "average",
+   "pants"
+  ],
+  "note": "A staple youth slang term in the UK meaning something is thoroughly mediocre."
+ },
+ "miffed": {
+  "equivalent": "vexed",
+  "synonyms": [
+   "pissed off",
+   " narked",
+   "riled"
+  ],
+  "note": "Expresses a very British brand of low-key, polite exasperation."
+ },
+ "mint": {
+  "equivalent": "belter",
+  "synonyms": [
+   "top",
+   " smashing",
+   "proper"
+  ],
+  "note": "Particularly popular in Northern England as a seal of high approval."
+ },
+ "minted": {
+  "equivalent": "minted",
+  "synonyms": [
+   "loaded",
+   "flush",
+   "rolling in it"
+  ],
+  "note": "A classic British slang term used to describe someone who clearly has plenty of cash to spare."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "armchair critic",
+  "literal": "someone who critiques events from a comfortable distance",
+  "synonyms": [
+   "second-guesser",
+   "backseat driver",
+   "expert after the fact"
+  ],
+  "note": "Since American football is less common in the UK, the armchair critic is the preferred equivalent."
+ },
+ "mooch": {
+  "equivalent": "scrounge",
+  "synonyms": [
+   "sponge",
+   "freeload",
+   "blag"
+  ],
+  "note": "To cadge or scrounge off your mates is the standard British way to describe mooching."
+ },
+ "moreish": {
+  "equivalent": "moreish",
+  "synonyms": [
+   "addictive",
+   "can't stop eating it",
+   "delish"
+  ],
+  "note": "British word for food so tasty you want more."
+ },
+ "mozzie": {
+  "equivalent": "mozzie",
+  "synonyms": [
+   "mosquito",
+   "midge",
+   "bug"
+  ],
+  "note": "Britons also say 'mozzie'."
+ },
+ "mug": {
+  "equivalent": "chump",
+  "synonyms": [
+   "sucker",
+   "muppet",
+   "berk"
+  ],
+  "note": "Highlights someone's vulnerability to being conned or humiliated."
+ },
+ "my-bad": {
+  "equivalent": "my fault",
+  "synonyms": [
+   "my mistake",
+   "soz",
+   "hands up"
+  ],
+  "note": "'Soz' is casual British for sorry."
+ },
+ "my-two-cents": {
+  "equivalent": "my pennorth",
+  "literal": "A traditional British expression meaning one's small contribution or opinion.",
+  "synonyms": [
+   "my tuppence",
+   "my ha'porth",
+   "my bit"
+  ],
+  "note": "Often used self-deprecatingly before sharing an unasked-for opinion."
+ },
+ "naff": {
+  "equivalent": "naff",
+  "synonyms": [
+   "tacky",
+   "crap",
+   "cheesy"
+  ],
+  "note": "A wonderfully dated yet still understood British staple for anything uncool or lacking in taste."
+ },
+ "nerd-out": {
+  "equivalent": "geek out",
+  "literal": "to indulge an obsession",
+  "synonyms": [
+   "go mad for",
+   "dive deep",
+   "talk shop",
+   "obsess"
+  ],
+  "note": "'Geek out' is widely understood and used in the UK alongside nerd culture."
+ },
+ "nick": {
+  "equivalent": "pinch",
+  "synonyms": [
+   "lift",
+   "swipe",
+   "rob"
+  ],
+  "note": "A versatile piece of slang that doubles as a noun for police custody."
+ },
+ "nitty-gritty": {
+  "equivalent": "brass tacks",
+  "synonyms": [
+   "nuts and bolts",
+   "heart of the matter",
+   "fine detail"
+  ],
+  "note": "Getting down to brass tacks is the preferred British business and casual idiom."
+ },
+ "no-biggie": {
+  "equivalent": "no worries",
+  "literal": "it is of no concern",
+  "synonyms": [
+   "not to worry",
+   "no bother",
+   "sorted",
+   "easy peasy"
+  ],
+  "note": "'No worries' and 'sorted' are staples of casual British reassurance."
+ },
+ "no-cap": {
+  "equivalent": "no lie",
+  "literal": "truthfully",
+  "synonyms": [
+   "straight up",
+   "honest",
+   "deadass",
+   "genuinely"
+  ],
+  "note": "Younger Britons often mix global slang like 'no cap' with traditional British affirmations like 'no lie'."
+ },
+ "no-dramas": {
+  "equivalent": "no worries",
+  "literal": "no trouble at all",
+  "synonyms": [
+   "sorted",
+   "no problem",
+   "easy peasy",
+   "nae bother"
+  ],
+  "note": "No worries is ubiquitous across Britain for brushing off thanks or mishaps."
+ },
+ "no-worries": {
+  "equivalent": "no worries",
+  "literal": "it is fine",
+  "synonyms": [
+   "not a problem",
+   "no bother",
+   "all good",
+   "cheers"
+  ],
+  "note": "An ubiquitous polite response across the UK for reassurance and casual gratitude."
+ },
+ "nosh": {
+  "equivalent": "grub",
+  "synonyms": [
+   "chow",
+   "scran",
+   "bite"
+  ],
+  "note": "Refers warmly and unpretentiously to any substantial meal."
+ },
+ "npc": {
+  "equivalent": "normie",
+  "literal": "a normal or conventional person",
+  "synonyms": [
+   "sheep",
+   "drone",
+   "ordinary punter"
+  ],
+  "note": "While 'NPC' is used online, 'normie' or calling someone a sheep is more common for everyday offline chat."
+ },
+ "on-the-fence": {
+  "equivalent": "sitting on the fence",
+  "literal": "Remaining neutral or undecided.",
+  "synonyms": [
+   "undecided",
+   "dilly-dallying",
+   "hesitating"
+  ],
+  "note": "A common idiom used when someone refuses to take a side in an argument."
+ },
+ "out-of-left-field": {
+  "equivalent": "out of the blue",
+  "literal": "emerging unexpectedly like a clear sky",
+  "synonyms": [
+   "out of nowhere",
+   "suddenly",
+   "bolt from the blue"
+  ],
+  "note": "Brits prefer meteorological metaphors over baseball ones for sudden surprises."
+ },
+ "out-of-whack": {
+  "equivalent": "out of kilter",
+  "synonyms": [
+   "wonky",
+   "haywire",
+   "futtocked"
+  ],
+  "note": "Wonky and out of kilter are far more common British ways to describe misaligned things."
+ },
+ "over-the-moon": {
+  "equivalent": "chuffed",
+  "literal": "very pleased",
+  "synonyms": [
+   "buzzing",
+   "delighted",
+   "thrilled to bits"
+  ],
+  "note": "A staple of British football post-match interviews to describe absolute delight."
+ },
+ "pants": {
+  "equivalent": "rubbish",
+  "synonyms": [
+   "shoddy",
+   "crap",
+   "dross"
+  ],
+  "note": "A mild, playground-safe insult for things that fail to impress."
+ },
+ "parky": {
+  "equivalent": "nippy",
+  "synonyms": [
+   "chiselling",
+   " brisk",
+   "bitter"
+  ],
+  "note": "Used affectionately to describe a brisk, biting chill in the air."
+ },
+ "peak": {
+  "equivalent": "rough",
+  "literal": "unfortunate or harsh",
+  "synonyms": [
+   "tough",
+   "grim",
+   "sucks"
+  ],
+  "note": "Used by UK youth to express sympathy when something genuinely unfair or annoying happens."
+ },
+ "peckish": {
+  "equivalent": "peckish",
+  "synonyms": [
+   "nibbly",
+   "ready for a bite",
+   "slightly hungry"
+  ],
+  "note": "It is the quintessential British way to express that you fancy a biscuit or a small snack rather than dinner."
+ },
+ "peeps": {
+  "equivalent": "mates",
+  "synonyms": [
+   "chaps",
+   "lads",
+   "fellas"
+  ],
+  "note": "Mates or lads are the most natural everyday terms for friends in Britain."
+ },
+ "peng": {
+  "equivalent": "fit",
+  "literal": "attractive or excellent",
+  "synonyms": [
+   "lush",
+   "fire",
+   "mint"
+  ],
+  "note": "A modern multicultural London slang term adopted widely by youth for great food or attractive people."
+ },
+ "periodt": {
+  "equivalent": "end of",
+  "literal": "Final statement with no debate",
+  "synonyms": [
+   "full stop",
+   "nuff said",
+   "end of discussion"
+  ],
+  "note": "Adds absolute finality to an argument in a very emphatic tone."
+ },
+ "pig-out": {
+  "equivalent": "gorge",
+  "literal": "to eat greedily",
+  "synonyms": [
+   "scoff",
+   "tubby",
+   "pig out",
+   "stuff your face"
+  ],
+  "note": "Brits often use 'scoff' to describe eating food quickly and with gusto."
+ },
+ "play-hooky": {
+  "equivalent": "bunk off",
+  "literal": "to truancy",
+  "synonyms": [
+   "skive",
+   "play the wag",
+   "mitch",
+   "pull a sickie"
+  ],
+  "note": "Using 'skive' or 'mitch' instantly marks the speech as British or Irish."
+ },
+ "plonker": {
+  "equivalent": "git",
+  "synonyms": [
+   "wazzock",
+   "divvy",
+   "pillock"
+  ],
+  "note": "A harmless, classic insult immortalised by classic British sitcoms."
+ },
+ "proper": {
+  "equivalent": "right",
+  "synonyms": [
+   "dead",
+   " bloody",
+   " bang"
+  ],
+  "note": "Serves as an intensifier that gives authentic weight to any descriptor."
+ },
+ "pukka": {
+  "equivalent": " smashing",
+  "synonyms": [
+   "spot on",
+   " sound",
+   "prime"
+  ],
+  "note": "Brought into modern mainstream fame by chefs like Jamie Oliver to mean top quality."
+ },
+ "pumped": {
+  "equivalent": "gassed",
+  "literal": "extremely excited",
+  "synonyms": [
+   "psyched",
+   "buzzing",
+   "up for it",
+   "stoked"
+  ],
+  "note": "Being 'buzzing' is a popular modern British slang term for intense excitement."
+ },
+ "quid": {
+  "equivalent": "quid",
+  "literal": "one pound sterling",
+  "synonyms": [
+   "pound",
+   "quid",
+   "smacker",
+   "gbp"
+  ],
+  "note": "The definitive British slang word for currency where the plural remains unchanged."
+ },
+ "quids-in": {
+  "equivalent": "quids in",
+  "synonyms": [
+   "laughing",
+   "in the money",
+   "ahead"
+  ],
+  "note": "British phrase for coming out ahead financially."
+ },
+ "rack-off": {
+  "equivalent": "jog on",
+  "literal": "go away",
+  "synonyms": [
+   "hook it",
+   "hook it",
+   "clear off",
+   "do one"
+  ],
+  "note": "Jog on is a popular British brush-off when someone is annoying you."
+ },
+ "rain-check": {
+  "equivalent": "another time",
+  "synonyms": [
+   "rain check",
+   "some other time",
+   "take a rain check"
+  ],
+  "note": "Britons say 'another time' or borrow 'rain check'."
+ },
+ "rank": {
+  "equivalent": "vile",
+  "synonyms": [
+   "foul",
+   " grot",
+   "revolting"
+  ],
+  "note": "Reserved for sights, smells, or tastes that turn the stomach instantly."
+ },
+ "rapt": {
+  "equivalent": "chuffed",
+  "synonyms": [
+   "over the moon",
+   "buzzing",
+   "delighted",
+   "glad"
+  ],
+  "note": "Expresses genuine happiness and satisfaction with a situation."
+ },
+ "ratio": {
+  "equivalent": "mugged off",
+  "literal": "made to look foolish publicly",
+  "synonyms": [
+   "owned",
+   "clowned",
+   "put in their place"
+  ],
+  "note": "Getting heavily disagreed with or humiliated online is often seen as getting 'mugged off'."
+ },
+ "receipts": {
+  "equivalent": "proof",
+  "literal": "verifiable evidence",
+  "synonyms": [
+   "evidence",
+   "screenshots",
+   "the paperwork"
+  ],
+  "note": "Brits usually just ask for 'proof' or 'screenshots' when looking to back up a claim."
+ },
+ "reckon": {
+  "equivalent": "reckon",
+  "literal": "to suppose or think",
+  "synonyms": [
+   "figure",
+   "guess",
+   "suppose",
+   "imagine"
+  ],
+  "note": "A completely natural part of everyday conversational British English for expressing an opinion."
+ },
+ "red-flag": {
+  "equivalent": "alarm bell",
+  "literal": "A warning sign",
+  "synonyms": [
+   "danger sign",
+   "warning sign",
+   "wrongun"
+  ],
+  "note": "Useful for pointing out dodgy behaviour in a potential partner."
+ },
+ "rellie": {
+  "equivalent": "relative",
+  "synonyms": [
+   "family",
+   "kin",
+   "blood",
+   "folks"
+  ],
+  "note": "A shortened, affectionate term for members of your extended family."
+ },
+ "rent-free": {
+  "equivalent": "rent-free",
+  "literal": "taking up mental space without cost",
+  "synonyms": [
+   "stuck in my head",
+   "obsessed",
+   "on loop"
+  ],
+  "note": "Used across British social media to describe an unstoppable earworm or lingering thought."
+ },
+ "ride-or-die": {
+  "equivalent": "right hand man",
+  "literal": "a trusted primary assistant or loyal companion",
+  "synonyms": [
+   "mate",
+   "bloke",
+   "chum"
+  ],
+  "note": "While American hip-hop culture popularized ride-or-die, Brits lean toward traditional loyalty terms like being joined at the hip."
+ },
+ "rip-off": {
+  "equivalent": "rip-off",
+  "literal": "an overpriced item",
+  "synonyms": [
+   "daylight robbery",
+   "swizz",
+   "con",
+   "tease"
+  ],
+  "note": "Calling an expensive price 'daylight robbery' is a quintessential British dramatic complaint."
+ },
+ "ripper": {
+  "equivalent": "brilliant",
+  "synonyms": [
+   "top",
+   "smashing",
+   "cracker",
+   "crackerjack"
+  ],
+  "note": "An enthusiastic exclamation used to describe something of top-tier quality."
+ },
+ "rizz": {
+  "equivalent": "rizz",
+  "literal": "Romantic charm or charisma.",
+  "synonyms": [
+   "game",
+   "smooth talking",
+   "charm"
+  ],
+  "note": "Heavily used by British teens to describe someone's ability to pull partners."
+ },
+ "rug-rat": {
+  "equivalent": "ankle-biter",
+  "synonyms": [
+   "bairn",
+   "tot",
+   "urchin"
+  ],
+  "note": "Ankle-biter is a cheeky, affectionate Australian import widely used in British parenting circles."
+ },
+ "salty": {
+  "equivalent": "chippy",
+  "synonyms": [
+   "miffed",
+   " narky",
+   " huffy"
+  ],
+  "note": "Brits often describe someone who is unnecessarily touchy or irritable as being 'chippy' or 'narky'."
+ },
+ "sanger": {
+  "equivalent": "sarnie",
+  "synonyms": [
+   "bap",
+   "cob",
+   "butty"
+  ],
+  "note": "A quintessentially British everyday term for a sandwich, varying slightly by regional bread preferences."
+ },
+ "scran": {
+  "equivalent": "grub",
+  "literal": "food",
+  "synonyms": [
+   "chow",
+   "nosh",
+   "tea",
+   "bait"
+  ],
+  "note": "Often used up north when you are proper ravenous after a long day."
+ },
+ "screw-up": {
+  "equivalent": "make a hash of",
+  "synonyms": [
+   "cock-up",
+   "balls-up",
+   "mess up"
+  ],
+  "note": "The British have a rich vocabulary for mistakes, with cock-up being a classic informal choice."
+ },
+ "sending-me": {
+  "equivalent": "creasing me",
+  "literal": "Making me bend over with laughter",
+  "synonyms": [
+   "gutting me",
+   "slaying me",
+   "rolling me"
+  ],
+  "note": "A classic British way to say something is painfully hilarious."
+ },
+ "servo": {
+  "equivalent": "petrol station",
+  "synonyms": [
+   "garage",
+   "filling station",
+   "forecourt"
+  ],
+  "note": "In the UK, people typically refer to these as a petrol station or simply the garage, especially when motorway services are involved."
+ },
+ "shady": {
+  "equivalent": "sketchy",
+  "synonyms": [
+   "dodgy",
+   "fishy",
+   "shifty"
+  ],
+  "note": "Dodgy is the quintessential British term for anything suspicious or morally dubious."
+ },
+ "shambles": {
+  "equivalent": "dog's dinner",
+  "literal": "a complete mess",
+  "synonyms": [
+   "clusterfuck",
+   "cark-up",
+   "balls-up",
+   "muddle"
+  ],
+  "note": "Brits love using this to describe anything from a poorly planned party to a political disaster."
+ },
+ "shattered": {
+  "equivalent": "knackered",
+  "literal": "exhausted",
+  "synonyms": [
+   "zonked",
+   "done in",
+   "beat",
+   "gassed"
+  ],
+  "note": "The go-to adjective when you have run yourself into the ground and just need to collapse."
+ },
+ "shell-be-right": {
+  "equivalent": "it'll all come out in the wash",
+  "synonyms": [
+   "mustn't grumble",
+   "all right on the night",
+   "sorted"
+  ],
+  "note": "This reflects the British knack for stoic optimism and understated reassurance when things go slightly pear-shaped."
+ },
+ "shook": {
+  "equivalent": "gobsmacked",
+  "literal": "utterly astonished",
+  "synonyms": [
+   "flabbergasted",
+   "stunned",
+   "shattered"
+  ],
+  "note": "A wonderfully traditional British term for being shocked is 'gobsmacked'."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "have a chinwag",
+  "literal": "to chat idly",
+  "synonyms": [
+   "have a natter",
+   "shoot the bull",
+   "chat away",
+   "gab"
+  ],
+  "note": "Terms like 'chinwag' and 'natter' give this casual conversation a cozy British feel."
+ },
+ "shout": {
+  "equivalent": "round",
+  "literal": "a turn at buying drinks",
+  "synonyms": [
+   "my turn",
+   "it's on me",
+   "board"
+  ],
+  "note": "In British pub culture, getting the next round of drinks is a sacred social duty."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "gutted",
+  "literal": "devastated or deeply disappointed",
+  "synonyms": [
+   "bummed out",
+   "deflated",
+   "miserable"
+  ],
+  "note": "Originally sports slang, it captures a very specific, quiet deflation after losing out on something."
+ },
+ "side-quest": {
+  "equivalent": "side quest",
+  "synonyms": [
+   "detour",
+   "diversion",
+   "a wander"
+  ],
+  "note": "British Gen Z use 'side quest' as is. Not 'bender', which means a drinking spree."
+ },
+ "situationship": {
+  "equivalent": "seeing someone",
+  "literal": "dating without a formal commitment",
+  "synonyms": [
+   "hanging out",
+   "knocking about",
+   "thing"
+  ],
+  "note": "Brits traditionally say they are 'seeing someone' rather than using newer terms like situationship."
+ },
+ "sketchy": {
+  "equivalent": "shifty",
+  "literal": "appearing suspicious or untrustworthy",
+  "synonyms": [
+   "dodgy",
+   "fishy",
+   "suss"
+  ],
+  "note": "Dodgy is the ultimate British word for anything remotely unsafe or questionable."
+ },
+ "skint": {
+  "equivalent": "skint",
+  "literal": "having no money",
+  "synonyms": [
+   "broke",
+   "penniless",
+   "strapped",
+   "flat broke"
+  ],
+  "note": "The standard British way to say your bank account is empty."
+ },
+ "skive": {
+  "equivalent": "skive",
+  "synonyms": [
+   "bunk off",
+   "throw a sickie",
+   "swing the lead"
+  ],
+  "note": "British word for dodging work or school."
+ },
+ "slam-dunk": {
+  "equivalent": "dead cert",
+  "synonyms": [
+   "sure thing",
+   "walkover",
+   "nailed on"
+  ],
+  "note": "'Nailed on' and 'dead cert' mean certain in British slang."
+ },
+ "slay": {
+  "equivalent": "slay",
+  "literal": "to do brilliantly",
+  "synonyms": [
+   "crush it",
+   "nail it",
+   "smash it",
+   "ace it"
+  ],
+  "note": "While 'slay' is used globally, British speakers frequently substitute it with 'smash it' or 'crush it'."
+ },
+ "smoko": {
+  "equivalent": "tea break",
+  "synonyms": [
+   "breather",
+   "fag break",
+   "cuppa",
+   "pause"
+  ],
+  "note": "The sacred workplace tradition of stopping for a hot brew and a natter."
+ },
+ "snag": {
+  "equivalent": "banger",
+  "synonyms": [
+   "sausage",
+   "gland",
+   "link"
+  ],
+  "note": "The quintessential British term for a pork or beef sausage."
+ },
+ "snail-mail": {
+  "equivalent": "snail mail",
+  "literal": "Traditional postal service",
+  "synonyms": [
+   "post",
+   "royal mail",
+   "letters"
+  ],
+  "note": "Brits often just call it the post rather than snail mail."
+ },
+ "sods-law": {
+  "equivalent": "Murphy's law",
+  "literal": "inevitable misfortune",
+  "synonyms": [
+   "bloody typical",
+   "typical",
+   "typical fashion"
+  ],
+  "note": "It guarantees your toast will always land butter-side down on your best rug."
+ },
+ "sorted": {
+  "equivalent": "sorted",
+  "literal": "organized or completed",
+  "synonyms": [
+   "done",
+   "wrapped up",
+   "handled",
+   "fine"
+  ],
+  "note": "A deeply satisfying and distinctively British way to confirm a problem has been completely solved."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "a spanner in the works",
+  "synonyms": [
+   "a fly in the ointment",
+   "a setback",
+   "a curveball"
+  ],
+  "note": "British phrase for something that wrecks a plan."
+ },
+ "spill-the-tea": {
+  "equivalent": "spill the beans",
+  "literal": "to reveal a secret",
+  "synonyms": [
+   "dishes the dirt",
+   "chat",
+   "gos",
+   "gossip"
+  ],
+  "note": "While Americans often say spill the tea, Brits traditionally talk about spilling the beans or having a proper goss."
+ },
+ "spit-the-dummy": {
+  "equivalent": "lose your rag",
+  "synonyms": [
+   "have a strop",
+   "flip your lid",
+   "kick off",
+   "blow a gasket"
+  ],
+  "note": "Describes throwing a dramatic tantrum over a minor inconvenience."
+ },
+ "spitballing": {
+  "equivalent": "brainstorming",
+  "literal": "tossing around ideas collectively",
+  "synonyms": [
+   "kicking ideas about",
+   "thinking aloud",
+   "throwing things at the wall"
+  ],
+  "note": "Office culture in the UK has largely adopted brainstorming alongside casual phrase kick about."
+ },
+ "splash-out": {
+  "equivalent": "treat oneself",
+  "literal": "spend extravagantly",
+  "synonyms": [
+   "break the bank",
+   "blow the budget",
+   "lash out",
+   "fork out"
+  ],
+  "note": "Used when you decide to indulge in something fancy rather than sticking to the cheap stuff."
+ },
+ "stan": {
+  "equivalent": "massive fan",
+  "synonyms": [
+   "keen on",
+   "into",
+   "mad about"
+  ],
+  "note": "Online culture has made 'stan' common, but traditional British phrasing leans towards being 'mad about' or a 'massive fan' of something."
+ },
+ "stoked": {
+  "equivalent": "buzzing",
+  "literal": "feeling energetic and excited",
+  "synonyms": [
+   "chuffed",
+   "over the moon",
+   "keen",
+   "hyped"
+  ],
+  "note": "Brits are more likely to say they are chuffed or buzzing than stoked."
+ },
+ "strewth": {
+  "equivalent": "bloody hell",
+  "literal": "expression of shock",
+  "synonyms": [
+   "crikey",
+   "blimey",
+   "good grief",
+   "lordy"
+  ],
+  "note": "Older traditional British exclamations like blimey or crikey share the exact same shocked sentiment."
+ },
+ "strop": {
+  "equivalent": "huff",
+  "literal": "bad mood",
+  "synonyms": [
+   "mardy",
+   "sulk",
+   "pet",
+   "tantrum"
+  ],
+  "note": "If someone is being awkward and moody, you might say they are 'having a proper strop'."
+ },
+ "stubby": {
+  "equivalent": "pint",
+  "literal": "standard unit of beer",
+  "synonyms": [
+   "bottle",
+   "tinnie",
+   "cold one",
+   "brew"
+  ],
+  "note": "Brits generally order by the pint or refer to a bottled beer simply as a bottle or tinnie if in a can."
+ },
+ "sunnies": {
+  "equivalent": "shades",
+  "synonyms": [
+   "glasses",
+   "specs",
+   "sunglasses"
+  ],
+  "note": "Everyday slang for eye protection against the rare British sunshine."
+ },
+ "sus": {
+  "equivalent": "shifty",
+  "literal": "acting dodgy or untrustworthy",
+  "synonyms": [
+   "dodgy",
+   "fishy",
+   "sketchy",
+   "ques"
+  ],
+  "note": "Dodgy is the ultimate British word for anything suspicious or morally questionable."
+ },
+ "swamped": {
+  "equivalent": "snowed under",
+  "synonyms": [
+   "up to one's eyes",
+   "bouncing",
+   "chock-a-block"
+  ],
+  "note": "Being snowed under is the classic British meteorological metaphor for feeling overwhelmed."
+ },
+ "sweet": {
+  "equivalent": "brilliant",
+  "literal": "Excellent or great",
+  "synonyms": [
+   "mint",
+   "top",
+   "cracking"
+  ],
+  "note": "Brilliant is a staple British expression for anything genuinely pleasing."
+ },
+ "swot": {
+  "equivalent": "geek",
+  "literal": "studious person",
+  "synonyms": [
+   "boffin",
+   "brainbox",
+   "nerd",
+   "keeno"
+  ],
+  "note": "Usually tossed about by schoolkids, though 'swotting up' for an exam is universal."
+ },
+ "ta": {
+  "equivalent": "cheers",
+  "literal": "thanks",
+  "synonyms": [
+   "ta very much",
+   "thanks a million",
+   "ta-ta",
+   "much obliged"
+  ],
+  "note": "A cheerful and ubiquitous shorthand for gratitude across the British Isles."
+ },
+ "take-a-hike": {
+  "equivalent": "jog on",
+  "synonyms": [
+   "sling your hook",
+   "do one",
+   "clear off"
+  ],
+  "note": "'Jog on' and 'do one' mean go away in British slang."
+ },
+ "take-the-biscuit": {
+  "equivalent": "take the biscuit",
+  "synonyms": [
+   "take the cake",
+   "beat all",
+   "top the lot"
+  ],
+  "note": "British phrase for being the most outrageous."
+ },
+ "take-the-l": {
+  "equivalent": "take the L",
+  "literal": "Accept defeat",
+  "synonyms": [
+   "hold the L",
+   "wear it",
+   "cop it"
+  ],
+  "note": "Borrowed from global youth culture, though Brits might just say take a hit."
+ },
+ "taking-the-mick": {
+  "equivalent": "taking the piss",
+  "literal": "mocking or going too far",
+  "synonyms": [
+   "having a laugh",
+   "pulling someone's leg",
+   "roasting",
+   "joking"
+  ],
+  "note": "Taking the mick is the polite version, while taking the piss is extremely common among friends."
+ },
+ "telly": {
+  "equivalent": "box",
+  "literal": "television",
+  "synonyms": [
+   "tube",
+   "idiot lantern",
+   "screen"
+  ],
+  "note": "A staple household term for sitting down to watch the evening broadcast."
+ },
+ "tenner": {
+  "equivalent": "tenner",
+  "synonyms": [
+   "ten quid",
+   "a ten-pound note",
+   "a ten"
+  ],
+  "note": "A ten-pound note. Not 'fiver', which is £5."
+ },
+ "the-bomb": {
+  "equivalent": "mint",
+  "literal": "Top tier or excellent",
+  "synonyms": [
+   "boss",
+   "belter",
+   "proper"
+  ],
+  "note": "While Americans say the bomb, Brits often use mint or belter to describe top-notch things."
+ },
+ "the-full-monty": {
+  "equivalent": "the whole nine yards",
+  "literal": "everything possible",
+  "synonyms": [
+   "the whole works",
+   "kit and caboodle",
+   "lock, stock and barrel"
+  ],
+  "note": "Signifies going the absolute maximum distance or getting every single option available."
+ },
+ "the-ick": {
+  "equivalent": "the ick",
+  "literal": "A sudden loss of attraction.",
+  "synonyms": [
+   "giving me the creeps",
+   "turning my stomach",
+   "putting me off"
+  ],
+  "note": "Popularized by reality TV and TikTok, now mainstream slang among UK daters."
+ },
+ "the-lurgy": {
+  "equivalent": "man flu",
+  "synonyms": [
+   "a touch of the flu",
+   "sniffles",
+   "bug",
+   " poorly"
+  ],
+  "note": "Used affectionately or mockingly to describe any minor cold or ailment."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "the whole kit and caboodle",
+  "literal": "the entire collection or assortment",
+  "synonyms": [
+   "the whole works",
+   "the lot",
+   "lock, stock and barrel"
+  ],
+  "note": "This quaint idiom is commonly used across the UK to mean everything included."
+ },
+ "thongs": {
+  "equivalent": "flip-flops",
+  "synonyms": [
+   "sliders",
+   "jandals",
+   "sandals"
+  ],
+  "note": "The casual footwear worn to the beach or down to the corner shop."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "flip one's lid",
+  "synonyms": [
+   "lose the plot",
+   "have a paddy",
+   "spit the dummy",
+   "go spare"
+  ],
+  "note": "Often used lightheartedly to describe someone overreacting to a minor inconvenience."
+ },
+ "tickety-boo": {
+  "equivalent": "hunky-dory",
+  "literal": "fine and dandy",
+  "synonyms": [
+   "cushty",
+   "right as rain",
+   "shipshape"
+  ],
+  "note": "A wonderfully nostalgic phrase that is now used with a hint of self-aware British quirkiness."
+ },
+ "tl-dr": {
+  "equivalent": "in a nutshell",
+  "literal": "summarised briefly",
+  "synonyms": [
+   "long story short",
+   "summary",
+   "gist"
+  ],
+  "note": "While TL;DR is used online, 'long story short' or 'in a nutshell' are the preferred conversational equivalents."
+ },
+ "touch-grass": {
+  "equivalent": "go outside",
+  "literal": "leave the house",
+  "synonyms": [
+   "get some fresh air",
+   "log off",
+   "touch some grass",
+   " touch moss"
+  ],
+  "note": "A witty nudge to step away from online life and experience the physical world."
+ },
+ "trackies": {
+  "equivalent": "trackies",
+  "literal": "tracksuit bottoms",
+  "synonyms": [
+   "joggers",
+   "sweatpants",
+   "tracksuit bottoms"
+  ],
+  "note": "A staple of British casual wear often worn for lounging around the house or casual errands."
+ },
+ "tradie": {
+  "equivalent": "tradesman",
+  "synonyms": [
+   "builder",
+   "handyman",
+   "fixer",
+   "chippie"
+  ],
+  "note": "A handy catch-all term for skilled construction and repair workers."
+ },
+ "twee": {
+  "equivalent": "cutesy",
+  "literal": "excessively quaint",
+  "synonyms": [
+   "ppy",
+   "sickly-sweet",
+   "overly quaint",
+   "jarringly cute"
+  ],
+  "note": "Spot on for describing a tiny thatched cottage that has gone a bit too far with floral curtains."
+ },
+ "twenty-four-seven": {
+  "equivalent": "round the clock",
+  "literal": "Happening constantly without stopping.",
+  "synonyms": [
+   "non-stop",
+   "all hours",
+   "day in day out"
+  ],
+  "note": "While '24/7' is understood, 'round the clock' remains deeply embedded in British speech."
+ },
+ "understood-the-assignment": {
+  "equivalent": "nailed the brief",
+  "literal": "fulfilled the requirements perfectly",
+  "synonyms": [
+   "spot on",
+   "crushed it",
+   "right on the money"
+  ],
+  "note": "Borrowing slightly from corporate culture, 'nailed the brief' is a very British way to say someone got it completely right."
+ },
+ "ute": {
+  "equivalent": "pickup",
+  "literal": "pickup truck",
+  "synonyms": [
+   "pickup truck",
+   "flatbed",
+   "van"
+  ],
+  "note": "While Americans and Australians say ute, Brits generally just refer to these as pickups."
+ },
+ "vibe-check": {
+  "equivalent": "read the room",
+  "literal": "assess the social atmosphere",
+  "synonyms": [
+   "gauge the mood",
+   "check the vibe",
+   "scope it out",
+   "take the temperature"
+  ],
+  "note": "Used to see if the general mood or attitude of a group is acceptable."
+ },
+ "vibes": {
+  "equivalent": "vibes",
+  "literal": "The mood or atmosphere.",
+  "synonyms": [
+   "atmosphere",
+   "energy",
+   "ambiance"
+  ],
+  "note": "Ubiquitous in British youth slang for describing how a place or person feels."
+ },
+ "waffle": {
+  "equivalent": "blather",
+  "literal": "talk idly",
+  "synonyms": [
+   "yak",
+   "palaver",
+   "hot air",
+   "gab"
+  ],
+  "note": "Perfect for calling out an essay or a speech that is full of filler and empty words."
+ },
+ "wally": {
+  "equivalent": "muppet",
+  "literal": "silly person",
+  "synonyms": [
+   "plonker",
+   "twat",
+   "berk",
+   "git"
+  ],
+  "note": "A mild and affectionate put-down for someone who has done something daft."
+ },
+ "wangle": {
+  "equivalent": "wangle",
+  "synonyms": [
+   "blag",
+   "swing it",
+   "finagle"
+  ],
+  "note": "British word for getting something by clever persuasion."
+ },
+ "whatever": {
+  "equivalent": "whatever",
+  "synonyms": [
+   "whatevs",
+   "couldn't care less",
+   "can't be arsed"
+  ],
+  "note": "British dismissive reply."
+ },
+ "wind-someone-up": {
+  "equivalent": "take the mickey",
+  "literal": "to take the mickey (from rhyming slang 'mickey bliss' meaning piss)",
+  "synonyms": [
+   "pull someone's leg",
+   "have someone on",
+   "rib",
+   "tease"
+  ],
+  "note": "It is widely used across all generations in the UK to describe playful annoyance."
+ },
+ "wingman": {
+  "equivalent": "wingman",
+  "literal": "Supportive friend",
+  "synonyms": [
+   "mate",
+   "runner",
+   "helper"
+  ],
+  "note": "The term is commonly understood in the UK thanks to US media influence."
+ },
+ "wiped-out": {
+  "equivalent": "knackered",
+  "literal": "Extremely tired",
+  "synonyms": [
+   "shagged",
+   "zonked",
+   "played out"
+  ],
+  "note": "Knackered is the quintessential British term for running on empty."
+ },
+ "wonky": {
+  "equivalent": "skew-whiff",
+  "literal": "crooked or unsteady",
+  "synonyms": [
+   "cockeyed",
+   "lopsided",
+   "dodgy",
+   "out of true"
+  ],
+  "note": "Describes anything from a wonky table leg to a shelf that was put up after a few pints."
+ },
+ "woop-woop": {
+  "equivalent": "the middle of nowhere",
+  "literal": "a very remote place",
+  "synonyms": [
+   "the sticks",
+   "bumfuck nowhere",
+   "wops",
+   "back of beyond"
+  ],
+  "note": "Calling somewhere the sticks or the back of beyond is the standard British way to describe rural isolation."
+ },
+ "yall": {
+  "equivalent": "you lot",
+  "literal": "referring to a group of people directly",
+  "synonyms": [
+   "everyone",
+   "you guys",
+   "you'se"
+  ],
+  "note": "You lot is the standard, ubiquitous way to address a group in British English."
+ },
+ "yeah-nah": {
+  "equivalent": "yeah no",
+  "synonyms": [
+   "sort of",
+   "kinda",
+   "aye",
+   "well"
+  ],
+  "note": "A classic conversational hedge used to politely disagree or complicate a point."
+ }
+}

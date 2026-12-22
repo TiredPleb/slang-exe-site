@@ -1,0 +1,3310 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "a patadas",
+  "literal": "by kicks",
+  "synonyms": [
+   "a punta pala",
+   "a cascoporro",
+   "para dar y tomar",
+   "como setas"
+  ],
+  "note": "Used with verbs like 'haber' (hay a patadas) to denote an overabundance of something common and unremarkable."
+ },
+ "a-doddle": {
+  "equivalent": "estar chupado",
+  "literal": "to be sucked",
+  "synonyms": [
+   "ser pan comido",
+   "estar tirado",
+   "ser coser y cantar"
+  ],
+  "note": "Highly colloquial and ubiquitous expression for a task that requires virtually no effort."
+ },
+ "ace": {
+  "equivalent": "bordarlo",
+  "literal": "to embroider it",
+  "synonyms": [
+   "clavarlo",
+   "salirse",
+   "petarlo",
+   "hacer un pleno"
+  ],
+  "note": "'Bordarlo' is widely used when someone executes a performance, exam, or job with absolute perfection."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "mucho lirili y poco lerele",
+  "literal": "a lot of lirili and little lerele",
+  "synonyms": [
+   "mucho ruido y pocas nueces",
+   "ser un bocazas",
+   "tener mucha labia y pocos hechos",
+   "ser puro humo"
+  ],
+  "note": "A popular rhyming expression in Spain used to call out boastful people who don't follow through with actions."
+ },
+ "all-nighter": {
+  "equivalent": "noche en blanco",
+  "literal": "white night",
+  "synonyms": [
+   "noche en vela",
+   "empalmada",
+   "metérsela doblada"
+  ],
+  "note": "Typically paired with 'pasar la noche en blanco' or 'hacer una empalmada' when linking the night straight into morning."
+ },
+ "ankle-biter": {
+  "equivalent": "mico",
+  "literal": "little monkey",
+  "synonyms": [
+   "enano",
+   "peque",
+   "renacuajo",
+   "churumbel"
+  ],
+  "note": "Widely used across Spain to refer affectionately to toddlers or very young children."
+ },
+ "arvo": {
+  "equivalent": "por la tarde",
+  "literal": "in the afternoon",
+  "synonyms": [
+   "esta tarde",
+   "a la tarde",
+   "después de comer"
+  ],
+  "note": "Spanish lacks an exact clipped slang noun for afternoon, so casual time markers like 'a la tarde' or 'después de comer' fill this everyday communicative role."
+ },
+ "ate": {
+  "equivalent": "lo ha petado",
+  "synonyms": [
+   "lo ha bordado",
+   "ha arrasado",
+   "lo ha clavado",
+   "ha devorado"
+  ],
+  "note": "Used in Spain to praise someone who nailed a look or performance; 'devorar' is the newer Gen Z take."
+ },
+ "aura": {
+  "equivalent": "rollo",
+  "literal": "vibe / charisma",
+  "synonyms": [
+   "presencia",
+   "porte",
+   "estilo",
+   "flow"
+  ],
+  "note": "Having 'buen rollo' or 'rollazo' captures that effortless magnetic coolness and presence in Spanish culture."
+ },
+ "avo": {
+  "equivalent": "aguacate",
+  "literal": "avocado",
+  "synonyms": [
+   "palta",
+   "aguacatico"
+  ],
+  "note": "Spain generally uses the standard word without an established diminutive slang form, though 'palta' is recognized from Latin American influence."
+ },
+ "bail": {
+  "equivalent": "hacer una bomba de humo",
+  "literal": "to do a smoke bomb",
+  "synonyms": [
+   "pirarse",
+   "abrirse",
+   "hacer una francesa",
+   "darse el piro"
+  ],
+  "note": "Very trendy among youth for abruptly ducking out of a party or social gathering without warning."
+ },
+ "ballpark-figure": {
+  "equivalent": "a ojo de buen cubero",
+  "literal": "by the eye of a good cooper",
+  "synonyms": [
+   "a ojo",
+   "a bulto",
+   "por aproximación",
+   "más o menos"
+  ],
+  "note": "Traditional idiom used when giving rough estimates or non-binding numbers."
+ },
+ "banter": {
+  "equivalent": "vacile",
+  "literal": "teasing / mocking playfully",
+  "synonyms": [
+   "cachondeo",
+   "guasa",
+   "pique sano",
+   "coña"
+  ],
+  "note": "Refers to playful, affectionate teasing between friends that is not meant to cause offense."
+ },
+ "barbie": {
+  "equivalent": "barbacoa",
+  "literal": "barbecue",
+  "synonyms": [
+   "parrillada",
+   "moraga",
+   "asado",
+   "torrada"
+  ],
+  "note": "Refers warmly to the social event of grilling meats with friends outdoors, with regional variants like 'torrada' in Catalonia or 'moraga' in Andalusia."
+ },
+ "bare": {
+  "equivalent": "mazo",
+  "literal": "sledgehammer",
+  "synonyms": [
+   "a punta pala",
+   "la tira de",
+   "mogollón",
+   "un huevazo de"
+  ],
+  "note": "Originally Madrid youth slang, 'mazo' acts as both an adverb ('mazo bien') and a quantifier for sheer volume ('mazo peña')."
+ },
+ "basic": {
+  "equivalent": "básico",
+  "literal": "basic",
+  "synonyms": [
+   "del montón",
+   "un normie",
+   "típico",
+   "vulgar"
+  ],
+  "note": "Used identically in Spain to poke fun at predictable mainstream tastes and unoriginal aesthetics."
+ },
+ "beat": {
+  "equivalent": "hecho polvo",
+  "literal": "turned to dust",
+  "synonyms": [
+   "reventado",
+   "muerto",
+   "para el arrastre",
+   "destrozado"
+  ],
+  "note": "A very common colloquial expression indicating absolute physical exhaustion."
+ },
+ "bet": {
+  "equivalent": "hecho",
+  "literal": "done",
+  "synonyms": [
+   "de una",
+   "claramente",
+   "fijo",
+   "cuenta con ello"
+  ],
+  "note": "Used as a sharp, single-word confirmation to lock in an agreement or plan instantly among friends."
+ },
+ "bevvy": {
+  "equivalent": "caña",
+  "literal": "small draught beer",
+  "synonyms": [
+   "birra",
+   "copichuela",
+   "cervecita",
+   "trago"
+  ],
+  "note": "'Tomar unas cañas' or 'unas birras' is the cornerstone of social drinking culture across Spain."
+ },
+ "big-whoop": {
+  "equivalent": "¡vaya cosa!",
+  "literal": "what a thing!",
+  "synonyms": [
+   "¡menuda novedad!",
+   "¡gran cosa!",
+   "ni que fuera para tanto",
+   "¡vaya novedad!"
+  ],
+  "note": "Used with heavy irony to dismiss an achievement or news as completely unimpressive."
+ },
+ "bikkie": {
+  "equivalent": "galletita",
+  "literal": "little biscuit",
+  "synonyms": [
+   "galleta",
+   "pasta"
+  ],
+  "note": "Adding the diminutive '-ita' to 'galleta' conveys an affectionate, snacky tone similar to the Aussie abbreviation."
+ },
+ "bite-the-bullet": {
+  "equivalent": "hacer de tripas corazón",
+  "literal": "to make a heart out of guts",
+  "synonyms": [
+   "tragar quina",
+   "apretar los dientes",
+   "aguantar el chaparrón",
+   "apechugar"
+  ],
+  "note": "A very common traditional idiom used when steeling yourself to confront an inevitable and disagreeable chore or reality."
+ },
+ "bits-and-bobs": {
+  "equivalent": "trastos",
+  "literal": "junk / utensils",
+  "synonyms": [
+   "cuatro cosillas",
+   "bártulos",
+   "cacharros",
+   "chuminadas"
+  ],
+  "note": "'Cuatro cosillas' is used for small errands, whereas 'trastos' and 'chuminadas' cover miscellaneous small objects."
+ },
+ "blimey": {
+  "equivalent": "¡ostras!",
+  "literal": "oysters! (euphemism for hostia)",
+  "synonyms": [
+   "¡madre mía!",
+   "¡la virgen!",
+   "¡caray!",
+   "¡anda ya!"
+  ],
+  "note": "A polite, widespread exclamation in Spain expressing mild surprise without using crude profanity."
+ },
+ "bloke": {
+  "equivalent": "tío",
+  "literal": "uncle",
+  "synonyms": [
+   "tipo",
+   "chaval",
+   "pavo",
+   "sujeto"
+  ],
+  "note": "The default conversational label for an unspecified man, equivalent to 'guy' or 'dude'."
+ },
+ "bludger": {
+  "equivalent": "gorrón",
+  "literal": "freeloader",
+  "synonyms": [
+   "vago",
+   "parásito",
+   "aprovechado",
+   "holgazán"
+  ],
+  "note": "Used to describe someone who takes advantage of others or systematically dodges effort and expenses."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "y listo el pollo",
+  "literal": "and ready is the chicken",
+  "synonyms": [
+   "y ya estaría",
+   "y listo",
+   "coser y cantar",
+   "asunto arreglado"
+  ],
+  "note": "A breezy way to cap off simple instructions, with 'y ya estaría' being particularly trendy among young adults."
+ },
+ "bodge": {
+  "equivalent": "hacer una chapuza",
+  "literal": "to make a botched job",
+  "synonyms": [
+   "hacer un apaño",
+   "hacerlo a lo cutre",
+   "empalmar con alambre",
+   "hacer un remiendo"
+  ],
+  "note": "A makeshift or poor repair is universally called a 'chapuza' in Spain, and the person who does it is a 'chapuzas'."
+ },
+ "bonkers": {
+  "equivalent": "de locos",
+  "literal": "of madmen",
+  "synonyms": [
+   "pirado",
+   "chalado",
+   "ida de olla",
+   "chiflado"
+  ],
+  "note": "'De locos' has exploded in colloquial peninsular Spanish to qualify outrageous ideas, events, or prices."
+ },
+ "bottle-o": {
+  "equivalent": "licorería",
+  "literal": "liquor store",
+  "synonyms": [
+   "bodega",
+   "badulaque",
+   "tienda de ultramarinos",
+   "colmado"
+  ],
+  "note": "Most Spaniards purchase takeaway alcohol at corner stores ('badulaques') or traditional neighbourhood 'bodegas'."
+ },
+ "bougie": {
+  "equivalent": "pijo",
+  "literal": "posh / snobby",
+  "synonyms": [
+   "postureta",
+   "pijito",
+   "estirado",
+   "creído"
+  ],
+  "note": "Central concept in Spanish slang describing upper-class affectations, fancy tastes, or wealthy aesthetics."
+ },
+ "brain-rot": {
+  "equivalent": "empanada mental",
+  "literal": "mental meat-pie (daze / mental fog)",
+  "synonyms": [
+   "fritada mental",
+   "tener la cabeza frita",
+   "quedarse frito",
+   "atontamiento"
+  ],
+  "note": "Describes the foggy, mentally fried state resulting from staring at screens or doing nothing productive for too long."
+ },
+ "break-a-leg": {
+  "equivalent": "mucha mierda",
+  "literal": "lots of shit",
+  "synonyms": [
+   "que rompas una pierna",
+   "suerte",
+   "a por todas"
+  ],
+  "note": "Rooted directly in theatrical superstition where lots of carriage dung outside meant a packed theater and a successful performance."
+ },
+ "brekkie": {
+  "equivalent": "el desayuno",
+  "literal": "the breakfast",
+  "synonyms": [
+   "el tentempié",
+   "el piscolabis",
+   "el cafecito"
+  ],
+  "note": "Spain doesn't have a direct clipped slang term for breakfast itself, though people casually refer to morning breaks as 'el café' or 'el cafecito'."
+ },
+ "brew": {
+  "equivalent": "un té",
+  "literal": "a tea",
+  "synonyms": [
+   "infusión",
+   "poleo",
+   "un tecito",
+   "tizana"
+  ],
+  "note": "Spain is culturally coffee-dominated, so a casual hot herbal drink is usually referred to as 'una infusión' or simply 'un té'."
+ },
+ "broke": {
+  "equivalent": "sin un duro",
+  "literal": "without a duro (old 5-peseta coin)",
+  "synonyms": [
+   "pelado",
+   "tieso",
+   "a dos velas",
+   "arruinado"
+  ],
+  "note": "Even decades after the euro arrived, Spaniard slang still measures extreme poverty by the historic 'duro'."
+ },
+ "brolly": {
+  "equivalent": "paraguas",
+  "literal": "umbrella",
+  "synonyms": [
+   "cachaba",
+   "parasol",
+   "sombrajo",
+   "paragüero"
+  ],
+  "note": "Spanish lacks a warm pet-name diminutive for an umbrella, so 'paraguas' is standard alongside humorous descriptive terms."
+ },
+ "brownie-points": {
+  "equivalent": "ganarse un gallifante",
+  "literal": "to earn a cockerel-elephant",
+  "synonyms": [
+   "hacer la pelota",
+   "ganarse puntos",
+   "anotarse un tanto",
+   "hacer méritos"
+  ],
+  "note": "Referencing the iconic 90s TV contest token, earning a 'gallifante' humorously denotes gaining frivolous brownie points."
+ },
+ "buck": {
+  "equivalent": "pavo",
+  "literal": "turkey",
+  "synonyms": [
+   "euro",
+   "leuro",
+   "talego"
+  ],
+  "note": "Originally five pesetas, 'pavo' transferred smoothly into the modern era as the default street word for an individual euro."
+ },
+ "bucket-list": {
+  "equivalent": "cosas que hacer antes de morir",
+  "literal": "things to do before dying",
+  "synonyms": [
+   "lista de deseos",
+   "pendientes de la vida",
+   "cosas pendientes"
+  ],
+  "note": "Spain does not have a single punchy idiom for this concept, so descriptive colloquial phrases are typically used."
+ },
+ "bummed": {
+  "equivalent": "de bajón",
+  "literal": "on a downer",
+  "synonyms": [
+   "chof",
+   "de capa caída",
+   "plof",
+   "desinflado"
+  ],
+  "note": "Saying you are 'de bajón' or feeling 'chof' captures the exact everyday sense of temporary gloom or disappointment."
+ },
+ "bummer": {
+  "equivalent": "bajón",
+  "literal": "a drop / downer",
+  "synonyms": [
+   "faena",
+   "putada",
+   "palo",
+   "chasco"
+  ],
+  "note": "'Qué bajón' is widely uttered when plans fall through or mildly disappointing news ruins the mood."
+ },
+ "bussin": {
+  "equivalent": "estar de muerte",
+  "literal": "to be of death",
+  "synonyms": [
+   "estar para chuparse los dedos",
+   "estar que te cagas",
+   "estar brutal",
+   "estar fetén"
+  ],
+  "note": "Used primarily to praise delicious food enthusiastically in colloquial Spanish from Spain."
+ },
+ "butty": {
+  "equivalent": "bocata",
+  "literal": "short for 'bocadillo' (baguette sandwich)",
+  "synonyms": [
+   "bocata de calamares",
+   "emparedado",
+   "montadito",
+   "pulga"
+  ],
+  "note": "Widely used across Spain for any crusty baguette-style sandwich, especially hot savory fillings like calamari, bacon, or tortilla."
+ },
+ "buzzkill": {
+  "equivalent": "aguafiestas",
+  "literal": "water-parties",
+  "synonyms": [
+   "cortarrollos",
+   "cenizo",
+   "vinagre",
+   "agorer"
+  ],
+  "note": "'Cortarrollos' is especially common among younger speakers to describe someone who ruins the vibe."
+ },
+ "call-shotgun": {
+  "equivalent": "pedir copiloto",
+  "literal": "to ask for co-pilot",
+  "synonyms": [
+   "yo de copiloto",
+   "me pido delante",
+   "pedirse delante",
+   "yo alante"
+  ],
+  "note": "Calling out '¡Me pido delante!' is the standard ritual among friends racing to get the front seat."
+ },
+ "cark-it": {
+  "equivalent": "palmar",
+  "literal": "to pay / to kick the bucket",
+  "synonyms": [
+   "cascar",
+   "espichar",
+   "morir",
+   "petar"
+  ],
+  "note": "Slang verb meaning to die, also widely used when electronic appliances or machines break down permanently ('petar' or 'cascar')."
+ },
+ "cash-cow": {
+  "equivalent": "la gallina de los huevos de oro",
+  "literal": "the hen that lays golden eggs",
+  "synonyms": [
+   "un chollo",
+   "mina de oro",
+   "vaca lechera"
+  ],
+  "note": "Refers to a dependable, perpetual source of high earnings, drawn straight from Aesop's fable."
+ },
+ "caught-in-4k": {
+  "equivalent": "pillar con el carrito del helado",
+  "literal": "to catch someone with the ice cream cart",
+  "synonyms": [
+   "pillar con las manos en la masa",
+   "cazar al vuelo",
+   "pillar en bragas",
+   "empitonar"
+  ],
+  "note": "A colorful traditional idiom meaning to catch someone totally red-handed with undeniable proof."
+ },
+ "cheeky": {
+  "equivalent": "vacilón",
+  "literal": "playfully teasing / mockingly cheeky",
+  "synonyms": [
+   "pillo",
+   "graciosillo",
+   "espabilado",
+   "caradura"
+  ],
+  "note": "Refers to a playfully cocky or mischievous tone; for a cheeky spontaneous snack or drink, Spaniards casually say 'caerse una cañita' or 'un capricho'."
+ },
+ "cheerio": {
+  "equivalent": "venga, hasta luego",
+  "literal": "come on, see you later",
+  "synonyms": [
+   "venga, chao",
+   "hasta luego",
+   "nos vemos",
+   "hala, adiós"
+  ],
+  "note": "The conversational particle 'venga' kicks off warm, breezily familiar goodbyes among friends, coworkers, and shopkeepers in Spain."
+ },
+ "cheesed-off": {
+  "equivalent": "hasta las narices",
+  "literal": "up to the nose",
+  "synonyms": [
+   "rayado",
+   "quemado",
+   "hasta el moño",
+   "mosqueado"
+  ],
+  "note": "A very common colloquial idiom expressing that one's patience has worn completely thin."
+ },
+ "cheesy": {
+  "equivalent": "hortera",
+  "literal": "tacky / kitsch",
+  "synonyms": [
+   "ñoño",
+   "casposo",
+   "cursi",
+   "cutre"
+  ],
+  "note": "Depending on nuance, 'cursi' or 'ñoño' covers excessive sentimentality, whereas 'hortera' and 'cutre' cover cheap tackiness."
+ },
+ "chefs-kiss": {
+  "equivalent": "canela en rama",
+  "literal": "cinnamon in quill (top-tier quality)",
+  "synonyms": [
+   "de rechupete",
+   "fetén",
+   "chapó",
+   "crema"
+  ],
+  "note": "A classic Spanish expression used to describe anything exceptionally fine, delicious, or executed to perfection."
+ },
+ "cheugy": {
+  "equivalent": "pasado de moda",
+  "literal": "out of fashion",
+  "synonyms": [
+   "demodé",
+   "hortera",
+   "casposo",
+   "carca"
+  ],
+  "note": "'Hortera' or 'casposo' cover the slightly tacky or cringe territory of things trying too hard to stay trendy."
+ },
+ "chill": {
+  "equivalent": "de tranquis",
+  "literal": "in calm / peacefully",
+  "synonyms": [
+   "relajado",
+   "de buen rollo",
+   "tranqui",
+   "de chill"
+  ],
+  "note": "The anglicism 'de chill' has surged among Spanish youth, alongside the classic 'de tranquis'."
+ },
+ "chill-out": {
+  "equivalent": "relajarse",
+  "literal": "to relax oneself",
+  "synonyms": [
+   "desconectar",
+   "tomárselo con calma",
+   "calmarse",
+   "aplatanarse"
+  ],
+  "note": "'Tranqui' or 'relájate' are the go-to imperatives when telling a friend to tone it down or unwind."
+ },
+ "chinwag": {
+  "equivalent": "un marujeo",
+  "literal": "a housewife-style gossip session",
+  "synonyms": [
+   "un cotilleo",
+   "una charleta",
+   "rajada",
+   "tertulia"
+  ],
+  "note": "Conveys an informal, cozy catch-up where friends swap playful updates and gossip over coffee or beer."
+ },
+ "chock-a-block": {
+  "equivalent": "hasta arriba",
+  "literal": "up to the top",
+  "synonyms": [
+   "a tope",
+   "hasta los topes",
+   "petado",
+   "de bote en bote"
+  ],
+  "note": "Used for venues, traffic, or schedules overflowing with people, vehicles, or tasks."
+ },
+ "chockers": {
+  "equivalent": "hasta arriba",
+  "literal": "up to the top",
+  "synonyms": [
+   "a reventar",
+   "hasta los topes",
+   "petado"
+  ],
+  "note": "'Petado' is especially popular among younger Spaniards to describe bars, trains, or venues overflowing with people."
+ },
+ "chook": {
+  "equivalent": "pollo",
+  "literal": "chicken",
+  "synonyms": [
+   "pollito",
+   "gallina",
+   "capón"
+  ],
+  "note": "While 'pollo' is standard, Spaniards routinely use it colloquially in contexts like picking up roasted chicken for Sunday lunch."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "hacer pellas",
+  "literal": "to skip out",
+  "synonyms": [
+   "hacer novillos",
+   "escaquearse",
+   "tirarse de la moto",
+   "faltar"
+  ],
+  "note": "'Escaquearse' specifically captures shirking work, while 'hacer pellas' originally refers to skipping classes or duties."
+ },
+ "chuffed": {
+  "equivalent": "más contento que unas castañuelas",
+  "literal": "happier than castanets",
+  "synonyms": [
+   "flipado de contento",
+   "encantado de la vida",
+   "orgulloso",
+   "ancho como un ocho"
+  ],
+  "note": "Colloquial expressions of pride and quiet joy often evoke festive folk imagery like castanets or puffing up with pride ('ancho')."
+ },
+ "chump-change": {
+  "equivalent": "calderilla",
+  "literal": "small copper coins",
+  "synonyms": [
+   "cuatro duros",
+   "chatarra",
+   "las vueltas",
+   "cuatro perras"
+  ],
+  "note": "'Cuatro perras' or 'calderilla' implies loose change barely worth counting or an insultingly small sum."
+ },
+ "clap-back": {
+  "equivalent": "dar un corte",
+  "literal": "to give a cut",
+  "synonyms": [
+   "zasca",
+   "dejar callado",
+   "responder con ironía",
+   "cerrar la boca"
+  ],
+  "note": "A witty and crushing rejoinder is universally celebrated on Spanish social media as a glorious 'zasca'."
+ },
+ "cool-beans": {
+  "equivalent": "guay del Paraguay",
+  "literal": "cool of Paraguay (rhyming slang)",
+  "synonyms": [
+   "mola mazo",
+   "chachi",
+   "de perlas",
+   "de lujo"
+  ],
+  "note": "Playful, quirky, and slightly retro, capturing the lighthearted tone of 'cool beans'."
+ },
+ "cop-out": {
+  "equivalent": "salida fácil",
+  "literal": "easy exit",
+  "synonyms": [
+   "escaqueo",
+   "lavada de manos",
+   "excusa barata",
+   "milonga"
+  ],
+  "note": "'Escaqueo' refers to the act of dodging responsibility, while 'salida fácil' describes the cheap escape route itself."
+ },
+ "couch-potato": {
+  "equivalent": "aplatanado",
+  "literal": "banana-like / sluggish",
+  "synonyms": [
+   "apoltronado",
+   "vago",
+   "apalancado",
+   "huevón"
+  ],
+  "note": "'Estar apalancado' is the classic Spanish verb phrase for sinking irreversibly into the sofa with zero intention of moving."
+ },
+ "cozzie": {
+  "equivalent": "bañador",
+  "literal": "swimmer / bather",
+  "synonyms": [
+   "traje de baño",
+   "calzón de baño",
+   "biquini",
+   "malla"
+  ],
+  "note": "Standard colloquial term in Spain for any swimwear, applicable to both men and women."
+ },
+ "cracking": {
+  "equivalent": "de la hostia",
+  "literal": "of the communion wafer (colloquial intensifier for great/massive)",
+  "synonyms": [
+   "cojonudo",
+   "guapísimo",
+   "brutal",
+   "canela en rama"
+  ],
+  "note": "Widely used informally in Spain to describe anything that turns out exceptionally well or impressive."
+ },
+ "cram": {
+  "equivalent": "empollar",
+  "literal": "to brood / incubate eggs",
+  "synonyms": [
+   "chapar",
+   "hincharse a estudiar",
+   "pegarse una panzada"
+  ],
+  "note": "Spanish students who study intensively right before exams are known colloquially as 'empollones'."
+ },
+ "crash": {
+  "equivalent": "quedarse frito",
+  "literal": "to stay fried",
+  "synonyms": [
+   "caer redondo",
+   "sobar",
+   "quedarse sopa",
+   "planchar la oreja"
+  ],
+  "note": "Used when collapsing into deep sleep unexpectedly or crashing out from exhaustion."
+ },
+ "cream-crackered": {
+  "equivalent": "hecho polvo",
+  "literal": "turned into dust",
+  "synonyms": [
+   "reventado",
+   "baldado",
+   "para el arrastre",
+   "molido"
+  ],
+  "note": "A very standard everyday colloquialism used to express complete physical or mental exhaustion."
+ },
+ "cringe": {
+  "equivalent": "vergüenza ajena",
+  "literal": "alien/other people's shame",
+  "synonyms": [
+   "dar grima",
+   "dar cosica",
+   "cringe",
+   "dar dentera"
+  ],
+  "note": "'Vergüenza ajena' is the deeply rooted cultural concept for secondhand embarrassment, though younger urban Spaniards also freely use 'cringe'."
+ },
+ "crook": {
+  "equivalent": "pétreo",
+  "literal": "petrified / rock-like",
+  "synonyms": [
+   "hecho polvo",
+   "pachucho",
+   "chungo",
+   "averiado"
+  ],
+  "note": "'Pachucho' refers to feeling unwell, while 'chungo' or 'averiado' mirrors the broken/bad secondary sense."
+ },
+ "crunch-time": {
+  "equivalent": "la hora de la verdad",
+  "literal": "the hour of truth",
+  "synonyms": [
+   "el momento decisivo",
+   "la hora de la traca",
+   "el momento clave"
+  ],
+  "note": "Borrowed from bullfighting terminology, it is standard colloquial Spanish for high-stakes decisive moments."
+ },
+ "cuppa": {
+  "equivalent": "un cafelito",
+  "literal": "a nice little coffee",
+  "synonyms": [
+   "un café",
+   "una infusión",
+   "un té",
+   "un tentempié"
+  ],
+  "note": "Spain's cultural equivalent to a cuppa is almost invariably a quick coffee enjoyed at a bar counter with colleagues or friends."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "ir al grano",
+  "literal": "to go to the grain",
+  "synonyms": [
+   "no andarse por las ramas",
+   "ir al turrón",
+   "dejarse de rodeos",
+   "ir a lo que vamos"
+  ],
+  "note": "Extremely widespread in Spain across all registers, used to urge someone to get directly to the central point."
+ },
+ "daggy": {
+  "equivalent": "cutre",
+  "literal": "shabby / tacky",
+  "synonyms": [
+   "hortera",
+   "zarrapastroso",
+   "casposo"
+  ],
+  "note": "'Cutre' implies uncool, cheap, or scruffy, though 'hortera' leans more specifically towards tacky or unfashionable aesthetics."
+ },
+ "deadset": {
+  "equivalent": "en serio",
+  "literal": "in seriousness",
+  "synonyms": [
+   "te lo juro",
+   "de verdad",
+   "posta"
+  ],
+  "note": "'¿En serio?' or '¡Te lo juro!' capture both the questioning disbelief and emphatic sincerity of the Australian term."
+ },
+ "debbie-downer": {
+  "equivalent": "aguafiestas",
+  "literal": "party-waterer",
+  "synonyms": [
+   "cenizo",
+   "gafe",
+   "cortarrollos"
+  ],
+  "note": "'Cenizo' specifically implies someone who brings dark, bad-luck vibes, while 'cortarrollos' is the younger slang equivalent."
+ },
+ "delulu": {
+  "equivalent": "montarse películas",
+  "literal": "to build oneself movies",
+  "synonyms": [
+   "hacerse pajas mentales",
+   "fliparse",
+   "estar en Babia"
+  ],
+  "note": "'Montarse una película' perfectly fits the harmless, imaginative self-delusion meant by modern internet usage."
+ },
+ "devo": {
+  "equivalent": "chafado",
+  "literal": "crushed / flattened",
+  "synonyms": [
+   "plof",
+   "de bajón",
+   "hundido",
+   "hecho polvo"
+  ],
+  "note": "Used colloquially to express sudden emotional deflation or severe disappointment."
+ },
+ "dibs": {
+  "equivalent": "¡me lo pido!",
+  "literal": "I ask for it for myself!",
+  "synonyms": [
+   "¡preme!",
+   "¡pido!",
+   "¡mío!",
+   "¡primer!"
+  ],
+  "note": "Chanted by children and adults alike to lay claim to the front passenger seat or the last slice of food."
+ },
+ "diss": {
+  "equivalent": "tirar beef",
+  "literal": "to throw beef",
+  "synonyms": [
+   "meterse con",
+   "poner a caldo",
+   "despellejar",
+   "poner verde"
+  ],
+  "note": "Urban youth heavily adopt 'tirar beef' or 'tirar una pulla', while 'poner fino' or 'poner a caldo' remain timeless colloquialisms."
+ },
+ "dodgy": {
+  "equivalent": "chunguillo",
+  "literal": "somewhat bad or precarious",
+  "synonyms": [
+   "chungo",
+   "sospechoso",
+   "cutre",
+   "turbio"
+  ],
+  "note": "The diminutive '-illo' softens 'chungo' to match the varied, versatile tone of dodgy for anything from spoiled milk to shady strangers."
+ },
+ "dogs-dinner": {
+  "equivalent": "chapuza",
+  "literal": "bodge / botch job",
+  "synonyms": [
+   "empastre",
+   "bodrio",
+   "churro",
+   "estropicio"
+  ],
+  "note": "Refers to shoddy workmanship, a botch job, or any messy, disorganized situation."
+ },
+ "doomscrolling": {
+  "equivalent": "engancharse a malas noticias",
+  "literal": "getting hooked on bad news",
+  "synonyms": [
+   "doomscrolling",
+   "atracón de noticias",
+   "bucle de noticias chungas",
+   "scrollear por inercia"
+  ],
+  "note": "Younger Spaniards borrow the Anglicism directly, while colloquial speech describes falling into a negative downward spiral ('bucle')."
+ },
+ "doona": {
+  "equivalent": "nórdico",
+  "literal": "Nordic (duvet)",
+  "synonyms": [
+   "edredón",
+   "plumas",
+   "funda nórdica"
+  ],
+  "note": "Universally referred to simply as 'el nórdico' across households in Spain during colder months."
+ },
+ "dope": {
+  "equivalent": "brutal",
+  "literal": "brutal",
+  "synonyms": [
+   "guapísimo",
+   "fetén",
+   "que te cagas",
+   "una pasada"
+  ],
+  "note": "Expresses intense approval or admiration for something exceptionally cool."
+ },
+ "drongo": {
+  "equivalent": "papanatas",
+  "literal": "custard-swallower (gullible person)",
+  "synonyms": [
+   "panoli",
+   "atontado",
+   "pánfilo"
+  ],
+  "note": "Mild, colourful colloquial insults for an inept or simple-minded person that stay well clear of vulgarity."
+ },
+ "drop-the-ball": {
+  "equivalent": "cagarla",
+  "literal": "to defecate it",
+  "synonyms": [
+   "meter la pata",
+   "pifiarla",
+   "liarla",
+   "dormirse en los laureles"
+  ],
+  "note": "'Cagarla' is everyday blunt colloquial Spanish, while 'meter la pata' is the slightly softer household equivalent."
+ },
+ "dude": {
+  "equivalent": "tío",
+  "literal": "uncle",
+  "synonyms": [
+   "chaval",
+   "colega",
+   "tronco",
+   "pavo"
+  ],
+  "note": "The quintessential Spanish conversational filler and informal vocative for friends or strangers."
+ },
+ "dumpster-fire": {
+  "equivalent": "un cristo",
+  "literal": "a Christ",
+  "synonyms": [
+   "un pifostio",
+   "un despiporre",
+   "un sindiós",
+   "un cuadro"
+  ],
+  "note": "Commonly used with 'montar' or 'ser' to describe complete, chaotic pandemonium."
+ },
+ "dunny": {
+  "equivalent": "váter",
+  "literal": "water closet / toilet",
+  "synonyms": [
+   "trono",
+   "retrete",
+   "servicio",
+   "taza"
+  ],
+  "note": "'Váter' is the standard informal word for the toilet bowl or bathroom in Spain."
+ },
+ "earbashing": {
+  "equivalent": "chapa",
+  "literal": "metal sheet / bottle cap",
+  "synonyms": [
+   "rollo",
+   "rapapolvo",
+   "sermón",
+   "turra"
+  ],
+  "note": "'Meter una chapa' or 'dar la turra' describes talking someone's ear off with a tedious lecture or monologue."
+ },
+ "easy-peasy": {
+  "equivalent": "tirado",
+  "literal": "thrown / lying around",
+  "synonyms": [
+   "chupado",
+   "estar tirado",
+   "coser y cantar",
+   "estar chupado"
+  ],
+  "note": "Commonly said of exams, tasks, or challenges that require practically zero effort."
+ },
+ "ends": {
+  "equivalent": "el barrio",
+  "literal": "the neighbourhood",
+  "synonyms": [
+   "el vecindario",
+   "la zona",
+   "mi territorio",
+   "las cuatro calles"
+  ],
+  "note": "In Spain, 'el barrio' carries deep cultural pride, strong identity, and local community belonging akin to UK urban 'ends'."
+ },
+ "era": {
+  "equivalent": "etapa",
+  "literal": "stage / phase",
+  "synonyms": [
+   "fase",
+   "momento",
+   "racha",
+   "onda"
+  ],
+  "note": "Commonly used in phrases like 'estoy en mi etapa de...' to mirror internet culture among Spanish youth, though the loanword 'era' is also understood."
+ },
+ "esky": {
+  "equivalent": "nevera portátil",
+  "literal": "portable fridge",
+  "synonyms": [
+   "nevera de camping",
+   "nevera de playa",
+   "nevera"
+  ],
+  "note": "Essential beach gear in Spain, almost always simply called 'la nevera' or 'la neverita' in conversation."
+ },
+ "extra": {
+  "equivalent": "intenso",
+  "literal": "intense",
+  "synonyms": [
+   "exagerado",
+   "un cuadro",
+   "dramático",
+   "flipado"
+  ],
+  "note": "Calling someone 'intenso' or describing their outfit/behavior as 'un cuadro' conveys the exact over-the-top, dramatic vibe."
+ },
+ "faff-around": {
+  "equivalent": "marear la perdiz",
+  "literal": "to make the partridge dizzy",
+  "synonyms": [
+   "perder el tiempo",
+   "hacer el canelo",
+   "dar rodeos",
+   "andarse con chiquitas"
+  ],
+  "note": "Hunting metaphor used endlessly in Spain when someone is beating around the bush, overcomplicating things, or stalling unnecessarily."
+ },
+ "fair-dinkum": {
+  "equivalent": "¿de verdad?",
+  "literal": "really?",
+  "synonyms": [
+   "¿en serio?",
+   "¿va en serio?",
+   "de pura cepa",
+   "legítimo"
+  ],
+  "note": "As an exclamation of surprise and truthfulness, Spaniards naturally lean on '¿en serio?' or '¿de verdad?' to confirm credibility."
+ },
+ "fair-go": {
+  "equivalent": "una oportunidad justa",
+  "literal": "a fair opportunity",
+  "synonyms": [
+   "juego limpio",
+   "dar un respiro",
+   "un trato justo"
+  ],
+  "note": "Commonly phrased as 'dar una oportunidad' or demanding 'juego limpio' when asking for a level playing field."
+ },
+ "fam": {
+  "equivalent": "peña",
+  "literal": "crowd / group of friends",
+  "synonyms": [
+   "tropa",
+   "gente",
+   "cuadrilla",
+   "basca"
+  ],
+  "note": "'Peña' or 'mi peña' refers affectionately to one's core group of trusted friends in urban Spanish slang."
+ },
+ "fender-bender": {
+  "equivalent": "un toque",
+  "literal": "a touch",
+  "synonyms": [
+   "un roce",
+   "un golpecito",
+   "un raspón",
+   "un alcance"
+  ],
+  "note": "Colloquially used for minor car bumps and scrapes that do not cause serious damage."
+ },
+ "finna": {
+  "equivalent": "estar al caer",
+  "literal": "to be about to fall",
+  "synonyms": [
+   "a punto de",
+   "en nada",
+   "en cero coma"
+  ],
+  "note": "Young Spaniards convey imminent intent using rapid temporal tags like 'en nada' or 'en cero coma' (in zero-point-something seconds)."
+ },
+ "fit": {
+  "equivalent": "estar cañón",
+  "literal": "to be a cannon",
+  "synonyms": [
+   "estar bueno",
+   "estar como un tren",
+   "estar para mojar pan",
+   "ser un pibón"
+  ],
+  "note": "Used in casual speech to enthusiastically describe someone who is exceptionally attractive or hot."
+ },
+ "fixer-upper": {
+  "equivalent": "para reformar",
+  "literal": "to renovate",
+  "synonyms": [
+   "una ruina",
+   "un chollo para entrar a picar",
+   "un cascajo"
+  ],
+  "note": "Standard real estate shorthand used colloquially to mean a property needing heavy work."
+ },
+ "flake": {
+  "equivalent": "hacer la bomba de humo",
+  "literal": "to throw a smoke bomb",
+  "synonyms": [
+   "dejar tirado",
+   "hacer una espantada",
+   "rajarse",
+   "dar plantón"
+  ],
+  "note": "'Dar plantón' means not showing up, while 'hacer la bomba de humo' refers to vanishing abruptly."
+ },
+ "flat-out": {
+  "equivalent": "a tope",
+  "literal": "to the limit / to the max",
+  "synonyms": [
+   "a toda pastilla",
+   "a saco",
+   "hasta arriba",
+   "sin parar"
+  ],
+  "note": "Extremely versatile in Spain to express running at 100% capacity or being swamped with tasks."
+ },
+ "flex": {
+  "equivalent": "fardar",
+  "literal": "to show off / to boast",
+  "synonyms": [
+   "chulear",
+   "vacilar",
+   "marcarse un tanto",
+   "presumir"
+  ],
+  "note": "Commonly used among youth in Spain to describe openly boasting about possessions, looks, or achievements."
+ },
+ "fomo": {
+  "equivalent": "miedo a perderse algo",
+  "literal": "fear of missing something",
+  "synonyms": [
+   "ansia viva",
+   "quedarse fuera",
+   "estar en todas"
+  ],
+  "note": "Urban youth often use the English acronym directly, but 'ansia viva' colloquially captures the manic urge to not miss out."
+ },
+ "footy": {
+  "equivalent": "fúti",
+  "literal": "soccer/football",
+  "synonyms": [
+   "fútbol",
+   "el balompié",
+   "la pachanga"
+  ],
+  "note": "While 'el fútbol' is standard, 'fúti' is sometimes heard playfully, and casual friendly matches are called 'pachangas'."
+ },
+ "freak-out": {
+  "equivalent": "rayarse",
+  "literal": "to scratch oneself",
+  "synonyms": [
+   "flipar",
+   "perder los papeles",
+   "ponerse de los nervios",
+   "volverse loco"
+  ],
+  "note": "'Flipar' covers both amazement and disbelief, while 'rayarse' covers obsessive or anxious freak-outs."
+ },
+ "full-of-beans": {
+  "equivalent": "a tope",
+  "literal": "to the limit / to the max",
+  "synonyms": [
+   "a mil",
+   "enchufado",
+   "como una moto",
+   "a tope de energía"
+  ],
+  "note": "Conveys bursting energy, enthusiasm, or hyperactive behavior in everyday informal contexts."
+ },
+ "gaff": {
+  "equivalent": "chabola",
+  "literal": "shack / hut",
+  "synonyms": [
+   "keli",
+   "choza",
+   "piso",
+   "garito"
+  ],
+  "note": "'Keli' is authentic urban slang from Caló for home/flat, while 'chabola' or 'choza' are commonly used self-deprecatingly by young people."
+ },
+ "gatekeeping": {
+  "equivalent": "guardarse el secreto",
+  "literal": "to keep the secret to oneself",
+  "synonyms": [
+   "hacer gatekeeping",
+   "ocultar el dato",
+   "acaparar"
+  ],
+  "note": "Younger Spaniards often use the Anglicism directly ('hacer gatekeeping'), though idiomatic expressions revolve around hoarding info."
+ },
+ "gday": {
+  "equivalent": "¡buenas!",
+  "literal": "good (ones)!",
+  "synonyms": [
+   "¡hola!",
+   "¡qué pasa!",
+   "¡buenas tardes!"
+  ],
+  "note": "The universal, casual Spanish shortcut for greetings at any time of day, embodying the laid-back warmth of 'g'day'."
+ },
+ "ghosting": {
+  "equivalent": "hacer la bomba de humo",
+  "literal": "to drop a smoke bomb",
+  "synonyms": [
+   "hacer ghosting",
+   "hacer una cobra",
+   "dejar en visto",
+   "desaparecer del mapa"
+  ],
+  "note": "Famously borrowed from ninja tropes to mean vanishing suddenly without a trace, though 'hacer ghosting' is ubiquitous in modern dating."
+ },
+ "give-it-some-welly": {
+  "equivalent": "meter caña",
+  "literal": "to put cane into it",
+  "synonyms": [
+   "darle caña",
+   "pisarle",
+   "apretar",
+   "meter zapatilla"
+  ],
+  "note": "Extremely common expression meaning to accelerate, speed up, or apply vigorous effort to any activity."
+ },
+ "glow-up": {
+  "equivalent": "cambio radical",
+  "literal": "radical change",
+  "synonyms": [
+   "pegar un cambiazo",
+   "ponerse cañón",
+   "venirse arriba"
+  ],
+  "note": "'Pegar un cambiazo' is widely used across Spain to describe an astonishing glow-up or sudden positive physical evolution."
+ },
+ "gnarly": {
+  "equivalent": "chungo",
+  "literal": "bad / sketchy / tricky",
+  "synonyms": [
+   "heavy",
+   "bestia",
+   "tela marinera",
+   "guapo"
+  ],
+  "note": "'Chungo' covers the dangerous/ugly sense of gnarly, whereas young Spaniards often say 'muy heavy' for extreme or intense situations."
+ },
+ "go-getter": {
+  "equivalent": "echado para adelante",
+  "literal": "thrown forward",
+  "synonyms": [
+   "un crack",
+   "espabilado",
+   "máquina",
+   "un fiera"
+  ],
+  "note": "Commonly used to describe an ambitious, proactive person who takes bold initiative."
+ },
+ "go-pear-shaped": {
+  "equivalent": "irse al garete",
+  "literal": "to drift adrift / to go to ruin",
+  "synonyms": [
+   "irse a la porra",
+   "irse al traste",
+   "torcerse",
+   "descarrilar"
+  ],
+  "note": "Widely used when plans unravel or an undertaking fails suddenly due to bad luck or poor execution."
+ },
+ "goat": {
+  "equivalent": "el puto amo",
+  "literal": "the fucking master",
+  "synonyms": [
+   "el rey",
+   "una máquina",
+   "un titán",
+   "un fuera de serie"
+  ],
+  "note": "Calling someone 'el puto amo' is Spain's quintessential enthusiastic superlative for undisputed mastery in sports or art."
+ },
+ "gobby": {
+  "equivalent": "bocazas",
+  "literal": "big mouths",
+  "synonyms": [
+   "bocazas",
+   "deslenguado",
+   "bocón",
+   "lenguaraz"
+  ],
+  "note": "Describes someone who talks far too much, speaks insolently, or cannot keep their opinions to themselves."
+ },
+ "gobsmacked": {
+  "equivalent": "quedarse de piedra",
+  "literal": "to stay turned to stone",
+  "synonyms": [
+   "quedarse a cuadros",
+   "flipar en colores",
+   "quedarse boquiabierto",
+   "quedarse muerto"
+  ],
+  "note": "'Quedarse de piedra' or 'a cuadros' captures that precise state of physical immobility and speechlessness caused by shock."
+ },
+ "gormless": {
+  "equivalent": "empanao",
+  "literal": "breaded / wrapped in breadcrumbs",
+  "synonyms": [
+   "atontao",
+   "apanao",
+   "despistao",
+   "alelao"
+  ],
+  "note": "Spoken form of 'empanado', describing someone daydreaming, clueless, or absent-minded."
+ },
+ "grog": {
+  "equivalent": "alpiste",
+  "literal": "canary seed / birdseed",
+  "synonyms": [
+   "bebercio",
+   "priva",
+   "potingue",
+   "trago"
+  ],
+  "note": "Commonly used in informal conversation to refer playfully to alcoholic drinks."
+ },
+ "grub": {
+  "equivalent": "papeo",
+  "literal": "eats / chow (derived from paper/papar)",
+  "synonyms": [
+   "manduca",
+   "zampa",
+   "rancho",
+   "comistrajo"
+  ],
+  "note": "A friendly, unpretentious slang word for everyday hearty food or chow."
+ },
+ "gutted": {
+  "equivalent": "hecho polvo",
+  "literal": "turned to dust",
+  "synonyms": [
+   "chafado",
+   "de bajón",
+   "destrozado",
+   "ploff"
+  ],
+  "note": "Captures that sudden winded deflation when something you looked forward to goes wrong."
+ },
+ "hang-out": {
+  "equivalent": "quedar",
+  "literal": "to meet up / to remain",
+  "synonyms": [
+   "pasar el rato",
+   "juntarse",
+   "alternar"
+  ],
+  "note": "Used constantly in Spain to arrange informal social plans or simply spend downtime together."
+ },
+ "hangry": {
+  "equivalent": "de mala leche por no comer",
+  "literal": "in bad milk from not eating",
+  "synonyms": [
+   "de mala hostia por hambre",
+   "con la tripa vacía y cruzado",
+   "hambriento e insoportable",
+   "desmayado y de mal café"
+  ],
+  "note": "Spanish employs dairy metaphors like 'mala leche' to convey sudden grumpiness, easily contextualized by a rumbling stomach."
+ },
+ "hard-yakka": {
+  "equivalent": "curro duro",
+  "literal": "hard work",
+  "synonyms": [
+   "picapedrear",
+   "pringue",
+   "currada",
+   "partirse el lomo"
+  ],
+  "note": "Curro is the universal Spanish slang noun for work or a job."
+ },
+ "have-a-butchers": {
+  "equivalent": "echar un ojo",
+  "literal": "to throw an eye",
+  "synonyms": [
+   "echar un vistazo",
+   "pegar un ojo",
+   "dar una ojeada"
+  ],
+  "note": "A natural, standard colloquialism used constantly when casually inspecting or looking over something."
+ },
+ "have-a-gander": {
+  "equivalent": "echar un ojo",
+  "literal": "to throw an eye",
+  "synonyms": [
+   "echar un vistazo",
+   "bichear",
+   "pegar un ojo",
+   "fisgar"
+  ],
+  "note": "The most common and natural way in Spain to suggest quickly inspecting, checking out, or browsing something."
+ },
+ "head-scratcher": {
+  "equivalent": "rompecabezas",
+  "literal": "head-breaker",
+  "synonyms": [
+   "un misterio",
+   "un enigma",
+   "un cacao"
+  ],
+  "note": "Refers to any bewildering situation or confusing problem that requires intense thinking."
+ },
+ "heaps": {
+  "equivalent": "la tira de",
+  "literal": "a strip of",
+  "synonyms": [
+   "un mazo de",
+   "mogollón de",
+   "un huevo de",
+   "la de Dios de"
+  ],
+  "note": "Classic colloquial intensifier in central and northern Spain to emphasize vast amounts or large degrees of something in casual company."
+ },
+ "hella": {
+  "equivalent": "mazo",
+  "literal": "mallet / club",
+  "synonyms": [
+   "mogollón",
+   "la hostia de",
+   "a saco",
+   "tela de"
+  ],
+  "note": "Originally central Madrid slang that has become widely recognized across Spain as an intensifier."
+ },
+ "hen-do": {
+  "equivalent": "despedida de soltera",
+  "literal": "bachelorette farewell",
+  "synonyms": [
+   "despedida",
+   "fiesta de soltera",
+   "jarana de chicas",
+   "escapada de soltera"
+  ],
+  "note": "In Spain, 'despedida de soltera' (often just 'despedida') is standard and invariably involves matching accessories and playful public revelry."
+ },
+ "high-key": {
+  "equivalent": "a tope",
+  "literal": "to the limit / to the max",
+  "synonyms": [
+   "a saco",
+   "totalmente",
+   "a lo grande",
+   "descaradamente"
+  ],
+  "note": "Expresses that an emotion, preference, or action is completely out in the open and pursued without restraint."
+ },
+ "hit-the-road": {
+  "equivalent": "ponerse en marcha",
+  "literal": "to put oneself in gear",
+  "synonyms": [
+   "abrirse",
+   "pirarse",
+   "tirar millas"
+  ],
+  "note": "Commonly said when setting off on a drive or deciding it is time to leave a social gathering."
+ },
+ "hit-the-sack": {
+  "equivalent": "planchar la oreja",
+  "literal": "to iron the ear",
+  "synonyms": [
+   "ir al sobre",
+   "caer frito",
+   "meterse en el sobre"
+  ],
+  "note": "A very common, slightly humorous colloquialism used when heading off to bed after an exhausting day."
+ },
+ "hit-up": {
+  "equivalent": "dar un toque",
+  "literal": "to give a ring / touch",
+  "synonyms": [
+   "tirar un mensaje",
+   "pegar un toque",
+   "escribir",
+   "dejar caerse"
+  ],
+  "note": "'Pegar un toque' or 'dar un toque' originally meant giving a missed call, but now covers sending a quick text or check-in."
+ },
+ "hold-your-horses": {
+  "equivalent": "frena el carro",
+  "literal": "brake the cart",
+  "synonyms": [
+   "echa el freno",
+   "para el carro",
+   "tranquilízate"
+  ],
+  "note": "A very colloquial way to tell someone to slow down, chill out, and not jump to conclusions."
+ },
+ "hooroo": {
+  "equivalent": "taluego",
+  "literal": "contraction of 'hasta luego' (see you later)",
+  "synonyms": [
+   "chao",
+   "hasta luego",
+   "nos vemos",
+   "venga"
+  ],
+  "note": "A very common casual, clipped farewell heard throughout Spain."
+ },
+ "innit": {
+  "equivalent": "¿a que sí?",
+  "literal": "to what yes?",
+  "synonyms": [
+   "¿sabes?",
+   "¿o qué?",
+   "¿verdad?",
+   "¿no?"
+  ],
+  "note": "A reflexive tag question tagged onto statements to solicit immediate agreement or consensus from the listener."
+ },
+ "its-giving": {
+  "equivalent": "da vibras de",
+  "literal": "gives vibes of",
+  "synonyms": [
+   "tiene un aire a",
+   "da un rollo a",
+   "huele a"
+  ],
+  "note": "Widely used online and in conversation by young Spaniards to describe the mood or aesthetic something conveys."
+ },
+ "iykyk": {
+  "equivalent": "el que sabe, sabe",
+  "literal": "he who knows, knows",
+  "synonyms": [
+   "solo para entendidos",
+   "si sabes, sabes",
+   "los reales saben"
+  ],
+  "note": "Widely used both in face-to-face banter and on Spanish social media to signal an inside joke."
+ },
+ "jammy": {
+  "equivalent": "potroso",
+  "literal": "coltish / having pots of luck",
+  "synonyms": [
+   "choricero",
+   "suertudo",
+   "flor en el culo",
+   "leche"
+  ],
+  "note": "Refers playfully or begrudgingly to someone blessed with outrageous, unearned good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "chanchullo",
+  "literal": "shady deal / fiddle",
+  "synonyms": [
+   "trapicheo",
+   "enjuague",
+   "mangoneo",
+   "tejemaneje"
+  ],
+  "note": "Perfect for informal talk about slightly shady bureaucracy, backroom maneuvering, or petty dishonest schemes."
+ },
+ "jinx": {
+  "equivalent": "gafe",
+  "literal": "bad omen / jinx",
+  "synonyms": [
+   "cenizo",
+   "pájaro de mal agüero",
+   "mal bajío"
+  ],
+  "note": "Applied to an unlucky person or curse; when speaking simultaneously, children usually shout '¡chispa!' instead."
+ },
+ "jonesing": {
+  "equivalent": "tener mono",
+  "literal": "to have a monkey",
+  "synonyms": [
+   "estar con el mono",
+   "hacerse la boca agua",
+   "morirse por",
+   "dar un antojo"
+  ],
+  "note": "Originally from drug withdrawal slang, 'tener mono de algo' is now routinely used for food, coffee, or favorite activities."
+ },
+ "kerfuffle": {
+  "equivalent": "follón",
+  "literal": "big mess / loud fuss",
+  "synonyms": [
+   "pifostio",
+   "berenjenal",
+   "tinglado",
+   "cipote"
+  ],
+  "note": "Ubiquitous in everyday Peninsular Spanish to describe disorganized chaos, commotion, or a trivial spat."
+ },
+ "kick-back": {
+  "equivalent": "apalancarse",
+  "literal": "to wedge oneself in like a lever",
+  "synonyms": [
+   "tirarse a la bartola",
+   "relajarse",
+   "estar de chill"
+  ],
+  "note": "Captures the exact relaxed, lazy feeling of sinking into a couch and doing absolutely nothing."
+ },
+ "kip": {
+  "equivalent": "dar una cabezadita",
+  "literal": "to give a little head-nod",
+  "synonyms": [
+   "echar una siesta",
+   "planchar la oreja",
+   "echar un sueñecito",
+   "quedarse frito"
+  ],
+  "note": "Often used for catching a quick, spontaneous sleep during the day or on transport."
+ },
+ "knackered": {
+  "equivalent": "hecho polvo",
+  "literal": "made of dust / reduced to dust",
+  "synonyms": [
+   "reventado",
+   "fundido",
+   "para el arrastre",
+   "roto"
+  ],
+  "note": "Extremely widespread in Spain to describe extreme physical fatigue or an object that is falling apart."
+ },
+ "knees-up": {
+  "equivalent": "juerga",
+  "literal": "spree / revelry",
+  "synonyms": [
+   "farra",
+   "fiestón",
+   "jarana",
+   "parranda"
+  ],
+  "note": "Conjures the image of a lively, spirited night out with plenty of drinking and socialising."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "petarlo",
+  "literal": "to burst/explode it",
+  "synonyms": [
+   "romperla",
+   "triunfar",
+   "salirse"
+  ],
+  "note": "An ubiquitous contemporary slang term across Spain for achieving tremendous success."
+ },
+ "knock-off": {
+  "equivalent": "chapar",
+  "literal": "to plate / to shut down",
+  "synonyms": [
+   "plegar",
+   "desconectar",
+   "recoger",
+   "cerrar el chiringuito"
+  ],
+  "note": "'Plegar' is widely used in northeastern and eastern Spain, while 'chapar' or 'cerrar el chiringuito' are heard nationwide for wrapping up work."
+ },
+ "kudos": {
+  "equivalent": "chapeau",
+  "literal": "hat (from French)",
+  "synonyms": [
+   "ole tú",
+   "mis dieses",
+   "enhorabuena",
+   "de diez"
+  ],
+  "note": "'Mis dieses' (my ten points) is very popular online, while 'ole' and 'chapeau' are common spoken praise."
+ },
+ "lame": {
+  "equivalent": "cutre",
+  "literal": "shabby / stingy",
+  "synonyms": [
+   "casposo",
+   "un bajón",
+   "churro"
+  ],
+  "note": "Extremely versatile word used for anything low-quality, tasteless, tacky, or uncool."
+ },
+ "leg-it": {
+  "equivalent": "salir por patas",
+  "literal": "to exit on one's paws/legs",
+  "synonyms": [
+   "echar a correr",
+   "abrirse",
+   "pirarse",
+   "darse el piro"
+  ],
+  "note": "Conveys rapid flight to evade trouble, police, or being caught red-handed in a tricky situation."
+ },
+ "legit": {
+  "equivalent": "de ley",
+  "literal": "of the law",
+  "synonyms": [
+   "auténtico",
+   "de verdad",
+   "fetén",
+   "top"
+  ],
+  "note": "'Fetén' is traditional Castilian slang for authentic/great, while 'de ley' denotes genuine trustworthiness."
+ },
+ "let-him-cook": {
+  "equivalent": "déjale que cocine",
+  "literal": "let him cook",
+  "synonyms": [
+   "dale cancha",
+   "déjale hacer",
+   "déjale a su rollo"
+  ],
+  "note": "Adapted directly by Gen Z internet culture in Spain, alongside classic idioms like 'dar cancha' to allow someone space."
+ },
+ "lit": {
+  "equivalent": "a tope",
+  "literal": "to the top / at full capacity",
+  "synonyms": [
+   "tocho",
+   "muy guapo",
+   "un desfase",
+   "petándolo"
+  ],
+  "note": "When describing a wild party or high-energy event in Spain, 'a tope' or 'un desfase' captures the intense atmosphere."
+ },
+ "loaded": {
+  "equivalent": "forrado",
+  "literal": "lined / insulated",
+  "synonyms": [
+   "podrido de pasta",
+   "montado en el dólar",
+   "forracarpetas"
+  ],
+  "note": "Used universally in informal Peninsular Spanish to describe someone who is exceptionally wealthy."
+ },
+ "loo": {
+  "equivalent": "el váter",
+  "literal": "the water closet / toilet",
+  "synonyms": [
+   "el baño",
+   "el retrete",
+   "el servicio"
+  ],
+  "note": "Widely used in Spain for the toilet itself or the room, sitting comfortably between formal and crude."
+ },
+ "lost-the-plot": {
+  "equivalent": "se le ha ido la pinza",
+  "literal": "the clothes peg slipped off",
+  "synonyms": [
+   "irse la olla",
+   "perder el norte",
+   "irse la castaña",
+   "patinar el embrague"
+  ],
+  "note": "The go-to informal idiom in Spain when someone starts acting bizarrely, irrationally, or loses their temper."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "pan comido",
+  "literal": "eaten bread",
+  "synonyms": [
+   "tirado",
+   "chupado",
+   "a tiro de piedra"
+  ],
+  "note": "While business contexts often translate it directly, everyday Spaniards describe effortless wins as 'pan comido' or 'tirado'."
+ },
+ "low-key": {
+  "equivalent": "en plan discreto",
+  "literal": "in a discreet way",
+  "synonyms": [
+   "de strangis",
+   "a la chita callando",
+   "un poco bastante"
+  ],
+  "note": "Depending on context, Spaniards use 'de strangis' for secrecy or simply say 'en plan' with a subtle modifier."
+ },
+ "lush": {
+  "equivalent": "una pasada",
+  "literal": "a pass / a sweep",
+  "synonyms": [
+   "crema",
+   "canela en rama",
+   "un puntazo"
+  ],
+  "note": "Extremely versatile in Spain to describe anything great, from good food to a stunning view."
+ },
+ "maccas": {
+  "equivalent": "el Macas",
+  "literal": "the Mac / Macca's",
+  "synonyms": [
+   "el Mcdonalds",
+   "el Mac",
+   "el MacAuto"
+  ],
+  "note": "Younger people frequently shorten fast food chains with the masculine article 'el'."
+ },
+ "main-character": {
+  "equivalent": "personaje principal",
+  "literal": "main character",
+  "synonyms": [
+   "ser el centro de atención",
+   "creerse el ombligo del mundo",
+   "montarse su propia película"
+  ],
+  "note": "While 'personaje principal' translates internet slang, 'montarse una película' is the quintessential idiom for dramatizing oneself."
+ },
+ "mardy": {
+  "equivalent": "mustio",
+  "literal": "withered / sullen",
+  "synonyms": [
+   "enrabietado",
+   "morrudo",
+   "de morros",
+   "petardo"
+  ],
+  "note": "Saying someone 'está de morros' captures that childish pout and grumpy demeanor to perfection."
+ },
+ "mate": {
+  "equivalent": "tío",
+  "literal": "uncle",
+  "synonyms": [
+   "colega",
+   "tronco",
+   "chaval"
+  ],
+  "note": "Used universally in peninsular Spanish both to refer to a friend and as an informal vocative for strangers."
+ },
+ "mates-rates": {
+  "equivalent": "precio de amigo",
+  "literal": "friend price",
+  "synonyms": [
+   "rebaja de colega",
+   "descuento de amiguete",
+   "precio especial",
+   "enchufe"
+  ],
+  "note": "Widely used to refer to discounts granted purely out of personal friendship or acquaintance."
+ },
+ "mid": {
+  "equivalent": "del montón",
+  "literal": "from the pile / run of the mill",
+  "synonyms": [
+   "ni fu ni fa",
+   "mediocre",
+   "sin más",
+   "regulero"
+  ],
+  "note": "'Sin más' and 'regulero' perfectly convey that disappointing, totally unremarkable shrug of a reaction."
+ },
+ "miffed": {
+  "equivalent": "picado",
+  "literal": "stung / bitten",
+  "synonyms": [
+   "mosqueado",
+   "rebotado",
+   "rayado"
+  ],
+  "note": "Captures the petty, slight irritation or sulkiness of someone whose ego has been pricked."
+ },
+ "mint": {
+  "equivalent": "guapo",
+  "literal": "handsome",
+  "synonyms": [
+   "chulo",
+   "fetén",
+   "dabuten"
+  ],
+  "note": "Applied colloquially to objects, clothes, or situations to mean cool, neat, or high quality."
+ },
+ "minted": {
+  "equivalent": "forrado",
+  "literal": "lined / padded (with money)",
+  "synonyms": [
+   "podrido de pasta",
+   "montado en el dólar",
+   "con pasta gansa",
+   "nadando en la abundancia"
+  ],
+  "note": "Standard Peninsular slang for someone loaded with money, often paired with 'estar' ('está forrado')."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "a toro pasado",
+  "literal": "after the bull has passed",
+  "synonyms": [
+   "capitán a posteriori",
+   "adivino del pasado",
+   "ver los toros desde la barrera",
+   "sabihondo a tiro hecho"
+  ],
+  "note": "Rooted in bullfighting culture, criticizing 'a toro pasado' denotes judging actions with the unfair benefit of hindsight."
+ },
+ "mooch": {
+  "equivalent": "gorronear",
+  "literal": "to cap/sponge",
+  "synonyms": [
+   "ir de gorra",
+   "ser un gorrón",
+   "sablar",
+   "chupar del bote"
+  ],
+  "note": "The noun 'gorrón' perfectly captures someone who never pays their round or freeloads off others."
+ },
+ "moreish": {
+  "equivalent": "adictivo",
+  "literal": "addictive",
+  "synonyms": [
+   "un vicio",
+   "como pipas",
+   "irresistible"
+  ],
+  "note": "Saying a food is 'un vicio' or 'como pipas' perfectly conveys the urge to keep snacking endlessly."
+ },
+ "mozzie": {
+  "equivalent": "chupasangre",
+  "literal": "blood sucker",
+  "synonyms": [
+   "bicho",
+   "mosquito",
+   "trompetero"
+  ],
+  "note": "Usually people just say 'mosquito', but 'chupasangre' is humorous, expressive slang for the pest."
+ },
+ "mug": {
+  "equivalent": "pringao",
+  "literal": "greased / stained person",
+  "synonyms": [
+   "panoli",
+   "pardillo",
+   "pagafantas"
+  ],
+  "note": "A very common insult in Spain for a naive person who always ends up doing the dirty work or being deceived."
+ },
+ "my-bad": {
+  "equivalent": "fallo mío",
+  "literal": "my fault / my miss",
+  "synonyms": [
+   "culpa mía",
+   "cagada mía",
+   "ha sido culpa mía",
+   "error mío"
+  ],
+  "note": "Casual, low-stakes admission of error used in friendly or informal work contexts."
+ },
+ "my-two-cents": {
+  "equivalent": "mi granito de arena",
+  "literal": "my little grain of sand",
+  "synonyms": [
+   "mi humilde opinión",
+   "ahí lo dejo",
+   "por decir algo"
+  ],
+  "note": "Commonly used in casual or semi-formal discussions to politely downplay the weight of one's own input."
+ },
+ "naff": {
+  "equivalent": "cutre",
+  "literal": "shabby / tacky",
+  "synonyms": [
+   "hortera",
+   "chabacano",
+   "casposo",
+   "chungo"
+  ],
+  "note": "'Cutre' implies cheapness and poor quality, while 'hortera' zeroes in specifically on tacky or garish fashion."
+ },
+ "nerd-out": {
+  "equivalent": "frikear",
+  "literal": "to freak out / to geek",
+  "synonyms": [
+   "fliparse",
+   "empollonear",
+   "ponerse en modo friki"
+  ],
+  "note": "Derived from 'friki' (geek), used when getting intensely and passionately engrossed in niche topics."
+ },
+ "nick": {
+  "equivalent": "mangar",
+  "literal": "to sleeve",
+  "synonyms": [
+   "birlar",
+   "levantar",
+   "afanar"
+  ],
+  "note": "'Mangar' specifically conveys petty theft, shoplifting, or swiping a small item without violence."
+ },
+ "nitty-gritty": {
+  "equivalent": "el meollo",
+  "literal": "the marrow/pith",
+  "synonyms": [
+   "el quid de la cuestión",
+   "la miga",
+   "el grano"
+  ],
+  "note": "Often paired with 'ir al...' ('to get to the...') when cutting through fluff to reach core details."
+ },
+ "no-biggie": {
+  "equivalent": "no pasa nada",
+  "literal": "nothing happens",
+  "synonyms": [
+   "no te rayes",
+   "no es nada",
+   "da igual"
+  ],
+  "note": "The quintessential Spanish reassurance for brushing off trivial problems or mistakes."
+ },
+ "no-cap": {
+  "equivalent": "te lo juro",
+  "literal": "I swear to you",
+  "synonyms": [
+   "en serio",
+   "sin trampa ni cartón",
+   "posta",
+   "palabra"
+  ],
+  "note": "Spaniards usually validate absolute truthfulness casually with 'en serio' or 'te lo juro por mi madre'."
+ },
+ "no-dramas": {
+  "equivalent": "sin problema",
+  "literal": "without problem",
+  "synonyms": [
+   "no pasa nada",
+   "tranqui",
+   "descuida",
+   "de nada"
+  ],
+  "note": "Universally used in Spain as a relaxed response equivalent to 'don't worry about it' or 'you're welcome'."
+ },
+ "no-worries": {
+  "equivalent": "no pasa nada",
+  "literal": "nothing happens",
+  "synonyms": [
+   "tranqui",
+   "sin problema",
+   "de nada",
+   "no hay de qué"
+  ],
+  "note": "The default, all-purpose Spanish phrase to brush off apologies, say 'you're welcome', or reassure someone."
+ },
+ "nosh": {
+  "equivalent": "papeo",
+  "literal": "pap / soft food",
+  "synonyms": [
+   "manduca",
+   "zampa",
+   "rancho"
+  ],
+  "note": "Derived from the colloquial verb 'papear' (to eat), widely used for hearty, casual meals."
+ },
+ "npc": {
+  "equivalent": "un NPC",
+  "literal": "an NPC",
+  "synonyms": [
+   "un figurante",
+   "un extra",
+   "alguien sin personalidad",
+   "un mueble"
+  ],
+  "note": "Spaniards commonly use the English acronym 'NPC' pronounced phonetically or in English, with 'figurante' acting as the traditional equivalent."
+ },
+ "on-the-fence": {
+  "equivalent": "dubitativo",
+  "literal": "hesitant",
+  "synonyms": [
+   "en duda",
+   "deshojando la margarita",
+   "entre pinto y valdemoro",
+   "sin decidirme"
+  ],
+  "note": "'Entre pinto y valdemoro' is a classic Spanish idiom specifically denoting someone stuck between two alternatives."
+ },
+ "out-of-left-field": {
+  "equivalent": "de la nada",
+  "literal": "from nothing",
+  "synonyms": [
+   "salir por peteneras",
+   "de sopetón",
+   "a cuento de nada",
+   "venido de marte"
+  ],
+  "note": "If someone suddenly brings up an unrelated topic, Spaniards frequently say 'ha salido por peteneras'."
+ },
+ "out-of-whack": {
+  "equivalent": "descuajeringado",
+  "literal": "disjointed / shaken loose",
+  "synonyms": [
+   "descalabrado",
+   "patas arriba",
+   "descuajaringado",
+   "desquiciado"
+  ],
+  "note": "Used playfully for broken, misaligned machinery or a bodily posture thrown out of balance."
+ },
+ "over-the-moon": {
+  "equivalent": "estar que no caga",
+  "literal": "to be in a state where one doesn't even defecate",
+  "synonyms": [
+   "más feliz que una perdiz",
+   "estar en una nube",
+   "dar saltos de alegría",
+   "estar flipando de felicidad"
+  ],
+  "note": "A very vivid colloquialism meaning utterly thrilled or obsessed with happiness, though 'más feliz que una perdiz' is the gentler idiom."
+ },
+ "pants": {
+  "equivalent": "un mojón",
+  "literal": "a lump of excrement / boundary stone",
+  "synonyms": [
+   "un truño",
+   "cutre",
+   "un cuadro"
+  ],
+  "note": "Used casually to dismiss something as utter rubbish, low quality, or intensely disappointing."
+ },
+ "parky": {
+  "equivalent": "fresquete",
+  "literal": "brisk coolness (diminutive)",
+  "synonyms": [
+   "pelete",
+   "rasca",
+   "viruji"
+  ],
+  "note": "'Rasca' and 'fresquete' perfectly express that nip in the air that makes you reach for a coat."
+ },
+ "peak": {
+  "equivalent": "menuda putada",
+  "literal": "what a bastardly trick",
+  "synonyms": [
+   "qué bajón",
+   "qué faena",
+   "vaya marrón",
+   "qué mala pata"
+  ],
+  "note": "'Putada' is very common everyday slang to label bad luck, unfair situations, or harsh blows of fate."
+ },
+ "peckish": {
+  "equivalent": "tener gusa",
+  "literal": "to have a little tapeworm/tickle of hunger",
+  "synonyms": [
+   "tener saque",
+   "picar algo",
+   "entrar el gusanillo",
+   "tener hambreja"
+  ],
+  "note": "'Matar el gusanillo' or 'tener gusa' refers specifically to that mild hunger solved by a light tapas snack."
+ },
+ "peeps": {
+  "equivalent": "la peña",
+  "literal": "the crowd / crew",
+  "synonyms": [
+   "mi gente",
+   "la basca",
+   "los colegas"
+  ],
+  "note": "'Peña' is ubiquitous in Spain for an informal group of friends or general people."
+ },
+ "peng": {
+  "equivalent": "cañón",
+  "literal": "cannon",
+  "synonyms": [
+   "estar como un tren",
+   "estar tremendo",
+   "ser un pivón",
+   "estar que te mueres"
+  ],
+  "note": "Used colloquially for someone remarkably attractive ('está cañón' or 'es un pivón'), and extended informally to delicious food."
+ },
+ "periodt": {
+  "equivalent": "y punto",
+  "literal": "and period",
+  "synonyms": [
+   "y se acabó",
+   "punto y final",
+   "y ya está",
+   "he dicho"
+  ],
+  "note": "A definitive, assertive conversational clincher that brooks zero further debate."
+ },
+ "pig-out": {
+  "equivalent": "ponerse las botas",
+  "literal": "to put on one's boots",
+  "synonyms": [
+   "pegarse un atracón",
+   "cebarse",
+   "inflarse"
+  ],
+  "note": "Originally an aristocratic idiom, now the go-to informal expression for indulging in an enormous feast."
+ },
+ "play-hooky": {
+  "equivalent": "hacer novillos",
+  "literal": "to do young bulls",
+  "synonyms": [
+   "hacer pellas",
+   "hacer piula",
+   "fumarse las clases"
+  ],
+  "note": "'Hacer pellas' and 'hacer novillos' are the standard Peninsular Spanish phrases for skipping school."
+ },
+ "plonker": {
+  "equivalent": "cenutrio",
+  "literal": "clumsy blockhead",
+  "synonyms": [
+   "melón",
+   "panoli",
+   "zoquete"
+  ],
+  "note": "A playful to mid-level put-down for someone acting foolishly, dense, or awkward."
+ },
+ "proper": {
+  "equivalent": "como Dios manda",
+  "literal": "as God commands",
+  "synonyms": [
+   "en condiciones",
+   "de verdad",
+   "fetén"
+  ],
+  "note": "Used to denote that something is done thoroughly, genuinely, or to a high, authentic standard."
+ },
+ "pukka": {
+  "equivalent": "fetén",
+  "literal": "first-rate / genuine (Caló origin)",
+  "synonyms": [
+   "dabuti",
+   "pata negra",
+   "canela fina"
+  ],
+  "note": "Of Romani origin just like 'pukka' is of Hindi origin; it indicates authenticity and top-tier quality."
+ },
+ "pumped": {
+  "equivalent": "a tope",
+  "literal": "at the top / to the max",
+  "synonyms": [
+   "motivado",
+   "a tope de power",
+   "enchufado"
+  ],
+  "note": "A widely used Spanish expression expressing high energy, enthusiasm, and peak motivation."
+ },
+ "quid": {
+  "equivalent": "pavo",
+  "literal": "turkey",
+  "synonyms": [
+   "leuraco",
+   "billete",
+   "talego"
+  ],
+  "note": "Historically used for pesetas, 'pavo' transferred smoothly onto euros in informal speech across Spain."
+ },
+ "quids-in": {
+  "equivalent": "hacer el agosto",
+  "literal": "to make one's August",
+  "synonyms": [
+   "ponerse las botas",
+   "salir ganando",
+   "forrarse"
+  ],
+  "note": "Refers to turning a neat profit or coming out significantly ahead in an opportunistic situation."
+ },
+ "rack-off": {
+  "equivalent": "largo de aquí",
+  "literal": "get out of here",
+  "synonyms": [
+   "vete a freír espárragos",
+   "aire",
+   "vete a paseo",
+   "pirate"
+  ],
+  "note": "A blunt but generally non-vulgar brush-off telling someone to beat it."
+ },
+ "rain-check": {
+  "equivalent": "dejarlo para otra ocasión",
+  "literal": "leave it for another occasion",
+  "synonyms": [
+   "posponerlo",
+   "para la próxima",
+   "dejarlo pendiente"
+  ],
+  "note": "Commonly said as 'lo dejamos para la próxima' to politely decline today while keeping future plans alive."
+ },
+ "rank": {
+  "equivalent": "asqueroso",
+  "literal": "disgusting",
+  "synonyms": [
+   "repugnante",
+   "pestilente",
+   "dar grima"
+  ],
+  "note": "Commonly shortened to 'da asco' when describing revolting smells, grime, or spoiled food."
+ },
+ "rapt": {
+  "equivalent": "más contento que unas castañuelas",
+  "literal": "happier than castanets",
+  "synonyms": [
+   "ilusionadísimo",
+   "flipando de alegría",
+   "en una nube",
+   "dando botes"
+  ],
+  "note": "A traditional yet vibrant Spanish idiom used when someone is noticeably delighted."
+ },
+ "ratio": {
+  "equivalent": "ratio",
+  "literal": "ratio",
+  "synonyms": [
+   "hacer ratio",
+   "humillada",
+   "barrida"
+  ],
+  "note": "Spaniards use the term 'ratio' directly as a loanword on social media platforms like X/Twitter, inflecting it as a verb or noun."
+ },
+ "receipts": {
+  "equivalent": "las pruebas",
+  "literal": "the proofs",
+  "synonyms": [
+   "las capturas",
+   "los recibos",
+   "la evidencia"
+  ],
+  "note": "While 'las capturas' specifically refers to screenshots, internet users often also adapt 'los recibos' directly."
+ },
+ "reckon": {
+  "equivalent": "creer yo",
+  "literal": "I believe",
+  "synonyms": [
+   "intuir",
+   "calcular",
+   "figurar",
+   "dar en la nariz"
+  ],
+  "note": "Often expressed simply with 'yo diría' or 'me da que' in colloquial conversation to express a hunch."
+ },
+ "red-flag": {
+  "equivalent": "bandera roja",
+  "literal": "red flag",
+  "synonyms": [
+   "señal de alarma",
+   "mala espina",
+   "mosqueo",
+   "alarma"
+  ],
+  "note": "While 'bandera roja' is widely adopted online, traditional expressions like 'dar mala espina' remain deeply ingrained in everyday spoken Spanish."
+ },
+ "rellie": {
+  "equivalent": "la parentela",
+  "literal": "the relatives/kin",
+  "synonyms": [
+   "la peña familiar",
+   "los parientes",
+   "la familia"
+  ],
+  "note": "Slightly cheeky collective noun used to describe one's extended family or relatives."
+ },
+ "rent-free": {
+  "equivalent": "metido en la cabeza",
+  "literal": "stuck inside the head",
+  "synonyms": [
+   "obsesionado",
+   "rayado con",
+   "no me lo quito de la cabeza"
+  ],
+  "note": "'Rayarse' is the quintessential Peninsular youth term for overthinking or having something replay endlessly."
+ },
+ "ride-or-die": {
+  "equivalent": "uña y carne",
+  "literal": "nail and flesh",
+  "synonyms": [
+   "incondicional",
+   "amigo a muerte",
+   "estar a las duras y a las maduras",
+   "hermano del alma"
+  ],
+  "note": "While 'uña y carne' highlights inseparable loyalty, young Spaniards also colloquially use 'estar a muerte' with someone."
+ },
+ "rip-off": {
+  "equivalent": "un timo",
+  "literal": "a scam / swindle",
+  "synonyms": [
+   "una clavada",
+   "un sablazo",
+   "un atraco"
+  ],
+  "note": "Used emphatically whenever an item, meal, or service is outrageously overpriced."
+ },
+ "ripper": {
+  "equivalent": "de paja",
+  "literal": "of top notch (or 'cojonudo')",
+  "synonyms": [
+   "guapísimo",
+   "chulísimo",
+   "de puta madre",
+   "cremita"
+  ],
+  "note": "'Guapísimo' or 'chulísimo' works in general contexts, while 'de puta madre' is the most ubiquitous emphatic counterpart among peers."
+ },
+ "rizz": {
+  "equivalent": "labia",
+  "literal": "gift of the gab",
+  "synonyms": [
+   "palique",
+   "pico",
+   "rollo",
+   "gancho"
+  ],
+  "note": "Having 'labia' or 'mucho pico' refers specifically to smooth verbal charm and persuasive flirting prowess."
+ },
+ "rug-rat": {
+  "equivalent": "mico",
+  "literal": "small monkey",
+  "synonyms": [
+   "crío",
+   "enano",
+   "churumbel",
+   "renacuajo"
+  ],
+  "note": "Affectionate but slightly cheeky way to refer to tiny children running or crawling around."
+ },
+ "salty": {
+  "equivalent": "picado",
+  "literal": "stung / bitten",
+  "synonyms": [
+   "ardido",
+   "rebotado",
+   "amargado",
+   "mosqueado"
+  ],
+  "note": "Specifically refers to someone visibly brooding or annoyed after losing a competition or taking a joke poorly."
+ },
+ "sanger": {
+  "equivalent": "bocata",
+  "literal": "colloquial shortening of 'bocadillo'",
+  "synonyms": [
+   "bocadillo",
+   "emparedado",
+   "pulga",
+   "montadito"
+  ],
+  "note": "'Bocata' usually implies a sandwich made with a crusty baguette loaf, the undisputed staple of casual Spanish dining."
+ },
+ "scran": {
+  "equivalent": "papeo",
+  "literal": "eating / grub",
+  "synonyms": [
+   "zampa",
+   "jama",
+   "manduca",
+   "rancho"
+  ],
+  "note": "Widely used across Spain by youth and adults alike to refer casually to hearty grub or chow."
+ },
+ "screw-up": {
+  "equivalent": "cagarla",
+  "literal": "to shit it",
+  "synonyms": [
+   "meter la pata",
+   "pifiarla",
+   "liarla",
+   "cagada"
+  ],
+  "note": "Mildly vulgar but omnipresent across Spain for botching a situation; 'la cagada' serves as the noun."
+ },
+ "sending-me": {
+  "equivalent": "me meo",
+  "literal": "I'm peeing myself",
+  "synonyms": [
+   "me parto",
+   "me desorino",
+   "estoy llorando",
+   "muero"
+  ],
+  "note": "Extremely common in casual conversation and text chats to express that something is completely hilarious."
+ },
+ "servo": {
+  "equivalent": "gasolinera",
+  "literal": "gasoline station",
+  "synonyms": [
+   "estación de servicio",
+   "surtidor",
+   "la gasofa"
+  ],
+  "note": "While 'gasolinera' is standard, Spaniards informally talk about stopping 'en la gasolinera' to grab snacks just like an Aussie visits a servo."
+ },
+ "shady": {
+  "equivalent": "chunguillo",
+  "literal": "slightly difficult / bad",
+  "synonyms": [
+   "turbio",
+   "mosqueante",
+   "de dudosa procedencia",
+   "sospechoso"
+  ],
+  "note": "'Turbio' captures the murky untrustworthiness, while 'chungo/chunguillo' suggests dodgy risk."
+ },
+ "shambles": {
+  "equivalent": "un cristo",
+  "literal": "a Christ",
+  "synonyms": [
+   "un pifostio",
+   "un despiporre",
+   "un follón",
+   "un desmadre"
+  ],
+  "note": "Commonly used in phrases like 'vaya cristo se ha montado' to describe pure disorganization or chaos."
+ },
+ "shattered": {
+  "equivalent": "hecho polvo",
+  "literal": "turned to dust",
+  "synonyms": [
+   "reventado",
+   "baldado",
+   "para el arrastre",
+   "frito"
+  ],
+  "note": "A very common everyday idiom for feeling utterly spent physically or mentally."
+ },
+ "shell-be-right": {
+  "equivalent": "no pasa nada",
+  "literal": "nothing happens / no problem",
+  "synonyms": [
+   "ya se arreglará",
+   "tranqui",
+   "eso no es nada"
+  ],
+  "note": "The ultimate Spanish catchphrase to dismiss stress, smooth over mistakes, and reassure someone that all will be well."
+ },
+ "shook": {
+  "equivalent": "en shock",
+  "literal": "in shock",
+  "synonyms": [
+   "flipando",
+   "muerto",
+   "ojiplático",
+   "loco"
+  ],
+  "note": "'Estar flipando' or simply 'quedarse en shock' conveys that blend of disbelief, astonishment, or bewilderment."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "cascar",
+  "literal": "to crack / chatter",
+  "synonyms": [
+   "charlar",
+   "chismorrear",
+   "darle a la lengua"
+  ],
+  "note": "Friendly, colloquial term for chatting about everyday trivialities without any specific agenda."
+ },
+ "shout": {
+  "equivalent": "invitar",
+  "literal": "to invite",
+  "synonyms": [
+   "pagarse una ronda",
+   "convidar",
+   "invito yo",
+   "correr de mi cuenta"
+  ],
+  "note": "In Spanish bar culture, saying '¡Invito yo!' or 'Esta ronda la pago yo' is the exact equivalent of calling 'My shout!'."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "estar de bajón",
+  "literal": "to be on a downturn",
+  "synonyms": [
+   "llevarse un chasco",
+   "quedarse con cara de póquer",
+   "estar hundido",
+   "llevarse un palo"
+  ],
+  "note": "Describes deep deflation, bummed-out feelings, or utter disappointment, often right after an unexpected defeat."
+ },
+ "side-quest": {
+  "equivalent": "misión secundaria",
+  "literal": "secondary mission",
+  "synonyms": [
+   "irse por las ramas",
+   "una aventura aleatoria",
+   "desvío"
+  ],
+  "note": "A direct video game translation that is commonly applied ironically by youth in Spain to unexpected real-life detours."
+ },
+ "situationship": {
+  "equivalent": "un casi algo",
+  "literal": "an almost something",
+  "synonyms": [
+   "un rollete",
+   "un lío",
+   "un follaamigo"
+  ],
+  "note": "'Casi algo' captures the exact emotional ambiguity and pseudo-relationship status that 'situationship' implies."
+ },
+ "sketchy": {
+  "equivalent": "chungo",
+  "literal": "shady / inferior / sick",
+  "synonyms": [
+   "turbio",
+   "sospechoso",
+   "de dudosa procedencia",
+   "malrollero"
+  ],
+  "note": "'Turbio' and 'chungo' perfectly evoke something that feels unsafe, morally dubious, or inherently untrustworthy."
+ },
+ "skint": {
+  "equivalent": "a dos velas",
+  "literal": "left with two candles",
+  "synonyms": [
+   "sin un duro",
+   "pelado",
+   "tieso",
+   "arruinado"
+  ],
+  "note": "Classic Spanish idiom expressing that your bank account or wallet has completely dried up."
+ },
+ "skive": {
+  "equivalent": "hacer novillos",
+  "literal": "to make young bulls",
+  "synonyms": [
+   "hacer pellas",
+   "fumarse una clase",
+   "escaquearse",
+   "pirarse"
+  ],
+  "note": "'Hacer novillos' or 'hacer pellas' are classic for skipping school, while 'escaquearse' specifically covers dodging work or responsibility."
+ },
+ "slam-dunk": {
+  "equivalent": "pan comido",
+  "literal": "eaten bread",
+  "synonyms": [
+   "estar tirado",
+   "coser y cantar",
+   "victoria cantada"
+  ],
+  "note": "Refers to a certain win or something that requires practically zero effort to achieve."
+ },
+ "slay": {
+  "equivalent": "arrasó",
+  "literal": "razed / swept through",
+  "synonyms": [
+   "lo partió",
+   "lo petó",
+   "triunfó",
+   "se salió"
+  ],
+  "note": "'Petarlo' or 'partirlo' are the most authentic, energetic ways in Spain to describe someone totally dominating."
+ },
+ "smoko": {
+  "equivalent": "el cigarrito",
+  "literal": "the little cigarette",
+  "synonyms": [
+   "la pausa del café",
+   "el descanso",
+   "el pitillo",
+   "el tentempié"
+  ],
+  "note": "Even for non-smokers, stepping out for a short work break is colloquially called 'echar un piti' or 'hacer la pausa'."
+ },
+ "snag": {
+  "equivalent": "chistorra",
+  "literal": "fast-cured thin sausage",
+  "synonyms": [
+   "salchicha",
+   "longaniza",
+   "butifarra",
+   "choricito"
+  ],
+  "note": "Refers to the thin grilled sausages that are indispensable at an outdoor Spanish barbecue."
+ },
+ "snail-mail": {
+  "equivalent": "correo tradicional",
+  "literal": "traditional mail",
+  "synonyms": [
+   "correo postal",
+   "correo de toda la vida",
+   "correo ordinario"
+  ],
+  "note": "While not heavily slangy, Spanish speakers usually contrast digital mail simply with 'correo ordinario' or jokingly 'correo de caracol'."
+ },
+ "sods-law": {
+  "equivalent": "la ley de Murphy",
+  "literal": "Murphy's law",
+  "synonyms": [
+   "la mala pata",
+   "la ley del embudo",
+   "el colmo"
+  ],
+  "note": "In Spain, Murphy's law is universally invoked whenever things inevitably go wrong at the worst possible time."
+ },
+ "sorted": {
+  "equivalent": "resuelto",
+  "literal": "resolved",
+  "synonyms": [
+   "apañado",
+   "arreglado",
+   "solucionado",
+   "listo"
+  ],
+  "note": "'Apañado' carries that exact satisfying, pragmatic vibe of an issue neatly patched up or handled."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "aguar la fiesta",
+  "literal": "to water down the party",
+  "synonyms": [
+   "meter un palo en la rueda",
+   "chafar el plan",
+   "ser un aguafiestas",
+   "trastocar los planes"
+  ],
+  "note": "'Meter palos en las ruedas' is the exact mechanical equivalent for deliberate sabotage, while 'chafar el plan' implies ruining the fun."
+ },
+ "spill-the-tea": {
+  "equivalent": "soltar el salseo",
+  "literal": "to release the spicy sauce / gossip",
+  "synonyms": [
+   "largar el chisme",
+   "contar el marujeo",
+   "desembuchar",
+   "cantar la traviata"
+  ],
+  "note": "Commonly used among younger demographics and internet users in Spain when demanding juicy gossip."
+ },
+ "spit-the-dummy": {
+  "equivalent": "pillar una rabieta",
+  "literal": "to catch a tantrum",
+  "synonyms": [
+   "montar un pollo",
+   "coger un berrinche",
+   "rebotarse",
+   "ponerse hecho una fiera"
+  ],
+  "note": "'Pillar una rabieta' or 'coger un berrinche' directly parallels a child's temper tantrum over something small."
+ },
+ "spitballing": {
+  "equivalent": "tirar ideas al aire",
+  "literal": "to throw ideas in the air",
+  "synonyms": [
+   "hacer una tormenta de ideas",
+   "soltar por soltar",
+   "disparar ideas",
+   "hablar por hablar"
+  ],
+  "note": "Commonly used in casual brainstorming sessions to indicate that no suggestion is being taken as a final commitment."
+ },
+ "splash-out": {
+  "equivalent": "tirar la casa por la ventana",
+  "literal": "to throw the house out the window",
+  "synonyms": [
+   "rascarse el bolsillo",
+   "darse un capricho",
+   "soltar la pasta"
+  ],
+  "note": "The standard Spanish idiom for splurging generously on a celebration or treat."
+ },
+ "stan": {
+  "equivalent": "ser ultra fan",
+  "literal": "to be an ultra-fan",
+  "synonyms": [
+   "hacer la ola a alguien",
+   "morir de amor por",
+   "tener devoción por"
+  ],
+  "note": "While Gen Z often borrows the Anglicism 'stanear', this is the most natural native way to express passionate admiration."
+ },
+ "stoked": {
+  "equivalent": "flipando de emoción",
+  "literal": "flipping out with excitement",
+  "synonyms": [
+   "ilusionadísimo",
+   "a tope",
+   "emocionado perdido",
+   "dándolo todo"
+  ],
+  "note": "Used colloquially across Spain to convey extreme hype or excitement over an upcoming event or great news."
+ },
+ "strewth": {
+  "equivalent": "¡ostras!",
+  "literal": "oysters! (euphemism for ¡hostia!)",
+  "synonyms": [
+   "¡joder!",
+   "¡madre mía!",
+   "¡la virgen!",
+   "¡anda ya!"
+  ],
+  "note": "A very common colloquial interjection of surprise or dismay without crossing into vulgar territory."
+ },
+ "strop": {
+  "equivalent": "morros",
+  "literal": "snout / pouting lips",
+  "synonyms": [
+   "berrinche",
+   "perreta",
+   "rabieta",
+   "enfurruñamiento"
+  ],
+  "note": "Usually paired with verbs like 'estar de morros' or 'poner morros' to mean sulking childishly."
+ },
+ "stubby": {
+  "equivalent": "tercio",
+  "literal": "a third (of a litre)",
+  "synonyms": [
+   "botellín",
+   "quinto",
+   "birra",
+   "mediana"
+  ],
+  "note": "A 330ml bottle of beer is universally ordered as a 'tercio' across Spain, while a smaller 200ml bottle is a 'botellín' or 'quinto'."
+ },
+ "sunnies": {
+  "equivalent": "gafapasta",
+  "literal": "thick-rimmed glasses (or sunglasses)",
+  "synonyms": [
+   "gafas de sol",
+   "gafotas",
+   "gafas oscuras"
+  ],
+  "note": "While 'gafas de sol' is standard, Spaniards often simply say 'las gafas' or use affectionate diminutives depending on context."
+ },
+ "sus": {
+  "equivalent": "sospechoso",
+  "literal": "suspicious",
+  "synonyms": [
+   "chungo",
+   "mosqueante",
+   "raruno",
+   "que da mala espina"
+  ],
+  "note": "'Chungo' or 'mosqueante' are the most natural local equivalents when something feels off, though Gen Z directly uses 'sus'."
+ },
+ "swamped": {
+  "equivalent": "hasta arriba",
+  "literal": "up to the top",
+  "synonyms": [
+   "a tope",
+   "hasta el cuello",
+   "desbordado",
+   "de culo"
+  ],
+  "note": "Commonly said as 'estoy hasta arriba de curro' to convey suffocating workloads."
+ },
+ "sweet": {
+  "equivalent": "¡qué guay!",
+  "literal": "how cool!",
+  "synonyms": [
+   "de lujo",
+   "de puta madre",
+   "cremita",
+   "fetén"
+  ],
+  "note": "'¡Qué guay!' is universally used across Spain to acknowledge cool or welcome news in casual conversation."
+ },
+ "swot": {
+  "equivalent": "empollón",
+  "literal": "brooder / incubator",
+  "synonyms": [
+   "chollón",
+   "cerebrito",
+   "matado"
+  ],
+  "note": "Affectionate or mildly pejorative label for an academic overachiever, derived from sitting on books like a hen on eggs."
+ },
+ "ta": {
+  "equivalent": "asias",
+  "literal": "shortened 'gracias'",
+  "synonyms": [
+   "graciñas",
+   "merci",
+   "zenkiu"
+  ],
+  "note": "A very brief, colloquial truncation of 'gracias' often heard among friends or in quick messaging."
+ },
+ "take-a-hike": {
+  "equivalent": "vete a freír espárragos",
+  "literal": "go fry asparagus",
+  "synonyms": [
+   "a la mierda",
+   "vete a paseo",
+   "aire",
+   "vete a tomar por saco"
+  ],
+  "note": "A classic dismissive brush-off ranging from mild annoyance to sharp exasperation."
+ },
+ "take-the-biscuit": {
+  "equivalent": "llevarse la palma",
+  "literal": "to take the palm",
+  "synonyms": [
+   "ser el colmo",
+   "manda huevos",
+   "tener tela marinera",
+   "tener guasa"
+  ],
+  "note": "While 'llevarse la palma' can be positive or sarcastic, 'ser el colmo' captures the specific outrage of taking things a step too far."
+ },
+ "take-the-l": {
+  "equivalent": "comerse el marrón",
+  "literal": "to eat the brown / mess",
+  "synonyms": [
+   "apechugar",
+   "tragar",
+   "llevarse el chasco",
+   "morder el polvo"
+  ],
+  "note": "Used to describe having to resign oneself to an unavoidable loss, bad deal, or defeat."
+ },
+ "taking-the-mick": {
+  "equivalent": "tomar el pelo",
+  "literal": "to pull the hair",
+  "synonyms": [
+   "vacilar",
+   "quedarse con alguien",
+   "estar de cachondeo",
+   "chotearse"
+  ],
+  "note": "A staple idiom in Spain for both lighthearted teasing and calling out unreasonable behavior."
+ },
+ "telly": {
+  "equivalent": "la tele",
+  "literal": "the tele",
+  "synonyms": [
+   "la caja tonta",
+   "el televisor",
+   "la pequeña pantalla"
+  ],
+  "note": "The ubiquitous everyday shorthand for television throughout Spain."
+ },
+ "tenner": {
+  "equivalent": "billete de diez",
+  "literal": "ten-euro note",
+  "synonyms": [
+   "diez pavos",
+   "diez lereles",
+   "diez napos"
+  ],
+  "note": "While 'diez pavos' is the common slang amount, 'billete de diez' refers specifically to the banknote itself."
+ },
+ "the-bomb": {
+  "equivalent": "la bomba",
+  "literal": "the bomb",
+  "synonyms": [
+   "la caña",
+   "la hostia",
+   "una pasada",
+   "canela en rama"
+  ],
+  "note": "Coincidentally a direct equivalent in Spain, where calling something 'la bomba' or 'la caña' marks it as exceptionally good."
+ },
+ "the-full-monty": {
+  "equivalent": "con todos los arreos",
+  "literal": "with all the harnesses/gear",
+  "synonyms": [
+   "a todo trapo",
+   "con todos los complementos",
+   "por todo lo alto",
+   "a tutiplén"
+  ],
+  "note": "Used to describe an experience, dish, or event executed with no half-measures and every conceivable extra."
+ },
+ "the-ick": {
+  "equivalent": "cortar el rollo",
+  "literal": "to cut the vibe",
+  "synonyms": [
+   "dar grima",
+   "dar repelús",
+   "echar para atrás"
+  ],
+  "note": "Said when a small thing someone does suddenly kills all attraction, e.g. 'me cortó el rollo total'."
+ },
+ "the-lurgy": {
+  "equivalent": "un virus",
+  "literal": "a virus",
+  "synonyms": [
+   "un trancazo",
+   "un gripazo",
+   "un catarrazo",
+   "el bicho"
+  ],
+  "note": "Commonly used in everyday conversation to refer to whatever seasonal bug or cold is going around."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "con todos los complementos",
+  "literal": "with all the accessories",
+  "synonyms": [
+   "a todo trapo",
+   "de pe a pa",
+   "con todo el percal",
+   "a bombo y platillo"
+  ],
+  "note": "Depending on context, 'con todo el percal' or 'a tope' conveys the full spread or the absolute maximum."
+ },
+ "thongs": {
+  "equivalent": "chanclas",
+  "literal": "flip-flops",
+  "synonyms": [
+   "chancletas",
+   "escarpines",
+   "cholas"
+  ],
+  "note": "'Chanclas' is the universal term across Spain for foam or rubber thong footwear."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "pillar un rebote",
+  "literal": "to catch a bounce",
+  "synonyms": [
+   "coger una rabieta",
+   "ponerse como una fiera",
+   "cruzar los cables",
+   "botar"
+  ],
+  "note": "Describes getting abruptly and noticeably annoyed or throwing a petulant fit over something minor."
+ },
+ "tickety-boo": {
+  "equivalent": "viento en popa",
+  "literal": "wind in the stern / tailwind",
+  "synonyms": [
+   "como la seda",
+   "sobre ruedas",
+   "a pedir de boca",
+   "de perlas"
+  ],
+  "note": "Commonly used in the expression 'ir viento en popa' or 'ir sobre ruedas' to describe situations progressing smoothly without hitches."
+ },
+ "tl-dr": {
+  "equivalent": "mucho texto",
+  "literal": "too much text",
+  "synonyms": [
+   "resumiendo",
+   "en resumen",
+   "chapa"
+  ],
+  "note": "The meme phrase 'mucho texto' serves as the dismissive internet retort, while 'en resumen' acts as the practical intro."
+ },
+ "touch-grass": {
+  "equivalent": "que te dé el aire",
+  "literal": "go let the breeze hit you",
+  "synonyms": [
+   "salir a la calle",
+   "tocar tierra",
+   "desconectar de la pantalla",
+   "bajar al mundo real"
+  ],
+  "note": "Used to tell someone who is overthinking or chronically online to clear their head outside."
+ },
+ "trackies": {
+  "equivalent": "chándal",
+  "literal": "tracksuit",
+  "synonyms": [
+   "pantalón de chándal",
+   "chandalerío",
+   "chandalero",
+   "pantalón de deporte"
+  ],
+  "note": "Commonly used in Spain to refer to sweatpants or the whole athletic casual suit."
+ },
+ "tradie": {
+  "equivalent": "el chapuzas",
+  "literal": "the handyman / odd-job person",
+  "synonyms": [
+   "el currante",
+   "el fontanero",
+   "el manitas",
+   "el albañil"
+  ],
+  "note": "'Manitas' implies a skilled, capable tradesperson, while 'el chapuzas' is good-humored slang for a handyman."
+ },
+ "twee": {
+  "equivalent": "ñoño",
+  "literal": "mawkish / overly soft",
+  "synonyms": [
+   "cursi",
+   "empalagoso",
+   "mojigato",
+   "repipí"
+  ],
+  "note": "Captures that cloying, excessively precious or sentimental aesthetic that grates on people's nerves."
+ },
+ "twenty-four-seven": {
+  "equivalent": "a todas horas",
+  "literal": "at all hours",
+  "synonyms": [
+   "sin parar",
+   "todo el santo día",
+   "a piñón",
+   "día y noche"
+  ],
+  "note": "While 'veinticuatro siete' is increasingly understood, 'a todas horas' and 'todo el santo día' remain the native conversational staples."
+ },
+ "understood-the-assignment": {
+  "equivalent": "lo clavó",
+  "literal": "nailed it",
+  "synonyms": [
+   "lo bordó",
+   "cumplió con creces",
+   "dio en el clavo",
+   "se sacó la chorra"
+  ],
+  "note": "'Bordarlo' and 'clavarlo' are natural Peninsular idioms indicating someone exceeded expectations with precision and flair."
+ },
+ "ute": {
+  "equivalent": "furgoneta",
+  "literal": "van",
+  "synonyms": [
+   "furgón",
+   "camioneta",
+   "furgona",
+   "furgo"
+  ],
+  "note": "While pick-up trucks exist in Spain, utility transport is almost universally referred to via 'furgoneta' or 'furgo'."
+ },
+ "vibe-check": {
+  "equivalent": "calibrar el rollo",
+  "literal": "to gauge the vibe",
+  "synonyms": [
+   "ver de qué palo va",
+   "tantear el ambiente",
+   "pillar la onda",
+   "chequear las vibras"
+  ],
+  "note": "'Buen rollo' or 'mal rollo' define social atmosphere in Spain, making 'calibrar el rollo' an authentic match."
+ },
+ "vibes": {
+  "equivalent": "rollo",
+  "literal": "roll",
+  "synonyms": [
+   "onda",
+   "vibra",
+   "aire"
+  ],
+  "note": "In Spain, 'buen rollo' and 'mal rollo' are the absolute definitive translations for positive or negative vibes."
+ },
+ "waffle": {
+  "equivalent": "irse por las ramas",
+  "literal": "to wander off along the branches",
+  "synonyms": [
+   "enrollarse",
+   "soltar una chapa",
+   "dar la brasa",
+   "irse por los cerros de Úbeda"
+  ],
+  "note": "Captures endless digressions and rambling talk when someone fails to reach the point."
+ },
+ "wally": {
+  "equivalent": "pánfilo",
+  "literal": "good-natured simpleton",
+  "synonyms": [
+   "panoli",
+   "atontao",
+   "papanatas",
+   "melón"
+  ],
+  "note": "Gentle, non-abusive insults used affectionately to tease a friend who has done something goofy."
+ },
+ "wangle": {
+  "equivalent": "chanchullear",
+  "literal": "to pull off a shady deal",
+  "synonyms": [
+   "apañárselas",
+   "mariposear",
+   "mangonear",
+   "hacer un apaño"
+  ],
+  "note": "Evokes obtaining an outcome through clever maneuvering, informal shortcuts, or minor trickery."
+ },
+ "whatever": {
+  "equivalent": "me la suda",
+  "literal": "it makes me sweat",
+  "synonyms": [
+   "me da igual",
+   "plim",
+   "lo que tú digas",
+   "me la pela"
+  ],
+  "note": "'Me la suda' is extremely common among young people in Spain, though distinctly crude and best kept to informal settings."
+ },
+ "wind-someone-up": {
+  "equivalent": "picar a alguien",
+  "literal": "to sting/prick someone",
+  "synonyms": [
+   "tomar el pelo",
+   "chinchar",
+   "vacilar"
+  ],
+  "note": "Very common in everyday banter when teasing a friend or deliberately pushing their buttons to get a reaction."
+ },
+ "wingman": {
+  "equivalent": "escudero",
+  "literal": "squire",
+  "synonyms": [
+   "compinche",
+   "segundo de a bordo",
+   "paracaídas",
+   "cómplice"
+  ],
+  "note": "Evoking a knight's loyal assistant, 'escudero' perfectly captures the supportive buddy role on a night out."
+ },
+ "wiped-out": {
+  "equivalent": "hecho polvo",
+  "literal": "turned to dust",
+  "synonyms": [
+   "reventado",
+   "baldado",
+   "para el arrastre",
+   "frito"
+  ],
+  "note": "Extremely common expression throughout Spain to convey absolute physical or mental exhaustion."
+ },
+ "wonky": {
+  "equivalent": "torcido",
+  "literal": "twisted / crooked",
+  "synonyms": [
+   "escoñetado",
+   "chuchururrío",
+   "descuajaringado",
+   "de mírame y no me toques"
+  ],
+  "note": "Can describe an object physically askew or a precarious contraption that barely works."
+ },
+ "woop-woop": {
+  "equivalent": "el quinto pino",
+  "literal": "the fifth pine",
+  "synonyms": [
+   "las Chimbambas",
+   "el culo del mundo",
+   "donde Cristo perdió el mechero",
+   "la Conchinchina"
+  ],
+  "note": "Classic Spanish idiom designating a place that is absurdly far away or remote."
+ },
+ "yall": {
+  "equivalent": "vosotros",
+  "literal": "you plural",
+  "synonyms": [
+   "gente",
+   "chicos",
+   "peña",
+   "chavales"
+  ],
+  "note": "In peninsular Spain, 'vosotros' is the standard informal plural 'you', frequently paired with vocatives like 'chavales' or 'peña'."
+ },
+ "yeah-nah": {
+  "equivalent": "sí, pero no",
+  "literal": "yes, but no",
+  "synonyms": [
+   "ya, pero no",
+   "va a ser que no",
+   "casi que no",
+   "bueno, no"
+  ],
+  "note": "'Va a ser que no' or 'sí, pero no' politely softens a direct refusal while acknowledging the premise."
+ }
+}

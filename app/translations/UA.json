@@ -1,0 +1,3304 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "як собак нерізаних",
+  "literal": "yak sobak nerizanykh (like uncut dogs)",
+  "synonyms": [
+   "греблю гати",
+   "хоч греблю гати",
+   "до біса",
+   "на кожному кроці"
+  ],
+  "note": "A folksy, vivid idiom denoting something cheap, unremarkable, and abundant everywhere."
+ },
+ "a-doddle": {
+  "equivalent": "раз плюнути",
+  "literal": "raz plyunuty (spit once)",
+  "synonyms": [
+   "як два пальці",
+   "пусте діло",
+   "фігня",
+   "ізі"
+  ],
+  "note": "A vivid everyday idiom denoting an effort so minimal it barely requires lifting a finger."
+ },
+ "ace": {
+  "equivalent": "скласти на ізі",
+  "literal": "sklasty na izi (to pass on easy)",
+  "synonyms": [
+   "затягнути на максимум",
+   "розвалити",
+   "порвати",
+   "зарішати"
+  ],
+  "note": "Popular student slang blending Ukrainian verbs with the gamer loanword 'ізі' (easy)."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "базіка",
+  "literal": "bazika (chatterbox / babbler)",
+  "synonyms": [
+   "язиком плескати",
+   "пустодзвін",
+   "балабол",
+   "вітрогон"
+  ],
+  "note": "Describes someone whose grand promises never result in any real action."
+ },
+ "all-nighter": {
+  "equivalent": "ніч без сну",
+  "literal": "nich bez snu (night without sleep)",
+  "synonyms": [
+   "нічне бдіння",
+   "зубріння до ранку",
+   "нічна зміна"
+  ],
+  "note": "Typically phrased as an action like 'пахати всю ніч' (to grind all night) rather than a single standalone noun."
+ },
+ "ankle-biter": {
+  "equivalent": "дрібнота",
+  "literal": "dribnota (small fry / little things)",
+  "synonyms": [
+   "малеча",
+   "карапуз",
+   "пуцьвірінок",
+   "шкет"
+  ],
+  "note": "A warm, colloquial collective noun often used fondly to refer to toddlers or groups of small children."
+ },
+ "arvo": {
+  "equivalent": "по обіді",
+  "literal": "po obidi ('after lunch')",
+  "synonyms": [
+   "пообідді",
+   "друга половина дня",
+   "ближче до вечора"
+  ],
+  "note": "Ukrainians say 'по обіді' for the afternoon."
+ },
+ "ate": {
+  "equivalent": "розірвав",
+  "literal": "rozirvav (literally: tore apart / ripped up)",
+  "synonyms": [
+   "дав жару",
+   "видав базу",
+   "розніс",
+   "запалив"
+  ],
+  "note": "Widely used among Ukrainian youth and online communities to praise someone who completely dominated the stage, pulled off a stunning look, or nailed a performance."
+ },
+ "aura": {
+  "equivalent": "аура",
+  "literal": "aura (aura)",
+  "synonyms": [
+   "вайб",
+   "харизма",
+   "подача"
+  ],
+  "note": "Used by Ukrainian youth exactly like the English meme, complete with jokingly gaining or losing 'поінти аури' (aura points)."
+ },
+ "avo": {
+  "equivalent": "авокадка",
+  "literal": "avokadka (diminutive of avocado)",
+  "synonyms": [
+   "авокадо",
+   "авокадина"
+  ],
+  "note": "Ukrainians love diminutives, and adding feminine diminutive suffixes to trendy foods is common among foodies and youth."
+ },
+ "bail": {
+  "equivalent": "злитися",
+  "literal": "zlytysya (to drain away / leak out)",
+  "synonyms": [
+   "дати драла",
+   "змитися",
+   "зіскочити",
+   "петляти"
+  ],
+  "note": "Very frequently applied when someone flakes on social plans or quietly dips out of an event."
+ },
+ "ballpark-figure": {
+  "equivalent": "плюс-мінус",
+  "literal": "plius-minus ('plus-minus')",
+  "synonyms": [
+   "на око",
+   "приблизно",
+   "пальцем у небо"
+  ],
+  "note": "'Плюс-мінус' is the everyday way to give a rough figure."
+ },
+ "banter": {
+  "equivalent": "підколки",
+  "literal": "pidkolky ('little jabs')",
+  "synonyms": [
+   "стіб",
+   "кепкування",
+   "жартики"
+  ],
+  "note": "Friendly mutual teasing."
+ },
+ "barbie": {
+  "equivalent": "шашлики",
+  "literal": "shashlyky ('skewered grilled meat / cookout')",
+  "synonyms": [
+   "барбекю",
+   "мангал",
+   "виїзд на природу",
+   "пікнік"
+  ],
+  "note": "In Ukraine, meeting for 'шашлики' encompasses both the grilled food and the all-day social gathering by the river or garden."
+ },
+ "bare": {
+  "equivalent": "дофіга",
+  "literal": "dofiha (a hell of a lot)",
+  "synonyms": [
+   "капець як",
+   "тьма",
+   "куча",
+   "капець скільки"
+  ],
+  "note": "An ubiquitous colloquial intensifier denoting either an overwhelming quantity or an extreme degree."
+ },
+ "basic": {
+  "equivalent": "банальний",
+  "literal": "banal'nyi (banal, trite)",
+  "synonyms": [
+   "попсовий",
+   "типовий",
+   "шаблонний",
+   "дефолтний"
+  ],
+  "note": "While Ukrainian youth often just use the borrowed word 'бейсік', 'попсовий' or 'типовий' are widely used colloquial terms to playfully mock someone whose tastes rigidly follow mainstream, unoriginal trends."
+ },
+ "beat": {
+  "equivalent": "виснажений",
+  "literal": "vysnazhenyi (drained)",
+  "synonyms": [
+   "ніякий",
+   "без задніх ніг",
+   "вижатий як лимон",
+   "ледве живий"
+  ],
+  "note": "Describing yourself as 'ніякий' (literally 'like nothing') or 'без задніх ніг' ('without back legs') vividly captures absolute physical exhaustion."
+ },
+ "bet": {
+  "equivalent": "домовилися",
+  "literal": "domovylysia (we agreed)",
+  "synonyms": [
+   "базар",
+   "по руках",
+   "плюсую",
+   "на мазі"
+  ],
+  "note": "Short, snappy affirmations like 'базар' or 'домовилися' seal verbal plans instantly."
+ },
+ "bevvy": {
+  "equivalent": "бухлішко",
+  "literal": "bukhlishko (diminutive of booze)",
+  "synonyms": [
+   "півасик",
+   "випивон",
+   "чарчина",
+   "бухло"
+  ],
+  "note": "Affectionate slang for an alcoholic beverage enjoyed informally with mates."
+ },
+ "big-whoop": {
+  "equivalent": "подумаєш",
+  "literal": "podumayesh (you will think)",
+  "synonyms": [
+   "велике діло",
+   "теж мені",
+   "і що з того",
+   "велика цяця"
+  ],
+  "note": "Delivered with an eye-roll to dismiss someone's brag or a situation that fails to impress."
+ },
+ "bikkie": {
+  "equivalent": "печенька",
+  "literal": "pechenka (diminutive of biscuit/cookie)",
+  "synonyms": [
+   "печиво",
+   "печенюха",
+   "смаколик"
+  ],
+  "note": "An affectionate, everyday diminutive used across all age groups when having tea or a sweet snack."
+ },
+ "bite-the-bullet": {
+  "equivalent": "стиснути зуби",
+  "literal": "stysnuty zuby (to clench one's teeth)",
+  "synonyms": [
+   "переступити через себе",
+   "зібрати волю в кулак",
+   "зціпити зуби"
+  ],
+  "note": "Widely used when enduring adversity or forcing yourself to undertake an unpleasant but unavoidable chore."
+ },
+ "bits-and-bobs": {
+  "equivalent": "дрібнички",
+  "literal": "dribnychky (tiny little things)",
+  "synonyms": [
+   "всяка всячина",
+   "манатки",
+   "барахло",
+   "лахи"
+  ],
+  "note": "A warm, everyday term for odds and ends, small personal belongings, or miscellaneous knick-knacks."
+ },
+ "blimey": {
+  "equivalent": "оце так",
+  "literal": "otse tak ('look at that / like that')",
+  "synonyms": [
+   "нічого собі",
+   "йой",
+   "ого",
+   "тю"
+  ],
+  "note": "Words like 'йой' (especially western Ukrainian) and 'ого' provide a warm, expressive, non-vulgar outburst of sheer amazement."
+ },
+ "bloke": {
+  "equivalent": "чувак",
+  "literal": "chuvak (dude / guy)",
+  "synonyms": [
+   "пацан",
+   "тип",
+   "мужик",
+   "хлопака"
+  ],
+  "note": "An omnipresent casual term for an ordinary guy or acquaintance."
+ },
+ "bludger": {
+  "equivalent": "халявщик",
+  "literal": "khalyavshchyk (freeloader/slacker)",
+  "synonyms": [
+   "дармоїд",
+   "ледар",
+   "байдикувач",
+   "лежень"
+  ],
+  "note": "Commonly used to call out someone who avoids putting in effort and leeches off the hard work of others."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "і діло в капелюсі",
+  "literal": "i dilo v kapelyusi (and the matter is in the hat)",
+  "synonyms": [
+   "і готово",
+   "і вся любов",
+   "як два пальці",
+   "раз-два і готово"
+  ],
+  "note": "Used cheerfully at the end of simple instructions to say everything is neatly settled."
+ },
+ "bodge": {
+  "equivalent": "ліпити на соплі",
+  "literal": "lipyty na sopli (to stick together with snot)",
+  "synonyms": [
+   "халтурити",
+   "колгоспити",
+   "тяп-ляпати",
+   "ліпити горбатого"
+  ],
+  "note": "Refers to makeshift, low-quality repairs or shoddy handiwork that barely holds together."
+ },
+ "bonkers": {
+  "equivalent": "з глузду з'їхати",
+  "literal": "z hluzdu z'yikhaty ('to slide off one's sense')",
+  "synonyms": [
+   "божевільний",
+   "прибацаний",
+   "дикий",
+   "безглуздий"
+  ],
+  "note": "Describes wildly irrational plans, eccentric people, or bizarre prices without being clinical or cruel."
+ },
+ "bottle-o": {
+  "equivalent": "наливайка",
+  "literal": "nalyvaika ('pour-house / place that serves/sells drinks')",
+  "synonyms": [
+   "алкомаркет",
+   "гастроном",
+   "розлив",
+   "винний відділ"
+  ],
+  "note": "While 'алкомаркет' is standard retail slang, neighborhood joints and dedicated takeaway bottle shops hold a beloved, quirky cultural place."
+ },
+ "bougie": {
+  "equivalent": "мажорний",
+  "literal": "mazhornyy (belonging to golden youth / elite)",
+  "synonyms": [
+   "пафосний",
+   "понтовий",
+   "гламурний",
+   "лакшері"
+  ],
+  "note": "Conveys conspicuous wealth, pretentious taste, or fancy airs, often in a teasing tone."
+ },
+ "brain-rot": {
+  "equivalent": "брейнрот",
+  "literal": "breinrot ('brain rot')",
+  "synonyms": [
+   "деградація",
+   "залипалово",
+   "мозок у кашу"
+  ],
+  "note": "Ukrainian Gen Z borrow 'брейнрот' as is."
+ },
+ "break-a-leg": {
+  "equivalent": "ні пуху ні пера",
+  "literal": "ni pukhu ni pera (neither down nor feather)",
+  "synonyms": [
+   "тримай кулаки",
+   "ні луски ні хвоста",
+   "хай щастить"
+  ],
+  "note": "Traditionally countered with the ritual reply 'до біса' (to the devil) to avoid jinxing the person."
+ },
+ "brekkie": {
+  "equivalent": "сніданочок",
+  "literal": "snidanok (diminutive form: snidanochok)",
+  "synonyms": [
+   "перекус",
+   "сніданок",
+   "ранкова кава"
+  ],
+  "note": "A warm, cute colloquial diminutive often used by café menus and casual social media posts."
+ },
+ "brew": {
+  "equivalent": "чайок",
+  "literal": "chayok (diminutive of tea)",
+  "synonyms": [
+   "гаряченьке",
+   "кухоль чаю",
+   "чаїнка",
+   "чаїще"
+  ],
+  "note": "Diminutives are very expressive in Ukrainian; offering a 'чайок' is the standard gesture of cosy hospitality."
+ },
+ "broke": {
+  "equivalent": "на мілині",
+  "literal": "na mylyni (on the shallow water)",
+  "synonyms": [
+   "на нулі",
+   "без копійки",
+   "голий як бубон"
+  ],
+  "note": "A common informal way to explain you temporarily have zero spare cash."
+ },
+ "brolly": {
+  "equivalent": "парасолька",
+  "literal": "parasolka ('parasol/little umbrella')",
+  "synonyms": [
+   "парасоля",
+   "зонтик",
+   "дощовик"
+  ],
+  "note": "Ukrainian naturally uses the endearing diminutive 'парасолька' for an umbrella in daily city talk."
+ },
+ "brownie-points": {
+  "equivalent": "плюсики в карму",
+  "literal": "plyusyky v karmu (plus-points to karma)",
+  "synonyms": [
+   "задобрювання",
+   "підлабузництво",
+   "вислужування"
+  ],
+  "note": "Playful internet-influenced slang for racking up goodwill with friends, partners, or bosses."
+ },
+ "buck": {
+  "equivalent": "бакс",
+  "literal": "baks (buck/dollar)",
+  "synonyms": [
+   "зелений",
+   "доляр",
+   "гривня"
+  ],
+  "note": "Widely borrowed from English to describe US dollars, though locals might informally swap in 'гривня' for local currency."
+ },
+ "bucket-list": {
+  "equivalent": "список бажань",
+  "literal": "spysok bazhan' (list of wishes)",
+  "synonyms": [
+   "вішліст",
+   "список цілей",
+   "список мрій",
+   "список до кінця життя"
+  ],
+  "note": "While 'вішліст' (wishlist) is popular among youth, 'список бажань' or 'список мрій' specifically captures lifetime aspirations."
+ },
+ "bummed": {
+  "equivalent": "в печалі",
+  "literal": "v pechali (in sadness)",
+  "synonyms": [
+   "пригнічений",
+   "на нулі",
+   "розстроєний",
+   "як у воду опущений"
+  ],
+  "note": "Often used half-jokingly or lightly to describe feeling down or disappointed about plans falling through."
+ },
+ "bummer": {
+  "equivalent": "облом",
+  "literal": "oblom (a break-off / spoil)",
+  "synonyms": [
+   "запара",
+   "печалька",
+   "прикрість"
+  ],
+  "note": "The quintessential youth-slang word for minor everyday frustrations and spoiled plans."
+ },
+ "bussin": {
+  "equivalent": "пальчики оближеш",
+  "literal": "pal'chyky oblyzhesh (you'll lick your fingers)",
+  "synonyms": [
+   "бомба",
+   "пушка",
+   "смакота",
+   "вогонь"
+  ],
+  "note": "While 'пальчики оближеш' is the classic go-to idiom specifically for mouthwatering food, modern Ukrainian youth also casually hype up a delicious meal as 'бомба' or 'вогонь'."
+ },
+ "butty": {
+  "equivalent": "бутер",
+  "literal": "buter (short for buterbrod, 'butter-bread')",
+  "synonyms": [
+   "бутік",
+   "канапка",
+   "бутерброд"
+  ],
+  "note": "Widely used informal abbreviation for any quick sandwich or bread with toppings."
+ },
+ "buzzkill": {
+  "equivalent": "душніла",
+  "literal": "dushnila (a stifling person)",
+  "synonyms": [
+   "зануда",
+   "кайфолом",
+   "обломщик",
+   "морозило"
+  ],
+  "note": "Currently very popular Ukrainian youth slang for someone whose boring, pedantic, or killjoy attitude ruins the atmosphere."
+ },
+ "call-shotgun": {
+  "equivalent": "чур спереду",
+  "literal": "chur speredu (dibs in front)",
+  "synonyms": [
+   "я спереду",
+   "застовпити передок",
+   "перше крісло",
+   "штурман"
+  ],
+  "note": "'Чур' is the traditional Slavic dibs-claiming exclamation used instinctively before entering a car."
+ },
+ "cark-it": {
+  "equivalent": "врізати дуба",
+  "literal": "vrizaty duba (to hit the oak)",
+  "synonyms": [
+   "склеїти ласти",
+   "загнутися",
+   "відкинути копита",
+   "накритися"
+  ],
+  "note": "A vivid and humorous idiom for dying, which can also be adapted informally to inanimate gear breaking down."
+ },
+ "cash-cow": {
+  "equivalent": "дійна корова",
+  "literal": "diyna korova (milch cow)",
+  "synonyms": [
+   "золота жила",
+   "годівниця",
+   "клондайк"
+  ],
+  "note": "A direct and common Ukrainian business metaphor for reliable, effortless profit generators."
+ },
+ "caught-in-4k": {
+  "equivalent": "спалили в 4К",
+  "literal": "spalyly v chotyry ka (burned/caught in 4K)",
+  "synonyms": [
+   "спіймали на гарячому",
+   "спалили з паливом",
+   "засікли"
+  ],
+  "note": "Combines the traditional Ukrainian youth verb 'спалити' (to catch red-handed) with the English 4K meme reference."
+ },
+ "cheeky": {
+  "equivalent": "нахабненький",
+  "literal": "nakhabnenkyi (pleasantly cheeky/insolent)",
+  "synonyms": [
+   "зухваленький",
+   "кумедний",
+   "шкодливий",
+   "хитренький"
+  ],
+  "note": "Diminutive suffixes like '-еньк-' soften the sense of impudence into something charming and teasing."
+ },
+ "cheerio": {
+  "equivalent": "па-па",
+  "literal": "pa-pa (bye-bye)",
+  "synonyms": [
+   "бувай",
+   "бувайте",
+   "до зв'язку",
+   "чао"
+  ],
+  "note": "Originally borrowed from Western Ukrainian dialects, 'па-па' has become a ubiquitous, cheerful farewell across the country."
+ },
+ "cheesed-off": {
+  "equivalent": "задовбаний",
+  "literal": "zadovbanyi (pecked / worn down / fed up)",
+  "synonyms": [
+   "дістало",
+   "злий",
+   "роздратований",
+   "прибитий"
+  ],
+  "note": "'Мене все задовбало' perfectly captures the exhausted annoyance of being cheesed off."
+ },
+ "cheesy": {
+  "equivalent": "крінжовий",
+  "literal": "krinzhovyi ('cringey')",
+  "synonyms": [
+   "сопливий",
+   "банальний",
+   "ванільний"
+  ],
+  "note": "Corny or overly sentimental."
+ },
+ "chefs-kiss": {
+  "equivalent": "пальчики оближеш",
+  "literal": "palchyky oblyzhesh (you'll lick your fingers)",
+  "synonyms": [
+   "пушка",
+   "вогонь",
+   "мед для душі"
+  ],
+  "note": "While 'пальчики оближеш' is the traditional culinary idiom for perfection, slang users also simply use 'шефс кісс' in internet contexts."
+ },
+ "cheugy": {
+  "equivalent": "крінжовий",
+  "literal": "krinzhovyi (cringe-inducing)",
+  "synonyms": [
+   "не в тренді",
+   "старомодний",
+   "колгосп"
+  ],
+  "note": "Ukrainian Gen Z uses borrowings like 'крінж' or local terms like 'колгосп' for dated, trying-too-hard aesthetics."
+ },
+ "chill": {
+  "equivalent": "чілити",
+  "literal": "chility (to chill)",
+  "synonyms": [
+   "розслаблятися",
+   "відпочивати",
+   "ловити розслабон",
+   "відкисати"
+  ],
+  "note": "Directly borrowed and conjugated in modern Ukrainian youth slang, meaning to kick back and take it easy."
+ },
+ "chill-out": {
+  "equivalent": "розслабся",
+  "literal": "rozslabsia (relax yourself)",
+  "synonyms": [
+   "попустись",
+   "видихни",
+   "не парся",
+   "забий"
+  ],
+  "note": "Said both to ease someone's anxiety and to tell an agitated friend to take it down a notch."
+ },
+ "chinwag": {
+  "equivalent": "потеревенити",
+  "literal": "poterevenyty (to chat playfully / to shoot the breeze)",
+  "synonyms": [
+   "побалакати",
+   "полялякати",
+   "попліткувати",
+   "перетерти"
+  ],
+  "note": "Conveys a cozy, informal chat over coffee or tea with plenty of light gossip."
+ },
+ "chock-a-block": {
+  "equivalent": "битком набито",
+  "literal": "bytkom nabyto (crammed full)",
+  "synonyms": [
+   "яблуку ніде впасти",
+   "повна коробочка",
+   "напхано",
+   "забито"
+  ],
+  "note": "Evokes public transport or venues packed so tightly nobody can move."
+ },
+ "chockers": {
+  "equivalent": "битком набито",
+  "literal": "bytkom nabyto ('packed to bursting')",
+  "synonyms": [
+   "повна коробочка",
+   "яблуку ніде впасти",
+   "аншлаг"
+  ],
+  "note": "Completely full or crowded."
+ },
+ "chook": {
+  "equivalent": "курка",
+  "literal": "kurka (chicken/hen)",
+  "synonyms": [
+   "курча",
+   "курочка",
+   "ципа"
+  ],
+  "note": "Widely used for both the animal and meat, frequently softened with the ubiquitous affectionate diminutive 'курочка'."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "закосити",
+  "literal": "zakosyty (to cut/mow obliquely, meaning to dodge)",
+  "synonyms": [
+   "включити дурня",
+   "прогуляти",
+   "злиняти",
+   "відкосити"
+  ],
+  "note": "Very frequently used for faking an illness or excuse to skip school, university, or a work shift."
+ },
+ "chuffed": {
+  "equivalent": "в захваті",
+  "literal": "v zakhvati ('in delight')",
+  "synonyms": [
+   "задоволений як слон",
+   "тішуся",
+   "на сьомому небі"
+  ],
+  "note": "Ukrainian is 'задоволений як слон' (pleased as an elephant). 'Довольний' is Russian."
+ },
+ "chump-change": {
+  "equivalent": "копійки",
+  "literal": "kopiyky (kopecks / pennies)",
+  "synonyms": [
+   "дріб'язок",
+   "сльози",
+   "гроші на насіння"
+  ],
+  "note": "Universal colloquial expression emphasizing an absurdly insignificant payment or budget."
+ },
+ "clap-back": {
+  "equivalent": "дати відсіч",
+  "literal": "daty vidsich (to give a rebuff)",
+  "synonyms": [
+   "підколоти",
+   "втерти носа",
+   "відбрити",
+   "поставити на місце"
+  ],
+  "note": "'Відбрити' or 'поставити на місце' brilliantly capture cutting someone down to size with a quick, witty retort."
+ },
+ "cool-beans": {
+  "equivalent": "чудово",
+  "literal": "chudovo (wonderfully)",
+  "synonyms": [
+   "люкс",
+   "заліково",
+   "краса",
+   "шик"
+  ],
+  "note": "A cheerful, upbeat acknowledgement of good news or an agreeable plan."
+ },
+ "cop-out": {
+  "equivalent": "відмазка",
+  "literal": "vidmazka (lubricating slip-out / excuse)",
+  "synonyms": [
+   "злив",
+   "зіскок",
+   "відмазування"
+  ],
+  "note": "Everyday casual term for a flimsy excuse or cowardly way out of an obligation."
+ },
+ "couch-potato": {
+  "equivalent": "домосід",
+  "literal": "domosid (home-sitter)",
+  "synonyms": [
+   "тюлень",
+   "лежень",
+   "лінивець"
+  ],
+  "note": "While 'домосід' means a homebody, calling someone a 'тюлень' (seal) captures the lazy couch-lounging vibe perfectly."
+ },
+ "cozzie": {
+  "equivalent": "плавки",
+  "literal": "plavky (swimming briefs/trunks)",
+  "synonyms": [
+   "купальник",
+   "купальний костюм",
+   "плавальні шорти"
+  ],
+  "note": "For men, 'плавки' is the standard casual term, whereas women typically refer to their swimwear as 'купальник'."
+ },
+ "cracking": {
+  "equivalent": "бомбезний",
+  "literal": "bombeznyi ('bomb-like / phenomenal')",
+  "synonyms": [
+   "шикарний",
+   "класний",
+   "чудовий",
+   "кайфовий"
+  ],
+  "note": "An enthusiastic, universally friendly colloquial stamp of approval for great food, jokes, or events."
+ },
+ "cram": {
+  "equivalent": "зубрити",
+  "literal": "zubryty (to tooth/cram by rote)",
+  "synonyms": [
+   "задовбувати",
+   "ботанити",
+   "штурмувати"
+  ],
+  "note": "Standard student slang for desperate, high-intensity memorization the night before a test."
+ },
+ "crash": {
+  "equivalent": "відрубатися",
+  "literal": "vidrubatysya (to get chopped off)",
+  "synonyms": [
+   "вирубитися",
+   "впасти спати",
+   "завалитися спати",
+   "перекантуватися"
+  ],
+  "note": "Used for passing out quickly from exhaustion; 'перекантуватися' specifically fits crashing at someone's place for the night."
+ },
+ "cream-crackered": {
+  "equivalent": "виснажений в нуль",
+  "literal": "vysnazhenyi v nul' ('exhausted to zero')",
+  "synonyms": [
+   "задовбаний",
+   "ніякий",
+   "ледь живий"
+  ],
+  "note": "Expresses utter physical exhaustion after a long day or heavy labor."
+ },
+ "cringe": {
+  "equivalent": "крінж",
+  "literal": "krinzh (direct loanword of cringe)",
+  "synonyms": [
+   "іспанський сором",
+   "дичина",
+   "соромота"
+  ],
+  "note": "Extremely widespread among younger Ukrainians, often used interchangeably with 'іспанський сором' (Spanish shame)."
+ },
+ "crook": {
+  "equivalent": "розбитий",
+  "literal": "rozbytyi (broken/shattered)",
+  "synonyms": [
+   "ніякий",
+   "неживий",
+   "хворий",
+   "поламаний"
+  ],
+  "note": "Used colloquially to describe feeling physically exhausted, sickly, or run-down."
+ },
+ "crunch-time": {
+  "equivalent": "гаряча пора",
+  "literal": "hariacha pora ('hot season')",
+  "synonyms": [
+   "дедлайн горить",
+   "аврал",
+   "вирішальний момент"
+  ],
+  "note": "The critical, high-pressure moment. Not 'запал', which means enthusiasm."
+ },
+ "cuppa": {
+  "equivalent": "чайок",
+  "literal": "chaiok ('little cup of tea')",
+  "synonyms": [
+   "чайочок",
+   "чашка чаю",
+   "кавуся",
+   "кавця"
+  ],
+  "note": "Diminutives like 'чайок' or 'кавуся' carry that exact cozy, comfort-offering invitation to sit down and chat."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "ближче до суті",
+  "literal": "blyzhche do suti (closer to the essence)",
+  "synonyms": [
+   "без води",
+   "до діла",
+   "коротше кажучи",
+   "не тягни кота за хвіст"
+  ],
+  "note": "Commonly used in both casual chats and informal meetings when someone is beating around the bush."
+ },
+ "daggy": {
+  "equivalent": "дивакуватий",
+  "literal": "dyvakuvatyi ('a bit odd')",
+  "synonyms": [
+   "колгоспний",
+   "нечупарний",
+   "немодний"
+  ],
+  "note": "Uncool but endearing; 'колгоспний' (collective-farm-ish) is the Ukrainian form, not 'колхозний'."
+ },
+ "deadset": {
+  "equivalent": "стопудово",
+  "literal": "stopudovo (lit. a hundred poods worth / totally solid)",
+  "synonyms": [
+   "в натурі",
+   "залізно",
+   "сто відсотків",
+   "реально"
+  ],
+  "note": "Very standard youth and informal slang signifying absolute certainty or asking for validation ('for real?')."
+ },
+ "debbie-downer": {
+  "equivalent": "душніла",
+  "literal": "dushnila (suffocating person / mood-killer)",
+  "synonyms": [
+   "скиглій",
+   "зануда",
+   "вічно незадоволений",
+   "буркотун"
+  ],
+  "note": "A pervasive modern slang term for someone who kills the mood with negativity, pedantry, or constant complaining."
+ },
+ "delulu": {
+  "equivalent": "в ілюзіях",
+  "literal": "v iliuziiakh ('in illusions')",
+  "synonyms": [
+   "делулу",
+   "витає в хмарах",
+   "фантазер"
+  ],
+  "note": "Playfully delusional."
+ },
+ "devo": {
+  "equivalent": "вбитий",
+  "literal": "vbytyi ('killed')",
+  "synonyms": [
+   "розчавлений",
+   "пригнічений",
+   "роздавлений"
+  ],
+  "note": "Devastated."
+ },
+ "dibs": {
+  "equivalent": "чур моє",
+  "literal": "chur moye (truce-guardian, mine)",
+  "synonyms": [
+   "я перший",
+   "застовпив",
+   "забито",
+   "моє"
+  ],
+  "note": "'Чур' is an archaic folk invocation still shouted by children and adults alike to stake a spontaneous claim."
+ },
+ "diss": {
+  "equivalent": "задисити",
+  "literal": "zadysyty (to diss / disrespect)",
+  "synonyms": [
+   "опустити",
+   "проїхатися по комусь",
+   "захейтити",
+   "наїхати"
+  ],
+  "note": "Originated in rap culture but now widely understood as throwing public shade or insulting someone directly."
+ },
+ "dodgy": {
+  "equivalent": "мутний",
+  "literal": "mutnyi ('murky')",
+  "synonyms": [
+   "паливний",
+   "стрьомний",
+   "лівий"
+  ],
+  "note": "Suspicious or unreliable."
+ },
+ "dogs-dinner": {
+  "equivalent": "тяп-ляп",
+  "literal": "tyap-lyap ('slap-dash')",
+  "synonyms": [
+   "халтура",
+   "казна-що",
+   "безлад"
+  ],
+  "note": "Used to describe shoddy, rushed work or an unsightly chaotic mess."
+ },
+ "doomscrolling": {
+  "equivalent": "думскролінг",
+  "literal": "dumskrolinh (doomscrolling)",
+  "synonyms": [
+   "читання зрадоньки",
+   "залипання в новинах",
+   "гортання стрічки"
+  ],
+  "note": "A painfully resonant word since 2022, often referred to humorously as consuming endless 'зрада' (defeatism/betrayal)."
+ },
+ "doona": {
+  "equivalent": "ковдра",
+  "literal": "kovdra (duvet, quilt)",
+  "synonyms": [
+   "одіяло",
+   "ковдрочка",
+   "пуховик"
+  ],
+  "note": "Ukrainians generally use 'ковдра' or the colloquial 'одіяло', affectionately adding diminutives during cold winter months."
+ },
+ "dope": {
+  "equivalent": "пушка",
+  "literal": "pushka (a cannon)",
+  "synonyms": [
+   "вогонь",
+   "бомба",
+   "топчик",
+   "жир"
+  ],
+  "note": "Widespread contemporary slang used to describe something remarkably cool, high-quality, or exciting."
+ },
+ "drongo": {
+  "equivalent": "лопух",
+  "literal": "lopukh (lit. burdock leaf, meaning simpleton)",
+  "synonyms": [
+   "телепень",
+   "пеньок",
+   "гальмо",
+   "тюхтій"
+  ],
+  "note": "A mild and widely accepted colloquial put-down for someone acting clumsy, clueless, or slow."
+ },
+ "drop-the-ball": {
+  "equivalent": "протупити",
+  "literal": "protupyty ('to space out')",
+  "synonyms": [
+   "завтикати",
+   "прогавити",
+   "налажати"
+  ],
+  "note": "Failing at a responsibility. Not 'стратити', which means to execute."
+ },
+ "dude": {
+  "equivalent": "чувак",
+  "literal": "chuvak (dude / guy)",
+  "synonyms": [
+   "тіп",
+   "бро",
+   "пацан",
+   "чел"
+  ],
+  "note": "The quintessential informal address for a male friend or acquaintance across generations of Ukrainian speakers."
+ },
+ "dumpster-fire": {
+  "equivalent": "повний треш",
+  "literal": "povnyi tresh ('complete trash')",
+  "synonyms": [
+   "армагеддон",
+   "дурдом",
+   "цирк на дроті",
+   "бардáк"
+  ],
+  "note": "Widely borrowed into contemporary Ukrainian youth and internet slang to describe complete catastrophes or chaotic messes."
+ },
+ "dunny": {
+  "equivalent": "сортир",
+  "literal": "sortyr (latrine/loo)",
+  "synonyms": [
+   "вбиральня",
+   "товчок",
+   "параша",
+   "туалет"
+  ],
+  "note": "Strongly evokes a rustic, basic, or outdoor privy, though it can playfully refer to any indoor restroom."
+ },
+ "earbashing": {
+  "equivalent": "їздити по вухах",
+  "literal": "yizdyty po vukhakh (to ride over one's ears)",
+  "synonyms": [
+   "капати на мізки",
+   "трахати мізки",
+   "проїдати плеш",
+   "пиляти"
+  ],
+  "note": "Captures the exhausting experience of someone incessantly nagging, reprimanding, or chattering away at you."
+ },
+ "easy-peasy": {
+  "equivalent": "раз плюнути",
+  "literal": "raz plyunuty ('just spit once')",
+  "synonyms": [
+   "як два пальці",
+   "простіше простого",
+   "заграшки"
+  ],
+  "note": "A very common colloquial idiom meaning a task requires virtually zero effort."
+ },
+ "ends": {
+  "equivalent": "райончик",
+  "literal": "raionchyk (little district/neighbourhood)",
+  "synonyms": [
+   "квартал",
+   "двір",
+   "локація",
+   "куток"
+  ],
+  "note": "An affectionate, everyday street term referring to one's home turf or immediate urban locality."
+ },
+ "era": {
+  "equivalent": "ера",
+  "literal": "era (era)",
+  "synonyms": [
+   "період",
+   "фаза",
+   "сезон"
+  ],
+  "note": "Widely borrowed directly from English pop and TikTok culture by Ukrainian Gen Z to describe personal aesthetic or emotional phases."
+ },
+ "esky": {
+  "equivalent": "сумка-холодильник",
+  "literal": "sumka-kholodyl'nyk (lit. fridge-bag)",
+  "synonyms": [
+   "автохолодильник",
+   "термобокс",
+   "термосумка"
+  ],
+  "note": "In Ukraine, brand eponyms are less common here; portable coolers are universally referred to using these descriptive compound terms."
+ },
+ "extra": {
+  "equivalent": "занадто",
+  "literal": "zanadto (too much)",
+  "synonyms": [
+   "ту мач",
+   "через край",
+   "перебор",
+   "гіперболізований"
+  ],
+  "note": "While 'занадто' is standard, modern Ukrainian youth often borrow 'ту мач' (too much) or use 'перебор' to call out someone being unnecessarily dramatic or over-the-top."
+ },
+ "faff-around": {
+  "equivalent": "страждати фігнею",
+  "literal": "strazhdaty fihneiu (to suffer from trivial stuff)",
+  "synonyms": [
+   "маятися дурнею",
+   "прокрастинувати",
+   "гайнувати час",
+   "чухатися"
+  ],
+  "note": "A colorful everyday expression for wasting time or fumbling through useless busywork."
+ },
+ "fair-dinkum": {
+  "equivalent": "по чесноку",
+  "literal": "po chesnoku (by the garlic / frankly)",
+  "synonyms": [
+   "без приколів",
+   "на повному серйозі",
+   "реально",
+   "чиста правда"
+  ],
+  "note": "Urban slang used to declare absolute sincerity or to question if someone is genuinely serious."
+ },
+ "fair-go": {
+  "equivalent": "чесний шанс",
+  "literal": "chesnyi shans (honest chance)",
+  "synonyms": [
+   "справедливий підхід",
+   "рівні умови",
+   "людське ставлення"
+  ],
+  "note": "Commonly invoked when appealing to basic decency and equal opportunity in everyday negotiations."
+ },
+ "fam": {
+  "equivalent": "бро",
+  "literal": "bro (bro)",
+  "synonyms": [
+   "братва",
+   "кентуха",
+   "пацани"
+  ],
+  "note": "'Братва' works for a collective group of close friends, while 'бро' or 'кент' is the go-to singular address."
+ },
+ "fender-bender": {
+  "equivalent": "притирка",
+  "literal": "prytyrka (a rubbing / slight scrape)",
+  "synonyms": [
+   "дрібне ДТП",
+   "царапка",
+   "потерлися",
+   "стукнулися"
+  ],
+  "note": "Colloquial driving jargon for a minor scrape or collision that causes nothing worse than cosmetic damage."
+ },
+ "finna": {
+  "equivalent": "збираюся",
+  "literal": "zbyraiusia ('I'm about to')",
+  "synonyms": [
+   "от-от",
+   "маю намір",
+   "ось-ось"
+  ],
+  "note": "About to do something."
+ },
+ "fit": {
+  "equivalent": "гарячий",
+  "literal": "haryachyi ('hot')",
+  "synonyms": [
+   "красунчик",
+   "сексі",
+   "вогонь"
+  ],
+  "note": "Borrowed concepts like 'hot' or 'fire' are the most natural youth equivalents for physical sexiness."
+ },
+ "fixer-upper": {
+  "equivalent": "під ремонт",
+  "literal": "pid remont ('for/under renovation')",
+  "synonyms": [
+   "убита квартира",
+   "халупа",
+   "сарай",
+   "розвалюха"
+  ],
+  "note": "While 'під ремонт' is the standard real-estate jargon, terms like 'убита квартира' (ruined apartment) colorfully capture severe disrepair."
+ },
+ "flake": {
+  "equivalent": "злитися",
+  "literal": "zlytysya (to drain away)",
+  "synonyms": [
+   "продинамити",
+   "кинути",
+   "зіскочити",
+   "морозитися"
+  ],
+  "note": "Common slang for ditching plans at the eleventh hour or failing to show up when expected."
+ },
+ "flat-out": {
+  "equivalent": "на повну",
+  "literal": "na povnu (at full [power])",
+  "synonyms": [
+   "в милі",
+   "без продиху",
+   "як білка в колесі",
+   "на всі сто"
+  ],
+  "note": "Used to describe working or living at breakneck speed without a single second to rest."
+ },
+ "flex": {
+  "equivalent": "флексити",
+  "literal": "fleksyty (to flex / to show off)",
+  "synonyms": [
+   "випендрюватися",
+   "понтуватися",
+   "хизуватися",
+   "козиряти"
+  ],
+  "note": "Widely adopted by Ukrainian Gen Z, though traditional slang like 'понтуватися' remains ubiquitous."
+ },
+ "fomo": {
+  "equivalent": "фомо",
+  "literal": "fomo (direct borrowing of FOMO)",
+  "synonyms": [
+   "синдром втрачених можливостей",
+   "страх пропустити щось",
+   "заздрість до тусовок",
+   "тривога пропущеного"
+  ],
+  "note": "Transliterated directly into Cyrillic by urban youth and media, while the formal term is 'синдром втрачених можливостей'."
+ },
+ "footy": {
+  "equivalent": "футбік",
+  "literal": "futbik (affectionate slang diminutive of association football)",
+  "synonyms": [
+   "футбол",
+   "м'яч",
+   "ногом'яч"
+  ],
+  "note": "Youth slang specifically applied to association football, whether watching professional games or playing in the yard."
+ },
+ "freak-out": {
+  "equivalent": "психувати",
+  "literal": "psykhuvaty (to act neurotic)",
+  "synonyms": [
+   "істерити",
+   "рвати і метати",
+   "зриватися",
+   "панікувати"
+  ],
+  "note": "Expresses losing emotional control, whether through a sudden burst of rage, panic, or sheer irritation."
+ },
+ "full-of-beans": {
+  "equivalent": "як на батарейках",
+  "literal": "yak na batareykakh ('like on batteries')",
+  "synonyms": [
+   "заведений",
+   "енерджайзер",
+   "шило в дупі"
+  ],
+  "note": "Humorously captures someone who is hyperactive, bouncy, and brimming with lively energy."
+ },
+ "gaff": {
+  "equivalent": "хата",
+  "literal": "khata ('traditional cottage/house')",
+  "synonyms": [
+   "барліг",
+   "вписка",
+   "ночувальня"
+  ],
+  "note": "Originally a village house, now ubiquitously used by young Ukrainians to refer to any apartment or pad."
+ },
+ "gatekeeping": {
+  "equivalent": "гейткіпінг",
+  "literal": "heitkiping (direct borrowing of 'gatekeeping')",
+  "synonyms": [
+   "зажилювання",
+   "жадібність на інфу",
+   "приховування",
+   "монополізація теми"
+  ],
+  "note": "While younger Ukrainians and online communities heavily use the transliterated loanword 'гейткіпінг' (or verb 'гейткіпити'), colloquial idioms often revolve around 'зажилити' (greedily keeping something to oneself)."
+ },
+ "gday": {
+  "equivalent": "здоров",
+  "literal": "zdorov (lit. [be] healthy)",
+  "synonyms": [
+   "привітик",
+   "салют",
+   "хай",
+   "вітанє"
+  ],
+  "note": "A folksy, informal, and friendly greeting commonly heard between friends and acquaintances in casual settings."
+ },
+ "ghosting": {
+  "equivalent": "ігнор",
+  "literal": "ihnor (ignoring/shunning)",
+  "synonyms": [
+   "злитися",
+   "піти в мороз",
+   "пропасти з радарів",
+   "гостинг"
+  ],
+  "note": "The phrase 'піти в мороз' (to go into freeze mode) vividly describes cutting off all communications without warning."
+ },
+ "give-it-some-welly": {
+  "equivalent": "піддати газку",
+  "literal": "piddaty hazku ('give some gas')",
+  "synonyms": [
+   "врубати на повну",
+   "піднатиснути",
+   "піддати жару"
+  ],
+  "note": "Commonly applied both to accelerating vehicles and putting extra muscle into a physical task."
+ },
+ "glow-up": {
+  "equivalent": "перевтілення",
+  "literal": "perevtilennya (transformation / reincarnation)",
+  "synonyms": [
+   "глоу-ап",
+   "розквіт",
+   "прокачався",
+   "став цукерочкою"
+  ],
+  "note": "Social media users say 'глоу-ап', while conversational equivalents include blooming ('розквітнути') or upgrading oneself ('прокачатися')."
+ },
+ "gnarly": {
+  "equivalent": "жорстко",
+  "literal": "zhorstko (harshly / toughly)",
+  "synonyms": [
+   "люто",
+   "дичина",
+   "жесть",
+   "потужно"
+  ],
+  "note": "Can convey both awed appreciation of something extreme and shock at something gruesome or chaotic."
+ },
+ "go-getter": {
+  "equivalent": "пробивний",
+  "literal": "probyvnyi ('pushy, go-getting')",
+  "synonyms": [
+   "хваткий",
+   "енерджайзер",
+   "цілеспрямований"
+  ],
+  "note": "An ambitious, driven person."
+ },
+ "go-pear-shaped": {
+  "equivalent": "піти шкереберть",
+  "literal": "pity shkereberť ('go head over heels')",
+  "synonyms": [
+   "накритися мідним тазом",
+   "піти коту під хвіст",
+   "зламатися"
+  ],
+  "note": "When a plan goes badly wrong."
+ },
+ "goat": {
+  "equivalent": "легенда",
+  "literal": "lehenda (legend)",
+  "synonyms": [
+   "база",
+   "кращий з кращих",
+   "бог",
+   "топчик"
+  ],
+  "note": "Calling someone 'легенда' (legend) or 'бог' (god) is the standard slang way in Ukraine to crown someone the greatest of all time."
+ },
+ "gobby": {
+  "equivalent": "язикатий",
+  "literal": "yazykatyi ('tongued / having a big tongue')",
+  "synonyms": [
+   "патякало",
+   "балакучий",
+   "довгоязикий"
+  ],
+  "note": "Describes a person who is brazenly mouthy, cheeky, or unable to hold their tongue."
+ },
+ "gobsmacked": {
+  "equivalent": "очманілий",
+  "literal": "ochmanilyi (dazed/stunned)",
+  "synonyms": [
+   "шокований",
+   "остовпілий",
+   "відвисла щелепа",
+   "в осаді"
+  ],
+  "note": "Saying that your jaw dropped ('щелепа відвисла') reflects the stunned, open-mouthed paralysis of being gobsmacked."
+ },
+ "gormless": {
+  "equivalent": "роззява",
+  "literal": "rozzyava (gawker / open-mouthed one)",
+  "synonyms": [
+   "гальмо",
+   "тюхтій",
+   "лопух",
+   "валянок"
+  ],
+  "note": "Affectionately or mockingly criticizes someone looking spaced-out or slow to react."
+ },
+ "grog": {
+  "equivalent": "бухло",
+  "literal": "bukhlo (booze/grog)",
+  "synonyms": [
+   "пійло",
+   "алкашка",
+   "синька",
+   "оковита"
+  ],
+  "note": "Common informal and somewhat coarse slang referring to any kind of alcoholic beverage."
+ },
+ "grub": {
+  "equivalent": "харч",
+  "literal": "kharch ('rations/chow')",
+  "synonyms": [
+   "пожива",
+   "перекус",
+   "їдло"
+  ],
+  "note": "A rugged, earthy colloquial term for hearty everyday sustenance."
+ },
+ "gutted": {
+  "equivalent": "розчавлений",
+  "literal": "rozchavlenyi ('crushed')",
+  "synonyms": [
+   "убитий горем",
+   "обламаний",
+   "збитий з пантелику",
+   "в ауті"
+  ],
+  "note": "'Обламаний' (thwarted/bummed) captures that visceral feeling of having high hopes instantly crushed."
+ },
+ "hang-out": {
+  "equivalent": "тусуватися",
+  "literal": "tusuvatysia (to hang around/mingle)",
+  "synonyms": [
+   "зависати",
+   "чілити",
+   "вештатися",
+   "тусити"
+  ],
+  "note": "Extremely common among youth and urban speakers for casual socializing with friends."
+ },
+ "hangry": {
+  "equivalent": "злий як чорт через голод",
+  "literal": "zlyi yak chort cherez holod (angry as the devil due to hunger)",
+  "synonyms": [
+   "голодний і злий",
+   "голодний псих",
+   "озвірілий від голоду"
+  ],
+  "note": "While Ukrainian often describes this literally, 'голодний і злий' carries the exact same universal irritability."
+ },
+ "hard-yakka": {
+  "equivalent": "пахота",
+  "literal": "pakhota (plowing/toiling)",
+  "synonyms": [
+   "вкалування",
+   "горблення",
+   "каторжна праця"
+  ],
+  "note": "Evokes grinding, back-breaking labor or exhausting hard work."
+ },
+ "have-a-butchers": {
+  "equivalent": "глянути одним оком",
+  "literal": "hlyanuty odnym okom (lit. to look with one eye)",
+  "synonyms": [
+   "зацінити",
+   "кинути оком",
+   "зирити",
+   "чекнути"
+  ],
+  "note": "A very casual way to ask someone to glance at something quickly or inspect it."
+ },
+ "have-a-gander": {
+  "equivalent": "зацінити",
+  "literal": "zatsinyty ('to appraise/check out')",
+  "synonyms": [
+   "кинути оком",
+   "глянути",
+   "зирити"
+  ],
+  "note": "Informal and modern, often used when inviting friends to look at or evaluate something interesting."
+ },
+ "head-scratcher": {
+  "equivalent": "головоломка",
+  "literal": "holovolomka (head breaker)",
+  "synonyms": [
+   "заковика",
+   "загадка",
+   "ребус"
+  ],
+  "note": "Refers colloquially to any perplexing dilemma, mystery, or confusing situation."
+ },
+ "heaps": {
+  "equivalent": "дофіга",
+  "literal": "dofiha (heaps/tons)",
+  "synonyms": [
+   "купа",
+   "тьма-тьмуща",
+   "вагон",
+   "чимало"
+  ],
+  "note": "A very popular informal intensifier and quantifier used for both vast amounts and strong emphasis."
+ },
+ "hella": {
+  "equivalent": "капець як",
+  "literal": "kapets yak (end-of-the-world-level how)",
+  "synonyms": [
+   "піпець",
+   "капець",
+   "дуже",
+   "капець який"
+  ],
+  "note": "A mild, punchy colloquial intensifier used by young people before adjectives and adverbs."
+ },
+ "hen-do": {
+  "equivalent": "дівич-вечір",
+  "literal": "divych-vechir (maiden's evening)",
+  "synonyms": [
+   "дівичник",
+   "вечірка нареченої",
+   "дівішнік"
+  ],
+  "note": "The traditional yet thoroughly modern pre-wedding bash celebrated strictly among female friends."
+ },
+ "high-key": {
+  "equivalent": "тупо",
+  "literal": "tupo (plainly, openly, frankly)",
+  "synonyms": [
+   "конкретно",
+   "реально",
+   "відкрито",
+   "чисто"
+  ],
+  "note": "Used as an intensifier to emphasize that an opinion or feeling is overt and unapologetic."
+ },
+ "hit-the-road": {
+  "equivalent": "рушати в дорогу",
+  "literal": "rushaty v dorohu (to set off on the road)",
+  "synonyms": [
+   "вирушати",
+   "чухати",
+   "рвати кігті",
+   "валити"
+  ],
+  "note": "Used informally when it is time to depart or embark on a trip."
+ },
+ "hit-the-sack": {
+  "equivalent": "завалитися спати",
+  "literal": "zavalytysia spaty ('to tumble into sleep')",
+  "synonyms": [
+   "йти на бокову",
+   "вирубитися",
+   "давати храпака"
+  ],
+  "note": "Going to bed."
+ },
+ "hit-up": {
+  "equivalent": "маякнути",
+  "literal": "mayaknuty (to blink like a beacon)",
+  "synonyms": [
+   "чирканути",
+   "набрати",
+   "стукнути в лічку",
+   "зв'язатися"
+  ],
+  "note": "Originally meant dropping a missed call as a signal, but now widely means sending a quick text or direct message."
+ },
+ "hold-your-horses": {
+  "equivalent": "пригальмуй",
+  "literal": "pryhal'mui (hit the brakes / slow down)",
+  "synonyms": [
+   "охолонь",
+   "не жени хвилю",
+   "почекай",
+   "притри коней"
+  ],
+  "note": "A vivid everyday directive urging someone to calm down and not rush into things."
+ },
+ "hooroo": {
+  "equivalent": "давай",
+  "literal": "davai (let's go / give)",
+  "synonyms": [
+   "бувай",
+   "па-па",
+   "бувайте",
+   "до зв'язку"
+  ],
+  "note": "A very common casual sign-off used among peers when parting ways."
+ },
+ "innit": {
+  "equivalent": "чи не так",
+  "literal": "chy ne tak (is that not so)",
+  "synonyms": [
+   "правда ж",
+   "шариш",
+   "так же ж",
+   "нє"
+  ],
+  "note": "In rapid youth speech, a quick tag like 'нє?' or 'правда ж?' mirrors the ubiquitous tagging function of 'innit'."
+ },
+ "its-giving": {
+  "equivalent": "віддає",
+  "literal": "viddaie (lit. 'gives off / radiates')",
+  "synonyms": [
+   "віє",
+   "пахне",
+   "вайбить",
+   "тягне на"
+  ],
+  "note": "Widely used with the instrumental case or prepositions to playfully describe the mood, aesthetic, or energy someone or something is radiating."
+ },
+ "iykyk": {
+  "equivalent": "хто знає, той знає",
+  "literal": "khto znaie, toi znaie (who knows, knows)",
+  "synonyms": [
+   "тільки для своїх",
+   "шариш",
+   "хто в темі",
+   "для тих, хто викупив"
+  ],
+  "note": "Widely used on Ukrainian social media to signal an inside joke or shared subcultural reference."
+ },
+ "jammy": {
+  "equivalent": "фартовий",
+  "literal": "fartovyi ('lucky/fortunate')",
+  "synonyms": [
+   "лакі",
+   "везучий",
+   "щасливчик"
+  ],
+  "note": "Slang adjective used for someone blessed with spontaneous, undeserved good luck."
+ },
+ "jiggery-pokery": {
+  "equivalent": "мутки",
+  "literal": "mutky ('murky schemes')",
+  "synonyms": [
+   "схематоз",
+   "махінації",
+   "темні справи"
+  ],
+  "note": "A pervasive slang noun for shady dealings, dodginess, or questionable under-the-table arrangements."
+ },
+ "jinx": {
+  "equivalent": "зурочити",
+  "literal": "zurochyty ('to cast the evil eye on')",
+  "synonyms": [
+   "наврочити",
+   "врок",
+   "каркати",
+   "накликати біду"
+  ],
+  "note": "Deeply rooted in traditional folklore concerning bad luck, but everyday speech uses it colloquially when someone fears tempting fate."
+ },
+ "jonesing": {
+  "equivalent": "ламати",
+  "literal": "lamaty (to break / to undergo withdrawal)",
+  "synonyms": [
+   "плющити",
+   "кортить",
+   "аж трусить",
+   "вмираю як хочу"
+  ],
+  "note": "Used hyperbolically in passive/reflexive phrasing (e.g., 'мене ламає без кави') to humorously convey an intense craving."
+ },
+ "kerfuffle": {
+  "equivalent": "буча",
+  "literal": "bucha (commotion / uproar)",
+  "synonyms": [
+   "шумиха",
+   "гармидер",
+   "базар",
+   "кіпіш"
+  ],
+  "note": "'Кіпіш' and 'буча' both carry the flavor of an unnecessary, lively disturbance over minor things."
+ },
+ "kick-back": {
+  "equivalent": "чілити",
+  "literal": "chility (to chill)",
+  "synonyms": [
+   "розслаблятися",
+   "відпочивати",
+   "ловити дзен",
+   "балдіти"
+  ],
+  "note": "Borrowed from English 'chill', this is modern Ukrainian slang for relaxing and doing nothing."
+ },
+ "kip": {
+  "equivalent": "дрімнути",
+  "literal": "drimnuty (to doze / slumber shortly)",
+  "synonyms": [
+   "прилягти",
+   "клюнути носом",
+   "подрімати",
+   "кімарнути"
+  ],
+  "note": "Perfect for a brief daytime catnap on the couch or at a desk."
+ },
+ "knackered": {
+  "equivalent": "виснажений в нуль",
+  "literal": "vysnazhenyi v nul (exhausted to zero)",
+  "synonyms": [
+   "ніякий",
+   "задовбаний",
+   "вижатий як лимон",
+   "убитий"
+  ],
+  "note": "Captures complete physical and mental exhaustion in everyday Ukrainian conversation."
+ },
+ "knees-up": {
+  "equivalent": "гулянка",
+  "literal": "hulyanka (revelry / strolling-party)",
+  "synonyms": [
+   "тусовка",
+   "попойка",
+   "сабантуй",
+   "движ"
+  ],
+  "note": "Refers to a boisterous, festive get-together with ample drinks, food, and dancing."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "порвати всіх",
+  "literal": "porvaty vsikh (to tear everyone apart)",
+  "synonyms": [
+   "розірвати залу",
+   "підкорити вершину",
+   "видати базу",
+   "дати жару"
+  ],
+  "note": "Expresses overwhelming triumph, especially after an energetic public performance or presentation."
+ },
+ "knock-off": {
+  "equivalent": "закруглятися",
+  "literal": "zakrugliatysia ('to round off')",
+  "synonyms": [
+   "згортатися",
+   "закінчувати зміну",
+   "валити з роботи"
+  ],
+  "note": "Finishing work for the day."
+ },
+ "kudos": {
+  "equivalent": "респект",
+  "literal": "respekt ('respect')",
+  "synonyms": [
+   "поважуха",
+   "молодець",
+   "плюсик у карму",
+   "хвалю"
+  ],
+  "note": "Very common informal praise among peers, borrowed from English/German, often paired informally as 'респект і уважуха'."
+ },
+ "lame": {
+  "equivalent": "відстійний",
+  "literal": "vidstiynyi (sedimentary / dregs-like)",
+  "synonyms": [
+   "лажовий",
+   "крінжовий",
+   "ніякий",
+   "тухлий"
+  ],
+  "note": "Derives from 'відстій' (dregs/sludge) and is the definitive Ukrainian word for uncool or pathetic."
+ },
+ "leg-it": {
+  "equivalent": "дати драпака",
+  "literal": "daty drapaka (to take to one's heels)",
+  "synonyms": [
+   "вмикати ноги",
+   "чухрати",
+   "рвати кігті",
+   "дременути"
+  ],
+  "note": "A colorful idiom used when hurriedly running away or sprinting to avoid trouble or missing transport."
+ },
+ "legit": {
+  "equivalent": "чіткий",
+  "literal": "chitkyi ('clear / precise / legitimate')",
+  "synonyms": [
+   "трушний",
+   "годнота",
+   "справжній",
+   "заліковий"
+  ],
+  "note": "Used to describe something authentic, cool, or totally bona fide, while 'трушний' is favored among Gen Z."
+ },
+ "let-him-cook": {
+  "equivalent": "дай йому показати себе",
+  "literal": "dai iomu pokazaty sebe (let him show himself)",
+  "synonyms": [
+   "хай робить вітер",
+   "не мішай людині",
+   "дай йому розкритися",
+   "нехай навалює"
+  ],
+  "note": "Used informally to urge others to step back and watch someone execute an unorthodox plan."
+ },
+ "lit": {
+  "equivalent": "розрив",
+  "literal": "rozryv ('explosion')",
+  "synonyms": [
+   "вогонь",
+   "пушка",
+   "движ"
+  ],
+  "note": "Exciting or amazing."
+ },
+ "loaded": {
+  "equivalent": "при баблі",
+  "literal": "pry babli (with dough/cash)",
+  "synonyms": [
+   "мажорний",
+   "грошовитий",
+   "у шоколаді",
+   "упакований"
+  ],
+  "note": "A widespread colloquialism describing someone visibly wealthy or flush with cash."
+ },
+ "loo": {
+  "equivalent": "сортир",
+  "literal": "sortyr (slang for toilet / latrine)",
+  "synonyms": [
+   "вбиральня",
+   "клозет",
+   "товчок",
+   "параша"
+  ],
+  "note": "Can range from mildly colloquial to blunt depending on the crowd, with 'вбиральня' being the polite everyday option."
+ },
+ "lost-the-plot": {
+  "equivalent": "злетіти з котушок",
+  "literal": "zletity z kotushok ('to fly off the reels')",
+  "synonyms": [
+   "втратити дах",
+   "поїхати головою",
+   "здуріти"
+  ],
+  "note": "Vivid idiom describing someone acting completely irrationally, erratically, or losing their cool."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "легка здобич",
+  "literal": "lehka zdobych (easy prey/catch)",
+  "synonyms": [
+   "те, що на поверхні",
+   "проста задача",
+   "легкий шматок",
+   "халява"
+  ],
+  "note": "Adapted in corporate and conversational contexts for the most effortless quick wins."
+ },
+ "low-key": {
+  "equivalent": "тихцем",
+  "literal": "tykhtsem (quietly/secretly)",
+  "synonyms": [
+   "по-тихому",
+   "десь у глибині душі",
+   "нишком",
+   "під шумок"
+  ],
+  "note": "Conveys an understated feeling or a preference one doesn't want to broadcast loudly."
+ },
+ "lush": {
+  "equivalent": "кайфовий",
+  "literal": "kayfovyy (bringing high pleasure)",
+  "synonyms": [
+   "класний",
+   "бомбезний",
+   "чудовий",
+   "офігенний"
+  ],
+  "note": "Widely used by youth and adults alike to describe pleasant experiences, tasty meals, or great weather."
+ },
+ "maccas": {
+  "equivalent": "мак",
+  "literal": "mak (poppy / abbreviation of McDonald's)",
+  "synonyms": [
+   "макдак",
+   "мачик",
+   "макдональдз"
+  ],
+  "note": "The universal Ukrainian shorthand for McDonald's among youth."
+ },
+ "main-character": {
+  "equivalent": "головний герой",
+  "literal": "holovnyi heroi (main character)",
+  "synonyms": [
+   "пуп землі",
+   "центр всесвіту",
+   "зірка програми",
+   "герой свого кіно"
+  ],
+  "note": "Often used teasingly among Ukrainian youth to describe someone acting as though they are the cinematic focal point of reality."
+ },
+ "mardy": {
+  "equivalent": "надутий",
+  "literal": "nadutyi (puffed up / sulking)",
+  "synonyms": [
+   "кислий",
+   "скрипучий",
+   "вередливий",
+   "нахнюплений"
+  ],
+  "note": "Applied to people, especially children or partners, who walk around visibly pouting for trivial reasons."
+ },
+ "mate": {
+  "equivalent": "друже",
+  "literal": "druzhe (friend, vocative)",
+  "synonyms": [
+   "братуха",
+   "бро",
+   "чувак",
+   "кореш"
+  ],
+  "note": "Commonly used both warmly among friends and casually when addressing a stranger politely on the street."
+ },
+ "mates-rates": {
+  "equivalent": "по-братськи",
+  "literal": "po-bratsky (like brothers)",
+  "synonyms": [
+   "по блату",
+   "для своїх",
+   "по знайомству",
+   "по-дружньому"
+  ],
+  "note": "Universally understood in everyday commerce as a favorable discount granted exclusively among close friends or family."
+ },
+ "mid": {
+  "equivalent": "прохідняк",
+  "literal": "prokhidniak (a passable/forgettable thing)",
+  "synonyms": [
+   "таке собі",
+   "ні риба ні м'ясо",
+   "посередність",
+   "нудне"
+  ],
+  "note": "A popular slang noun and adjective denoting something entirely average, underwhelming, or overhyped."
+ },
+ "miffed": {
+  "equivalent": "образився",
+  "literal": "obrazyvsya (got offended/piqued)",
+  "synonyms": [
+   "надувся",
+   "нахмурився",
+   "психанув",
+   "скис"
+  ],
+  "note": "Often rendered visually as 'надувся' (pouted/puffed up) to convey mild, non-serious annoyance over petty things."
+ },
+ "mint": {
+  "equivalent": "чіткий",
+  "literal": "chitkyy (precise / crisp)",
+  "synonyms": [
+   "пушка",
+   "вогонь",
+   "топчик",
+   "люкс"
+  ],
+  "note": "Expressions like 'пушка' (cannon) or 'вогонь' (fire) serve as modern go-to terms for anything exceptionally cool."
+ },
+ "minted": {
+  "equivalent": "при баблі",
+  "literal": "pry babli (with dough / loaded)",
+  "synonyms": [
+   "мажорний",
+   "напакований",
+   "грошовитий",
+   "заможний"
+  ],
+  "note": "'Напакований' and 'при баблі' are standard street terms for someone who is clearly rolling in cash."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "заднім умом мудрий",
+  "literal": "zadnim umom mudryi (wise with back-mind / hindsight)",
+  "synonyms": [
+   "розумний по факту",
+   "експерт після бою",
+   "диванний експерт",
+   "мудрагелик"
+  ],
+  "note": "Captures the smugness of people who offer superior solutions only after the crisis has passed."
+ },
+ "mooch": {
+  "equivalent": "халявщик",
+  "literal": "khalyavshchyk ('freeloader')",
+  "synonyms": [
+   "дармоїд",
+   "паразит",
+   "стрілок",
+   "нахлібник"
+  ],
+  "note": "Derived from 'халява' (freebie); refers universally to someone who loves getting goods or services without paying."
+ },
+ "moreish": {
+  "equivalent": "за вуха не відтягнеш",
+  "literal": "za vukha ne vidtiahnesh ('can't pull you away by the ears')",
+  "synonyms": [
+   "пальчики оближеш",
+   "не відірвешся",
+   "з'їдається непомітно"
+  ],
+  "note": "So tasty you can't stop."
+ },
+ "mozzie": {
+  "equivalent": "комарик",
+  "literal": "komaryk (little mosquito)",
+  "synonyms": [
+   "комар",
+   "комарюга",
+   "комарисько"
+  ],
+  "note": "A diminutive and everyday informal term for a mosquito."
+ },
+ "mug": {
+  "equivalent": "лох",
+  "literal": "lokh (gullible fool / sucker)",
+  "synonyms": [
+   "простак",
+   "наївняк",
+   "лопух",
+   "лошара"
+  ],
+  "note": "A ubiquitous post-Soviet colloquialism for a dupe, carrying a blunt and derisive edge."
+ },
+ "my-bad": {
+  "equivalent": "мій косяк",
+  "literal": "miy kosyak (my blunder / crooked joint)",
+  "synonyms": [
+   "винний",
+   "винуватий",
+   "протупив",
+   "налажав"
+  ],
+  "note": "The standard casual, non-defensive confession when making a small screw-up."
+ },
+ "my-two-cents": {
+  "equivalent": "мої п'ять копійок",
+  "literal": "moyi p'yat' kopiyok (my five kopecks)",
+  "synonyms": [
+   "моє скромне бачення",
+   "моя думка",
+   "вставити слово",
+   "як на мене"
+  ],
+  "note": "Ukrainians typically refer to 'five kopecks' rather than two cents when casually chiming into a conversation."
+ },
+ "naff": {
+  "equivalent": "колгоспний",
+  "literal": "kolhospnyi ('collective-farm-ish')",
+  "synonyms": [
+   "крінжовий",
+   "рагульський",
+   "несмаковий"
+  ],
+  "note": "Tacky or uncool. Ukrainian spelling is 'колгоспний'."
+ },
+ "nerd-out": {
+  "equivalent": "задротити",
+  "literal": "zadrotyty (to grind intensely / nerd intensely)",
+  "synonyms": [
+   "ботанити",
+   "гікувати",
+   "залипати по темі"
+  ],
+  "note": "Popularized by tech and gaming culture to describe obsessive, deep-dive focus on a hobby."
+ },
+ "nick": {
+  "equivalent": "стирити",
+  "literal": "styryty (to filch / swipe)",
+  "synonyms": [
+   "поцупити",
+   "свиснути",
+   "підрізати",
+   "тяпнути"
+  ],
+  "note": "Perfect colloquial equivalent for small-scale thefts or swiping something casually."
+ },
+ "nitty-gritty": {
+  "equivalent": "сама суть",
+  "literal": "sama sut' ('the very essence')",
+  "synonyms": [
+   "деталі",
+   "м'ясо",
+   "сіль справи",
+   "підноготна"
+  ],
+  "note": "'Сіль справи' (salt of the matter) or 'підноготна' capture both the underlying core and the gritty practical specifics."
+ },
+ "no-biggie": {
+  "equivalent": "дрібниці",
+  "literal": "dribnytsi (trifles/small things)",
+  "synonyms": [
+   "не переймайся",
+   "фігня",
+   "нема за що",
+   "дурниці"
+  ],
+  "note": "Casual response dismissing an inconvenience or politely brushing off a thank-you."
+ },
+ "no-cap": {
+  "equivalent": "без базару",
+  "literal": "bez bPhysically / without empty talk",
+  "synonyms": [
+   "чиста правда",
+   "зуб даю",
+   "реально",
+   "чесне слово"
+  ],
+  "note": "An assertive, emphatic colloquialism declaring absolute truth and sincerity."
+ },
+ "no-dramas": {
+  "equivalent": "без базару",
+  "literal": "bez bazaru (without market chatter / no talk needed)",
+  "synonyms": [
+   "без проблем",
+   "нема за що",
+   "дрібниці",
+   "та без питань"
+  ],
+  "note": "A very common informal way to say 'no worries', 'you're welcome', or 'it's a done deal'."
+ },
+ "no-worries": {
+  "equivalent": "без проблем",
+  "literal": "bez problem (without problems)",
+  "synonyms": [
+   "дрібниці",
+   "не переймайся",
+   "все ок",
+   "нема за що"
+  ],
+  "note": "The default friendly, easygoing way to say 'you're welcome' or brush off a minor inconvenience."
+ },
+ "nosh": {
+  "equivalent": "хавчик",
+  "literal": "khavchyk (grub / chow)",
+  "synonyms": [
+   "жерва",
+   "перекус",
+   "їдло",
+   "харчі"
+  ],
+  "note": "Very informal slang for food or eating that fits any quick, hearty meal or snack."
+ },
+ "npc": {
+  "equivalent": "НПС",
+  "literal": "en-pi-es ('NPC')",
+  "synonyms": [
+   "бот",
+   "масовка",
+   "декорація"
+  ],
+  "note": "Ukrainian gamers say 'НПС' or 'бот'."
+ },
+ "on-the-fence": {
+  "equivalent": "вагаюся",
+  "literal": "vahaiusya (I hesitate / I am wavering)",
+  "synonyms": [
+   "на роздоріжжі",
+   "ні туди ні сюди",
+   "і хочеться і колеться",
+   "між двох вогнів"
+  ],
+  "note": "Reflects indecisiveness, with 'ні туди ні сюди' being an especially colorful idiomatic alternative."
+ },
+ "out-of-left-field": {
+  "equivalent": "як сніг на голову",
+  "literal": "yak snih na holovu (like snow on one's head)",
+  "synonyms": [
+   "ні сіло ні впало",
+   "з бухти-барахти",
+   "нізвідки",
+   "як грім серед ясного неба"
+  ],
+  "note": "A vivid everyday idiom used whenever an idea, question, or visitor arrives totally out of nowhere."
+ },
+ "out-of-whack": {
+  "equivalent": "пішло шкереберть",
+  "literal": "pishlo shkereberť ('went head over heels')",
+  "synonyms": [
+   "збилося",
+   "наперекосяк",
+   "глючить"
+  ],
+  "note": "Not working properly."
+ },
+ "over-the-moon": {
+  "equivalent": "на сьомому небі",
+  "literal": "na siomomu nebi (on the seventh sky)",
+  "synonyms": [
+   "в захваті",
+   "щасливий як слон",
+   "на крилах літати"
+  ],
+  "note": "Expresses unbounded joy, with 'щасливий як слон' being a slightly more colloquial counterpart."
+ },
+ "pants": {
+  "equivalent": "відстій",
+  "literal": "vidstiy (sediment / dregs / crap)",
+  "synonyms": [
+   "лажа",
+   "фуфло",
+   "шлак",
+   "шляпа"
+  ],
+  "note": "Standard casual slang to describe poor entertainment, low-grade products, or a disappointing outcome."
+ },
+ "parky": {
+  "equivalent": "дубак",
+  "literal": "dubak ('freezing')",
+  "synonyms": [
+   "холодрига",
+   "собачий холод",
+   "морозно"
+  ],
+  "note": "'Дубак' is everyday youth slang for very cold."
+ },
+ "peak": {
+  "equivalent": "повна лажа",
+  "literal": "povna lazha (total blunder / bad deal)",
+  "synonyms": [
+   "облом",
+   "треш",
+   "жесть",
+   "халепа"
+  ],
+  "note": "Youth slang used to lament unfortunate, awkward, or painfully unlucky circumstances."
+ },
+ "peckish": {
+  "equivalent": "заморити черв'ячка",
+  "literal": "zamoryty cherv'yachka (to starve the little worm)",
+  "synonyms": [
+   "перехопити щось",
+   "перекусити",
+   "злегка зголодніти",
+   "підточити"
+  ],
+  "note": "Ukrainians typically express being peckish through the action of wanting a light bite rather than a standalone adjective."
+ },
+ "peeps": {
+  "equivalent": "свої",
+  "literal": "svoyi ('one's own people')",
+  "synonyms": [
+   "братва",
+   "банда",
+   "народ",
+   "тусовка"
+  ],
+  "note": "Denotes an inner circle of trusted friends, mates, or one's familiar crowd."
+ },
+ "peng": {
+  "equivalent": "гармата",
+  "literal": "harmata (cannon / bombshell)",
+  "synonyms": [
+   "вогонь",
+   "розрив",
+   "пушка",
+   "секс"
+  ],
+  "note": "Trendy youth slang applied equally to jaw-droppingly attractive people, fire outfits, or delicious food."
+ },
+ "periodt": {
+  "equivalent": "і крапка",
+  "literal": "i krapka (and a full stop/period)",
+  "synonyms": [
+   "без базару",
+   "залізно",
+   "крапка"
+  ],
+  "note": "A classic Ukrainian assertive closer that perfectly mirrors the definitive, argument-ending punch of 'periodt'."
+ },
+ "pig-out": {
+  "equivalent": "нажертися",
+  "literal": "nazhertysia (to gorge oneself)",
+  "synonyms": [
+   "обжертися",
+   "напхатися",
+   "тріснути",
+   "натріскатися"
+  ],
+  "note": "Blunt and humorous way to describe eating far past the point of fullness."
+ },
+ "play-hooky": {
+  "equivalent": "прогулювати",
+  "literal": "prohuliuvaty (to skip/walk through)",
+  "synonyms": [
+   "сачкувати",
+   "косити",
+   "забивати на навчання"
+  ],
+  "note": "The standard informal term for ditching classes or skipping work without an excuse."
+ },
+ "plonker": {
+  "equivalent": "бовдур",
+  "literal": "bovdur (blockhead / dummy)",
+  "synonyms": [
+   "телепень",
+   "йолоп",
+   "недотепа",
+   "довбешка"
+  ],
+  "note": "Mild, slightly comical insult for someone who did something foolish rather than malicious."
+ },
+ "proper": {
+  "equivalent": "конкретний",
+  "literal": "konkretnyy (concrete / proper / real)",
+  "synonyms": [
+   "реальний",
+   "правильний",
+   "капітальний",
+   "по-людськи"
+  ],
+  "note": "Commonly used as an intensifier meaning 'genuine', 'solid', or 'done the right way'."
+ },
+ "pukka": {
+  "equivalent": "фірмовий",
+  "literal": "firmovyy (branded / genuine quality)",
+  "synonyms": [
+   "шикарний",
+   "козирний",
+   "першокласний",
+   "люксовий"
+  ],
+  "note": "Historically relates to branded genuine gear, now used generally for top-notch quality."
+ },
+ "pumped": {
+  "equivalent": "на куражі",
+  "literal": "na kurazhi (on courage/swagger)",
+  "synonyms": [
+   "заряджений",
+   "на підйомі",
+   "на драйві",
+   "запалений"
+  ],
+  "note": "Conveys intense positive anticipation, energetic confidence, and enthusiasm."
+ },
+ "quid": {
+  "equivalent": "фунтик",
+  "literal": "funtyk (diminutive of pound / pound sterling)",
+  "synonyms": [
+   "фунт",
+   "бабки",
+   "монета",
+   "тугрики"
+  ],
+  "note": "While Ukrainians colloquially call local currency 'гривня' or money 'бабки', a British pound is informally dubbed 'фунтик'."
+ },
+ "quids-in": {
+  "equivalent": "в плюсі",
+  "literal": "v plyusi (in the plus)",
+  "synonyms": [
+   "при своїх",
+   "на коні",
+   "в наварі",
+   "в шоколаді"
+  ],
+  "note": "Standard colloquial phrasing for ending up ahead financially or walking away with a gain."
+ },
+ "rack-off": {
+  "equivalent": "відчепись",
+  "literal": "vidchepys' (unhook yourself)",
+  "synonyms": [
+   "відвали",
+   "іди лісом",
+   "відстань",
+   "гуляй"
+  ],
+  "note": "A blunt but common way to tell someone to buzz off or stop bothering you without using explicit profanity."
+ },
+ "rain-check": {
+  "equivalent": "іншим разом",
+  "literal": "inshym razom (another time)",
+  "synonyms": [
+   "перенесемо",
+   "не сьогодні",
+   "відкладемо"
+  ],
+  "note": "A polite, friendly deferral ensuring the other person knows you still want to hang out later."
+ },
+ "rank": {
+  "equivalent": "бридкий",
+  "literal": "brydkyy (disgusting / hideous)",
+  "synonyms": [
+   "вонючий",
+   "мерзенний",
+   "огидний",
+   "гидотний"
+  ],
+  "note": "Captures the visceral physical disgust provoked by bad smells, filth, or foul-tasting things."
+ },
+ "rapt": {
+  "equivalent": "в захваті",
+  "literal": "v zakhvati (in ecstasy/delight)",
+  "synonyms": [
+   "на сьомому небі",
+   "балдіє",
+   "кайфує",
+   "щасливий як слон"
+  ],
+  "note": "Expresses being thrilled or genuinely joyful about an outcome."
+ },
+ "ratio": {
+  "equivalent": "зарейшити",
+  "literal": "zareishyty (to ratio)",
+  "synonyms": [
+   "перелайкати",
+   "переграти",
+   "рознести",
+   "зняти"
+  ],
+  "note": "Borrowed directly into Ukrainian internet slang and nativized with verbal prefixes (зарейшити/зрейшити), it describes public defeat in a comment thread via overwhelming likes or counter-arguments."
+ },
+ "receipts": {
+  "equivalent": "пруфи",
+  "literal": "prufy (proofs)",
+  "synonyms": [
+   "скріни",
+   "докази",
+   "факти",
+   "компра"
+  ],
+  "note": "Widely borrowed from English 'proof', 'пруфи' is standard Ukrainian internet slang used when demanding or revealing screenshots to expose someone's words or actions."
+ },
+ "reckon": {
+  "equivalent": "гадаю",
+  "literal": "hadaiu (I reckon / I guess)",
+  "synonyms": [
+   "здається",
+   "думаю",
+   "вангую",
+   "вважаю"
+  ],
+  "note": "A natural, everyday term for expressing an informal personal opinion or calculated hunch."
+ },
+ "red-flag": {
+  "equivalent": "ред флег",
+  "literal": "red fleh (red flag)",
+  "synonyms": [
+   "тривожний дзвіночок",
+   "червоний прапорець",
+   "сигнал тривоги"
+  ],
+  "note": "Commonly transliterated in youth slang, while 'тривожний дзвіночок' is the more traditional idiomatic Ukrainian alternative."
+ },
+ "rellie": {
+  "equivalent": "рідня",
+  "literal": "ridnia ('kin')",
+  "synonyms": [
+   "родичі",
+   "родина",
+   "свої"
+  ],
+  "note": "Ukrainian is 'рідня'. 'Родня' is Russian."
+ },
+ "rent-free": {
+  "equivalent": "засіло в голові",
+  "literal": "zasilo v holovi (sat/settled deeply in the head)",
+  "synonyms": [
+   "крутиться в голові",
+   "не виходить з думки",
+   "причепилося",
+   "застрягло в голові"
+  ],
+  "note": "Describes catchy earworms or persistent memories that you cannot get rid of."
+ },
+ "ride-or-die": {
+  "equivalent": "своя людина",
+  "literal": "svoya lyudyna (one's own person)",
+  "synonyms": [
+   "вірний коріш",
+   "перевірений друг",
+   "залізна людина",
+   "братуха"
+  ],
+  "note": "Carries deep cultural weight in Ukraine, designating absolute loyalty through tough times."
+ },
+ "rip-off": {
+  "equivalent": "здирництво",
+  "literal": "zdyrnytstvo (skinning / extortion)",
+  "synonyms": [
+   "обдиралівка",
+   "намахалово",
+   "розвод",
+   "грабіж"
+  ],
+  "note": "Used to describe outrageously inflated prices, bad deals, or outright scams."
+ },
+ "ripper": {
+  "equivalent": "бомба",
+  "literal": "bomba (bomb)",
+  "synonyms": [
+   "ракета",
+   "огонь",
+   "пушка",
+   "клас"
+  ],
+  "note": "Widely used exclamation signifying that something is awesome, superb, or top-notch."
+ },
+ "rizz": {
+  "equivalent": "підкатний скіл",
+  "literal": "pidkatnyi skil (pick-up skill)",
+  "synonyms": [
+   "харизма",
+   "підкат",
+   "шарм",
+   "вайб спокусника"
+  ],
+  "note": "Gen Z uses transliterated 'різз', while standard youth slang speaks of 'рівень харизми' or having strong skills at 'підкат' (making a move/flirting)."
+ },
+ "rug-rat": {
+  "equivalent": "дрібнота",
+  "literal": "dribnota ('small fry / tiny ones')",
+  "synonyms": [
+   "малеча",
+   "карапуз",
+   "шкет",
+   "пуцьвірінок"
+  ],
+  "note": "A playful, affectionate colloquialism used by adults to refer to toddlers or energetic little kids."
+ },
+ "salty": {
+  "equivalent": "токсичити",
+  "literal": "toksychyty (to act toxic / to be bitter)",
+  "synonyms": [
+   "дутися",
+   "скиглити",
+   "підгоряти",
+   "ображатися"
+  ],
+  "note": "When someone is annoyed over losing a game, Ukrainians often say 'у нього підгорає' (his butt is burning) or describe them as 'токсичний'."
+ },
+ "sanger": {
+  "equivalent": "бутік",
+  "literal": "butik (short for buterbrod / sandwich)",
+  "synonyms": [
+   "бутер",
+   "бутерброд",
+   "канапка"
+  ],
+  "note": "A cozy, universally understood colloquialism for any bread-and-topping snack."
+ },
+ "scran": {
+  "equivalent": "харч",
+  "literal": "kharch (sustenance / provision)",
+  "synonyms": [
+   "хавчик",
+   "жратва",
+   "поїсти",
+   "наїдки"
+  ],
+  "note": "Common everyday slang for food, ranging from informal grub to hearty portions."
+ },
+ "screw-up": {
+  "equivalent": "зафейлити",
+  "literal": "zafeylyty ('to fail / mess up')",
+  "synonyms": [
+   "налажати",
+   "протупити",
+   "схибити",
+   "впороти бока"
+  ],
+  "note": "Modern Ukrainian colloquial speech heavily blends native phrases like 'налажати' and 'впороти бока' with internet-derived 'зафейлити'."
+ },
+ "sending-me": {
+  "equivalent": "розриває",
+  "literal": "rozryvaie (tears [me] apart)",
+  "synonyms": [
+   "виносить",
+   "ржу",
+   "вмираю"
+  ],
+  "note": "Used when something is overwhelmingly hilarious, similar to saying it blows one's mind or splits one's sides with laughter."
+ },
+ "servo": {
+  "equivalent": "заправка",
+  "literal": "zapravka (filling station)",
+  "synonyms": [
+   "АЗС",
+   "колонка",
+   "заправочна"
+  ],
+  "note": "The default term Ukrainians use for gas stations and their mini-marts, known for road-trip hot dogs."
+ },
+ "shady": {
+  "equivalent": "мутна",
+  "literal": "mutna ('murky / muddy')",
+  "synonyms": [
+   "підозрілий",
+   "мутний тип",
+   "стрьомний",
+   "слизький"
+  ],
+  "note": "Often applied to characters ('мутний тип') or deals that feel dishonest, opaque, or suspicious."
+ },
+ "shambles": {
+  "equivalent": "бардак",
+  "literal": "bardak (brothel / mess)",
+  "synonyms": [
+   "безлад",
+   "дурдом",
+   "тарарам",
+   "бедлам"
+  ],
+  "note": "A very popular colloquial term for total disarray, messy environments, or chaotic mismanagement."
+ },
+ "shattered": {
+  "equivalent": "виснажений",
+  "literal": "vysnazhenyy (drained / depleted)",
+  "synonyms": [
+   "ніякий",
+   "без задніх ніг",
+   "вижатий як лимон",
+   "замучений"
+  ],
+  "note": "Used informally to describe severe physical or mental exhaustion after a grueling task."
+ },
+ "shell-be-right": {
+  "equivalent": "все буде добре",
+  "literal": "vse bude dobre (everything will be fine)",
+  "synonyms": [
+   "прорвемося",
+   "розсмокчеться",
+   "якось-то буде"
+  ],
+  "note": "A resilient national mantra capturing the belief that trouble will pass and work itself out."
+ },
+ "shook": {
+  "equivalent": "в шоці",
+  "literal": "v shotse (in shock)",
+  "synonyms": [
+   "офігів",
+   "остовпів",
+   "випав в осад",
+   "прифігів"
+  ],
+  "note": "Extremely common in everyday conversational speech among all ages to describe utter disbelief or overwhelming surprise."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "ляси точити",
+  "literal": "liasy tochyty (to sharpen balusters / chatter)",
+  "synonyms": [
+   "балакати",
+   "теревенити",
+   "чесати язиком",
+   "базарити"
+  ],
+  "note": "A classic folk idiom that remains well-understood for idle, pleasant small talk."
+ },
+ "shout": {
+  "equivalent": "я пригощаю",
+  "literal": "ya pryhoshchayu (I am treating)",
+  "synonyms": [
+   "з мене поляна",
+   "я проставляюся",
+   "за мій рахунок",
+   "з мене кава"
+  ],
+  "note": "The standard informal way to declare that you are covering a round of drinks or a meal for the group."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "як у воду опущений",
+  "literal": "yak u vodu opushchenyi (like lowered into water)",
+  "synonyms": [
+   "повісити носа",
+   "розбитий вщент",
+   "в обломі"
+  ],
+  "note": "Captures the despondent, utterly dejected mood following a crushing defeat or missed opportunity."
+ },
+ "side-quest": {
+  "equivalent": "сайдквест",
+  "literal": "saydkvest (side quest)",
+  "synonyms": [
+   "лівий двіж",
+   "пригода на рівному місці",
+   "поворотка не туди",
+   "двіжуха збоку"
+  ],
+  "note": "Originally borrowed from video game culture, Ukrainian Gen Z and millennials use it widely to describe spontaneous, absurd, or distracting real-life errands and micro-adventures."
+ },
+ "situationship": {
+  "equivalent": "ситуаційка",
+  "literal": "sytuatsiika (little situation / situational relationship)",
+  "synonyms": [
+   "недостосунки",
+   "все складно",
+   "дружба з привілеями",
+   "щось незрозуміле"
+  ],
+  "note": "Widely adopted by Ukrainian Gen Z and millennials on social media to describe undefined romantic entanglements that lie in the gray zone between casual dating and an exclusive relationship."
+ },
+ "sketchy": {
+  "equivalent": "мутна тема",
+  "literal": "mutna tema (turbid / murky topic)",
+  "synonyms": [
+   "мутний",
+   "стрьомний",
+   "підозрілий",
+   "паливний"
+  ],
+  "note": "'Мутний' (murky) applies to shifty people, while 'стрьомний' highlights potential danger or creepiness."
+ },
+ "skint": {
+  "equivalent": "на мілині",
+  "literal": "na milyni ('on the shallows')",
+  "synonyms": [
+   "на нулях",
+   "голий як бубон",
+   "без копійки",
+   "порожній"
+  ],
+  "note": "'На нулях' (at zeroes) is the go-to casual idiom for having completely emptied your bank account before payday."
+ },
+ "skive": {
+  "equivalent": "прогулювати",
+  "literal": "prohuliuvaty (to stroll/walk away from)",
+  "synonyms": [
+   "сачкувати",
+   "косити",
+   "забивати",
+   "петляти"
+  ],
+  "note": "Widely used by students and employees alike, with 'сачкувати' having a stronger lazy undertone."
+ },
+ "slam-dunk": {
+  "equivalent": "стопудовий варіант",
+  "literal": "stopudovyi variant ('hundred-pud option / dead certainty')",
+  "synonyms": [
+   "безпрограшний варіант",
+   "вірна справа",
+   "залізно",
+   "чиста перемога"
+  ],
+  "note": "Refers to a sure thing or an effortless, guaranteed win where success is practically in the bag."
+ },
+ "slay": {
+  "equivalent": "роздати стилю",
+  "literal": "rozdaty styliu (to distribute/serve style)",
+  "synonyms": [
+   "порвати всіх",
+   "запалити",
+   "вишка",
+   "красава"
+  ],
+  "note": "A modern, high-energy compliment for someone looking stunning or giving an unmatched performance."
+ },
+ "smoko": {
+  "equivalent": "перекур",
+  "literal": "perekur (smoke break)",
+  "synonyms": [
+   "передишка",
+   "перерва",
+   "п'ятихвилинка"
+  ],
+  "note": "Refers to a brief rest break at work, regardless of whether anyone actually smokes."
+ },
+ "snag": {
+  "equivalent": "сарделька",
+  "literal": "sardelka (plump sausage)",
+  "synonyms": [
+   "сосиска",
+   "ковбаска",
+   "шпикачка"
+  ],
+  "note": "The everyday colloquial term for a thick sausage intended for boiling or grilling."
+ },
+ "snail-mail": {
+  "equivalent": "черепашача пошта",
+  "literal": "cherepashacha poshta (turtle mail)",
+  "synonyms": [
+   "звичайна пошта",
+   "паперова пошта",
+   "традиційна пошта"
+  ],
+  "note": "Commonly used ironically by tech-savvy Ukrainians contrasting traditional post offices with instant messengers."
+ },
+ "sods-law": {
+  "equivalent": "закон підлості",
+  "literal": "zakon pidlosti (law of nastiness / Murphy's law)",
+  "synonyms": [
+   "закон Мерфі",
+   "на зло",
+   "як на зло",
+   "за законом підлості"
+  ],
+  "note": "The universal colloquial phrase in Ukraine for any situation where whatever can go wrong invariably does."
+ },
+ "sorted": {
+  "equivalent": "порішали",
+  "literal": "porishaly (resolved/settled)",
+  "synonyms": [
+   "все схоплено",
+   "зам'яли",
+   "в ажурі",
+   "залагодили"
+  ],
+  "note": "Carries the exact feeling of relief when a tricky matter has been neatly settled and resolved."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "палиця в колеса",
+  "literal": "palytsia v kolesa (a stick in the wheels)",
+  "synonyms": [
+   "підніжка",
+   "підляна",
+   "свиня",
+   "завада"
+  ],
+  "note": "Commonly used in the verbal idiom 'вставляти палиці в колеса' to indicate deliberate sabotage or unexpected disruption."
+ },
+ "spill-the-tea": {
+  "equivalent": "викласти все",
+  "literal": "vyklasty vse ('lay it all out')",
+  "synonyms": [
+   "злити інфу",
+   "розпатякати",
+   "поділитися плітками"
+  ],
+  "note": "Share the juicy gossip."
+ },
+ "spit-the-dummy": {
+  "equivalent": "стати в позу",
+  "literal": "staty v pozu (strike a pose)",
+  "synonyms": [
+   "розпсихуватися",
+   "впасти в істерику",
+   "надути губи"
+  ],
+  "note": "Describes an irrational, child-like emotional outburst or sulk over a minor issue."
+ },
+ "spitballing": {
+  "equivalent": "накидати ідеї",
+  "literal": "nakydaty ideyi (to toss on ideas)",
+  "synonyms": [
+   "поштурмити",
+   "накидати думок",
+   "погенерити",
+   "мозковий штурм"
+  ],
+  "note": "Ubiquitous in creative, tech, and everyday discussions when brainstorming rough concepts freely."
+ },
+ "splash-out": {
+  "equivalent": "розщедритися",
+  "literal": "rozzhedrytysya (to become generous)",
+  "synonyms": [
+   "потратитися",
+   "гульнути",
+   "влетіти в копійку",
+   "викласти грошенята"
+  ],
+  "note": "Refers to treating oneself or others by spending noticeably more money than usual."
+ },
+ "stan": {
+  "equivalent": "фанатіти",
+  "literal": "fanatity (to fanaticize / to be crazy about)",
+  "synonyms": [
+   "крашити",
+   "стенити",
+   "обожнювати",
+   "тягнутися"
+  ],
+  "note": "Younger netizens often borrow 'стенити' directly, while 'фанатіти' is the universal everyday term."
+ },
+ "stoked": {
+  "equivalent": "в захваті",
+  "literal": "v zakhvati ('in ecstasy/delight')",
+  "synonyms": [
+   "на сьомому небі",
+   "кайфувати",
+   "тащитися",
+   "заряджений"
+  ],
+  "note": "Used informally to capture that buzzing, high-energy feeling of sheer excitement and anticipation."
+ },
+ "strewth": {
+  "equivalent": "йой",
+  "literal": "yoi ('oh!')",
+  "synonyms": [
+   "матінко рідна",
+   "святий боже",
+   "нічого собі"
+  ],
+  "note": "'Йой' is a classic western-Ukrainian exclamation."
+ },
+ "strop": {
+  "equivalent": "істерика",
+  "literal": "isteryka (hysterics / fit)",
+  "synonyms": [
+   "психи",
+   "капризи",
+   "надуті губи",
+   "брикання"
+  ],
+  "note": "Captures the moodiness, petty anger, or sulking behavior of someone having a minor tantrum."
+ },
+ "stubby": {
+  "equivalent": "пляшечка пива",
+  "literal": "pliashechka pyva ('little bottle of beer')",
+  "synonyms": [
+   "пивко",
+   "пузатик",
+   "холодненьке"
+  ],
+  "note": "A small bottle of beer. Not 'чекушка', which is a small vodka bottle."
+ },
+ "sunnies": {
+  "equivalent": "окуляри від сонця",
+  "literal": "okulyary vid sontsya (glasses from the sun)",
+  "synonyms": [
+   "темні окуляри",
+   "сонячні окуляри",
+   "сонцезахисні"
+  ],
+  "note": "Standard conversational phrasing, as Ukrainian typically shortens by clipping to descriptive forms like 'темні'."
+ },
+ "sus": {
+  "equivalent": "підозрілий",
+  "literal": "pidozrilyi ('suspicious')",
+  "synonyms": [
+   "мутний",
+   "стрьомний",
+   "сумнівний",
+   "нечистий"
+  ],
+  "note": "'Мутний' (muddy/murky) or 'стрьомний' are the quintessential everyday Ukrainian slang words for someone or something that seems shady."
+ },
+ "swamped": {
+  "equivalent": "завалений",
+  "literal": "zavalényi ('heaped over / piled under')",
+  "synonyms": [
+   "по вуха в роботі",
+   "зашиваюсь",
+   "завал",
+   "вишу на волосині"
+  ],
+  "note": "'Завал' (blockage/avalanche) is the standard office slang noun, while 'зашиваюся' implies running frantically behind schedule."
+ },
+ "sweet": {
+  "equivalent": "кайф",
+  "literal": "kayf (bliss / great pleasure)",
+  "synonyms": [
+   "круто",
+   "жир",
+   "клас",
+   "чікі-пікі"
+  ],
+  "note": "A very popular casual exclamation when something turns out surprisingly pleasant or satisfying."
+ },
+ "swot": {
+  "equivalent": "зубрило",
+  "literal": "zubrylo (crammer)",
+  "synonyms": [
+   "заучка",
+   "ботан",
+   "ботанік",
+   "зубрилка"
+  ],
+  "note": "A teasing school or university slang term applied to someone who memorizes everything and studies obsessively."
+ },
+ "ta": {
+  "equivalent": "дякую",
+  "literal": "diakuiu ('thank you')",
+  "synonyms": [
+   "дяка",
+   "дякс",
+   "мерсі"
+  ],
+  "note": "Casual thanks. 'Пасіба' and 'спасбі' are Russian."
+ },
+ "take-a-hike": {
+  "equivalent": "гуляй вальсом",
+  "literal": "hulyai vaľsom ('waltz away / go strolling a waltz')",
+  "synonyms": [
+   "відвали",
+   "йди лісом",
+   "котися",
+   "греби звідси"
+  ],
+  "note": "A sharp, colloquial dismissal equivalent to telling someone to get lost without crossing into raw profanity."
+ },
+ "take-the-biscuit": {
+  "equivalent": "перегнути палицю",
+  "literal": "perehnuty palytsiu ('to bend the stick too far')",
+  "synonyms": [
+   "це вже занадто",
+   "ні в які ворота",
+   "переборщити"
+  ],
+  "note": "Being the most outrageous."
+ },
+ "take-the-l": {
+  "equivalent": "піймати луз",
+  "literal": "piimaty luz (to catch a loss)",
+  "synonyms": [
+   "зловити луз",
+   "спіймати облизня",
+   "злитись"
+  ],
+  "note": "Heavily influenced by gaming and internet jargon, often contrasted with 'зловити він' (to catch a win)."
+ },
+ "taking-the-mick": {
+  "equivalent": "гнати біса",
+  "literal": "hnaty bisa ('to drive the devil / talk nonsense')",
+  "synonyms": [
+   "підколювати",
+   "стібатися",
+   "тролити",
+   "приколюватися"
+  ],
+  "note": "'Стібатися' and 'підколювати' are perfect for light banter or teasing friends without malicious intent."
+ },
+ "telly": {
+  "equivalent": "ящик",
+  "literal": "yashchyk ('the box')",
+  "synonyms": [
+   "телік",
+   "зомбоящик",
+   "телевізор"
+  ],
+  "note": "Ukrainian slang is 'телік', not Russian-style 'тєлік'."
+ },
+ "tenner": {
+  "equivalent": "десятка",
+  "literal": "desiatka ('a ten')",
+  "synonyms": [
+   "десять гривень",
+   "десяточка",
+   "десятка гривень"
+  ],
+  "note": "A ten-hryvnia note is a 'десятка'."
+ },
+ "the-bomb": {
+  "equivalent": "бомба",
+  "literal": "bomba (bomb)",
+  "synonyms": [
+   "гармата",
+   "ракета",
+   "пушка",
+   "вогонь"
+  ],
+  "note": "Widely used by youth and adults alike to describe top-notch food, movies, or experiences."
+ },
+ "the-full-monty": {
+  "equivalent": "по повній програмі",
+  "literal": "po povnii prohrami (according to the full program)",
+  "synonyms": [
+   "на всю катушку",
+   "повний фарш",
+   "від а до я"
+  ],
+  "note": "Conveys the idea of going all out or getting the absolute complete package without holding back."
+ },
+ "the-ick": {
+  "equivalent": "відвернуло",
+  "literal": "vidvernulo (it turned me away / revolted me)",
+  "synonyms": [
+   "відбило бажання",
+   "фу-фактор",
+   "криндж",
+   "відраза"
+  ],
+  "note": "Used impersonally ('мене відвернуло') to convey an instant, often irrational loss of attraction or disgust."
+ },
+ "the-lurgy": {
+  "equivalent": "зараза",
+  "literal": "zaraza ('a bug')",
+  "synonyms": [
+   "бацила",
+   "застуда",
+   "соплі"
+  ],
+  "note": "A minor bug or cold. 'Хворь' is Russian."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "повний фарш",
+  "literal": "povnyi farsh (full mincemeat/stuffing)",
+  "synonyms": [
+   "по повній програмі",
+   "все до нитки",
+   "від А до Я",
+   "все включено"
+  ],
+  "note": "Originated as slang for a fully equipped car or computer, but now describes anything loaded with all possible options."
+ },
+ "thongs": {
+  "equivalent": "в'єтнамки",
+  "literal": "v'yetnamky (Vietnamese [slippers])",
+  "synonyms": [
+   "шльопки",
+   "шльопанці",
+   "сланці"
+  ],
+  "note": "Standard Ukrainian term for toe-post rubber flip-flops, named after their historical import origin."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "впасти в істерику",
+  "literal": "vpasty v isteryku (fall into hysterics)",
+  "synonyms": [
+   "психанути",
+   "включити бичку",
+   "злетіти з котушок",
+   "підгоріти"
+  ],
+  "note": "'Психанути' is the single-word everyday verb of choice for sudden minor tantrums."
+ },
+ "tickety-boo": {
+  "equivalent": "чікі-пікі",
+  "literal": "chiki-piki (all fine/sorted)",
+  "synonyms": [
+   "пучком",
+   "тіп-топ",
+   "нормік",
+   "як по маслу"
+  ],
+  "note": "A playful, informal way borrowed into urban slang to show that everything is proceeding smoothly."
+ },
+ "tl-dr": {
+  "equivalent": "забагато тексту",
+  "literal": "zabahato tekstu ('too much text')",
+  "synonyms": [
+   "багатабукв",
+   "якщо коротко",
+   "довгочит"
+  ],
+  "note": "'Багатабукв' is the Ukrainian take on the meme 'многабукаф'."
+ },
+ "touch-grass": {
+  "equivalent": "помацати траву",
+  "literal": "pomatsaty travu ('to touch grass')",
+  "synonyms": [
+   "вийти на сонечко",
+   "провітритися",
+   "вийти в реал",
+   "подихати повітрям"
+  ],
+  "note": "Widely used verbatim in Ukrainian Twitter/social media spaces to tell someone their internet drama is totally out of touch."
+ },
+ "trackies": {
+  "equivalent": "треники",
+  "literal": "trenyky (short for training pants)",
+  "synonyms": [
+   "спортивки",
+   "треніки",
+   "штани-треніки",
+   "спортивні штани"
+  ],
+  "note": "Extremely common casual term for comfortable sweatpants worn at home or for casual outings."
+ },
+ "tradie": {
+  "equivalent": "роботяга",
+  "literal": "robotyaha (hard worker / manual laborer)",
+  "synonyms": [
+   "майстер",
+   "шабашник",
+   "трудяга"
+  ],
+  "note": "An affectionate, slightly informal term for skilled manual workers and tradespeople."
+ },
+ "twee": {
+  "equivalent": "солодкавий",
+  "literal": "solodkavyy (sugary-sweet / cloying)",
+  "synonyms": [
+   "приторний",
+   "сопливий",
+   "ванільний",
+   "сюсюкальний"
+  ],
+  "note": "Used to describe aesthetics, films, or gestures that try so hard to be sweet and cute that they feel nauseating."
+ },
+ "twenty-four-seven": {
+  "equivalent": "цілодобово",
+  "literal": "tsilodobovo (around the clock)",
+  "synonyms": [
+   "24/7",
+   "день і ніч",
+   "без перерви",
+   "нон-стоп"
+  ],
+  "note": "Younger speakers frequently write or say 'двадцять чотири на сім' (24/7), but 'цілодобово' and 'нон-стоп' are ubiquitous across all generations."
+ },
+ "understood-the-assignment": {
+  "equivalent": "вивіз на всі сто",
+  "literal": "vyviz na vsi sto (carried/managed it at one hundred percent)",
+  "synonyms": [
+   "зробив по красі",
+   "роздав бази",
+   "видав базу",
+   "впорався на ура"
+  ],
+  "note": "Widely used among Ukrainian youth and online culture to praise someone who nailed an aesthetic, outfit, or challenging task flawlessly."
+ },
+ "ute": {
+  "equivalent": "пікап",
+  "literal": "pikap (pickup truck)",
+  "synonyms": [
+   "пікапчик",
+   "пиріжок",
+   "каблучок"
+  ],
+  "note": "While 'пікап' directly refers to pickup trucks, 'пиріжок' affectionately designates small utility light vans/trucks common across Ukraine."
+ },
+ "vibe-check": {
+  "equivalent": "чек вайбу",
+  "literal": "chek vaibu ('vibe check')",
+  "synonyms": [
+   "перевірка настрою",
+   "оцінка атмосфери",
+   "скан настрою",
+   "звірка атмосфери"
+  ],
+  "note": "Ukrainian youth frequently borrow 'вайб' (vibe) to playfully test whether someone is on the same emotional wavelength."
+ },
+ "vibes": {
+  "equivalent": "вайб",
+  "literal": "vayb (vibe)",
+  "synonyms": [
+   "атмосфера",
+   "настрій",
+   "хвиля",
+   "душевність"
+  ],
+  "note": "'Вайб' is totally naturalized into modern Ukrainian youth vocabulary, declineable like an ordinary masculine noun."
+ },
+ "waffle": {
+  "equivalent": "лити воду",
+  "literal": "lyty vodu (to pour water)",
+  "synonyms": [
+   "переливати з пустого в порожнє",
+   "городити",
+   "верзти",
+   "розводити демагогію"
+  ],
+  "note": "The idiomatic phrase 'лити воду' literally means padding out speech or text with meaningless filler."
+ },
+ "wally": {
+  "equivalent": "лопух",
+  "literal": "lopukh (burdock plant / simpleton)",
+  "synonyms": [
+   "недотепа",
+   "роззява",
+   "телепень",
+   "чудик"
+  ],
+  "note": "A gentle, colloquial insult for someone clumsy, naive, or prone to silly missteps."
+ },
+ "wangle": {
+  "equivalent": "прокрутити",
+  "literal": "prokrutyty (to spin / pull off a scheme)",
+  "synonyms": [
+   "викрутити",
+   "прилаштувати",
+   "вибити",
+   "змахінувати"
+  ],
+  "note": "Describes arranging something beneficial or securing a favor through cleverness, contacts, or sly maneuvering."
+ },
+ "whatever": {
+  "equivalent": "та пофіг",
+  "literal": "ta pofih (whatever / don't care)",
+  "synonyms": [
+   "яка різниця",
+   "байдуже",
+   "та все одно",
+   "до лампочки"
+  ],
+  "note": "A very common colloquial shrug that can range from mild indifference to total dismissiveness."
+ },
+ "wind-someone-up": {
+  "equivalent": "підколювати",
+  "literal": "pidkolyuvaty (lit. to pin / jab lightly)",
+  "synonyms": [
+   "розігрувати",
+   "тролити",
+   "кепкувати",
+   "підстьобувати"
+  ],
+  "note": "Commonly used among friends to describe good-natured teasing, pranking, or deliberately trying to push someone's buttons."
+ },
+ "wingman": {
+  "equivalent": "вінгмен",
+  "literal": "vingmen (wingman)",
+  "synonyms": [
+   "підстраховка",
+   "плече",
+   "дружбан-прикриття"
+  ],
+  "note": "The direct loanword is standard among younger Ukrainians, though descriptive phrases like 'бути на підхваті' are also common."
+ },
+ "wiped-out": {
+  "equivalent": "вирубаний",
+  "literal": "vyrubanyi (cut off / switched off)",
+  "synonyms": [
+   "виснажений",
+   "як вичавлений лимон",
+   "убитий",
+   "без задніх ніг"
+  ],
+  "note": "Describes being so physically drained that you instantly pass out or collapse."
+ },
+ "wonky": {
+  "equivalent": "кривий",
+  "literal": "kryvyy (crooked / uneven)",
+  "synonyms": [
+   "кособокий",
+   "перекошений",
+   "хлипкий",
+   "хиткий"
+  ],
+  "note": "Used for physical objects that are lopsided, unsteady, or malfunctioning in a comical, slightly unreliable way."
+ },
+ "woop-woop": {
+  "equivalent": "у чорта на куличках",
+  "literal": "u chorta na kulychkakh (at the devil's marsh mounds)",
+  "synonyms": [
+   "у дупі світу",
+   "в глибинці",
+   "за тридев'ять земель",
+   "на краю світу"
+  ],
+  "note": "A classic expressive idiom designating a godforsaken, remote place that takes ages to reach."
+ },
+ "yall": {
+  "equivalent": "народ",
+  "literal": "narod (people / folk)",
+  "synonyms": [
+   "людоньки",
+   "ви всі",
+   "панове",
+   "дружищечки"
+  ],
+  "note": "A friendly, warm vocative used to gather or greet a group of companions informally."
+ },
+ "yeah-nah": {
+  "equivalent": "та ні",
+  "literal": "ta ni (well no / but no)",
+  "synonyms": [
+   "та навряд",
+   "та нє",
+   "та куди там"
+  ],
+  "note": "Used to soften a negative response or express polite hesitation before declining."
+ }
+}

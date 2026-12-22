@@ -1,0 +1,3336 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "a dar com pau",
+  "literal": "to give with a stick (in extreme abundance)",
+  "synonyms": [
+   "chove no molhado",
+   "tem aos montes",
+   "mato"
+  ],
+  "note": "Saying something is 'mato' (like weeds) or 'a dar com pau' conveys that it is everywhere and unremarkable."
+ },
+ "a-doddle": {
+  "equivalent": "mamão com açúcar",
+  "literal": "papaya with sugar",
+  "synonyms": [
+   "moleza",
+   "sopa no mel",
+   "bico",
+   "fichinha"
+  ],
+  "note": "Evokes something utterly effortless and sweet to handle, ubiquitous across all age groups."
+ },
+ "ace": {
+  "equivalent": "gabaritar",
+  "literal": "to match the official answer key completely",
+  "synonyms": [
+   "mandar bem",
+   "arrebentar",
+   "tirar de letra",
+   "lacrar"
+  ],
+  "note": "Originating from standard exam answer keys (gabaritos), it specifically means getting 100% on a test."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "muita garganta",
+  "literal": "a lot of throat",
+  "synonyms": [
+   "muita conversa",
+   "só gogó",
+   "falação pura",
+   "papo furado"
+  ],
+  "note": "Often used as 'fulano é só gogó', indicating someone who boasts or talks big but lacks action or follow-through."
+ },
+ "all-nighter": {
+  "equivalent": "virada de noite",
+  "literal": "overnight turn",
+  "synonyms": [
+   "viradão",
+   "noite em claro",
+   "madrugada adentro"
+  ],
+  "note": "'Viradão' or 'virar a noite' is the universal informal phrasing among Brazilian university students and professionals."
+ },
+ "ankle-biter": {
+  "equivalent": "pirralho",
+  "literal": "brat / shrimp",
+  "synonyms": [
+   "toco de gente",
+   "baixinho",
+   "moleque",
+   "pivete"
+  ],
+  "note": "Often used teasingly or affectionately to refer to energetic toddlers running around."
+ },
+ "arvo": {
+  "equivalent": "tardezinha",
+  "literal": "little afternoon",
+  "synonyms": [
+   "tarde",
+   "fim de tarde",
+   "finalzinho da tarde"
+  ],
+  "note": "Brazilians affectionately use the diminutive 'tardezinha' to refer warmly to the mid-to-late afternoon or after-work social hours."
+ },
+ "ate": {
+  "equivalent": "entregou tudo",
+  "literal": "delivered everything",
+  "synonyms": [
+   "arrasou",
+   "serviu horrores",
+   "mandou muito bem",
+   "lacrou"
+  ],
+  "note": "Widely used across Brazilian social media to praise a stellar look, artistic delivery, or performance."
+ },
+ "aura": {
+  "equivalent": "presença",
+  "literal": "presence",
+  "synonyms": [
+   "moral",
+   "molho",
+   "brilho",
+   "marra"
+  ],
+  "note": "'Ter presença' captures the innate charisma, while slang like 'ter o molho' (having the sauce) or 'moral' covers the cool factor."
+ },
+ "avo": {
+  "equivalent": "abacate",
+  "literal": "avocado",
+  "synonyms": [
+   "abacatezinho",
+   "avocado"
+  ],
+  "note": "Unlike in Australia, Brazilians traditionally eat large sweet avocados blended into milkshakes rather than smashed on toast, though small Hass avocados are sold as 'avocado'."
+ },
+ "bail": {
+  "equivalent": "dar o bolo",
+  "literal": "to give the cake",
+  "synonyms": [
+   "furar",
+   "meter o pé",
+   "pular fora",
+   "vazar"
+  ],
+  "note": "'Furar' or 'dar o bolo' means flaking on an appointment, whereas 'vazar' means leaving abruptly."
+ },
+ "ballpark-figure": {
+  "equivalent": "por alto",
+  "literal": "by the top / roughly",
+  "synonyms": [
+   "chute",
+   "mais ou menos",
+   "aproximadamente",
+   "estimativa por cima"
+  ],
+  "note": "Used when giving an off-the-cuff estimate, as in 'falando por alto'."
+ },
+ "banter": {
+  "equivalent": "zoeira",
+  "literal": "noise/mockery",
+  "synonyms": [
+   "tirar sarro",
+   "resenha",
+   "golação",
+   "gozação"
+  ],
+  "note": "A quintessential part of Brazilian social life, where playful teasing among friends is affectionate rather than malicious."
+ },
+ "barbie": {
+  "equivalent": "churras",
+  "literal": "diminutive of barbecue",
+  "synonyms": [
+   "churrasco",
+   "churrasquinho",
+   "costelão"
+  ],
+  "note": "Short for 'churrasco', this is the cornerstone of Brazilian weekend socialization, family gatherings, and casual beer-drinking."
+ },
+ "bare": {
+  "equivalent": "um monte de",
+  "literal": "a pile of",
+  "synonyms": [
+   "para caramba",
+   "um bocado de",
+   "uma cacetada de",
+   "cheio de"
+  ],
+  "note": "'Para caramba' acts as an intensifier ('bare good' / 'bom pra caramba'), while 'um monte de' means a huge amount."
+ },
+ "basic": {
+  "equivalent": "básico",
+  "literal": "basic",
+  "synonyms": [
+   "sem sal",
+   "comum",
+   "maria-vai-com-as-outras",
+   "genérico"
+  ],
+  "note": "Carries a mildly dismissive tone toward mainstream aesthetics or lack of personal originality."
+ },
+ "beat": {
+  "equivalent": "morto com farofa",
+  "literal": "dead with toasted cassava flour",
+  "synonyms": [
+   "quebrado",
+   "moído",
+   "acabado",
+   "no bagaço"
+  ],
+  "note": "Humorous and expressive, widely used after an exhausting day of work or partying."
+ },
+ "bet": {
+  "equivalent": "fechou",
+  "literal": "closed / agreed",
+  "synonyms": [
+   "partiu",
+   "demorô",
+   "com certeza",
+   "bora"
+  ],
+  "note": "'Fechou' or 'demorô' serves as the sharp one-word Brazilian agreement meaning 'deal' or 'let's do it'."
+ },
+ "bevvy": {
+  "equivalent": "gelada",
+  "literal": "cold one",
+  "synonyms": [
+   "cervejinha",
+   "biritas",
+   "uma breja",
+   "mé"
+  ],
+  "note": "'Gelada' and 'breja' specifically evoke an ice-cold beer enjoyed informally among friends at a boteco."
+ },
+ "big-whoop": {
+  "equivalent": "grande coisa",
+  "literal": "big thing",
+  "synonyms": [
+   "lá essas coisas",
+   "e daí",
+   "ó que novidade",
+   "tanto faz"
+  ],
+  "note": "Delivered with dry irony to dismiss something someone else finds impressive."
+ },
+ "bikkie": {
+  "equivalent": "bolacha",
+  "literal": "biscuit / cracker",
+  "synonyms": [
+   "biscoito",
+   "bolachinha",
+   "biscoitinho"
+  ],
+  "note": "The eternal regional debate in Brazil pits São Paulo ('bolacha') against Rio de Janeiro ('biscoito') for any cookie or biscuit."
+ },
+ "bite-the-bullet": {
+  "equivalent": "engolir o sapo",
+  "literal": "to swallow the toad",
+  "synonyms": [
+   "encarar a fera",
+   "pegar o touro pelos chifres",
+   "bancar a bronca"
+  ],
+  "note": "Used to describe bracing yourself to endure an unpleasant or unavoidable duty without complaining."
+ },
+ "bits-and-bobs": {
+  "equivalent": "quinquilharias",
+  "literal": "knick-knacks / odds and ends",
+  "synonyms": [
+   "miudezas",
+   "trecos",
+   "cacarecos",
+   "bagulhinhos"
+  ],
+  "note": "Refers to small odds and ends, miscellaneous items, or tiny everyday chores."
+ },
+ "blimey": {
+  "equivalent": "caramba",
+  "literal": "good grief / wow",
+  "synonyms": [
+   "nossa senhora",
+   "eita",
+   "uau",
+   "vixe"
+  ],
+  "note": "A totally family-safe, mild interjection widely uttered across Brazil to voice sudden astonishment or mild dismay."
+ },
+ "bloke": {
+  "equivalent": "cara",
+  "literal": "face",
+  "synonyms": [
+   "maluco",
+   "mano",
+   "sujeito",
+   "rapaz"
+  ],
+  "note": "'Cara' is the universal Brazilian equivalent for any random or familiar guy, used dozens of times daily."
+ },
+ "bludger": {
+  "equivalent": "encostado",
+  "literal": "leaned against / propped up",
+  "synonyms": [
+   "vagabundo",
+   "folgado",
+   "preguiçoso"
+  ],
+  "note": "Refers to a freeloader who relies on others' efforts rather than working."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "pronto, acabou",
+  "literal": "ready, finished",
+  "synonyms": [
+   "e já era",
+   "tiro e queda",
+   "é batata",
+   "dois palitos"
+  ],
+  "note": "Placed at the end of a simple recipe or instruction set to show how effortless the solution is."
+ },
+ "bodge": {
+  "equivalent": "gambiarra",
+  "literal": "makeshift fix / improvised contraption",
+  "synonyms": [
+   "gambi",
+   "remendo",
+   "quebra-galho",
+   "jeitinho"
+  ],
+  "note": "'Gambiarra' is a cornerstone of Brazilian informal culture, referring to an ingenious, improvised, though often crude, fix."
+ },
+ "bonkers": {
+  "equivalent": "sem noção",
+  "literal": "without notion / senseless",
+  "synonyms": [
+   "maluco",
+   "bizarro",
+   "viajado",
+   "doido"
+  ],
+  "note": "Applied affectionately or playfully to people, wild prices, or absurd schemes that defy common sense."
+ },
+ "bottle-o": {
+  "equivalent": "distribuidora",
+  "literal": "beverage distributor",
+  "synonyms": [
+   "depósito de bebidas",
+   "adega",
+   "conveniência"
+  ],
+  "note": "In Brazil, neighborhood 'distribuidoras' or 'adegas' function just like bottle shops for stocking up on chilled beer and spirits."
+ },
+ "bougie": {
+  "equivalent": "fresco",
+  "literal": "fresh / delicate",
+  "synonyms": [
+   "chiquezinho",
+   "dondoca",
+   "cheio de nove-horas",
+   "esnobe"
+  ],
+  "note": "Often teased playfully to call someone pretentious or high-maintenance about their tastes."
+ },
+ "brain-rot": {
+  "equivalent": "fritar a mente",
+  "literal": "to fry the mind",
+  "synonyms": [
+   "derreter o cérebro",
+   "brisa torta",
+   "emburrecer"
+  ],
+  "note": "Expressions about melting or frying the brain ('derreter o cérebro') are commonly used to describe excessive doomscrolling."
+ },
+ "break-a-leg": {
+  "equivalent": "merda!",
+  "literal": "shit!",
+  "synonyms": [
+   "muita merda",
+   "boa sorte",
+   "quebra tudo"
+  ],
+  "note": "Following theatrical tradition, Brazilians shout 'Merda!' to performers before a show to ward off bad luck and wish success."
+ },
+ "brekkie": {
+  "equivalent": "café",
+  "literal": "coffee (short for café da manhã)",
+  "synonyms": [
+   "café da manhã",
+   "cafézinho",
+   "desjejum"
+  ],
+  "note": "Brazilians routinely shorten the full meal name 'café da manhã' to simply 'café' in everyday speech."
+ },
+ "brew": {
+  "equivalent": "chazinho",
+  "literal": "little tea",
+  "synonyms": [
+   "chá",
+   "chá mate",
+   "chá de ervas",
+   "xícara de chá"
+  ],
+  "note": "Tea is less of an all-day social staple than coffee in Brazil, so affectionate diminutives like 'chazinho' are used when offering a comforting cup."
+ },
+ "broke": {
+  "equivalent": "liso",
+  "literal": "smooth / slippery",
+  "synonyms": [
+   "zerado",
+   "duro",
+   "sem um tostão",
+   "na pindaíba"
+  ],
+  "note": "'Estar duro' and 'estar liso' are the standard colloquial ways to say you have zero money left in your wallet."
+ },
+ "brolly": {
+  "equivalent": "guarda-chuva",
+  "literal": "rain-guard",
+  "synonyms": [
+   "sombrinha",
+   "para-chuva"
+  ],
+  "note": "'Sombrinha' is the most ubiquitous affectionate or everyday diminutive used, especially for lightweight, foldable umbrellas."
+ },
+ "brownie-points": {
+  "equivalent": "pontos com o chefe",
+  "literal": "points with the boss",
+  "synonyms": [
+   "moral",
+   "puxar saco",
+   "crédito",
+   "pontinhos"
+  ],
+  "note": "Often phrased as 'ganhar moral' or 'ganhar pontos' by doing favors or flattering someone in authority."
+ },
+ "buck": {
+  "equivalent": "conto",
+  "literal": "tale / count",
+  "synonyms": [
+   "pila",
+   "pratas",
+   "pau"
+  ],
+  "note": "'Conto' is common throughout Brazil, while 'pila' is famous in the south and 'pau' is widely used for larger round sums."
+ },
+ "bucket-list": {
+  "equivalent": "lista de coisas para fazer antes de morrer",
+  "literal": "list of things to do before dying",
+  "synonyms": [
+   "lista de desejos",
+   "sonhos de consumo",
+   "metas de vida",
+   "minha listinha"
+  ],
+  "note": "Portuguese doesn't have a punchy native idiom derived from 'kicking the bucket', so descriptive phrases or 'lista de desejos' are used."
+ },
+ "bummed": {
+  "equivalent": "chateado",
+  "literal": "annoyed / upset",
+  "synonyms": [
+   "pra baixo",
+   "na bad",
+   "borocoxô",
+   "desanimado"
+  ],
+  "note": "'Na bad' and 'borocoxô' capture the informal, deflated mood particularly well among younger and older speakers respectively."
+ },
+ "bummer": {
+  "equivalent": "que mancada",
+  "literal": "what a stumble/limp",
+  "synonyms": [
+   "que sacanagem",
+   "que zica",
+   "que bad",
+   "balde de água fria"
+  ],
+  "note": "'Que mancada' or 'que bad' captures that exact flavor of casual disappointment or an unfortunate twist."
+ },
+ "bussin": {
+  "equivalent": "uma delícia",
+  "literal": "a delight",
+  "synonyms": [
+   "bom demais",
+   "de lamber os beiços",
+   "divino",
+   "estourado"
+  ],
+  "note": "Expresses intense culinary enjoyment, often accompanied by exaggerated enthusiasm."
+ },
+ "butty": {
+  "equivalent": "sanduba",
+  "literal": "sandwich (shortening)",
+  "synonyms": [
+   "misto",
+   "lanche",
+   "pão com alguma coisa"
+  ],
+  "note": "Extremely popular in casual conversation across Brazil when referring to any type of everyday sandwich."
+ },
+ "buzzkill": {
+  "equivalent": "estraga-prazeres",
+  "literal": "pleasure-ruiner",
+  "synonyms": [
+   "chato de galocha",
+   "corta-onda",
+   "água de salsicha",
+   "mané"
+  ],
+  "note": "'Corta-onda' specifically mirrors the vibe of someone killing a buzz or ruining high spirits."
+ },
+ "call-shotgun": {
+  "equivalent": "ir na frente",
+  "literal": "to go in front",
+  "synonyms": [
+   "banco da frente",
+   "pedir a frente",
+   "janelinha",
+   "copiloto"
+  ],
+  "note": "Brazilians usually just shout 'vou na frente!' or 'janelinha!' to claim prime seating."
+ },
+ "cark-it": {
+  "equivalent": "bater as botas",
+  "literal": "to beat the boots",
+  "synonyms": [
+   "ir pro saco",
+   "abotoar o paletó",
+   "pifar"
+  ],
+  "note": "'Bater as botas' specifically refers to dying, whereas 'ir pro saco' and 'pifar' work for both humans dying and gadgets breaking down."
+ },
+ "cash-cow": {
+  "equivalent": "mina de ouro",
+  "literal": "gold mine",
+  "synonyms": [
+   "vaca leiteira",
+   "galinha dos ovos de ouro",
+   "caça-níquel"
+  ],
+  "note": "While 'vaca leiteira' exists in business contexts, 'mina de ouro' and 'galinha dos ovos de ouro' are much more natural colloquial idioms."
+ },
+ "caught-in-4k": {
+  "equivalent": "pego no pulo",
+  "literal": "caught in the leap",
+  "synonyms": [
+   "pego no flagra",
+   "com a boca na botija",
+   "rodou"
+  ],
+  "note": "'Pego no flagra' is the standard colloquial term for being caught red-handed with undeniable proof."
+ },
+ "cheeky": {
+  "equivalent": "folgado",
+  "literal": "slack / overly comfortable",
+  "synonyms": [
+   "abusado",
+   "cara de pau",
+   "espertinho"
+  ],
+  "note": "While 'folgado' can be critical, it is frequently used with an affectionate tone to describe someone who playfully pushes their luck."
+ },
+ "cheerio": {
+  "equivalent": "falou!",
+  "literal": "spoken / agreed",
+  "synonyms": [
+   "valeu",
+   "fui",
+   "até mais"
+  ],
+  "note": "A very common, breezy, and casual way to wrap up a conversation and say goodbye in daily Brazilian speech."
+ },
+ "cheesed-off": {
+  "equivalent": "de saco cheio",
+  "literal": "with a full sack",
+  "synonyms": [
+   "por aqui",
+   "bolado",
+   "fulo da vida",
+   "sem paciência"
+  ],
+  "note": "A widely used colloquial expression showing deep impatience, annoyance, or exhaustion with a situation."
+ },
+ "cheesy": {
+  "equivalent": "cafona",
+  "literal": "tacky / kitsch",
+  "synonyms": [
+   "brega",
+   "piegas",
+   "mela-cueca"
+  ],
+  "note": "'Brega' and 'cafona' are iconic Brazilian terms for anything overly sentimental, tacky, or devoid of good taste."
+ },
+ "chefs-kiss": {
+  "equivalent": "na medida",
+  "literal": "to the exact measure",
+  "synonyms": [
+   "impecável",
+   "uma delícia",
+   "de lamber os beiços"
+  ],
+  "note": "When something is exquisitely executed, Brazilians often describe it as 'impecável' or use the food-inspired idiom 'de lamber os beiços'."
+ },
+ "cheugy": {
+  "equivalent": "cafona",
+  "literal": "tacky / uncool",
+  "synonyms": [
+   "brega",
+   "cringe",
+   "ultrapassado",
+   "fora de moda"
+  ],
+  "note": "While 'cringe' was widely adopted by Brazilian Gen Z, traditional terms like 'cafona' and 'brega' capture that slightly out-of-touch vibe."
+ },
+ "chill": {
+  "equivalent": "de boa",
+  "literal": "in good",
+  "synonyms": [
+   "suave",
+   "tranquilo",
+   "na maciota",
+   "sussa"
+  ],
+  "note": "Extremely versatile in Brazilian Portuguese, working as an adjective, adverb, or state of being."
+ },
+ "chill-out": {
+  "equivalent": "relaxa",
+  "literal": "relax",
+  "synonyms": [
+   "fica sussa",
+   "esfria a cabeça",
+   "desestressa",
+   "fica de boa"
+  ],
+  "note": "'Fica de boa' and 'fica sussa' are immensely popular across all age groups to soothe someone worked up."
+ },
+ "chinwag": {
+  "equivalent": "jogar conversa fora",
+  "literal": "to throw conversation away",
+  "synonyms": [
+   "bater papo",
+   "tricotar",
+   "trocar uma ideia",
+   "fofocar"
+  ],
+  "note": "Evokes a laid-back, informal catch-up between close friends over coffee or beer."
+ },
+ "chock-a-block": {
+  "equivalent": "lotado",
+  "literal": "filled to capacity",
+  "synonyms": [
+   "socado",
+   "entupido",
+   "à beça",
+   "bombando"
+  ],
+  "note": "Frequently extended colloquially to 'lotado até a tampa' to mean packed to the absolute brim."
+ },
+ "chockers": {
+  "equivalent": "lotado",
+  "literal": "full to capacity",
+  "synonyms": [
+   "abarrotado",
+   "entupido",
+   "socado",
+   "à beça"
+  ],
+  "note": "Used universally for public transit, venues, or places packed so tightly that nobody else can fit."
+ },
+ "chook": {
+  "equivalent": "frango",
+  "literal": "chicken (often young chicken/meat)",
+  "synonyms": [
+   "galinha",
+   "franguinho",
+   "galinhote"
+  ],
+  "note": "'Frango' usually refers to culinary chicken, whereas 'galinha' refers to live adult hens, though both work colloquially."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "meter um atestado",
+  "literal": "to put in a medical certificate",
+  "synonyms": [
+   "dar migué",
+   "dar uma de louco",
+   "matar o trampo"
+  ],
+  "note": "Refers specifically to faking an excuse or securing a doctor's sick note to skip work or school."
+ },
+ "chuffed": {
+  "equivalent": "amarradão",
+  "literal": "tied up / thrilled",
+  "synonyms": [
+   "todo bobo",
+   "feliz da vida",
+   "radiante"
+  ],
+  "note": "'Amarradão' captures that deeply pleased, visibly satisfied state of being thrilled with an outcome."
+ },
+ "chump-change": {
+  "equivalent": "trocado",
+  "literal": "pocket change",
+  "synonyms": [
+   "migalhas",
+   "mixaria",
+   "dinheiro de pinga"
+  ],
+  "note": "'Mixaria' conveys an insignificantly small amount, while 'dinheiro de pinga' implies money only good for cheap drinks."
+ },
+ "clap-back": {
+  "equivalent": "dar uma resposta à altura",
+  "literal": "to give a reply of equal height",
+  "synonyms": [
+   "dar o troco",
+   "rebater",
+   "dar um fecho",
+   "lacrar"
+  ],
+  "note": "In social media and youth culture, delivering an unanswerable comeback is commonly called 'dar um fecho' or 'rebater'."
+ },
+ "cool-beans": {
+  "equivalent": "belezinha",
+  "literal": "little beauty",
+  "synonyms": [
+   "show de bola",
+   "fechou",
+   "massa",
+   "jóia"
+  ],
+  "note": "A lighthearted, slightly retro or cheerful agreement equivalent to playful affirmation."
+ },
+ "cop-out": {
+  "equivalent": "desculpa esfarrapada",
+  "literal": "ragged excuse",
+  "synonyms": [
+   "tirar o corpo fora",
+   "sabonetada",
+   "escapatória"
+  ],
+  "note": "'Tirar o corpo fora' is the typical verbal phrase for the action of dodging duty or commitment."
+ },
+ "couch-potato": {
+  "equivalent": "largado no sofá",
+  "literal": "dumped on the couch",
+  "synonyms": [
+   "preguiçoso",
+   "chocado no sofá",
+   "vegetando",
+   "maratonista de sofá"
+  ],
+  "note": "Brazilians often talk about 'ficar jogado/largado no sofá' or simply 'vegetar' all afternoon."
+ },
+ "cozzie": {
+  "equivalent": "roupa de banho",
+  "literal": "bath clothes",
+  "synonyms": [
+   "maiô",
+   "biquíni",
+   "sunga"
+  ],
+  "note": "While 'roupa de banho' is the blanket term, Brazilians almost always specify the exact garment like 'sunga' for men or 'biquíni' for women."
+ },
+ "cracking": {
+  "equivalent": "do caramba",
+  "literal": "of the heck / wicked good",
+  "synonyms": [
+   "sensacional",
+   "show de bola",
+   "massa",
+   "da hora"
+  ],
+  "note": "A versatile, positive modifier that denotes top-notch quality, whether describing a goal, a concert, or a fantastic meal."
+ },
+ "cram": {
+  "equivalent": "virar a noite estudando",
+  "literal": "to pull an all-nighter studying",
+  "synonyms": [
+   "enfiar a cara nos livros",
+   "decorar em cima da hora",
+   "estudar na loucura",
+   "dar um gás"
+  ],
+  "note": "Usually described as 'estudar em cima da hora' or doing a desperate last-minute marathon called 'dar um gás'."
+ },
+ "crash": {
+  "equivalent": "capotar",
+  "literal": "to roll over / to overturn",
+  "synonyms": [
+   "apagar",
+   "desmaiar",
+   "dormir feito uma pedra",
+   "desabar"
+  ],
+  "note": "Commonly used for instantly collapsing into deep sleep due to intense exhaustion."
+ },
+ "cream-crackered": {
+  "equivalent": "moído",
+  "literal": "ground / crushed",
+  "synonyms": [
+   "arrebentado",
+   "morto com farofa",
+   "pregado",
+   "estragado"
+  ],
+  "note": "Widely used to express physical exhaustion after hard work or intense exercise."
+ },
+ "cringe": {
+  "equivalent": "vergonha alheia",
+  "literal": "foreign shame / secondhand shame",
+  "synonyms": [
+   "mico",
+   "passar vergonha",
+   "constrangedor"
+  ],
+  "note": "'Vergonha alheia' is the classic Brazilian phrase for vicarious embarrassment, though the loanword 'cringe' itself is also widely used online."
+ },
+ "crook": {
+  "equivalent": "bichado",
+  "literal": "worm-eaten / buggy",
+  "synonyms": [
+   "zuado",
+   "capengando",
+   "ruim",
+   "baqueado"
+  ],
+  "note": "Extremely versatile slang used both for a person feeling under the weather and for a broken machine or car."
+ },
+ "crunch-time": {
+  "equivalent": "hora H",
+  "literal": "the H-hour (the decisive hour)",
+  "synonyms": [
+   "reta final",
+   "momento decisivo",
+   "hora do vamo ver",
+   "aperto"
+  ],
+  "note": "'A hora do vamos ver' captures the informal tension and demand for results right before a critical deadline."
+ },
+ "cuppa": {
+  "equivalent": "cafezinho",
+  "literal": "little coffee",
+  "synonyms": [
+   "chazinho",
+   "pingado",
+   "café quentinho"
+  ],
+  "note": "While British culture revolves around tea, Brazil's universal social hospitality ritual and workday pick-me-up is invariably the 'cafezinho'."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "ir direto ao ponto",
+  "literal": "to go straight to the point",
+  "synonyms": [
+   "sem rodeios",
+   "papo reto",
+   "encurtar a conversa",
+   "desembuchar"
+  ],
+  "note": "Extremely common in informal and semi-formal contexts alike, with 'papo reto' being the more urban, youth-oriented variant."
+ },
+ "daggy": {
+  "equivalent": "brega",
+  "literal": "tacky / unstylish",
+  "synonyms": [
+   "cafona",
+   "tosco",
+   "mal-arrumado",
+   "jeca"
+  ],
+  "note": "While 'brega' can imply poor taste, it is often applied affectionately to unfashionable, cozy home clothes."
+ },
+ "deadset": {
+  "equivalent": "na moral",
+  "literal": "in good morals / seriously",
+  "synonyms": [
+   "papo reto",
+   "sem zoeira",
+   "jura?",
+   "na real"
+  ],
+  "note": "Works both as an affirmation ('for real') and as an incredulous question ('Are you serious?')."
+ },
+ "debbie-downer": {
+  "equivalent": "estraga-prazeres",
+  "literal": "pleasure-spoiler",
+  "synonyms": [
+   "desmancha-prazeres",
+   "urubu",
+   "bota-defeito",
+   "zé-ruela"
+  ],
+  "note": "Calling someone an 'urubu' (vulture) evokes bringing bad omens and lingering pessimism to an otherwise fun setting."
+ },
+ "delulu": {
+  "equivalent": "iludido",
+  "literal": "deluded",
+  "synonyms": [
+   "viajando na maionese",
+   "em Nárnia",
+   "fora da casinha",
+   "viajandão"
+  ],
+  "note": "Younger Brazilians borrow 'delulu' directly on TikTok/Twitter, while 'iludido' is the standard colloquial term for romantic wishful thinking."
+ },
+ "devo": {
+  "equivalent": "arrasado",
+  "literal": "razed / devastated",
+  "synonyms": [
+   "na bad",
+   "chateado",
+   "malzaço",
+   "no chão"
+  ],
+  "note": "Used when someone is genuinely crestfallen, heartbroken, or intensely disappointed."
+ },
+ "dibs": {
+  "equivalent": "cancei",
+  "literal": "I claimed / called it",
+  "synonyms": [
+   "é meu",
+   "pedi primeiro",
+   "tá reservado",
+   "meu nome tá nele"
+  ],
+  "note": "In childhood slang, 'cancei' or simply yelling 'é meu!' (it's mine!) is the standard way to claim the front seat or the last treat."
+ },
+ "diss": {
+  "equivalent": "esculachar",
+  "literal": "to humiliate / chew out",
+  "synonyms": [
+   "detonar",
+   "queimar",
+   "dar um fecho",
+   "alfinetar"
+  ],
+  "note": "Widely used in everyday life and hip-hop to denote public roastings, insults, or put-downs."
+ },
+ "dodgy": {
+  "equivalent": "suspeito",
+  "literal": "suspicious",
+  "synonyms": [
+   "furado",
+   "meia-boca",
+   "esquisito",
+   "cilada"
+  ],
+  "note": "'Furado' is especially natural when describing shady deals, unreliable plans, or questionable items."
+ },
+ "dogs-dinner": {
+  "equivalent": "uma zona",
+  "literal": "a red-light zone / mess",
+  "synonyms": [
+   "um fuzuê",
+   "um desastre",
+   "uma bagunça",
+   "um carnaval"
+  ],
+  "note": "Used constantly to refer to chaotic situations, sloppy workmanship, or messy rooms."
+ },
+ "doomscrolling": {
+  "equivalent": "rolagem da desgraça",
+  "literal": "scroll of misfortune",
+  "synonyms": [
+   "consumo mórbido de notícias",
+   "ficar caçando tragédia",
+   "rolar feed sem parar"
+  ],
+  "note": "While internet-savvy Brazilians often adapt the English term, 'rolagem da desgraça' vividly captures the compulsive habit of consuming bad news."
+ },
+ "doona": {
+  "equivalent": "edredom",
+  "literal": "eiderdown / duvet",
+  "synonyms": [
+   "acolchoado",
+   "cobertor",
+   "colcha"
+  ],
+  "note": "'Edredom' is the universal standard term for a thick, fluffy bed quilt or duvet across Brazil."
+ },
+ "dope": {
+  "equivalent": "muito foda",
+  "literal": "very f**k (awesome)",
+  "synonyms": [
+   "sensacional",
+   "top",
+   "brabo",
+   "irado"
+  ],
+  "note": "Widely used among younger demographics to describe music, style, or outstanding feats."
+ },
+ "drongo": {
+  "equivalent": "mané",
+  "literal": "simpleton / dupe (from Manuel)",
+  "synonyms": [
+   "boboca",
+   "otário",
+   "pateta",
+   "tanso"
+  ],
+  "note": "A classic, mild colloquial insult for someone acting clumsy, clueless, or gullible."
+ },
+ "drop-the-ball": {
+  "equivalent": "dar mole",
+  "literal": "to give soft / to slack off",
+  "synonyms": [
+   "vacilar",
+   "picar a mula",
+   "dormir no ponto",
+   "pisar na bola"
+  ],
+  "note": "'Pisar na bola' and 'dar mole' are the absolute go-to Brazilian idioms for letting someone down or fumbling a responsibility."
+ },
+ "dude": {
+  "equivalent": "cara",
+  "literal": "face",
+  "synonyms": [
+   "mano",
+   "velho",
+   "parceiro",
+   "muleque"
+  ],
+  "note": "The universal informal vocative across Brazil, interchangeable with 'mano' in São Paulo."
+ },
+ "dumpster-fire": {
+  "equivalent": "um show de horrores",
+  "literal": "a horror show",
+  "synonyms": [
+   "um caos total",
+   "uma bagunça generalizada",
+   "uma tragédia anunciada"
+  ],
+  "note": "Widely used to describe public relations disasters, terrible events, or completely mismanaged situations."
+ },
+ "dunny": {
+  "equivalent": "casinha",
+  "literal": "little house",
+  "synonyms": [
+   "patente",
+   "trono",
+   "privada"
+  ],
+  "note": "'Casinha' specifically brings to mind the traditional rural outhouse, while 'trono' or 'privada' are everyday bathroom slang."
+ },
+ "earbashing": {
+  "equivalent": "aluguel de ouvido",
+  "literal": "ear rental",
+  "synonyms": [
+   "esporro",
+   "sermão",
+   "palestra",
+   "bronca"
+  ],
+  "note": "'Alugar o ouvido' implies holding someone hostage in endless conversation, while 'levar um esporro' means receiving a furious lecture."
+ },
+ "easy-peasy": {
+  "equivalent": "mamão com açúcar",
+  "literal": "papaya with sugar",
+  "synonyms": [
+   "molezinha",
+   "bico",
+   "fichinha"
+  ],
+  "note": "A beloved, playful idiom meaning a task is completely effortless or trivial."
+ },
+ "ends": {
+  "equivalent": "quebrada",
+  "literal": "broken angle / bend",
+  "synonyms": [
+   "área",
+   "bairro",
+   "pedaço",
+   "quebradinha"
+  ],
+  "note": "Originating in São Paulo rap culture, 'quebrada' is now the standard youth slang across urban Brazil for one's home turf or hood."
+ },
+ "era": {
+  "equivalent": "fase",
+  "literal": "phase",
+  "synonyms": [
+   "momento",
+   "vibe",
+   "onda"
+  ],
+  "note": "While Gen Z in Brazil often borrows the English word 'era' directly online, 'fase' is the universal everyday term used across all demographics."
+ },
+ "esky": {
+  "equivalent": "cooler",
+  "literal": "cooler (borrowed from English)",
+  "synonyms": [
+   "caixa térmica",
+   "isopor",
+   "geleira"
+  ],
+  "note": "'Cooler' or 'isopor' (the Styrofoam version) is an absolute beach and barbecue essential across Brazil."
+ },
+ "extra": {
+  "equivalent": "espalhafatoso",
+  "literal": "loud / showy",
+  "synonyms": [
+   "exagerado",
+   "over",
+   "sem noção",
+   "aparecido"
+  ],
+  "note": "Describes people or outfits that are dramatic, loud, and constantly drawing attention."
+ },
+ "faff-around": {
+  "equivalent": "enrolar",
+  "literal": "to roll up / stall",
+  "synonyms": [
+   "ficar de enrolação",
+   "moscar",
+   "empurrar com a barriga"
+  ],
+  "note": "'Enrolar' is the quintessential Brazilian verb for procrastinating, dithering, or complicating a straightforward task."
+ },
+ "fair-dinkum": {
+  "equivalent": "papo reto",
+  "literal": "straight talk",
+  "synonyms": [
+   "na moral",
+   "sério mesmo?",
+   "sem caô"
+  ],
+  "note": "'Papo reto' conveys absolute honesty and authenticity, while asking 'É sério mesmo?' mirrors the rhetorical 'Fair dinkum?'."
+ },
+ "fair-go": {
+  "equivalent": "dar uma chance",
+  "literal": "to give a chance",
+  "synonyms": [
+   "dar uma colher de chá",
+   "pegar leve",
+   "jogar limpo"
+  ],
+  "note": "Commonly heard as 'dar uma colher de chá' when asking someone to cut someone a break or give them an easy pass."
+ },
+ "fam": {
+  "equivalent": "parceiro",
+  "literal": "partner",
+  "synonyms": [
+   "mano",
+   "truta",
+   "cria",
+   "meu povo"
+  ],
+  "note": "'Cria' or 'mano' are widely used in street slang to refer to close circle companions and trusted peers."
+ },
+ "fender-bender": {
+  "equivalent": "raladinha",
+  "literal": "little scrape",
+  "synonyms": [
+   "esbarrão",
+   "batidinha",
+   "encostada",
+   "totó"
+  ],
+  "note": "Diminutives are naturally favored in Brazil to minimize the perceived severity of minor traffic incidents."
+ },
+ "finna": {
+  "equivalent": "se preparando pra",
+  "literal": "getting ready to",
+  "synonyms": [
+   "a fim de",
+   "prestes a",
+   "partiu",
+   "pronto pra"
+  ],
+  "note": "In conversational Brazilian Portuguese, imminent action is usually framed casually with 'prestes a' or youth slang like 'partiu'."
+ },
+ "fit": {
+  "equivalent": "gato",
+  "literal": "cat",
+  "synonyms": [
+   "gostoso",
+   "pedação",
+   "pão",
+   "maravilhoso"
+  ],
+  "note": "Calling someone a 'gato' (or 'gata') is the default informal way to say they are good-looking."
+ },
+ "fixer-upper": {
+  "equivalent": "imóvel precisando de reforma",
+  "literal": "property needing renovation",
+  "synonyms": [
+   "casa no osso",
+   "espelunca",
+   "lata velha",
+   "bagaço"
+  ],
+  "note": "While real estate listings use polite phrases, informal conversation often uses 'bagaço' or 'lata velha' (for cars or rundown properties) to denote extreme disrepair."
+ },
+ "flake": {
+  "equivalent": "dar o cano",
+  "literal": "to give the pipe",
+  "synonyms": [
+   "furar",
+   "dar bolo",
+   "amarelar",
+   "pipocar"
+  ],
+  "note": "A person who habitually flakes is called a 'furão' or someone who 'vive dando bolo'."
+ },
+ "flat-out": {
+  "equivalent": "a mil por hora",
+  "literal": "at a thousand miles per hour",
+  "synonyms": [
+   "no corre",
+   "na correria",
+   "atolado de trampo",
+   "a todo vapor"
+  ],
+  "note": "Brazilians usually describe busy hustle as being 'na correria' or operating 'a mil'."
+ },
+ "flex": {
+  "equivalent": "tirar onda",
+  "literal": "to ride a wave",
+  "synonyms": [
+   "esbanjar",
+   "se gabar",
+   "ostentar",
+   "pagar de"
+  ],
+  "note": "Commonly used both for playful bragging and serious boasting about status or possessions."
+ },
+ "fomo": {
+  "equivalent": "medo de ficar de fora",
+  "literal": "fear of staying outside",
+  "synonyms": [
+   "fomo",
+   "neura de perder o rolê",
+   "insegurança de perder algo",
+   "vontade de tá em tudo"
+  ],
+  "note": "The English acronym 'FOMO' is widely recognized and used verbatim on Brazilian social media."
+ },
+ "footy": {
+  "equivalent": "futebol",
+  "literal": "association football",
+  "synonyms": [
+   "fut",
+   "futebolzinho",
+   "pelada",
+   "bater uma bola"
+  ],
+  "note": "'Pelada' specifically denotes a casual, amateur pickup game of football with friends."
+ },
+ "freak-out": {
+  "equivalent": "surtar",
+  "literal": "to have an outburst / outbreak",
+  "synonyms": [
+   "pirar",
+   "dar a louca",
+   "rodar a baiana",
+   "perder a linha"
+  ],
+  "note": "Covers everything from excited overreactions to furious, dramatic emotional blowups."
+ },
+ "full-of-beans": {
+  "equivalent": "com a corda toda",
+  "literal": "with the whole rope (wound up)",
+  "synonyms": [
+   "a mil por hora",
+   "elétrico",
+   "cheio de gás",
+   "ligado no 220"
+  ],
+  "note": "Describes someone bursting with hyperactive energy, joy, or enthusiasm."
+ },
+ "gaff": {
+  "equivalent": "cafofo",
+  "literal": "humble home / hideaway",
+  "synonyms": [
+   "barraco",
+   "toca",
+   "apê",
+   "humilde residência"
+  ],
+  "note": "A warm and slightly humorous term for one's own apartment, house, or personal retreat."
+ },
+ "gatekeeping": {
+  "equivalent": "esconder o jogo",
+  "literal": "to hide the game",
+  "synonyms": [
+   "guardar a sete chaves",
+   "fazer monopólio",
+   "esconder a fonte",
+   "segurar a informação"
+  ],
+  "note": "Colloquially describes concealing a favorite thrift store, artist, or secret hack so others cannot access it."
+ },
+ "gday": {
+  "equivalent": "fala aí",
+  "literal": "speak there / say it",
+  "synonyms": [
+   "e aí",
+   "beleza?",
+   "salve",
+   "opa"
+  ],
+  "note": "Ultra-common everyday greetings among peers, equivalent to asking 'What's up?' or saying 'Hey'."
+ },
+ "ghosting": {
+  "equivalent": "dar um vácuo",
+  "literal": "to give a vacuum",
+  "synonyms": [
+   "dar um perdido",
+   "sumir do mapa",
+   "deixar no vácuo"
+  ],
+  "note": "'Deixar no vácuo' means leaving someone hanging with no reply, while 'dar um perdido' captures vanishing completely."
+ },
+ "give-it-some-welly": {
+  "equivalent": "pisar fundo",
+  "literal": "to step deep (on the gas)",
+  "synonyms": [
+   "dar um gás",
+   "botar pressão",
+   "pesar a mão",
+   "mandar ver"
+  ],
+  "note": "Can literally refer to flooring the gas pedal or figuratively to giving maximum effort."
+ },
+ "glow-up": {
+  "equivalent": "dar um grau",
+  "literal": "to give a degree / boost",
+  "synonyms": [
+   "recauchutagem",
+   "dar uma virada",
+   "subir de nível",
+   "dar um trato"
+  ],
+  "note": "While 'glow-up' is often adopted unchanged on social media, 'dar um grau' or 'dar um trato' are classic idioms for upgrading appearance."
+ },
+ "gnarly": {
+  "equivalent": "sinistro",
+  "literal": "sinister / eerie",
+  "synonyms": [
+   "cabuloso",
+   "pesado",
+   "da hora",
+   "bizarro"
+  ],
+  "note": "Just like 'gnarly', 'sinistro' and 'cabuloso' flip between meaning mind-blowingly awesome and genuinely terrifying or revolting."
+ },
+ "go-getter": {
+  "equivalent": "desenrolado",
+  "literal": "unrolled / untangled",
+  "synonyms": [
+   "faca na bota",
+   "sangue nos olhos",
+   "batalhador",
+   "correria"
+  ],
+  "note": "Describes someone resourceful, proactive, and capable of solving any hurdle effortlessly."
+ },
+ "go-pear-shaped": {
+  "equivalent": "dar ruim",
+  "literal": "to give bad",
+  "synonyms": [
+   "ir pro brejo",
+   "desandar",
+   "dar zebra",
+   "azedar"
+  ],
+  "note": "The quintessential modern Brazilian slang phrase for plans going catastrophically or unexpectedly off course."
+ },
+ "goat": {
+  "equivalent": "o maior de todos os tempos",
+  "literal": "the greatest of all times",
+  "synonyms": [
+   "o brabo",
+   "o rei",
+   "o monstro",
+   "o patrão"
+  ],
+  "note": "In Brazilian sports culture, calling a standout performer 'o brabo' or 'monstro' conveys GOAT status."
+ },
+ "gobby": {
+  "equivalent": "bocudo",
+  "literal": "big-mouthed",
+  "synonyms": [
+   "desbocado",
+   "espalhafatoso",
+   "tagarela",
+   "linguarudo"
+  ],
+  "note": "Directly translates the cheeky, loudmouthed, and impudent nature of talking too much."
+ },
+ "gobsmacked": {
+  "equivalent": "de queixo caído",
+  "literal": "with one's chin dropped",
+  "synonyms": [
+   "chocado",
+   "perplexo",
+   "sem palavras"
+  ],
+  "note": "A widely used idiom that paints an exact picture of being left slack-jawed and speechless in disbelief."
+ },
+ "gormless": {
+  "equivalent": "mosca-morta",
+  "literal": "dead fly",
+  "synonyms": [
+   "lerdo",
+   "abobado",
+   "lesado",
+   "bocó"
+  ],
+  "note": "Used playfully or dismissively to describe someone with an absent, sluggish, or blank look on their face."
+ },
+ "grog": {
+  "equivalent": "mé",
+  "literal": "honey (slang popularized by comedian Mussum)",
+  "synonyms": [
+   "birita",
+   "cana",
+   "goró",
+   "breja"
+  ],
+  "note": "Extremely common in informal settings to refer affectionately to any alcoholic drink, especially cachaça or beer."
+ },
+ "grub": {
+  "equivalent": "rango",
+  "literal": "food / chow",
+  "synonyms": [
+   "bóia",
+   "gororoba",
+   "marmita",
+   "larica"
+  ],
+  "note": "The quintessential Brazilian slang word for food, lunch, or a hearty meal."
+ },
+ "gutted": {
+  "equivalent": "arrasado",
+  "literal": "flattened / devastated",
+  "synonyms": [
+   "chateadíssimo",
+   "na fossa",
+   "desolado",
+   "no chão"
+  ],
+  "note": "Conveys that heavy, punch-to-the-gut feeling when plans fall apart or your team loses a crucial match."
+ },
+ "hang-out": {
+  "equivalent": "ficar de bobeira",
+  "literal": "to stay foolish/idle",
+  "synonyms": [
+   "dar um rolê",
+   "ficar à toa",
+   "colar com a galera",
+   "trocar uma ideia"
+  ],
+  "note": "Used when chilling around with friends without any specific plan or destination."
+ },
+ "hangry": {
+  "equivalent": "com mau humor de fome",
+  "literal": "in a bad mood from hunger",
+  "synonyms": [
+   "bichado de fome",
+   "virado no bicho de fome",
+   "irritado de fome"
+  ],
+  "note": "Brazilian Portuguese describes this state vividly through phrases combining raw hunger with sudden foul temper."
+ },
+ "hard-yakka": {
+  "equivalent": "ralação",
+  "literal": "grating / friction",
+  "synonyms": [
+   "trampo pesado",
+   "labuta",
+   "osso duro",
+   "peia"
+  ],
+  "note": "Used constantly to describe demanding physical work, grinding effort, or an exhausting job."
+ },
+ "have-a-butchers": {
+  "equivalent": "dar uma espiada",
+  "literal": "to give a spy/peek",
+  "synonyms": [
+   "dar uma olhada",
+   "dar um bizu",
+   "dar um confere",
+   "bater o olho"
+  ],
+  "note": "A very casual way to suggest taking a quick look at something without committing much time."
+ },
+ "have-a-gander": {
+  "equivalent": "dar uma olhada",
+  "literal": "to give a look",
+  "synonyms": [
+   "dar uma espiada",
+   "dar um bizu",
+   "dar um confere",
+   "dar uma checada"
+  ],
+  "note": "Standard colloquial phrase used whenever someone wants to quickly browse or inspect something."
+ },
+ "head-scratcher": {
+  "equivalent": "sinuca de bico",
+  "literal": "corner pool shot",
+  "synonyms": [
+   "quebra-cabeça",
+   "pepino",
+   "osso duro de roer",
+   "nó cego"
+  ],
+  "note": "Describes a puzzling situation or tricky problem that leaves everyone perplexed."
+ },
+ "heaps": {
+  "equivalent": "pra caramba",
+  "literal": "to the extreme / a heck of a lot",
+  "synonyms": [
+   "demais",
+   "um monte",
+   "a rodo"
+  ],
+  "note": "A universal and polite intensifier in Brazilian speech that works seamlessly for both large quantities and strong emphasis."
+ },
+ "hella": {
+  "equivalent": "pra caramba",
+  "literal": "to caramba (euphemistic intensifier)",
+  "synonyms": [
+   "paca",
+   "demais",
+   "super",
+   "mó"
+  ],
+  "note": "'Pra caramba' and 'mó' (short for 'maior') serve as versatile, expressive intensifiers in daily conversation."
+ },
+ "hen-do": {
+  "equivalent": "despedida de solteira",
+  "literal": "bachelorette party",
+  "synonyms": [
+   "chá de lingerie",
+   "chá de panela",
+   "chá de bar"
+  ],
+  "note": "'Despedida de solteira' is the general party, while 'chá de lingerie' is a common intimate variant with close friends."
+ },
+ "high-key": {
+  "equivalent": "na cara dura",
+  "literal": "with a hard face",
+  "synonyms": [
+   "totalmente",
+   "escancarado",
+   "sem vergonha nenhuma",
+   "na lata"
+  ],
+  "note": "Used when something is done or admitted overtly, boldly, and without any attempt to hide it."
+ },
+ "hit-the-road": {
+  "equivalent": "pegar a estrada",
+  "literal": "to catch the highway",
+  "synonyms": [
+   "meter o pé",
+   "picar a mula",
+   "vazar",
+   "partir"
+  ],
+  "note": "Can refer both to departing on an actual trip or simply leaving a social gathering."
+ },
+ "hit-the-sack": {
+  "equivalent": "capotar",
+  "literal": "to overturn / flip a car",
+  "synonyms": [
+   "cair nos braços de Morfeu",
+   "ir pra cama",
+   "apagar",
+   "bater a biela"
+  ],
+  "note": "Commonly used when someone drops straight to sleep instantly out of sheer exhaustion."
+ },
+ "hit-up": {
+  "equivalent": "dar um toque",
+  "literal": "to give a touch",
+  "synonyms": [
+   "chamar no zap",
+   "mandar mensagem",
+   "dar um alô",
+   "dar um grito"
+  ],
+  "note": "'Dar um toque' covers any heads-up or ping, while 'chamar no zap' specifically means dropping someone a WhatsApp text."
+ },
+ "hold-your-horses": {
+  "equivalent": "segura a onda",
+  "literal": "hold the wave",
+  "synonyms": [
+   "calma lá",
+   "pera lá",
+   "vai com calma",
+   "segura o tchan"
+  ],
+  "note": "An informal way to tell someone to calm down, slow their pace, or be patient."
+ },
+ "hooroo": {
+  "equivalent": "falou",
+  "literal": "spoke / agreed",
+  "synonyms": [
+   "valeu",
+   "até mais",
+   "fui",
+   "tchauzinho"
+  ],
+  "note": "A classic, ultra-casual send-off among friends, often clipped simply to 'falou' or 'flw'."
+ },
+ "innit": {
+  "equivalent": "né",
+  "literal": "contraction of 'não é' (isn't it)",
+  "synonyms": [
+   "tá ligado?",
+   "sabe?",
+   "entendeu?"
+  ],
+  "note": "Ubiquitous in spoken Brazilian Portuguese as a universal conversational confirmation tag at the end of clauses."
+ },
+ "its-giving": {
+  "equivalent": "tá com uma vibe de",
+  "literal": "has a vibe of",
+  "synonyms": [
+   "tá exalando",
+   "tá passando uma energia de",
+   "tá com cara de",
+   "tem cara de"
+  ],
+  "note": "Captures the perceived aura, aesthetic, or attitude that someone or something projects."
+ },
+ "iykyk": {
+  "equivalent": "quem sabe, sabe",
+  "literal": "who knows, knows",
+  "synonyms": [
+   "só quem viveu sabe",
+   "entendedores entenderão",
+   "só os de verdade sabem",
+   "pega a visão"
+  ],
+  "note": "Widely shared as captions or comments referencing shared subcultural memories or inside jokes."
+ },
+ "jammy": {
+  "equivalent": "cagão",
+  "literal": "shitter (vulgar-colloquial for extremely lucky)",
+  "synonyms": [
+   "rabudo",
+   "sortudo pra caramba",
+   "iluminado",
+   "cheio de sorte"
+  ],
+  "note": "Often teasingly applied to someone who achieved an improbable, unearned victory through pure fluke."
+ },
+ "jiggery-pokery": {
+  "equivalent": "maracutaia",
+  "literal": "dodgy dealing / scheme",
+  "synonyms": [
+   "falcatrua",
+   "armação",
+   "marmotagem",
+   "mutreta"
+  ],
+  "note": "Perfect for backroom wheeling, shady bureaucratic tricks, or petty corruption."
+ },
+ "jinx": {
+  "equivalent": "pé-frio",
+  "literal": "cold foot",
+  "synonyms": [
+   "urubu",
+   "zica",
+   "agourento"
+  ],
+  "note": "For a person or thing bringing bad luck, 'pé-frio' is universal, while the simultaneous-speech game is usually acknowledged with 'falou junto!' or 'pede um doce!'."
+ },
+ "jonesing": {
+  "equivalent": "na fissura",
+  "literal": "in the fissure / craving intensely",
+  "synonyms": [
+   "babando por",
+   "com a macaca",
+   "morrendo de vontade",
+   "se coçando"
+  ],
+  "note": "'Estar na fissura' originated in substance craving but is now routinely used jokingly for coffee, sweets, or party cravings."
+ },
+ "kerfuffle": {
+  "equivalent": "bafafá",
+  "literal": "hubbub / commotion",
+  "synonyms": [
+   "fuzuê",
+   "quiproquó",
+   "auê",
+   "barulho"
+  ],
+  "note": "A fun, informal term capturing noisy drama, confusion, or petty squabbles in public."
+ },
+ "kick-back": {
+  "equivalent": "relaxar na boa",
+  "literal": "to relax in the good",
+  "synonyms": [
+   "ficar sussa",
+   "ficar de pernas para o ar",
+   "desopilar",
+   "curtir uma preguiça"
+  ],
+  "note": "Perfect for expressing zero desire to do anything strenuous after a tiring week."
+ },
+ "kip": {
+  "equivalent": "cochilo",
+  "literal": "a snooze/doze",
+  "synonyms": [
+   "soneca",
+   "pestana",
+   "tirar um ronco",
+   "cochilada"
+  ],
+  "note": "Standard slang for catching quick shut-eye, often used as 'tirar um cochilo'."
+ },
+ "knackered": {
+  "equivalent": "moído",
+  "literal": "ground / crushed",
+  "synonyms": [
+   "acabado",
+   "morto com farofa",
+   " só o pó",
+   "arrebentado"
+  ],
+  "note": "Informally conveys profound physical weariness after intense labor or exercise."
+ },
+ "knees-up": {
+  "equivalent": "balbúrdia",
+  "literal": "disorder/ruckus",
+  "synonyms": [
+   "fuzuê",
+   "festança",
+   "farra",
+   "rega-bofe"
+  ],
+  "note": "'Farra' or 'festança' captures the lively, informal, and drink-filled energy of a neighborhood get-together."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "mandar bem pra caramba",
+  "literal": "to send well intensely",
+  "synonyms": [
+   "arrebentar",
+   "tirar de letra",
+   "lacrar",
+   "destruir"
+  ],
+  "note": "'Arrebentar' is widely used across Brazil to denote exceptional performance or resounding success."
+ },
+ "knock-off": {
+  "equivalent": "largar",
+  "literal": "to let go / drop",
+  "synonyms": [
+   "largar o osso",
+   "bater o ponto",
+   "fechar a conta",
+   "encerrar o expediente"
+  ],
+  "note": "Colloquially used among Brazilian workers to mean leaving work or dropping tools at shift's end."
+ },
+ "kudos": {
+  "equivalent": "mandou bem",
+  "literal": "you sent it well",
+  "synonyms": [
+   "parabéns",
+   "tiro o chapéu",
+   "arrasou",
+   "moral"
+  ],
+  "note": "'Mandou bem' or 'arrasou' serves as an enthusiastic colloquial pat on the back among friends and peers."
+ },
+ "lame": {
+  "equivalent": "paia",
+  "literal": "straw / poor quality",
+  "synonyms": [
+   "tosco",
+   "chato",
+   "sem graça",
+   "furado"
+  ],
+  "note": "'Paia' originated in specific regions but is now widespread youth slang for something totally uncool or disappointing."
+ },
+ "leg-it": {
+  "equivalent": "dar no pé",
+  "literal": "to hit on the foot",
+  "synonyms": [
+   "picar a mula",
+   "vazar",
+   "se mandar",
+   "sair correndo"
+  ],
+  "note": "A classic idiom meaning to make a quick exit or bolt away to avoid trouble or being late."
+ },
+ "legit": {
+  "equivalent": "de responsa",
+  "literal": "of responsibility",
+  "synonyms": [
+   "legítimo",
+   "ponta firme",
+   "da hora",
+   "de verdade"
+  ],
+  "note": "Used both for people who are trustworthy/genuine and for things that are authentic or impressively high-quality."
+ },
+ "let-him-cook": {
+  "equivalent": "deixa o homem trabalhar",
+  "literal": "let the man work",
+  "synonyms": [
+   "deixa ele cozinhar",
+   "larga o doce",
+   "confia no processo",
+   "deixa ele desenrolar"
+  ],
+  "note": "Originated as a soccer/political meme, now routinely used online whenever someone is building momentum."
+ },
+ "lit": {
+  "equivalent": "bombando",
+  "literal": "exploding / pumping",
+  "synonyms": [
+   "fervendo",
+   "pegando fogo",
+   "o auge",
+   "animadíssimo"
+  ],
+  "note": "Used mainly to describe high-energy events, wild parties, or lively nightspots."
+ },
+ "loaded": {
+  "equivalent": "cheio da grana",
+  "literal": "full of cash",
+  "synonyms": [
+   "montado na grana",
+   "podre de rico",
+   "nadando em dinheiro",
+   "endinheirado"
+  ],
+  "note": "Common everyday slang to talk casually about someone who has immense wealth."
+ },
+ "loo": {
+  "equivalent": "banheiro",
+  "literal": "bathroom / bathing room",
+  "synonyms": [
+   "trono",
+   "casinha",
+   "toalete",
+   "privada"
+  ],
+  "note": "'Banheiro' is universally used in all everyday contexts, while 'trono' humorously refers directly to the toilet bowl."
+ },
+ "lost-the-plot": {
+  "equivalent": "perder a linha",
+  "literal": "to lose the thread / line",
+  "synonyms": [
+   "perder as estribeiras",
+   "pirar a batatinha",
+   "sair dos trilhos",
+   "surtar"
+  ],
+  "note": "Used when someone completely loses emotional composure, becomes irrational, or acts unhinged."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "mamão com açúcar",
+  "literal": "papaya with sugar",
+  "synonyms": [
+   "molezinha",
+   "teta",
+   "fruta baixa",
+   "sopa no mel"
+  ],
+  "note": "Denotes an effortless win or remarkably straightforward task that anyone can tackle easily."
+ },
+ "low-key": {
+  "equivalent": "meio que",
+  "literal": "kind of / sort of",
+  "synonyms": [
+   "na miúda",
+   "na surdina",
+   "de leve",
+   "disfarçadamente"
+  ],
+  "note": "Captures both secretive/understated actions ('na miúda') and softened admissions ('meio que')."
+ },
+ "lush": {
+  "equivalent": "gostoso",
+  "literal": "tasty / enjoyable",
+  "synonyms": [
+   "delícia",
+   "mara",
+   "show de bola",
+   "top"
+  ],
+  "note": "Widely used to describe anything pleasurable, from delicious food and relaxing weather to attractive people."
+ },
+ "maccas": {
+  "equivalent": "Méqui",
+  "literal": "Maccas equivalent (from McDonald's)",
+  "synonyms": [
+   "Mc",
+   "Mac",
+   "Mecão"
+  ],
+  "note": "The affectionate Brazilian nickname became so ubiquitous that the brand even changed the signage on select local stores to 'Méqui'."
+ },
+ "main-character": {
+  "equivalent": "protagonista",
+  "literal": "protagonist",
+  "synonyms": [
+   "se achando a última bolacha do pacote",
+   "dono do mundo",
+   "o centro das atenções",
+   "astro principal"
+  ],
+  "note": "Employed self-deprecatingly on social media or critically against anyone displaying unwarranted self-importance."
+ },
+ "mardy": {
+  "equivalent": "manhoso",
+  "literal": "whiny / full of tantrums",
+  "synonyms": [
+   "birrento",
+   "enjoado",
+   "chato",
+   "rabugento"
+  ],
+  "note": "Captures childish petulance and stubborn sulking when someone doesn't get their way."
+ },
+ "mate": {
+  "equivalent": "cara",
+  "literal": "guy / face",
+  "synonyms": [
+   "mano",
+   "parça",
+   "muleque",
+   "véi"
+  ],
+  "note": "The universal informal filler and vocative across Brazil, safe to use with friends and friendly strangers alike."
+ },
+ "mates-rates": {
+  "equivalent": "preço de camarada",
+  "literal": "comrade's price",
+  "synonyms": [
+   "preço de amigo",
+   "desconto camarada",
+   "precinho de amigo"
+  ],
+  "note": "A warm, ubiquitous term used when a merchant or acquaintance shaves the price down for a pal."
+ },
+ "mid": {
+  "equivalent": "meia-boca",
+  "literal": "half-mouth",
+  "synonyms": [
+   "mixuruca",
+   "sem sal",
+   "fuleiro",
+   "mediano"
+  ],
+  "note": "A timeless Brazilian idiom describing work, movies, or experiences that are underwhelming and thoroughly mediocre."
+ },
+ "miffed": {
+  "equivalent": "chateado",
+  "literal": "upset / annoyed",
+  "synonyms": [
+   "bolado",
+   "embaçado",
+   "mordido",
+   "virado no bicho"
+  ],
+  "note": "'Bolado' captures that exact state of being mildly put out, puzzled, or irritated by a minor slight."
+ },
+ "mint": {
+  "equivalent": "massa",
+  "literal": "dough / pasta (cool)",
+  "synonyms": [
+   "da hora",
+   "maneiro",
+   "sensacional",
+   "topzera"
+  ],
+  "note": "A versatile everyday adjective applied enthusiastically to objects, events, experiences, and people."
+ },
+ "minted": {
+  "equivalent": "cheio da grana",
+  "literal": "full of money",
+  "synonyms": [
+   "montado na grana",
+   "podre de rico",
+   "abonado",
+   "balaqueiro"
+  ],
+  "note": "A casual way to describe someone visibly loaded or possessing serious personal wealth."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "engenheiro de obra pronta",
+  "literal": "engineer of a finished construction",
+  "synonyms": [
+   "profeta do passado",
+   "sabe-tudo de depois",
+   "crítico de arquibancada",
+   "esperto depois do fato"
+  ],
+  "note": "A classic Brazilian Portuguese idiom used to mock anyone who dishes out obvious advice only after the project has already failed."
+ },
+ "mooch": {
+  "equivalent": "folgado",
+  "literal": "loose / slack person",
+  "synonyms": [
+   "bicão",
+   "penetra",
+   "parasita",
+   "sanguessuga"
+  ],
+  "note": "'Folgado' refers to someone who habitually takes advantage of others, while the act of mooching is often 'dar o golpe' or 'bicar'."
+ },
+ "moreish": {
+  "equivalent": "viciante",
+  "literal": "addicting",
+  "synonyms": [
+   "irresistível",
+   "de comer rezando",
+   "não dá pra parar de comer",
+   "bão demais"
+  ],
+  "note": "Brazilians usually convey 'moreish' by describing irresistible treats as literally addicting or heavenly ('de comer rezando')."
+ },
+ "mozzie": {
+  "equivalent": "pernilongo",
+  "literal": "long-legged one",
+  "synonyms": [
+   "muriçoca",
+   "carapanã",
+   "mosquito"
+  ],
+  "note": "Regional usage varies heavily: 'pernilongo' dominates in the Southeast, while 'muriçoca' is the staple in the Northeast."
+ },
+ "mug": {
+  "equivalent": "otário",
+  "literal": "fool / sucker",
+  "synonyms": [
+   "trouxa",
+   "bobo",
+   "mané",
+   "paspalho"
+  ],
+  "note": "Refers pointedly to someone easily duped, taken for granted, or easily exploited by sharper operators."
+ },
+ "my-bad": {
+  "equivalent": "foi mal",
+  "literal": "it went bad",
+  "synonyms": [
+   "mal aí",
+   "vacilo meu",
+   "desculpa aí",
+   "erro meu"
+  ],
+  "note": "Extremely popular among youth as a breezy, non-defensive casual apology."
+ },
+ "my-two-cents": {
+  "equivalent": "meus dois centavos",
+  "literal": "my two cents",
+  "synonyms": [
+   "meu pitaco",
+   "minha humilde opinião",
+   "meu bocado",
+   "minha colher de chá"
+  ],
+  "note": "While 'meus dois centavos' is increasingly common online via literal translation, 'meu pitaco' is the classic, organic Brazilian idiom."
+ },
+ "naff": {
+  "equivalent": "cafona",
+  "literal": "tacky",
+  "synonyms": [
+   "brega",
+   "chinfrim",
+   "tosco",
+   "fuleiro"
+  ],
+  "note": "Used universally in Brazil to dismiss fashion, decor, or ideas that lack class or good taste."
+ },
+ "nerd-out": {
+  "equivalent": "nerdar",
+  "literal": "to nerd",
+  "synonyms": [
+   "brigar de nerd",
+   "bancar o nerd",
+   "falar pelos cotovelos",
+   "viajar na maionese"
+  ],
+  "note": "Brazilian Portuguese simply turned 'nerd' into a first-conjugation verb to describe geeking out over a niche topic."
+ },
+ "nick": {
+  "equivalent": "bater",
+  "literal": "to hit (to swipe/pinch)",
+  "synonyms": [
+   "afanar",
+   "surrupiar",
+   "passar a mão",
+   "levar"
+  ],
+  "note": "'Afanar' and 'surrupiar' are traditional colloquial verbs for petty theft, while 'bater carteira' specifically means pickpocketing."
+ },
+ "nitty-gritty": {
+  "equivalent": "o xis da questão",
+  "literal": "the X of the matter",
+  "synonyms": [
+   "o miolo",
+   "os pormenores",
+   "o cerne",
+   "o grosso"
+  ],
+  "note": "Commonly invoked when shifting a conversation past small talk to get to the core, messy, or essential facts."
+ },
+ "no-biggie": {
+  "equivalent": "sem crise",
+  "literal": "without crisis",
+  "synonyms": [
+   "de boa",
+   "tranquilo",
+   "suave",
+   "não esquenta"
+  ],
+  "note": "A super laid-back way of dismissing apologies or confirming that a problem isn't serious."
+ },
+ "no-cap": {
+  "equivalent": "sem caô",
+  "literal": "without nonsense/lies",
+  "synonyms": [
+   "papo reto",
+   "sem zoeira",
+   "na moral",
+   "juro por Deus"
+  ],
+  "note": "Carioca slang widely understood nationally to assert utter truthfulness and zero exaggeration."
+ },
+ "no-dramas": {
+  "equivalent": "sem crise",
+  "literal": "without crisis",
+  "synonyms": [
+   "suave",
+   "tranquilo",
+   "de boa"
+  ],
+  "note": "Very casual, reassuring way to say 'no worries' or 'don't stress over it'."
+ },
+ "no-worries": {
+  "equivalent": "tranquilo",
+  "literal": "tranquil / calm",
+  "synonyms": [
+   "de boa",
+   "relaxa",
+   "sem crise",
+   "esquenta não"
+  ],
+  "note": "The quintessential polite, laid-back reply signaling that no offense was taken or no debt is owed."
+ },
+ "nosh": {
+  "equivalent": "rango",
+  "literal": "chow / grub",
+  "synonyms": [
+   "bóia",
+   "larica",
+   "comidinha",
+   "gororoba"
+  ],
+  "note": "'Rango' is the quintessential informal Brazilian Portuguese term for a hearty meal or bite to eat."
+ },
+ "npc": {
+  "equivalent": "figurante",
+  "literal": "extra / background actor",
+  "synonyms": [
+   "planta",
+   "sem sal",
+   "papagaio de pirata",
+   "peso morto"
+  ],
+  "note": "Borrowed from film and reality TV culture to tease people perceived as passive background characters with no agency."
+ },
+ "on-the-fence": {
+  "equivalent": "em cima do muro",
+  "literal": "on top of the wall",
+  "synonyms": [
+   "indeciso",
+   "titubeando",
+   "sem saber pra onde ir",
+   "entre a cruz e a espada"
+  ],
+  "note": "Widely used in both casual conversation and Brazilian political commentary to call out fence-sitters."
+ },
+ "out-of-left-field": {
+  "equivalent": "do nada",
+  "literal": "out of nowhere",
+  "synonyms": [
+   "de supetão",
+   "sem pé nem cabeça",
+   "caiu de paraquedas",
+   "de repente"
+  ],
+  "note": "'Do nada' is ubiquitous across Brazil to describe completely unexpected or context-free statements and events."
+ },
+ "out-of-whack": {
+  "equivalent": "desconjuntado",
+  "literal": "disjointed",
+  "synonyms": [
+   "zoado",
+   "desregulado",
+   "desalinhado",
+   "bichado"
+  ],
+  "note": "'Zoado' is the go-to youth and casual slang for anything broken, misaligned, or functioning improperly."
+ },
+ "over-the-moon": {
+  "equivalent": "feliz da vida",
+  "literal": "happy of life",
+  "synonyms": [
+   "rindo à toa",
+   "nas nuvens",
+   "radiante",
+   "soltando fogos"
+  ],
+  "note": "Common everyday idiom to describe visible, beaming happiness or elation."
+ },
+ "pants": {
+  "equivalent": "paia",
+  "literal": "straw / poor quality",
+  "synonyms": [
+   "uma droga",
+   "furado",
+   "zoado",
+   "podre"
+  ],
+  "note": "'Paia' denotes something disappointing, lame, or poorly executed in youthful everyday speech."
+ },
+ "parky": {
+  "equivalent": "friozinho",
+  "literal": "little cold",
+  "synonyms": [
+   "uma friaca",
+   "gelado",
+   "um frio de lascar",
+   "batendo queixo"
+  ],
+  "note": "'Friaca' perfectly captures that biting, chilly weather that catches people off guard."
+ },
+ "peak": {
+  "equivalent": "vacilo",
+  "literal": "slip-up / blunder / unfair situation",
+  "synonyms": [
+   "mó furada",
+   "bad",
+   "perrengue",
+   "osso"
+  ],
+  "note": "'Que vacilo' or 'mó perrengue' captures the youth reaction to rough luck, unfair situations, or bummer moments."
+ },
+ "peckish": {
+  "equivalent": "com uma fominha",
+  "literal": "with a little hunger",
+  "synonyms": [
+   "com uma broca leve",
+   "beliscando",
+   "com o estômago roncando de leve"
+  ],
+  "note": "Diminutives like 'fominha' are naturally used in Brazil to express a craving for a snack rather than a full meal."
+ },
+ "peeps": {
+  "equivalent": "a galera",
+  "literal": "the crowd / crew",
+  "synonyms": [
+   "o pessoal",
+   "a patota",
+   "a turma",
+   "meus chegados"
+  ],
+  "note": "'A galera' is the most ubiquitous, natural way to refer to your friends, peer group, or collective crowd."
+ },
+ "peng": {
+  "equivalent": "gato",
+  "literal": "cat (for attractive person)",
+  "synonyms": [
+   "gostoso",
+   "bom demais",
+   "top",
+   "um pedaço de mau caminho"
+  ],
+  "note": "For people, 'gato'/'gata' is the quintessential colloquial compliment; for delicious food, 'bom demais' or 'uma delícia' is standard."
+ },
+ "periodt": {
+  "equivalent": "e ponto final",
+  "literal": "and full stop",
+  "synonyms": [
+   "papo reto",
+   "e tenho dito",
+   "acabou o assunto"
+  ],
+  "note": "'E tenho dito' and 'ponto final' are classic emphatic ways to end a conversation with zero room for debate."
+ },
+ "pig-out": {
+  "equivalent": "enfiar o pé na jaca",
+  "literal": "to stick one's foot in the jackfruit",
+  "synonyms": [
+   "se empanturrar",
+   "bater um pratão",
+   "rangar horrores",
+   "encher o bucho"
+  ],
+  "note": "While 'enfiar o pé na jaca' covers all excesses, it is heavily used for abandoning diets and overeating."
+ },
+ "play-hooky": {
+  "equivalent": "matar aula",
+  "literal": "to kill class",
+  "synonyms": [
+   "gazear",
+   "cabar aula",
+   "dar o cano",
+   "gazear aula"
+  ],
+  "note": "'Matar aula' is the ubiquitous colloquial phrasing used by Brazilian students skipping school."
+ },
+ "plonker": {
+  "equivalent": "palhaço",
+  "literal": "clown",
+  "synonyms": [
+   "mané",
+   "pateta",
+   "abobado",
+   "panaca"
+  ],
+  "note": "Used affectionately or mockingly to call out someone being silly, clumsy, or remarkably dim-witted."
+ },
+ "proper": {
+  "equivalent": "de verdade",
+  "literal": "for real",
+  "synonyms": [
+   "mesmo",
+   "pra valer",
+   "direitinho",
+   "autêntico"
+  ],
+  "note": "Functions both to stress authenticity and as an amplifier indicating something done thoroughly and properly."
+ },
+ "pukka": {
+  "equivalent": "de primeira",
+  "literal": "first-rate",
+  "synonyms": [
+   "top",
+   "chique demais",
+   "fino",
+   "da melhor qualidade"
+  ],
+  "note": "Denotes genuine quality, reliability, or high standards in products, experiences, and services."
+ },
+ "pumped": {
+  "equivalent": "pilhado",
+  "literal": "battery-charged",
+  "synonyms": [
+   "empolgado",
+   "animadão",
+   "a mil",
+   "elétrico"
+  ],
+  "note": "Derives from 'pilha' (battery) and captures that restless, high-energy excitement perfectly."
+ },
+ "quid": {
+  "equivalent": "conto",
+  "literal": "shortened historical currency tale",
+  "synonyms": [
+   "pau",
+   "merrecas",
+   "pratas",
+   "tostões"
+  ],
+  "note": "The default colloquial counter for Brazilian reais, such as 'cinquenta contos' or 'vinte paus'."
+ },
+ "quids-in": {
+  "equivalent": "no lucro",
+  "literal": "in the profit",
+  "synonyms": [
+   "saindo ganhando",
+   "montado na grana",
+   "fechando no azul",
+   "bem de vida"
+  ],
+  "note": "Commonly used in financial or general life contexts whenever an outcome leaves you pleasantly ahead."
+ },
+ "rack-off": {
+  "equivalent": "cai fora",
+  "literal": "fall outside",
+  "synonyms": [
+   "dá no pé",
+   "sai batido",
+   "rala peito",
+   "vaza"
+  ],
+  "note": "A colloquial way to tell someone to leave immediately, ranging from playful to genuinely annoyed."
+ },
+ "rain-check": {
+  "equivalent": "deixar para a próxima",
+  "literal": "leave it for the next time",
+  "synonyms": [
+   "marcar outro dia",
+   "fica para a próxima",
+   "remarcar"
+  ],
+  "note": "'Fica para a próxima' is the polite, standard Brazilian formula for graciously passing on an invite for now."
+ },
+ "rank": {
+  "equivalent": "nojento",
+  "literal": "disgusting",
+  "synonyms": [
+   "podre",
+   "fedorento",
+   "rançoso",
+   "estragado"
+  ],
+  "note": "Applies directly to foul smells, spoilt food, grime, and unpleasantly repulsive situations."
+ },
+ "rapt": {
+  "equivalent": "amarradão",
+  "literal": "tied up / hooked",
+  "synonyms": [
+   "felizão",
+   "radiante",
+   "nas nuvens",
+   "pinto no lixo"
+  ],
+  "note": "Conveys vibrant enthusiasm and genuine delight over good news or a fortunate event."
+ },
+ "ratio": {
+  "equivalent": "jantado",
+  "literal": "dined upon / eaten up",
+  "synonyms": [
+   "humilhado nos comentários",
+   "engolido",
+   "levou um sacode",
+   "tomou exposed"
+  ],
+  "note": "Internet slang implying someone was thoroughly roasted or outdone by critical responses."
+ },
+ "receipts": {
+  "equivalent": "prints",
+  "literal": "screenshots",
+  "synonyms": [
+   "provas",
+   "evidências",
+   "dossiê",
+   "histórico"
+  ],
+  "note": "Derived from 'print screen', this is the universal Brazilian slang for compromising screenshot evidence."
+ },
+ "reckon": {
+  "equivalent": "achar",
+  "literal": "to find / to think",
+  "synonyms": [
+   "botar fé que",
+   "julgar",
+   "presumir",
+   "chutar que"
+  ],
+  "note": "The indispensable conversational verb used to voice a gut feeling, estimate, or opinion."
+ },
+ "red-flag": {
+  "equivalent": "red flag",
+  "literal": "red flag",
+  "synonyms": [
+   "sinal de alerta",
+   "furada",
+   "cilada"
+  ],
+  "note": "Brazilians have widely adopted the loanword 'red flag' in dating contexts, alongside traditional slang like 'cilada' or 'furada'."
+ },
+ "rellie": {
+  "equivalent": "parente",
+  "literal": "relative",
+  "synonyms": [
+   "parentalha",
+   "família",
+   "chegado"
+  ],
+  "note": "While 'parente' is standard, diminutives and collective slang like 'parentalha' playfully evoke large family gatherings."
+ },
+ "rent-free": {
+  "equivalent": "alugou um triplex na cabeça",
+  "literal": "rented a triplex penthouse in one's head",
+  "synonyms": [
+   "não sai da cabeça",
+   "morando na mente",
+   "grudou feito chiclete",
+   "ficou martelando"
+  ],
+  "note": "A popular internet idiom describing an obsession, taunt, or catchy song that won't go away."
+ },
+ "ride-or-die": {
+  "equivalent": "fechamento",
+  "literal": "closing / partnership",
+  "synonyms": [
+   "parceiro de fé",
+   "pau pra toda obra",
+   "amigo do peito",
+   "unha e carne"
+  ],
+  "note": "Originally Carioca slang, 'fechamento' or 'fechado comigo' represents the ultimate loyal friend who backs you up through anything."
+ },
+ "rip-off": {
+  "equivalent": "assalto à mão armada",
+  "literal": "armed robbery",
+  "synonyms": [
+   "facada",
+   "roubo",
+   "olho da cara",
+   "furada"
+  ],
+  "note": "Brazilians dramatically refer to exorbitantly overpriced items as an armed robbery or a 'facada' (stab)."
+ },
+ "ripper": {
+  "equivalent": "do caralho",
+  "literal": "from the dick (intensifier meaning outstanding)",
+  "synonyms": [
+   "sensacional",
+   "top",
+   "foda",
+   "show de bola"
+  ],
+  "note": "Can be expressed mildly with 'show de bola' or with powerful everyday profanity like 'foda' to mean something extraordinary."
+ },
+ "rizz": {
+  "equivalent": "lábia",
+  "literal": "gift of the gab",
+  "synonyms": [
+   "desenrolo",
+   "charme",
+   "chaveco",
+   "ginga"
+  ],
+  "note": "'Desenrolo' specifically captures the smooth conversational skill used to pull someone in romantic contexts."
+ },
+ "rug-rat": {
+  "equivalent": "pirralho",
+  "literal": "brat / shrimp",
+  "synonyms": [
+   "moleque",
+   "baixinho",
+   "toco de gente",
+   "pivete"
+  ],
+  "note": "Can range from affectionate to mildly annoyed depending on tone and familiarity."
+ },
+ "salty": {
+  "equivalent": "mordido",
+  "literal": "bitten",
+  "synonyms": [
+   "ressentido",
+   "emburrado",
+   "picado",
+   "doído"
+  ],
+  "note": "Perfect for describing someone noticeably annoyed or sulking after losing a match or being teased."
+ },
+ "sanger": {
+  "equivalent": "sanduba",
+  "literal": "shortening of sanduíche",
+  "synonyms": [
+   "lanche",
+   "misto-quente",
+   "bocó"
+  ],
+  "note": "'Sanduba' is universally understood slang for any casual sandwich across Brazil."
+ },
+ "scran": {
+  "equivalent": "rango",
+  "literal": "chow / grub",
+  "synonyms": [
+   "bóia",
+   "gororoba",
+   "larica",
+   "coma"
+  ],
+  "note": "Extremely common in informal spoken Brazilian Portuguese across all age groups to refer to a solid, filling meal."
+ },
+ "screw-up": {
+  "equivalent": "fazer besteira",
+  "literal": "to do foolishness",
+  "synonyms": [
+   "pisar na bola",
+   "dar mancada",
+   "vacilar",
+   "fazer caquinha"
+  ],
+  "note": "'Pisar na bola' and 'dar mancada' specifically capture blundering or letting someone down through a stupid mistake."
+ },
+ "sending-me": {
+  "equivalent": "rachando o bico",
+  "literal": "cracking the beak",
+  "synonyms": [
+   "morrendo de rir",
+   "passando mal",
+   "mijei de rir"
+  ],
+  "note": "'Passando mal de rir' or 'rachando o bico' are the go-to phrases when something is uncontrollably hilarious."
+ },
+ "servo": {
+  "equivalent": "posto",
+  "literal": "post/station",
+  "synonyms": [
+   "posto de gasolina",
+   "conveniência",
+   "loja de conveniência"
+  ],
+  "note": "Brazilians routinely shorten 'posto de gasolina' to just 'posto', which doubles as an informal meeting spot."
+ },
+ "shady": {
+  "equivalent": "suspeito",
+  "literal": "suspect",
+  "synonyms": [
+   "estranho",
+   "esquisito",
+   "duvidoso",
+   "furada"
+  ],
+  "note": "When a deal or situation feels dodgy, Brazilians immediately call it 'estranho' or warn that it is 'uma furada'."
+ },
+ "shambles": {
+  "equivalent": "zona",
+  "literal": "mess / chaotic zone",
+  "synonyms": [
+   "bagunça",
+   "avacalhação",
+   "furdunço",
+   "pandemônio"
+  ],
+  "note": "Originally referring to red-light districts, 'zona' is now ubiquitous in Brazil to describe complete disorganisation or chaos."
+ },
+ "shattered": {
+  "equivalent": "moído",
+  "literal": "ground up / crushed",
+  "synonyms": [
+   "destruído",
+   "morto com farofa",
+   "acabado",
+   "pregado"
+  ],
+  "note": "Captures the visceral feeling of being completely worn out physically after hard labour, exercise, or a stressful day."
+ },
+ "shell-be-right": {
+  "equivalent": "vai dar tudo certo",
+  "literal": "everything will turn out right",
+  "synonyms": [
+   "tá tranquilo",
+   "relaxa",
+   "no fim tudo se ajeita",
+   "dá nada não"
+  ],
+  "note": "Reflects the quintessential Brazilian optimism encapsulated by 'relaxa, vai dar tudo certo' or 'dá nada'."
+ },
+ "shook": {
+  "equivalent": "chocado",
+  "literal": "shocked",
+  "synonyms": [
+   "de queixo caído",
+   "passado",
+   "perplexo",
+   "sem reação"
+  ],
+  "note": "Very frequently heard in casual speech and online gossip contexts to show stunned disbelief."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "jogar conversa fora",
+  "literal": "to throw conversation away",
+  "synonyms": [
+   "bater papo",
+   "trocar uma ideia",
+   "falar besteira",
+   "jogar papo fora"
+  ],
+  "note": "The standard natural idiom for casual, idle chitchat with friends over coffee or a beer."
+ },
+ "shout": {
+  "equivalent": "pagar a rodada",
+  "literal": "to pay the round",
+  "synonyms": [
+   "bancar",
+   "pagar o pato",
+   "fazer a boa",
+   "rachar"
+  ],
+  "note": "To say 'my shout' in Brazil, one often says 'essa rodada é por minha conta' or 'deixa que eu banco'."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "na fossa",
+  "literal": "in the pit / in the cesspool",
+  "synonyms": [
+   "chupando dedo",
+   "na pior",
+   "desolado",
+   "baqueado"
+  ],
+  "note": "Describes deep dejection, melancholy, or disappointment after a major letdown or defeat."
+ },
+ "side-quest": {
+  "equivalent": "missão secundária",
+  "literal": "secondary mission",
+  "synonyms": [
+   "desvio de rota",
+   "rolê aleatório",
+   "perambulação",
+   "aventura avulsa"
+  ],
+  "note": "Borrowed from gaming culture to describe bizarre, unexpected detours during an otherwise normal outing."
+ },
+ "situationship": {
+  "equivalent": "rolo",
+  "literal": "tangle / mess",
+  "synonyms": [
+   "quase algo",
+   "amizade colorida",
+   "lance",
+   "peguete fixo"
+  ],
+  "note": "A timeless Brazilian label for undefined, non-committal romantic or sexual dynamics."
+ },
+ "sketchy": {
+  "equivalent": "suspeito",
+  "literal": "suspicious",
+  "synonyms": [
+   "estranho",
+   "furada",
+   "esquisito",
+   "tenebroso"
+  ],
+  "note": "A sketchy situation or person is often called 'estranho' or 'uma furada' (a trap/bad deal) in informal speech."
+ },
+ "skint": {
+  "equivalent": "liso",
+  "literal": "smooth / hairless",
+  "synonyms": [
+   "duro",
+   "sem um tostão",
+   "quebrado",
+   "zerado"
+  ],
+  "note": "'Estar liso' or 'estar duro' are the quintessentially Brazilian ways to confess you have zero funds until next month's salary."
+ },
+ "skive": {
+  "equivalent": "matar aula",
+  "literal": "to kill class",
+  "synonyms": [
+   "gazear",
+   "cabar",
+   "dar migué",
+   "enrolar"
+  ],
+  "note": "While 'matar aula' specifically applies to school, 'dar migué' or 'enrolar' are widely used for slacking off or dodging work."
+ },
+ "slam-dunk": {
+  "equivalent": "tiro certeiro",
+  "literal": "dead-on shot",
+  "synonyms": [
+   "favas contadas",
+   "jogo ganho",
+   "moleza",
+   "barbada"
+  ],
+  "note": "'Favas contadas' or 'jogo ganho' highlights an outcome that is guaranteed and practically effortless."
+ },
+ "slay": {
+  "equivalent": "arrasou",
+  "literal": "razed to the ground",
+  "synonyms": [
+   "mandou bem demais",
+   "destruiu",
+   "entregou tudo",
+   "lacrou"
+  ],
+  "note": "Extremely versatile compliment in urban and queer slang celebrating an outstanding performance or great outfit."
+ },
+ "smoko": {
+  "equivalent": "cafezinho",
+  "literal": "little coffee",
+  "synonyms": [
+   "pausa pro café",
+   "intervalo",
+   "quebra"
+  ],
+  "note": "Even if workers smoke or simply chat, taking a break in Brazilian workplaces is almost universally phrased around grabbing a small coffee."
+ },
+ "snag": {
+  "equivalent": "linguiça",
+  "literal": "sausage",
+  "synonyms": [
+   "toscana",
+   "calabresa",
+   "chouriço"
+  ],
+  "note": "A fundamental element of any Brazilian churrasco, where 'linguiça toscana' reigns supreme on the grill."
+ },
+ "snail-mail": {
+  "equivalent": "carta de papel",
+  "literal": "paper letter",
+  "synonyms": [
+   "correio tradicional",
+   "malote",
+   "via postal"
+  ],
+  "note": "Brazilians usually emphasize physical correspondence by contrasting 'carta de papel' or 'correio convencional' with digital messages."
+ },
+ "sods-law": {
+  "equivalent": "Lei de Murphy",
+  "literal": "Murphy's Law",
+  "synonyms": [
+   "ziquizira",
+   "urucubaca",
+   "azar de principiante"
+  ],
+  "note": "Brazilians exclusively refer to this fatalistic inevitability using the universally recognized 'Lei de Murphy'."
+ },
+ "sorted": {
+  "equivalent": "resolvido",
+  "literal": "resolved",
+  "synonyms": [
+   "desenrolado",
+   "liquidado",
+   "tá na mão",
+   "fechou"
+  ],
+  "note": "Commonly said with a sense of relief when an annoying hitch or complicated administrative issue is finally fixed."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "pedra no sapato",
+  "literal": "pebble in the shoe",
+  "synonyms": [
+   "água no chopp",
+   "balde de água fria",
+   "embaço",
+   "furador de olho"
+  ],
+  "note": "To ruin someone's plans is frequently rendered as 'jogar água no chopp' (pouring water into the draft beer)."
+ },
+ "spill-the-tea": {
+  "equivalent": "soltar o babado",
+  "literal": "release the gossip/ruffle",
+  "synonyms": [
+   "desembuchar",
+   "contar a fofoca",
+   "abrir o bico",
+   "jogar a fofoca no ventilador"
+  ],
+  "note": "Extremely common in informal conversation and online culture when urging someone to reveal juicy secrets."
+ },
+ "spit-the-dummy": {
+  "equivalent": "rodar a baiana",
+  "literal": "to spin the Bahian woman",
+  "synonyms": [
+   "dar piti",
+   "dar chilique",
+   "ficar de bico",
+   "subir nas tamancas"
+  ],
+  "note": "A vividly expressive idiom used when someone throws a dramatic tantrum or suddenly loses their temper over a minor dispute."
+ },
+ "spitballing": {
+  "equivalent": "jogando ideias no ar",
+  "literal": "throwing ideas in the air",
+  "synonyms": [
+   "trocando uma ideia",
+   "viajando na maionese",
+   "soltando ideias",
+   "viajando"
+  ],
+  "note": "Used informally in creative or casual settings when you want to make clear your suggestions shouldn't be taken too seriously yet."
+ },
+ "splash-out": {
+  "equivalent": "enfiar o pé na jaca",
+  "literal": "to stick one's foot in the jackfruit",
+  "synonyms": [
+   "abrir a mão",
+   "esbanjar",
+   "gastar os tubos",
+   "quebrar o cofrinho"
+  ],
+  "note": "While often used for indulgence in general (like overeating or drinking), it is very commonly applied to spending without restraint."
+ },
+ "stan": {
+  "equivalent": "ser fã de carteirinha",
+  "literal": "to be a card-carrying fan",
+  "synonyms": [
+   "babar ovo",
+   "pagar pau",
+   "idolatrar",
+   "ser gado de"
+  ],
+  "note": "While 'ser fã de carteirinha' carries genuine loyalty, youth internet culture also borrowed the verb 'stanear'."
+ },
+ "stoked": {
+  "equivalent": "amarradão",
+  "literal": "tied up / very hooked",
+  "synonyms": [
+   "pilhado",
+   "empolgadão",
+   "animadíssimo",
+   "felizão"
+  ],
+  "note": "Commonly used among youth, surfers, and friends to express genuine, energetic excitement about an event or achievement."
+ },
+ "strewth": {
+  "equivalent": "eita",
+  "literal": "interjection of surprise",
+  "synonyms": [
+   "vixe",
+   "caramba",
+   "nossa senhora"
+  ],
+  "note": "'Eita' is an omnipresent Brazilian exclamation that can signal everything from mild shock to total astonishment."
+ },
+ "strop": {
+  "equivalent": "birra",
+  "literal": "tantrum / petulance",
+  "synonyms": [
+   "chilique",
+   "bico",
+   "ataque",
+   "piti"
+  ],
+  "note": "'Estar de bico' specifically refers to the sullen pout of sulking, while 'chilique' or 'piti' implies an overt hissy fit."
+ },
+ "stubby": {
+  "equivalent": "garrafinha",
+  "literal": "little bottle",
+  "synonyms": [
+   "litrinho",
+   "buchudinha",
+   "barrigudinha",
+   "long neck"
+  ],
+  "note": "'Barrigudinha' or 'buchudinha' specifically evokes the squat, belly-shaped short returnable beer bottles popular across Brazil."
+ },
+ "sunnies": {
+  "equivalent": "óculos escuros",
+  "literal": "dark glasses",
+  "synonyms": [
+   "óculos de sol",
+   "juliette",
+   "lupa"
+  ],
+  "note": "In street and funk youth culture, sunglasses are frequently dubbed 'lupa' or specific model names like 'juliette'."
+ },
+ "sus": {
+  "equivalent": "suspeito",
+  "literal": "suspicious",
+  "synonyms": [
+   "estranho",
+   "esquisito",
+   "peixe podre",
+   "meio cabreiro"
+  ],
+  "note": "While young Brazilians also type 'sus' online, expressions like 'meio suspeito' or 'tem coisa aí' convey the same natural everyday doubt."
+ },
+ "swamped": {
+  "equivalent": "atolado",
+  "literal": "stuck in mud",
+  "synonyms": [
+   "lotado",
+   "sufocado",
+   "entupido de coisa",
+   "ocupado até o pescoço"
+  ],
+  "note": "Very frequently phrased as 'atolado de trabalho' to express being buried under obligations."
+ },
+ "sweet": {
+  "equivalent": "massa",
+  "literal": "dough / pasta (slang for awesome)",
+  "synonyms": [
+   "daora",
+   "show",
+   "top",
+   "maneiro"
+  ],
+  "note": "Commonly blurted out as an approving interjection when receiving good news or seeing something cool."
+ },
+ "swot": {
+  "equivalent": "CDF",
+  "literal": "acronym for 'cu-de-ferro' (iron ass, from sitting to study)",
+  "synonyms": [
+   "nerd",
+   "crânio",
+   "cabeção"
+  ],
+  "note": "A very popular term among students; slightly mocking but often said with underlying respect for intense academic dedication."
+ },
+ "ta": {
+  "equivalent": "valeu",
+  "literal": "it was worth it / good",
+  "synonyms": [
+   "brigado",
+   "falou",
+   "tamo junto"
+  ],
+  "note": "'Valeu' is the default quick, warm, and highly casual way to say thanks among peers in everyday Brazilian situations."
+ },
+ "take-a-hike": {
+  "equivalent": "vai catar coquinho",
+  "literal": "go pick little coconuts",
+  "synonyms": [
+   "vai ver se estou na esquina",
+   "te arranca",
+   "dá um tempo",
+   "vaza"
+  ],
+  "note": "A colorful, mildly rude dismissal that tells someone to go bother somebody else."
+ },
+ "take-the-biscuit": {
+  "equivalent": "passar dos limites",
+  "literal": "to cross the limits",
+  "synonyms": [
+   "passar do ponto",
+   "ser o fim da picada",
+   "abusar",
+   "a gota d'água"
+  ],
+  "note": "'O fim da picada' conveys the outrage when an act is shockingly excessive or annoying."
+ },
+ "take-the-l": {
+  "equivalent": "engolir o choro",
+  "literal": "to swallow the cry",
+  "synonyms": [
+   "aceitar a derrota",
+   "tomar no lombo",
+   "levar fumo"
+  ],
+  "note": "Accepting a loss with humility is often phrased as accepting defeat or simply having to swallow a bitter pill ('levar ferro' or 'engolir o choro')."
+ },
+ "taking-the-mick": {
+  "equivalent": "tirar onda",
+  "literal": "pull a wave",
+  "synonyms": [
+   "tirar sarro",
+   "zoar",
+   "tirar uma com a cara",
+   "gaspalhar"
+  ],
+  "note": "Can range from good-natured banter between buddies to an indignant callout when someone is overstepping boundaries."
+ },
+ "telly": {
+  "equivalent": "telinha",
+  "literal": "little screen",
+  "synonyms": [
+   "tevê",
+   "tele",
+   "aparelho"
+  ],
+  "note": "'Telinha' is commonly used affectionately in everyday speech and media to describe television broadcast culture and the TV set itself."
+ },
+ "tenner": {
+  "equivalent": "dez conto",
+  "literal": "ten counts (short for old currency unit 'conto de réis')",
+  "synonyms": [
+   "dezinha",
+   "dez pila",
+   "dez paus"
+  ],
+  "note": "'Conto' and 'pila' (especially in the south) are the most authentic colloquial stand-ins for reais when discussing cash amounts."
+ },
+ "the-bomb": {
+  "equivalent": "o bicho",
+  "literal": "the beast / the animal",
+  "synonyms": [
+   "do caralho",
+   "foda",
+   "sensacional",
+   "animal"
+  ],
+  "note": "Used to describe something remarkably good, though words like 'foda' are very common among youth despite being slightly vulgar."
+ },
+ "the-full-monty": {
+  "equivalent": "completo com tudo o que tem direito",
+  "literal": "complete with everything one has a right to",
+  "synonyms": [
+   "pacote completo",
+   "de cabo a rabo",
+   "tudo e mais um pouco",
+   "de ponta a ponta"
+  ],
+  "note": "Colloquially used for an experience, meal, or service that leaves nothing out and includes every upgrade."
+ },
+ "the-ick": {
+  "equivalent": "ranço",
+  "literal": "rancidity / spite",
+  "synonyms": [
+   "peguei ranço",
+   "asco",
+   "desencanto",
+   "broxada"
+  ],
+  "note": "'Pegar ranço' is the exact cultural counterpart, describing a sudden, irreversible aversion to someone's mannerisms."
+ },
+ "the-lurgy": {
+  "equivalent": "pereba",
+  "literal": "minor skin sore or infection",
+  "synonyms": [
+   "itite",
+   "morrinha",
+   "gripezinha",
+   "nhaca"
+  ],
+  "note": "Commonly used in a half-joking way to describe vague, contagious, or annoying mild illnesses circulating in a group."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "com tudo que tem direito",
+  "literal": "with everything one is entitled to",
+  "synonyms": [
+   "o pacote completo",
+   "tudinho",
+   "de cabo a rabo",
+   "até os dentes"
+  ],
+  "note": "Frequently used when describing lavish meals, vacations, or experiences that leave nothing out."
+ },
+ "thongs": {
+  "equivalent": "havaianas",
+  "literal": "Hawaiian (brand name synonymous with flip-flops)",
+  "synonyms": [
+   "chinelo",
+   "chinelão",
+   "sandália de dedo"
+  ],
+  "note": "The ubiquitous rubber flip-flop is a staple of everyday Brazilian life, almost synonymous with the 'Havaianas' brand."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "dar piti",
+  "literal": "to throw a fit",
+  "synonyms": [
+   "rodar a baiana",
+   "surtar",
+   "dar chilique",
+   "ficar possesso"
+  ],
+  "note": "'Dar chilique' or 'dar piti' conveys an exaggerated, dramatic temper tantrum over something trivial."
+ },
+ "tickety-boo": {
+  "equivalent": "suave na nave",
+  "literal": "smooth in the spaceship",
+  "synonyms": [
+   "tudo sussa",
+   "tranquilo e favorável",
+   "tudo em riba",
+   "belezinha"
+  ],
+  "note": "A rhyming, lighthearted slang expression among younger Brazilians meaning everything is chill and going smoothly."
+ },
+ "tl-dr": {
+  "equivalent": "em resumo",
+  "literal": "in summary",
+  "synonyms": [
+   "resumindo",
+   "preguiça de ler",
+   "resumo da ópera",
+   "direto ao ponto"
+  ],
+  "note": "Used either to demand a recap of a wall of text or to introduce a concise bullet-point summary."
+ },
+ "touch-grass": {
+  "equivalent": "tomar um ar",
+  "literal": "take some air",
+  "synonyms": [
+   "ir ver a luz do dia",
+   "largar o osso da internet",
+   "sair da bolha",
+   "desconectar"
+  ],
+  "note": "Often uttered to friends or online commenters who have lost touch with reality after spending too many hours arguing on social media."
+ },
+ "trackies": {
+  "equivalent": "calça de moletom",
+  "literal": "sweatshirt pants",
+  "synonyms": [
+   "moletom",
+   "agasalho",
+   "calça de abrigo"
+  ],
+  "note": "Commonly used for cozy loungewear at home or casual gym wear across Brazil."
+ },
+ "tradie": {
+  "equivalent": "faz-tudo",
+  "literal": "does-everything",
+  "synonyms": [
+   "marido de aluguel",
+   "pedreiro",
+   "peão",
+   "prestador de serviço"
+  ],
+  "note": "'Faz-tudo' or the humorous 'marido de aluguel' (husband for rent) refers to a skilled tradesperson called in for odd repair and building jobs."
+ },
+ "twee": {
+  "equivalent": "frufru",
+  "literal": "frill / fussiness",
+  "synonyms": [
+   "meloso",
+   "enfeitado",
+   "fofinho demais",
+   "água com açúcar"
+  ],
+  "note": "Used to describe aesthetics, decorations, or gestures that are overly delicate, pretentious, or excessively sweet to an annoying degree."
+ },
+ "twenty-four-seven": {
+  "equivalent": "24 horas por dia",
+  "literal": "24 hours a day",
+  "synonyms": [
+   "sem parar",
+   "direto",
+   "o tempo todo",
+   "dia e noite"
+  ],
+  "note": "Brazilians usually shorten it to just 'vinte e quatro horas' or emphasize the non-stop nature with 'direto'."
+ },
+ "understood-the-assignment": {
+  "equivalent": "pegou a visão",
+  "literal": "caught the vision",
+  "synonyms": [
+   "entendeu o conceito",
+   "mandou ver",
+   "gabaritou",
+   "fez o nome"
+  ],
+  "note": "Used when someone perfectly executes a theme, brief, or expectation with natural flair."
+ },
+ "ute": {
+  "equivalent": "picape",
+  "literal": "pickup truck",
+  "synonyms": [
+   "caminhonete",
+   "camionete",
+   "carro de carroceria"
+  ],
+  "note": "A borrowed term from English 'pickup' that encompasses both compact and full-sized tray-backed utility vehicles."
+ },
+ "vibe-check": {
+  "equivalent": "sentir o clima",
+  "literal": "feel the atmosphere / weather",
+  "synonyms": [
+   "checar o clima",
+   "medir a temperatura",
+   "sentir a energia",
+   "ver a vibe"
+  ],
+  "note": "Captures the intuitive process of reading the room or assessing whether someone's demeanor matches the group energy."
+ },
+ "vibes": {
+  "equivalent": "vibe",
+  "literal": "vibe",
+  "synonyms": [
+   "energia",
+   "clima",
+   "astral",
+   "onda"
+  ],
+  "note": "The loanword 'vibe' (singular) is completely assimilated in Brazil, as in 'energia boa' or 'alto-astral'."
+ },
+ "waffle": {
+  "equivalent": "encher linguiça",
+  "literal": "to stuff sausage",
+  "synonyms": [
+   "falar groselha",
+   "enrolar",
+   "falar pelos cotovelos",
+   "jogar conversa fora"
+  ],
+  "note": "'Encher linguiça' is the definitive idiom for padding out speech or writing with vacuous, unnecessary filler."
+ },
+ "wally": {
+  "equivalent": "mané",
+  "literal": "diminutive of Manuel / sucker",
+  "synonyms": [
+   "pateta",
+   "tapado",
+   "lesado",
+   "lerdo"
+  ],
+  "note": "'Mané' implies someone who is foolish, clumsy, or easily fooled, without carrying harsh or deeply offensive weight."
+ },
+ "wangle": {
+  "equivalent": "dar um jeito",
+  "literal": "to give a way / find a workaround",
+  "synonyms": [
+   "descolar",
+   "descolar no jeitinho",
+   "armar",
+   "cavar"
+  ],
+  "note": "Deeply ingrained in Brazilian culture through the concept of the 'jeitinho', meaning navigating rules creatively to get what you want."
+ },
+ "whatever": {
+  "equivalent": "tanto faz",
+  "literal": "as much does",
+  "synonyms": [
+   "que seja",
+   "dá no mesmo",
+   "tô nem aí",
+   "pouco me importa"
+  ],
+  "note": "Often uttered with an eye-roll or shoulder shrug to indicate total indifference or mild annoyance."
+ },
+ "wind-someone-up": {
+  "equivalent": "tirar uma com a cara de alguém",
+  "literal": "to take one with someone's face",
+  "synonyms": [
+   "zoar",
+   "azucrinar",
+   "encher o saco",
+   "tirar sarro"
+  ],
+  "note": "Commonly used when jokingly teasing a friend or deliberately pushing someone's buttons to get a reaction."
+ },
+ "wingman": {
+  "equivalent": "asa",
+  "literal": "wing",
+  "synonyms": [
+   "fiel escudeiro",
+   "parceiro de balada",
+   "cupido"
+  ],
+  "note": "Directly adapted from aviation slang, 'asa' is often used among young men helping friends flirt at parties."
+ },
+ "wiped-out": {
+  "equivalent": "quebrado",
+  "literal": "broken",
+  "synonyms": [
+   "acabado",
+   "moído",
+   "esgotado",
+   "morto"
+  ],
+  "note": "Used colloquially to express complete physical or mental exhaustion after a grueling day."
+ },
+ "wonky": {
+  "equivalent": "troncho",
+  "literal": "crooked / twisted",
+  "synonyms": [
+   "torto",
+   "bengó",
+   "zoado",
+   "esgarranchado"
+  ],
+  "note": "'Troncho' vividly describes physical objects that are visibly off-kilter or misaligned, while 'zoado' can cover functionality."
+ },
+ "woop-woop": {
+  "equivalent": "onde Judas perdeu as botas",
+  "literal": "where Judas lost his boots",
+  "synonyms": [
+   "fim do mundo",
+   "cafundó do Judas",
+   "longe pra dedéu",
+   "quinto dos infernos"
+  ],
+  "note": "The quintessential humorous idiom in Brazilian Portuguese describing an impossibly remote backwater."
+ },
+ "yall": {
+  "equivalent": "vocês",
+  "literal": "you plural",
+  "synonyms": [
+   "galera",
+   "pessoal",
+   "vocês todos",
+   "turma"
+  ],
+  "note": "While 'vocês' is standard, addressing a group warmly and colloquially is almost always phrased as 'galera' or 'pessoal'."
+ },
+ "yeah-nah": {
+  "equivalent": "então, não",
+  "literal": "so, no",
+  "synonyms": [
+   "até parece, mas não",
+   "pior que não",
+   "pois é, só que não",
+   "nem"
+  ],
+  "note": "Captures the polite conversational acknowledgement of a point followed immediately by a gentle refusal."
+ }
+}

@@ -1,0 +1,3088 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "a dime a dozen",
+  "literal": "very common and cheap",
+  "synonyms": [
+   "commonplace",
+   "run-of-the-mill",
+   "everywhere",
+   "cheap"
+  ],
+  "note": "Used to dismiss something as lacking uniqueness or special value."
+ },
+ "a-doddle": {
+  "equivalent": "a breeze",
+  "synonyms": [
+   "piece of cake",
+   "walk in the park",
+   "cinch",
+   "no-brainer"
+  ],
+  "note": "Calling something a breeze is a widespread American way of describing an effortless task."
+ },
+ "ace": {
+  "equivalent": "ace",
+  "literal": "succeed brilliantly",
+  "synonyms": [
+   "nail",
+   "crush",
+   "pass with flying colors",
+   "master"
+  ],
+  "note": "Frequently applied to tests, interviews, and unexpected achievements."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "all talk",
+  "synonyms": [
+   "big talker",
+   "blowhard",
+   "all bark and no bite",
+   "gasbag"
+  ],
+  "note": "Calling someone 'all talk' or a 'blowhard' targets their tendency to brag without following through."
+ },
+ "all-nighter": {
+  "equivalent": "all-nighter",
+  "literal": "staying awake all night",
+  "synonyms": [
+   "pulling a late one",
+   "night shift",
+   "midnight oil burning"
+  ],
+  "note": "A rite of passage for stressed college students and busy professionals alike."
+ },
+ "ankle-biter": {
+  "equivalent": "rug rat",
+  "literal": "a small child",
+  "synonyms": [
+   "toddler",
+   "munchkin",
+   "knee-high"
+  ],
+  "note": "This term is commonly used affectionately or playfully by Americans to describe small children."
+ },
+ "arvo": {
+  "equivalent": "afternoon",
+  "synonyms": [
+   "this afternoon",
+   "after lunch",
+   "later today"
+  ],
+  "note": "Americans just say 'afternoon'; there is no slang clipping."
+ },
+ "ate": {
+  "equivalent": "slayed",
+  "synonyms": [
+   "rocked it",
+   "nailed it",
+   "killed it"
+  ],
+  "note": "Originally from Ballroom culture and Black queer slang, this is used to praise someone's flawless execution."
+ },
+ "aura": {
+  "equivalent": "aura",
+  "synonyms": [
+   "rizz",
+   "vibe",
+   "energy"
+  ],
+  "note": "Frequently used with ironic point scoring among younger demographics."
+ },
+ "avo": {
+  "equivalent": "avocado",
+  "literal": "avocado fruit",
+  "synonyms": [
+   "avocado",
+   "guac",
+   "alligator pear"
+  ],
+  "note": "Unlike Australians, Americans rarely shorten this to 'avo', preferring the full word or 'guac' when referring to guacamole."
+ },
+ "bail": {
+  "equivalent": "bail",
+  "synonyms": [
+   "jet",
+   "ghost",
+   "flake",
+   "bounce"
+  ],
+  "note": "Bailing can mean leaving a place abruptly or flaking on a planned commitment."
+ },
+ "ballpark-figure": {
+  "equivalent": "ballpark figure",
+  "synonyms": [
+   "rough estimate",
+   "guesstimate",
+   "approximation",
+   "round number"
+  ],
+  "note": "This baseball-derived idiom is standard in both casual and professional American English for a rough estimate."
+ },
+ "banter": {
+  "equivalent": "back-and-forth",
+  "synonyms": [
+   "teasing",
+   "giving someone a hard time",
+   "shooting the breeze",
+   "joking around"
+  ],
+  "note": "This term captures the playful, conversational teasing common in casual American social settings."
+ },
+ "barbie": {
+  "equivalent": "cookout",
+  "literal": "outdoor barbecue",
+  "synonyms": [
+   "barbecue",
+   "grill-out",
+   "cookout",
+   "backyard grill"
+  ],
+  "note": "Australians say barbie, but Americans typically call it a cookout or a barbecue."
+ },
+ "bare": {
+  "equivalent": "hella",
+  "synonyms": [
+   "super",
+   "mad",
+   "crazy",
+   "tons of"
+  ],
+  "note": "Regional intensifiers like 'hella' or 'mad' are commonly used to mean 'very' or 'a lot'."
+ },
+ "basic": {
+  "equivalent": "basic",
+  "synonyms": [
+   "mainstream",
+   "generic",
+   "vanilla"
+  ],
+  "note": "A slightly pejorative term for someone who unironically loves overly popular trends."
+ },
+ "beat": {
+  "equivalent": "exhausted",
+  "literal": "worn out",
+  "synonyms": [
+   "fried",
+   "spent",
+   "dead tired"
+  ],
+  "note": "Calling yourself 'beat' is an everyday way to express deep physical fatigue."
+ },
+ "bet": {
+  "equivalent": "word",
+  "literal": "truth or agreement",
+  "synonyms": [
+   "say less",
+   "for sure",
+   "ight",
+   "totally"
+  ],
+  "note": "Both 'bet' and 'word' function as instant, enthusiastic agreements in contemporary youth slang."
+ },
+ "bevvy": {
+  "equivalent": "cold one",
+  "literal": "an alcoholic drink, usually beer",
+  "synonyms": [
+   "brewski",
+   "pint",
+   "drink"
+  ],
+  "note": "While 'bevvy' is distinctly British, Americans typically reach for terms like 'cold one' or 'brewski' in similar social contexts."
+ },
+ "big-whoop": {
+  "equivalent": "big deal",
+  "literal": "something important",
+  "synonyms": [
+   "whoop-de-do",
+   "whatever",
+   "big whoop"
+  ],
+  "note": "This is often delivered with dripping sarcasm to dismiss someone's boasting."
+ },
+ "bikkie": {
+  "equivalent": "cookie",
+  "literal": "baked sweet treat",
+  "synonyms": [
+   "biscuit",
+   "treat",
+   "sweet"
+  ],
+  "note": "What the British and Australians call a biscuit, Americans call a cookie; an American biscuit is a savory bread roll."
+ },
+ "bite-the-bullet": {
+  "equivalent": "bite the bullet",
+  "synonyms": [
+   "buckle down",
+   "suck it up",
+   "pull the trigger",
+   "face the music"
+  ],
+  "note": "This is a standard American idiom used to encourage someone to power through an inevitable, unpleasant task."
+ },
+ "bits-and-bobs": {
+  "equivalent": "odds and ends",
+  "synonyms": [
+   "knick-knacks",
+   "thingamabobs",
+   "miscellany",
+   "stuff"
+  ],
+  "note": "Americans prefer 'odds and ends' or just 'stuff' to describe a random collection of small items."
+ },
+ "blimey": {
+  "equivalent": "holy cow",
+  "literal": "expression of surprise",
+  "synonyms": [
+   "whoa",
+   "oh man",
+   "holy moly",
+   "gosh"
+  ],
+  "note": "British exclamations like blimey are usually replaced by American equivalents like holy cow or whoa."
+ },
+ "bloke": {
+  "equivalent": "guy",
+  "synonyms": [
+   "dude",
+   "fellow",
+   "cat",
+   "chap"
+  ],
+  "note": "Guy or dude are the standard, everyday American terms for an ordinary man."
+ },
+ "bludger": {
+  "equivalent": "slacker",
+  "literal": "someone who avoids effort or work",
+  "synonyms": [
+   "freeloader",
+   "loafer",
+   "couch potato"
+  ],
+  "note": "Slacker is a classic American term popularized in the 1990s for someone who dodges responsibility."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "boom",
+  "synonyms": [
+   "easy peasy",
+   "there you go",
+   "done deal",
+   "voila"
+  ],
+  "note": "While the British original is well understood, Americans typically use simpler equivalents like boom or easy peasy."
+ },
+ "bodge": {
+  "equivalent": "jury-rig",
+  "synonyms": [
+   "rig up",
+   "patchwork",
+   "cobble together",
+   "kludge"
+  ],
+  "note": "To 'jury-rig' or 'cobble together' means fixing something temporarily with whatever is on hand."
+ },
+ "bonkers": {
+  "equivalent": "insane",
+  "literal": "wildly eccentric or absurd",
+  "synonyms": [
+   "crazed",
+   "wild",
+   "nutty",
+   "outlandish"
+  ],
+  "note": "Americans typically reach for words like crazy or insane to describe wild situations."
+ },
+ "bottle-o": {
+  "equivalent": "liquor store",
+  "literal": "store selling alcohol",
+  "synonyms": [
+   "package store",
+   "packie",
+   "bev mo",
+   "bottle shop"
+  ],
+  "note": "Depending on the US state, the local shop is called a liquor store, packie, or package store."
+ },
+ "bougie": {
+  "equivalent": "bougie",
+  "synonyms": [
+   "fancy",
+   "high-end",
+   "snobby",
+   "extra"
+  ],
+  "note": "Originally derived from bourgeois, it is widely used in US pop culture to poke fun at upscale tastes."
+ },
+ "brain-rot": {
+  "equivalent": "brain rot",
+  "synonyms": [
+   "doomscrolling fatigue",
+   "fried brain",
+   "slang overload"
+  ],
+  "note": "Describes the humorous state of feeling mentally exhausted from excessive internet usage."
+ },
+ "break-a-leg": {
+  "equivalent": "break a leg",
+  "synonyms": [
+   "knock em dead",
+   "good luck",
+   "go get em",
+   "crush it"
+  ],
+  "note": "Widely used in American theater, arts, and general performance settings to wish performers success."
+ },
+ "brekkie": {
+  "equivalent": "breakfast",
+  "literal": "morning meal",
+  "synonyms": [
+   "morning meal",
+   "first meal",
+   "brunch"
+  ],
+  "note": "Americans don't typically use 'brekkie', opting instead for the full word or occasionally 'brunch' on weekends."
+ },
+ "brew": {
+  "equivalent": "cup of joe",
+  "literal": "a cup of coffee",
+  "synonyms": [
+   "java",
+   "cuppa",
+   "liquid energy"
+  ],
+  "note": "While British English uses 'brew' primarily for tea, Americans usually reserve 'brew' for beer and say 'cup of joe' for coffee."
+ },
+ "broke": {
+  "equivalent": "broke",
+  "synonyms": [
+   "busted",
+   "strapped",
+   "flat broke"
+  ],
+  "note": "Everyday American; 'skint' is British."
+ },
+ "brolly": {
+  "equivalent": "umbrella",
+  "literal": "rain protection",
+  "synonyms": [
+   "umbrella",
+   "rain gear",
+   "parasol",
+   "rain cover"
+  ],
+  "note": "While British speakers love brolly, Americans simply say umbrella."
+ },
+ "brownie-points": {
+  "equivalent": "brownie points",
+  "literal": "fictional moral credit",
+  "synonyms": [
+   "extra credit",
+   "good graces",
+   "favour"
+  ],
+  "note": "Usually spoken with a slightly humorous or cynical tone about flattery."
+ },
+ "buck": {
+  "equivalent": "bill",
+  "literal": "a paper dollar bill",
+  "synonyms": [
+   "moolah",
+   "greenback",
+   "smacker",
+   "single"
+  ],
+  "note": "'Buck' remains the undisputed king of casual currency terms across North America."
+ },
+ "bucket-list": {
+  "equivalent": "bucket list",
+  "synonyms": [
+   "life goals",
+   "before I die list",
+   "dream list"
+  ],
+  "note": "Popularized by modern media, it refers specifically to experiences ticked off before reaching old age."
+ },
+ "bummed": {
+  "equivalent": "bummed",
+  "synonyms": [
+   "bummed out",
+   "dragged",
+   "disappointed",
+   "down"
+  ],
+  "note": "A casual, widespread way to express mild disappointment without sounding overly dramatic."
+ },
+ "bummer": {
+  "equivalent": "drag",
+  "literal": "something tedious or disappointing",
+  "synonyms": [
+   "downer",
+   "pity",
+   "shame",
+   "pain"
+  ],
+  "note": "Calling something a 'drag' or a 'bummer' instantly dials down the drama of an annoying situation."
+ },
+ "bussin": {
+  "equivalent": "bussin",
+  "synonyms": [
+   "fire",
+   "slaps",
+   "delicious"
+  ],
+  "note": "Primarily used by younger generations to describe exceptionally tasty food."
+ },
+ "butty": {
+  "equivalent": "sammie",
+  "literal": "A casual shortening of sandwich.",
+  "synonyms": [
+   "sub",
+   "hoagie",
+   "grinder"
+  ],
+  "note": "Americans usually say sandwich, sub, or hoagie depending on the region and type of bread."
+ },
+ "buzzkill": {
+  "equivalent": "party pooper",
+  "literal": "someone who spoils the fun",
+  "synonyms": [
+   "killjoy",
+   "wet blanket",
+   "spoilsport"
+  ],
+  "note": "A buzzkill is anyone whose negative attitude ruins the vibe of a group."
+ },
+ "call-shotgun": {
+  "equivalent": "call shotgun",
+  "synonyms": [
+   "claim shotgun",
+   "riding shotgun",
+   "front seat"
+  ],
+  "note": "An ingrained part of American car culture, shouting the phrase instantly secures the front passenger seat."
+ },
+ "cark-it": {
+  "equivalent": "kick the bucket",
+  "literal": "to die or break down permanently",
+  "synonyms": [
+   "bite the dust",
+   "croak",
+   "conk out"
+  ],
+  "note": "Conk out is commonly used in the US when a machine or engine stops working."
+ },
+ "cash-cow": {
+  "equivalent": "cash cow",
+  "literal": "lucrative revenue source",
+  "synonyms": [
+   "moneymaker",
+   "goldmine",
+   "profit center"
+  ],
+  "note": "Common in business jargon to describe dependable, high-profit products."
+ },
+ "caught-in-4k": {
+  "equivalent": "caught in 4K",
+  "synonyms": [
+   "busted",
+   "exposed",
+   "dead-to-rights"
+  ],
+  "note": "Implies undeniable photographic or video evidence of an embarrassing act."
+ },
+ "cheeky": {
+  "equivalent": "sassy",
+  "synonyms": [
+   "cheeky",
+   "playful",
+   "snarky",
+   "fresh"
+  ],
+  "note": "Americans often use sassy or fresh to describe lighthearted, mildly disrespectful behavior."
+ },
+ "cheerio": {
+  "equivalent": "catch ya later",
+  "synonyms": [
+   "peace out",
+   "see ya",
+   "later",
+   "take care"
+  ],
+  "note": "Cheerio is distinctly British, so Americans rely on casual sign-offs like catch ya later or see ya."
+ },
+ "cheesed-off": {
+  "equivalent": "pissed off",
+  "synonyms": [
+   "fed up",
+   "annoyed",
+   "bothered",
+   " ticked off"
+  ],
+  "note": "Cheesed off sounds quite dated or British in the US, where ticked off or annoyed are much more common."
+ },
+ "cheesy": {
+  "equivalent": "cheesy",
+  "literal": "clichéd or corny",
+  "synonyms": [
+   "corny",
+   "cringey",
+   "campy",
+   "hokey"
+  ],
+  "note": "Used to describe overly sentimental romance tropes or tacky jokes."
+ },
+ "chefs-kiss": {
+  "equivalent": "chef's kiss",
+  "synonyms": [
+   "immaculate",
+   "perfection",
+   "top-tier"
+  ],
+  "note": "Accompanied by the physical gesture of kissing fingertips to indicate supreme excellence."
+ },
+ "cheugy": {
+  "equivalent": "basic",
+  "literal": "unoriginal or overly mainstream",
+  "synonyms": [
+   "cringe",
+   "corny",
+   "dated",
+   "try-hard"
+  ],
+  "note": "While 'basic' targets mainstream tastes broadly, 'cheugy' specifically targets expired millennial aesthetics."
+ },
+ "chill": {
+  "equivalent": "laid-back",
+  "literal": "relaxed",
+  "synonyms": [
+   "mellow",
+   "easygoing",
+   "cool"
+  ],
+  "note": "This versatile word is central to American slang for describing a relaxed person or situation."
+ },
+ "chill-out": {
+  "equivalent": "decompress",
+  "literal": "to release mental pressure or stress",
+  "synonyms": [
+   "kick back",
+   "unwind",
+   "relax",
+   "take it easy"
+  ],
+  "note": "These phrases are staples of modern American lifestyle talk for shifting into relaxation mode."
+ },
+ "chinwag": {
+  "equivalent": "chat",
+  "synonyms": [
+   "shoot the breeze",
+   "gab",
+   "catch up",
+   "kiki"
+  ],
+  "note": "Americans rarely use chinwag, preferring idioms like shooting the breeze or just having a chat."
+ },
+ "chock-a-block": {
+  "equivalent": "jam-packed",
+  "synonyms": [
+   "packed",
+   "swarming",
+   "teeming",
+   "packed to the gills"
+  ],
+  "note": "Jam-packed is the go-to casual descriptor for places or containers overflowing with people or things."
+ },
+ "chockers": {
+  "equivalent": "packed",
+  "literal": "completely full",
+  "synonyms": [
+   "jam-packed",
+   "packed to the gills",
+   "swamped"
+  ],
+  "note": "To describe a crowded space, Americans usually say 'packed' or 'jam-packed' rather than the Aussie slang."
+ },
+ "chook": {
+  "equivalent": "chicken",
+  "literal": "poultry bird",
+  "synonyms": [
+   "bird",
+   "poultry",
+   "hen"
+  ],
+  "note": "Americans simply say 'chicken' for both the animal and the meat, never using 'chook'."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "play hooky",
+  "literal": "to stay away from work or school without permission",
+  "synonyms": [
+   "call in sick",
+   "take a mental health day",
+   "skip work"
+  ],
+  "note": "Playing hooky is traditionally used for school, while adults typically say calling in sick."
+ },
+ "chuffed": {
+  "equivalent": "stoked",
+  "synonyms": [
+   "pumped",
+   "thrilled",
+   "jazzed",
+   "over the moon"
+  ],
+  "note": "Americans use stoked or pumped to express that same feeling of quiet or loud satisfaction over a win."
+ },
+ "chump-change": {
+  "equivalent": "chump change",
+  "literal": "insignificant money",
+  "synonyms": [
+   "peanuts",
+   "pocket change",
+   "jack squat"
+  ],
+  "note": "Often used to belittle a low payout or salary offer."
+ },
+ "clap-back": {
+  "equivalent": "roast",
+  "literal": "to mock or ridicule someone sharply",
+  "synonyms": [
+   "burn",
+   "comeback",
+   "snap back",
+   "read"
+  ],
+  "note": "A good clap-back is all about witty timing and turning an opponent's words against them."
+ },
+ "cool-beans": {
+  "equivalent": "awesome",
+  "literal": "very good",
+  "synonyms": [
+   "neat",
+   "sweet",
+   "rad"
+  ],
+  "note": "This is a slightly retro, quirky expression of approval that is often used playfully."
+ },
+ "cop-out": {
+  "equivalent": "cop-out",
+  "literal": "cowardly avoidance",
+  "synonyms": [
+   "excuse",
+   "dodge",
+   "take the easy way out"
+  ],
+  "note": "Carries a strong connotation of disappointment in someone's lack of accountability."
+ },
+ "couch-potato": {
+  "equivalent": "slacker",
+  "literal": "someone who avoids physical effort",
+  "synonyms": [
+   "idler",
+   "lounger",
+   "homebody",
+   "tater"
+  ],
+  "note": "While 'couch potato' is specific to TV lounging, 'slacker' covers the broader attitude of lazy relaxation."
+ },
+ "cozzie": {
+  "equivalent": "swimsuit",
+  "literal": "clothing worn for swimming",
+  "synonyms": [
+   "bathing suit",
+   "suit",
+   "trunks"
+  ],
+  "note": "Americans generally say swimsuit for women or children, and trunks or board shorts for men."
+ },
+ "cracking": {
+  "equivalent": "awesome",
+  "literal": "remarkably good",
+  "synonyms": [
+   "great",
+   "fantastic",
+   "stellar",
+   "top-notch"
+  ],
+  "note": "Americans lean toward words like awesome or fantastic rather than cracking."
+ },
+ "cram": {
+  "equivalent": "jam",
+  "literal": "to pack tightly into a limited space or time",
+  "synonyms": [
+   "study marathon",
+   "pull an all-nighter",
+   "prep",
+   "mug up"
+  ],
+  "note": "Every American student knows the panicked ritual of cramming right before a major test."
+ },
+ "crash": {
+  "equivalent": "pass out",
+  "literal": "fall asleep quickly",
+  "synonyms": [
+   "hit the hay",
+   "turn in",
+   "sleep over"
+  ],
+  "note": "College students and young adults frequently use 'crash' to mean falling asleep anywhere due to exhaustion."
+ },
+ "cream-crackered": {
+  "equivalent": "beat",
+  "synonyms": [
+   "pooped",
+   "dog-tired",
+   "wiped out"
+  ],
+  "note": "'I'm beat' is everyday American for exhausted."
+ },
+ "cringe": {
+  "equivalent": "cringe",
+  "synonyms": [
+   "awkward",
+   "painful",
+   "hard to watch",
+   "secondhand embarrassment"
+  ],
+  "note": "Widely used across US internet culture and everyday speech to describe embarrassing behavior."
+ },
+ "crook": {
+  "equivalent": "under the weather",
+  "literal": "feeling sick or unwell",
+  "synonyms": [
+   "sick",
+   "ill",
+   "achy"
+  ],
+  "note": "In the US, crook strictly refers to a criminal or a dishonest person, not physical illness."
+ },
+ "crunch-time": {
+  "equivalent": "crunch time",
+  "literal": "period of intense pressure",
+  "synonyms": [
+   "the final stretch",
+   "crunch period",
+   "make-or-break"
+  ],
+  "note": "Evokes the frantic final hours before a major project is due."
+ },
+ "cuppa": {
+  "equivalent": "cup of coffee",
+  "literal": "hot drink",
+  "synonyms": [
+   "joe",
+   "cup of joe",
+   "brew",
+   "morning coffee"
+  ],
+  "note": "While the British mean tea, an American cuppa usually implies a fresh cup of coffee."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "get to the point",
+  "literal": "to reach the main point directly",
+  "synonyms": [
+   "stop beating around the bush",
+   "spit it out",
+   "bottom line it"
+  ],
+  "note": "This phrase is frequently used in business and casual conversation when someone is taking too long to make their point."
+ },
+ "daggy": {
+  "equivalent": "dorky",
+  "literal": "uncool or awkward",
+  "synonyms": [
+   "nerdy",
+   "geeky",
+   "uncool"
+  ],
+  "note": "Americans use 'dorky' or 'nerdy' to capture that endearingly unfashionable vibe."
+ },
+ "deadset": {
+  "equivalent": "seriously",
+  "literal": "truly or genuinely",
+  "synonyms": [
+   "for real",
+   "no kidding",
+   "legit"
+  ],
+  "note": "The American equivalent of asking if something is true is usually 'For real?' or 'No kidding?'"
+ },
+ "debbie-downer": {
+  "equivalent": "Debbie Downer",
+  "synonyms": [
+   "killjoy",
+   "buzzkill",
+   "party pooper"
+  ],
+  "note": "Originating from a Saturday Night Live sketch, it instantly labels anyone who ruins the mood."
+ },
+ "delulu": {
+  "equivalent": "delulu",
+  "synonyms": [
+   "delusional",
+   "unrealistic",
+   "dreaming"
+  ],
+  "note": "Internet slang originating from K-pop fandoms, now used playfully for wishful thinking."
+ },
+ "devo": {
+  "equivalent": "bummed",
+  "literal": "feeling deeply disappointed",
+  "synonyms": [
+   "devastated",
+   "crushed",
+   "gutted"
+  ],
+  "note": "Bummed out is a very common, casual American way to express minor to moderate disappointment."
+ },
+ "dibs": {
+  "equivalent": "dibs",
+  "literal": "a verbal claim to an item or privilege",
+  "synonyms": [
+   "firsties",
+   "called it",
+   "mine"
+  ],
+  "note": "Children and adults alike use this casual shorthand to stake a claim on shared resources or seats."
+ },
+ "diss": {
+  "equivalent": "diss",
+  "literal": "disrespectful remark",
+  "synonyms": [
+   "roast",
+   "burn",
+   "slight",
+   "trash talk"
+  ],
+  "note": "Rooted in hip-hop culture, it refers to verbal disrespect or mockery."
+ },
+ "dodgy": {
+  "equivalent": "sketchy",
+  "synonyms": [
+   "shady",
+   "fishy",
+   "sus",
+   "questionable"
+  ],
+  "note": "Sketchy is the go-to American term for anything suspicious, unreliable, or potentially unsafe."
+ },
+ "dogs-dinner": {
+  "equivalent": "hot mess",
+  "synonyms": [
+   "train wreck",
+   "shitshow",
+   "disaster"
+  ],
+  "note": "Americans call a total mess a 'hot mess' or 'train wreck'."
+ },
+ "doomscrolling": {
+  "equivalent": "doomscrolling",
+  "synonyms": [
+   "scrolling through grief",
+   "news-looping",
+   "doom-surfing"
+  ],
+  "note": "A modern digital age term used identically across the US to describe endless negative news consumption."
+ },
+ "doona": {
+  "equivalent": "duvet",
+  "literal": "bed quilt",
+  "synonyms": [
+   "comforter",
+   "duvet",
+   "quilt"
+  ],
+  "note": "Americans generally call this bedding a 'comforter' or a 'duvet'."
+ },
+ "dope": {
+  "equivalent": "sick",
+  "literal": "cool or excellent",
+  "synonyms": [
+   "fire",
+   "lit",
+   "awesome"
+  ],
+  "note": "While older, 'dope' remains a staple slang term for praising something high quality."
+ },
+ "drongo": {
+  "equivalent": "doofus",
+  "literal": "foolish person",
+  "synonyms": [
+   "jerk",
+   "goofball",
+   "blockhead"
+  ],
+  "note": "Friendly or lighthearted insults for a foolish person in the US include 'doofus' or 'goofball'."
+ },
+ "drop-the-ball": {
+  "equivalent": "drop the ball",
+  "literal": "to fail in one's responsibility",
+  "synonyms": [
+   "screw up",
+   "blow it",
+   "mess up"
+  ],
+  "note": "Frequently used in workplace settings to denote a failure in duty or execution."
+ },
+ "dude": {
+  "equivalent": "guy",
+  "literal": "man or person",
+  "synonyms": [
+   "bro",
+   "man",
+   "folks"
+  ],
+  "note": "Dude is universally used in American English across genders and generations as a casual address."
+ },
+ "dumpster-fire": {
+  "equivalent": "train wreck",
+  "literal": "a disaster",
+  "synonyms": [
+   "clusterfuck",
+   "hot mess",
+   "shitshow",
+   "car crash"
+  ],
+  "note": "This describes any catastrophic situation that is impossible to look away from."
+ },
+ "dunny": {
+  "equivalent": "restroom",
+  "literal": "a room containing a toilet",
+  "synonyms": [
+   "bathroom",
+   "loo",
+   "john"
+  ],
+  "note": "Bathroom is the most common polite term in the US, while john is a bit more casual."
+ },
+ "earbashing": {
+  "equivalent": "earful",
+  "literal": "a lengthy reprimand or lecture",
+  "synonyms": [
+   "lecture",
+   "nagging",
+   "rant"
+  ],
+  "note": "Giving someone an earful means telling them off at great length."
+ },
+ "easy-peasy": {
+  "equivalent": "easy as pie",
+  "literal": "Simple and effortless.",
+  "synonyms": [
+   "a piece of cake",
+   "a cinch",
+   "child's play"
+  ],
+  "note": "Americans love food idioms like easy as pie or piece of cake to describe effortless tasks."
+ },
+ "ends": {
+  "equivalent": "hood",
+  "synonyms": [
+   "stamping ground",
+   "neighborhood",
+   "block",
+   "manor"
+  ],
+  "note": "Calling your local area your 'hood' or 'block' is standard urban American slang."
+ },
+ "era": {
+  "equivalent": "phase",
+  "synonyms": [
+   "chapter",
+   "season",
+   "vibe"
+  ],
+  "note": "Often used playfully on social media to describe temporary lifestyle choices."
+ },
+ "esky": {
+  "equivalent": "cooler",
+  "literal": "insulated box",
+  "synonyms": [
+   "cooler",
+   "ice chest",
+   "icebox"
+  ],
+  "note": "Americans call a portable container for ice and drinks a 'cooler' or an 'ice chest'."
+ },
+ "extra": {
+  "equivalent": "extra",
+  "synonyms": [
+   "dramatic",
+   "over-the-top",
+   "doing the most"
+  ],
+  "note": "Used to call out someone whose behavior or style is unnecessarily excessive."
+ },
+ "faff-around": {
+  "equivalent": "mess around",
+  "synonyms": [
+   "dilly-dally",
+   "tarry",
+   "waste time",
+   "fuss"
+  ],
+  "note": "Americans usually say mess around or dilly-dally when someone is wasting time on trivialities."
+ },
+ "fair-dinkum": {
+  "equivalent": "no kidding",
+  "synonyms": [
+   "for real",
+   "legit",
+   "truth be told",
+   "seriously"
+  ],
+  "note": "Instead of fair dinkum, Americans rely on expressions like no kidding or for real to confirm authenticity."
+ },
+ "fair-go": {
+  "equivalent": "square deal",
+  "literal": "a fair and honest agreement or treatment",
+  "synonyms": [
+   "shot",
+   "break",
+   "fair shake",
+   "level playing field"
+  ],
+  "note": "Americans often use 'fair shake' to demand equitable treatment or an honest opportunity."
+ },
+ "fam": {
+  "equivalent": "fam",
+  "synonyms": [
+   "bro",
+   "homie",
+   "dude"
+  ],
+  "note": "A casual term of address borrowed from close community slang."
+ },
+ "fender-bender": {
+  "equivalent": "minor accident",
+  "literal": "small collision",
+  "synonyms": [
+   "bump",
+   "scrap",
+   "minor crash"
+  ],
+  "note": "This describes a low-speed traffic collision with barely any vehicle damage."
+ },
+ "finna": {
+  "equivalent": "finna",
+  "synonyms": [
+   "fixin' to",
+   "gonna",
+   "about to"
+  ],
+  "note": "Deeply rooted in African American Vernacular English and widely adopted in youth culture."
+ },
+ "fit": {
+  "equivalent": "hot",
+  "literal": "Physically attractive.",
+  "synonyms": [
+   "babe",
+   "attractive",
+   "good-looking"
+  ],
+  "note": "While fit means healthy in the US, calling someone hot is the direct equivalent for physical attractiveness."
+ },
+ "fixer-upper": {
+  "equivalent": "handyman special",
+  "literal": "a property needing work",
+  "synonyms": [
+   "tear-down",
+   "project house",
+   "money pit"
+  ],
+  "note": "Real estate agents love this term to sugarcoat a home that needs major renovations."
+ },
+ "flake": {
+  "equivalent": "bail",
+  "literal": "cancel plans",
+  "synonyms": [
+   "ghost",
+   "cancel",
+   "blow off"
+  ],
+  "note": "To flake on someone is considered rude behavior in American social etiquette."
+ },
+ "flat-out": {
+  "equivalent": "swamped",
+  "literal": "overwhelmed with work or tasks",
+  "synonyms": [
+   "slammed",
+   "buried",
+   "crushing it",
+   "pedal to the metal"
+  ],
+  "note": "While 'flat out' exists in the US, 'swamped' or 'slammed' is far more common for being overwhelmingly busy."
+ },
+ "flex": {
+  "equivalent": "flex",
+  "synonyms": [
+   "show off",
+   "brag",
+   "post",
+   "front"
+  ],
+  "note": "Originally hip-hop slang, it is now part of mainstream everyday conversation especially around fashion, cars, and lifestyle."
+ },
+ "fomo": {
+  "equivalent": "FOMO",
+  "synonyms": [
+   "fear of missing out",
+   "left out",
+   "anxiety"
+  ],
+  "note": "Acronym that became a dictionary word, perfectly capturing the anxiety of the social media age."
+ },
+ "footy": {
+  "equivalent": "football",
+  "literal": "gridiron football",
+  "synonyms": [
+   "gridiron",
+   "the game",
+   "ball"
+  ],
+  "note": "In the US, 'football' exclusively means American football (gridiron), whereas soccer is called soccer."
+ },
+ "freak-out": {
+  "equivalent": "lose it",
+  "literal": "panic or overreact",
+  "synonyms": [
+   "flip out",
+   "stress",
+   "melt down"
+  ],
+  "note": "This describes an intense emotional reaction, whether from panic, anger, or excitement."
+ },
+ "full-of-beans": {
+  "equivalent": "bouncing off the walls",
+  "literal": "Extremely energetic.",
+  "synonyms": [
+   "hyper",
+   "peppy",
+   "energetic"
+  ],
+  "note": "This phrase is often used for kids or pets with endless amounts of energy."
+ },
+ "gaff": {
+  "equivalent": "pad",
+  "literal": "Someone's home or apartment.",
+  "synonyms": [
+   "place",
+   "crib",
+   "digs"
+  ],
+  "note": "Referring to your apartment as your pad or crib is a casual way to invite people over."
+ },
+ "gatekeeping": {
+  "equivalent": "gatekeeping",
+  "synonyms": [
+   "hoarding info",
+   "acting exclusive",
+   "eliting"
+  ],
+  "note": "Used to criticize people who selfishly withhold knowledge about hobbies or trends to feel superior."
+ },
+ "gday": {
+  "equivalent": "hey",
+  "literal": "casual greeting",
+  "synonyms": [
+   "hi",
+   "what's up",
+   "howdy"
+  ],
+  "note": "The closest American everyday equivalents are a casual 'Hey', 'Hi there', or 'What's up?'"
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "synonyms": [
+   "freezing out",
+   "dropping off",
+   "disappearing",
+   "giving the silent treatment"
+  ],
+  "note": "This slang term originated in American dating culture and is now used globally for all sudden communications cut-offs."
+ },
+ "give-it-some-welly": {
+  "equivalent": "step on it",
+  "literal": "To apply more force or speed.",
+  "synonyms": [
+   "punch it",
+   "floor it",
+   "crank it up"
+  ],
+  "note": "Floor it is specifically used when pressing the gas pedal all the way down in a car."
+ },
+ "glow-up": {
+  "equivalent": "glow-up",
+  "synonyms": [
+   "makeover",
+   "transformation",
+   "level up"
+  ],
+  "note": "Celebrates a dramatic, positive change in someone's looks, style, or overall life status."
+ },
+ "gnarly": {
+  "equivalent": "gnarly",
+  "literal": "extreme, either awesome or dangerous",
+  "synonyms": [
+   "sick",
+   "wild",
+   "intense"
+  ],
+  "note": "Originating in surf culture, it can describe a terrifying wipeout or an impressively cool stunt."
+ },
+ "go-getter": {
+  "equivalent": "overachiever",
+  "literal": "ambitious person",
+  "synonyms": [
+   "hustler",
+   "workaholic",
+   "driver"
+  ],
+  "note": "This is typically used in professional or motivational contexts to praise extreme drive."
+ },
+ "go-pear-shaped": {
+  "equivalent": "go sideways",
+  "synonyms": [
+   "tank",
+   "fall apart",
+   "blow up",
+   "go south"
+  ],
+  "note": "Americans frequently use go sideways or go south when plans unexpectedly fall apart."
+ },
+ "goat": {
+  "equivalent": "GOAT",
+  "synonyms": [
+   "greatest",
+   "legend",
+   "top tier"
+  ],
+  "note": "An acronym standing for Greatest Of All Time, used heavily in sports and pop culture debates."
+ },
+ "gobby": {
+  "equivalent": "loudmouth",
+  "literal": "Someone who talks too much or too loudly.",
+  "synonyms": [
+   "boastful",
+   "cheeky",
+   "brash"
+  ],
+  "note": "Calling someone a loudmouth points directly to obnoxious or overly talkative behavior."
+ },
+ "gobsmacked": {
+  "equivalent": "flabbergasted",
+  "synonyms": [
+   "blown away",
+   "shocked",
+   "stunned",
+   "jaw-dropped"
+  ],
+  "note": "While gobsmacked is British, Americans use flabbergasted or blown away for the same dramatic effect."
+ },
+ "gormless": {
+  "equivalent": "clueless",
+  "synonyms": [
+   "obtuse",
+   "ditsy",
+   "spacey",
+   "airheaded"
+  ],
+  "note": "Clueless is commonly used in the US to describe someone who seems out of it or lacking common sense."
+ },
+ "grog": {
+  "equivalent": "booze",
+  "synonyms": [
+   "the sauce",
+   "brews",
+   "drinks"
+  ],
+  "note": "'Booze' is the everyday American word for alcohol."
+ },
+ "grub": {
+  "equivalent": "chow",
+  "literal": "Casual word for food.",
+  "synonyms": [
+   "eats",
+   "bite",
+   "food"
+  ],
+  "note": "Grub and chow are both common, down-to-earth terms used when you are hungry."
+ },
+ "gutted": {
+  "equivalent": "bummed",
+  "literal": "deeply disappointed",
+  "synonyms": [
+   "crushed",
+   "devastated",
+   "disappointed",
+   "bummed out"
+  ],
+  "note": "Americans use bummed or crushed to convey that same heavy feeling of disappointment."
+ },
+ "hang-out": {
+  "equivalent": "kick it",
+  "synonyms": [
+   "hang",
+   "chill",
+   "hang out"
+  ],
+  "note": "'Kick it' means hang out casually in the US."
+ },
+ "hangry": {
+  "equivalent": "hangry",
+  "synonyms": [
+   "irritable",
+   " cranky",
+   "famished-furious"
+  ],
+  "note": "A popular blended portmanteau widely embraced in American English to explain food-related bad moods."
+ },
+ "hard-yakka": {
+  "equivalent": "heavy lifting",
+  "literal": "difficult physical labor",
+  "synonyms": [
+   "grind",
+   "hustle",
+   "slave labor",
+   "hard labor"
+  ],
+  "note": "Americans usually call demanding physical effort 'heavy lifting' or simply a 'grind'."
+ },
+ "have-a-butchers": {
+  "equivalent": "take a gander",
+  "literal": "to look around",
+  "synonyms": [
+   "take a look",
+   "check out",
+   "peep"
+  ],
+  "note": "While Cockney rhyming slang is rarely used in the US, 'take a gander' is a classic American equivalent for having a quick look."
+ },
+ "have-a-gander": {
+  "equivalent": "take a peek",
+  "literal": "To look quickly.",
+  "synonyms": [
+   "take a look",
+   "scope out",
+   "check out"
+  ],
+  "note": "Taking a peek or checking something out are standard American ways to suggest a quick inspection."
+ },
+ "head-scratcher": {
+  "equivalent": "mind-bender",
+  "literal": "something that twists the mind",
+  "synonyms": [
+   "mystery",
+   "puzzle",
+   "conundrum"
+  ],
+  "note": "Often used in casual journalism or everyday speech to describe perplexing situations."
+ },
+ "heaps": {
+  "equivalent": "tons",
+  "synonyms": [
+   "loads",
+   "a bunch",
+   "plenty",
+   "mega"
+  ],
+  "note": "Americans generally prefer tons or a bunch over heaps when expressing large quantities or intensities."
+ },
+ "hella": {
+  "equivalent": "hella",
+  "synonyms": [
+   "super",
+   "really",
+   "mad",
+   "wicked"
+  ],
+  "note": "Originating in Northern California, hella remains a popular intensifier among youth and casual speakers."
+ },
+ "hen-do": {
+  "equivalent": "bachelorette party",
+  "synonyms": [
+   "bachelorette",
+   "girls' night out",
+   "bridal shower"
+  ],
+  "note": "The standard American term for a bride-to-be's celebration is a 'bachelorette party'."
+ },
+ "high-key": {
+  "equivalent": "high-key",
+  "synonyms": [
+   "totally",
+   "deadass",
+   "for real",
+   "seriously"
+  ],
+  "note": "It is widely used by younger generations to emphasize intense agreement or undeniable desire."
+ },
+ "hit-the-road": {
+  "equivalent": "bounce",
+  "literal": "to spring away",
+  "synonyms": [
+   "split",
+   "roll out",
+   "take off"
+  ],
+  "note": "A very common dynamic expression for departure, especially popular in youth and urban slang."
+ },
+ "hit-the-sack": {
+  "equivalent": "hit the hay",
+  "literal": "to go to sleep",
+  "synonyms": [
+   "crash",
+   "turn in",
+   "hit the sheets"
+  ],
+  "note": "A classic American idiom that remains a staple of casual bedtime conversation."
+ },
+ "hit-up": {
+  "equivalent": "hit up",
+  "literal": "to contact someone",
+  "synonyms": [
+   "slide into",
+   "reach out to",
+   "text"
+  ],
+  "note": "The standard modern American way to say you are going to call, message, or visit someone."
+ },
+ "hold-your-horses": {
+  "equivalent": "chill",
+  "literal": "to calm down",
+  "synonyms": [
+   "slow your roll",
+   "hold on",
+   "wait a minute"
+  ],
+  "note": "A colorful idiomatic phrase used playfully to tell someone to slow down."
+ },
+ "hooroo": {
+  "equivalent": "peace out",
+  "literal": "goodbye expression",
+  "synonyms": [
+   "later",
+   "catch you later",
+   "see ya",
+   "peace"
+  ],
+  "note": "Casual American farewells often lean toward 'later' or 'peace out' depending on the generation."
+ },
+ "innit": {
+  "equivalent": "right",
+  "synonyms": [
+   "you know",
+   "isn't that so",
+   "huh",
+   "don't they"
+  ],
+  "note": "Innit is exclusively associated with British speech in the US, replaced by tag questions like right or you know."
+ },
+ "its-giving": {
+  "equivalent": "it's giving",
+  "synonyms": [
+   "the vibe is",
+   "it's serving",
+   "reminds me of"
+  ],
+  "note": "Popularized by internet culture to describe the specific aesthetic or vibe of a person or situation."
+ },
+ "iykyk": {
+  "equivalent": "IYKYK",
+  "synonyms": [
+   "real talk",
+   "if you were there",
+   "day ones know"
+  ],
+  "note": "Extremely popular in American digital culture for bonding over niche references."
+ },
+ "jammy": {
+  "equivalent": "lucky",
+  "literal": "Achieving success through pure luck.",
+  "synonyms": [
+   "fortunate",
+   "horseshoe",
+   "blessed"
+  ],
+  "note": "Americans usually just stick with lucky or fortunate rather than having a specific slang term like jammy."
+ },
+ "jiggery-pokery": {
+  "equivalent": "monkey business",
+  "literal": "Mischievous or underhand activity.",
+  "synonyms": [
+   "shenanigans",
+   "hanky-panky",
+   "trickery"
+  ],
+  "note": "Shenanigans and monkey business are playful, standard terms for light deception."
+ },
+ "jinx": {
+  "equivalent": "hex",
+  "literal": "bad luck spell",
+  "synonyms": [
+   "curse",
+   "jinxed",
+   "double-whammy"
+  ],
+  "note": "People take word coincidences seriously and will playfully demand you buy them a soda if you speak simultaneously."
+ },
+ "jonesing": {
+  "equivalent": "jonesing",
+  "literal": "experiencing a strong craving",
+  "synonyms": [
+   "craving",
+   "dying for",
+   "itching for"
+  ],
+  "note": "Used playfully to express a strong desire for everyday items like coffee, tacos, or hobbies."
+ },
+ "kerfuffle": {
+  "equivalent": "fuss",
+  "synonyms": [
+   "hubbub",
+   "drama",
+   "to-do",
+   "scuffle"
+  ],
+  "note": "Kerfuffle is used in the US mostly in a playful or slightly humorous tone for minor arguments."
+ },
+ "kick-back": {
+  "equivalent": "chilling",
+  "literal": "relaxing",
+  "synonyms": [
+   "lounge",
+   "relax",
+   "decompression"
+  ],
+  "note": "Frequently used to describe both the act of resting and a small casual gathering."
+ },
+ "kip": {
+  "equivalent": "catnap",
+  "synonyms": [
+   "nap",
+   "shut-eye",
+   "snooze",
+   "forty winks"
+  ],
+  "note": "Taking a quick nap or catching some shut-eye are the preferred American expressions for resting briefly."
+ },
+ "knackered": {
+  "equivalent": "beat",
+  "synonyms": [
+   "exhausted",
+   "fried",
+   "wipe out"
+  ],
+  "note": "While Americans understand knackered from British media, they usually say beat or wiped out."
+ },
+ "knees-up": {
+  "equivalent": "bash",
+  "synonyms": [
+   "party",
+   "shindig",
+   "get-together",
+   "blowout"
+  ],
+  "note": "A bash or shindig usually implies a lively gathering with plenty of energy and celebration."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "crush it",
+  "literal": "to utterly defeat or excel",
+  "synonyms": [
+   "nail it",
+   "kill it",
+   "ace it"
+  ],
+  "note": "Derived from baseball culture, this idiom applies to any stellar performance or achievement."
+ },
+ "knock-off": {
+  "equivalent": "clock out",
+  "literal": "To finish work for the day.",
+  "synonyms": [
+   "knock off",
+   "call it a day",
+   "wrap up"
+  ],
+  "note": "Clocking out references the physical punch clock used in many American workplaces."
+ },
+ "kudos": {
+  "equivalent": "props",
+  "literal": "respect or credit",
+  "synonyms": [
+   "shoutout",
+   "major props",
+   "mad props"
+  ],
+  "note": "Derived from theatrical slang, it is a casual way to give someone credit for a job well done."
+ },
+ "lame": {
+  "equivalent": "weak",
+  "literal": "lacking strength or appeal",
+  "synonyms": [
+   "wack",
+   "bogus",
+   "corny"
+  ],
+  "note": "A ubiquitous term for anything underwhelming, unexciting, or disappointing."
+ },
+ "leg-it": {
+  "equivalent": "bolt",
+  "synonyms": [
+   "book it",
+   "run for it",
+   "high-tail",
+   "dash"
+  ],
+  "note": "Americans use expressions like book it or bolt rather than the British leg it."
+ },
+ "legit": {
+  "equivalent": "the real deal",
+  "literal": "authentic and genuine",
+  "synonyms": [
+   "for real",
+   "totes legit",
+   "on the up and up"
+  ],
+  "note": "Used constantly to verify that something is authentic, high-quality, or completely truthful."
+ },
+ "let-him-cook": {
+  "equivalent": "let him cook",
+  "synonyms": [
+   "trust the process",
+   "let him work",
+   "back him up"
+  ],
+  "note": "Borrowed from hip-hop culture and popularized widely across American youth slang."
+ },
+ "lit": {
+  "equivalent": "lit",
+  "synonyms": [
+   "fire",
+   "popping",
+   "off the chain"
+  ],
+  "note": "A versatile party slang term meaning extremely fun, lively, or exciting."
+ },
+ "loaded": {
+  "equivalent": "rolling in dough",
+  "literal": "having abundant wealth",
+  "synonyms": [
+   "flush",
+   "filthy rich",
+   "stacked"
+  ],
+  "note": "A popular informal way to describe someone with substantial financial means."
+ },
+ "loo": {
+  "equivalent": "bathroom",
+  "literal": "room with a bath",
+  "synonyms": [
+   "restroom",
+   "john",
+   "head"
+  ],
+  "note": "Americans almost exclusively say 'bathroom' or 'restroom' in polite company, reserving 'john' for casual conversation."
+ },
+ "lost-the-plot": {
+  "equivalent": "lost it",
+  "literal": "To lose one's composure or reason.",
+  "synonyms": [
+   "freaked out",
+   "losing your mind",
+   "slipping"
+  ],
+  "note": "Saying someone lost it covers everything from a sudden outburst to a mental breakdown."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "low-hanging fruit",
+  "synonyms": [
+   "easy win",
+   "slam dunk",
+   "gimme"
+  ],
+  "note": "Commonly used in American workplaces and casual chats alike for quick tasks."
+ },
+ "low-key": {
+  "equivalent": "low-key",
+  "synonyms": [
+   "kinda",
+   "secretly",
+   "subtle"
+  ],
+  "note": "A versatile American slang term used to understate feelings or intentions."
+ },
+ "lush": {
+  "equivalent": "fire",
+  "literal": "awesome",
+  "synonyms": [
+   "lit",
+   "sick",
+   "rad",
+   "sweet"
+  ],
+  "note": "While Americans use 'lush' to describe a heavy drinker, they use words like 'fire' or 'sick' for something exceptionally nice."
+ },
+ "maccas": {
+  "equivalent": "mickey d's",
+  "literal": "McDonald's shortcut",
+  "synonyms": [
+   "mickey ds",
+   "mcds",
+   "golden arches"
+  ],
+  "note": "Shortening the fast-food giant is common, with 'Mickey D's' being the undisputed American favorite."
+ },
+ "main-character": {
+  "equivalent": "main character energy",
+  "synonyms": [
+   "spotlight",
+   "star of the show",
+   "confident vibe"
+  ],
+  "note": "Widely used online and offline in the US to describe dramatic or confident self-expression."
+ },
+ "mardy": {
+  "equivalent": "grumpy",
+  "synonyms": [
+   "cranky",
+   "grouchy",
+   "sulky",
+   "snappy"
+  ],
+  "note": "Mardy is a regional UK term; Americans would call someone grumpy or in a bad mood."
+ },
+ "mate": {
+  "equivalent": "buddy",
+  "literal": "friend",
+  "synonyms": [
+   "bro",
+   "pal",
+   "dude",
+   "man"
+  ],
+  "note": "Americans commonly use 'buddy', 'bro', or 'dude' rather than 'mate' to address friends and strangers."
+ },
+ "mates-rates": {
+  "equivalent": "family and friends discount",
+  "literal": "a special reduced price for acquaintances",
+  "synonyms": [
+   "hookup",
+   "special deal",
+   "employee discount"
+  ],
+  "note": "Americans often just call a favor like this a hookup or a friend discount."
+ },
+ "mid": {
+  "equivalent": "mid",
+  "synonyms": [
+   "mediocre",
+   "trash",
+   "subpar"
+  ],
+  "note": "A quick American dismissal for anything that fails to live up to the hype."
+ },
+ "miffed": {
+  "equivalent": "ticked off",
+  "synonyms": [
+   "peeved",
+   "irked",
+   "bugged"
+  ],
+  "note": "'Ticked off' is mild annoyance in American English."
+ },
+ "mint": {
+  "equivalent": "stellar",
+  "literal": "excellent",
+  "synonyms": [
+   "awesome",
+   "prime",
+   "choice",
+   "solid"
+  ],
+  "note": "Instead of 'mint', Americans lean toward words like 'stellar' or 'prime' to praise something."
+ },
+ "minted": {
+  "equivalent": "loaded",
+  "synonyms": [
+   "rolling in it",
+   "rich",
+   "stacked",
+   "ballin"
+  ],
+  "note": "While minted is distinctly British, Americans use loaded or ballin to describe someone with lots of money."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "Monday-morning quarterback",
+  "literal": "criticizing past decisions after the fact",
+  "synonyms": [
+   "second-guesser",
+   "armchair critic",
+   "hindsight hero"
+  ],
+  "note": "Refers annoyingly to people who offer unsolicited critiques after an event has already concluded."
+ },
+ "mooch": {
+  "equivalent": "freeloader",
+  "literal": "someone who takes without paying",
+  "synonyms": [
+   "sponge",
+   "parasite",
+   "hanger-on"
+  ],
+  "note": "Everyone has that one friend who constantly bumming rides and snacks without ever chipping in."
+ },
+ "moreish": {
+  "equivalent": "addictive",
+  "literal": "hard to stop eating",
+  "synonyms": [
+   "slapping",
+   "bussing",
+   "delish",
+   "addictive"
+  ],
+  "note": "Americans usually just call delicious snack food 'addictive' or say it 'hits the spot'."
+ },
+ "mozzie": {
+  "equivalent": "mosquito",
+  "literal": "bug",
+  "synonyms": [
+   "skeeter",
+   "bug",
+   "blood-sucker"
+  ],
+  "note": "Americans often shorten mosquito to 'skeeter' in casual or rural speech."
+ },
+ "mug": {
+  "equivalent": "sucker",
+  "literal": "easily fooled person",
+  "synonyms": [
+   "chump",
+   "mark",
+   "dupe",
+   "fall guy"
+  ],
+  "note": "Americans use 'sucker' or 'chump' to describe someone gullible who gets taken advantage of."
+ },
+ "my-bad": {
+  "equivalent": "my bad",
+  "synonyms": [
+   "my fault",
+   "oops",
+   "that's on me",
+   "pardon"
+  ],
+  "note": "A ubiquitous, highly casual American acknowledgment of minor blunders and slip-ups."
+ },
+ "my-two-cents": {
+  "equivalent": "my two cents",
+  "synonyms": [
+   "take",
+   "two cents",
+   "opinion",
+   "thought"
+  ],
+  "note": "This is a classic American idiom used to politely interject one's personal perspective into a conversation."
+ },
+ "naff": {
+  "equivalent": "cheesy",
+  "synonyms": [
+   "tacky",
+   "lame",
+   "cringe",
+   "corny"
+  ],
+  "note": "Naff is not used in the US, where tacky or cheesy are the go-to adjectives for uncool things."
+ },
+ "nerd-out": {
+  "equivalent": "geek out",
+  "literal": "to indulge in specialized enthusiasm",
+  "synonyms": [
+   "fangirl",
+   "fanboy",
+   "obsess"
+  ],
+  "note": "Embraced as a badge of honor among enthusiasts discussing niche hobbies or pop culture."
+ },
+ "nick": {
+  "equivalent": "swipe",
+  "literal": "steal",
+  "synonyms": [
+   "lift",
+   "pinch",
+   "boost",
+   "rip off"
+  ],
+  "note": "While Brits 'nick' things, Americans are more likely to say they 'swipe' or 'rip off' an item."
+ },
+ "nitty-gritty": {
+  "equivalent": "brass tacks",
+  "literal": "the core details",
+  "synonyms": [
+   "nuts and bolts",
+   "meat and potatoes",
+   "heart of the matter"
+  ],
+  "note": "Meetings usually get productive only when people finally start getting down to these core details."
+ },
+ "no-biggie": {
+  "equivalent": "no sweat",
+  "literal": "requiring no perspiration",
+  "synonyms": [
+   "no problem",
+   "whatever",
+   "all good"
+  ],
+  "note": "A friendly, casual way to minimize a favor or reassure someone."
+ },
+ "no-cap": {
+  "equivalent": "no cap",
+  "synonyms": [
+   "for real",
+   "deadass",
+   "no lie"
+  ],
+  "note": "Deeply rooted in American hip-hop slang to vouch for one's honesty."
+ },
+ "no-dramas": {
+  "equivalent": "no problem",
+  "literal": "an expression of reassurance or ease",
+  "synonyms": [
+   "no worries",
+   "sure thing",
+   "all good"
+  ],
+  "note": "No worries is widely used in the US as a casual way to accept thanks or dismiss an apology."
+ },
+ "no-worries": {
+  "equivalent": "no problem",
+  "synonyms": [
+   "all good",
+   "sure thing",
+   "no sweat"
+  ],
+  "note": "A ubiquitous American casual response to express reassurance or forgiveness."
+ },
+ "nosh": {
+  "equivalent": "snack",
+  "literal": "light meal",
+  "synonyms": [
+   "bite",
+   "munchies",
+   "treat",
+   "feed"
+  ],
+  "note": "Americans recognize 'nosh' mostly from Yiddish-influenced slang, but typically just say 'snack' or 'bite'."
+ },
+ "npc": {
+  "equivalent": "NPC",
+  "synonyms": [
+   "background character",
+   "sheep",
+   "robot"
+  ],
+  "note": "Borrowed from video games to mock people who lack originality or seem to be on autopilot."
+ },
+ "on-the-fence": {
+  "equivalent": "on the fence",
+  "synonyms": [
+   "undecided",
+   "torn",
+   "wishy-washy",
+   "split"
+  ],
+  "note": "Used constantly in everyday American small talk when people cannot make up their minds."
+ },
+ "out-of-left-field": {
+  "equivalent": "out of left field",
+  "literal": "originating from an unexpected direction",
+  "synonyms": [
+   "out of nowhere",
+   "bolt from the blue",
+   "outta left field"
+  ],
+  "note": "Derived from baseball terminology, it describes anything that catches you completely off guard."
+ },
+ "out-of-whack": {
+  "equivalent": "out of kilter",
+  "literal": "malfunctioning or unbalanced",
+  "synonyms": [
+   "out of sorts",
+   "screwed up",
+   "wonky"
+  ],
+  "note": "Used for anything from a sore back to a malfunctioning copy machine."
+ },
+ "over-the-moon": {
+  "equivalent": "thrilled",
+  "synonyms": [
+   "pumped",
+   "stoked",
+   "walking on air",
+   "overjoyed"
+  ],
+  "note": "Americans often use 'pumped' or 'stoked' to express high excitement or happiness."
+ },
+ "pants": {
+  "equivalent": "trash",
+  "synonyms": [
+   "garbage",
+   "lame",
+   "sucks"
+  ],
+  "note": "'That's trash' means it's bad in American slang."
+ },
+ "parky": {
+  "equivalent": "brisk",
+  "literal": "chilly",
+  "synonyms": [
+   "breezy",
+   "nippy",
+   "chilly",
+   "freezing"
+  ],
+  "note": "The term 'parky' is virtually unknown in the US, where people say 'nippy' or 'chilly' instead."
+ },
+ "peak": {
+  "equivalent": "rough",
+  "synonyms": [
+   "harsh",
+   "brutal",
+   "sucks",
+   "unfortunate"
+  ],
+  "note": "Describing a situation as 'rough' or saying 'that sucks' conveys sympathy for bad luck."
+ },
+ "peckish": {
+  "equivalent": "hungry",
+  "synonyms": [
+   "snackish",
+   "ready to eat",
+   "starving",
+   "hanker"
+  ],
+  "note": "Peckish sounds distinctly British to American ears, where people simply say they want a snack."
+ },
+ "peeps": {
+  "equivalent": "homies",
+  "literal": "friends and acquaintances",
+  "synonyms": [
+   "crew",
+   "folks",
+   "gang"
+  ],
+  "note": "A friendly, casual way to refer to your social circle or community."
+ },
+ "peng": {
+  "equivalent": "fire",
+  "synonyms": [
+   "lit",
+   "bomb",
+   "sick",
+   "bad"
+  ],
+  "note": "Calling something 'fire' or 'lit' is a common way to say it looks amazing or tastes incredible."
+ },
+ "periodt": {
+  "equivalent": "periodt",
+  "synonyms": [
+   "period",
+   "end of story",
+   "full stop"
+  ],
+  "note": "Adds an extra punch of finality to a definitive statement."
+ },
+ "pig-out": {
+  "equivalent": "slap the feedbag on",
+  "literal": "to eat eagerly",
+  "synonyms": [
+   "gorge",
+   "wolf down",
+   "stow away"
+  ],
+  "note": "Often used lightheartedly after a heavy meal or a holiday feast."
+ },
+ "play-hooky": {
+  "equivalent": "skip class",
+  "literal": "to be absent without leave",
+  "synonyms": [
+   "bunk",
+   "cut",
+   "truant"
+  ],
+  "note": "Traditionally associated with school, though adults use it metaphorically for ditching work."
+ },
+ "plonker": {
+  "equivalent": "jerk",
+  "literal": "foolish person",
+  "synonyms": [
+   "dummy",
+   "goofball",
+   "dingus",
+   "schmuck"
+  ],
+  "note": "Americans use lighthearted insults like 'dummy' or 'goofball' rather than the very British 'plonker'."
+ },
+ "proper": {
+  "equivalent": "legit",
+  "literal": "authentic",
+  "synonyms": [
+   "totally",
+   "dead",
+   "super",
+   "real deal"
+  ],
+  "note": "Americans love using 'legit' to mean genuine or 'super' to mean very."
+ },
+ "pukka": {
+  "equivalent": "top-notch",
+  "literal": "high quality",
+  "synonyms": [
+   "prime",
+   "solid",
+   "authentic",
+   "choice"
+  ],
+  "note": "The word 'pukka' is not used in American English, which favors expressions like 'top-notch' or 'solid'."
+ },
+ "pumped": {
+  "equivalent": "hyped",
+  "literal": "artificially elevated excitement",
+  "synonyms": [
+   "stoked",
+   "psyched",
+   "amped"
+  ],
+  "note": "Captures high-energy anticipation right before an exciting event or activity."
+ },
+ "quid": {
+  "equivalent": "bucks",
+  "synonyms": [
+   "dollars",
+   "smackeroos",
+   "bones"
+  ],
+  "note": "Americans use bucks instead of quid when referring casually to their currency."
+ },
+ "quids-in": {
+  "equivalent": "ahead",
+  "literal": "profiting",
+  "synonyms": [
+   "winning",
+   "profiting",
+   "set",
+   "scoring"
+  ],
+  "note": "Americans are more likely to say they came out 'ahead' or are 'winning' rather than being 'quids in'."
+ },
+ "rack-off": {
+  "equivalent": "get lost",
+  "literal": "go away",
+  "synonyms": [
+   "beat it",
+   "scram",
+   "buzz off"
+  ],
+  "note": "This phrase is a classic casual brush-off used when someone is being annoying."
+ },
+ "rain-check": {
+  "equivalent": "postpone",
+  "literal": "to arrange for a later date",
+  "synonyms": [
+   "take a pass",
+   "reschedule",
+   "take a rain check",
+   "catch you next time"
+  ],
+  "note": "Originally from baseball ticket vouchers for rained-out games, it is now standard social etiquette."
+ },
+ "rank": {
+  "equivalent": "gross",
+  "literal": "disgusting",
+  "synonyms": [
+   "nasty",
+   "foul",
+   "gnarly",
+   "disgusting"
+  ],
+  "note": "While 'rank' is used in the US for smells, 'gross' or 'nasty' are much more common everyday defaults."
+ },
+ "rapt": {
+  "equivalent": "stoked",
+  "literal": "very happy",
+  "synonyms": [
+   "hyped",
+   "thrilled",
+   "pumped",
+   "over the moon"
+  ],
+  "note": "To express sheer delight, Americans are much more likely to say they are 'stoked' or 'pumped'."
+ },
+ "ratio": {
+  "equivalent": "ratio",
+  "synonyms": [
+   "got ratioed",
+   "L + ratio",
+   "overtaken"
+  ],
+  "note": "A social media phenomenon where a critical reply outperforms the original post in engagement."
+ },
+ "receipts": {
+  "equivalent": "receipts",
+  "synonyms": [
+   "proof",
+   "evidence",
+   "screenshots"
+  ],
+  "note": "Derived from business transactions, this refers to hard evidence used to catch someone in a lie."
+ },
+ "reckon": {
+  "equivalent": "figure",
+  "synonyms": [
+   "guess",
+   "suppose",
+   "bet"
+  ],
+  "note": "While common in the American South, other regions often substitute figure or guess."
+ },
+ "red-flag": {
+  "equivalent": "red flag",
+  "synonyms": [
+   "dealbreaker",
+   "toxic trait",
+   "warning sign"
+  ],
+  "note": "Widely used in modern dating culture to spot potential issues early."
+ },
+ "rellie": {
+  "equivalent": "kin",
+  "literal": "family member",
+  "synonyms": [
+   "folks",
+   "family",
+   "blood"
+  ],
+  "note": "While 'rellie' is cute, Americans typically just say 'family' or refer to their 'folks'."
+ },
+ "rent-free": {
+  "equivalent": "living rent-free",
+  "synonyms": [
+   "stuck in my head",
+   "obsessed",
+   "on loop"
+  ],
+  "note": "A humorous American expression for an obsession that refuses to leave your mind."
+ },
+ "ride-or-die": {
+  "equivalent": "ride-or-die",
+  "literal": "a fiercely loyal companion",
+  "synonyms": [
+   "down for the cause",
+   "day one",
+   "homie"
+  ],
+  "note": "Often used to describe a deeply loyal friend or partner who supports you through any hardship."
+ },
+ "rip-off": {
+  "equivalent": "robbery",
+  "literal": "an unfair financial exchange",
+  "synonyms": [
+   "steep",
+   "gouge",
+   "swindle"
+  ],
+  "note": "Used broadly to complain about overpriced goods or deceptive business practices."
+ },
+ "ripper": {
+  "equivalent": "awesome",
+  "literal": "excellent",
+  "synonyms": [
+   "sick",
+   "rad",
+   "sweet",
+   "fire"
+  ],
+  "note": "Exclamations like 'awesome' or 'sick' fill the exact same enthusiastic slot as the classic Aussie 'ripper'."
+ },
+ "rizz": {
+  "equivalent": "rizz",
+  "synonyms": [
+   "game",
+   "charm",
+   "smoothness"
+  ],
+  "note": "A modern shortening of charisma that defines effortless romantic or social appeal."
+ },
+ "rug-rat": {
+  "equivalent": "ankle-biter",
+  "literal": "a small child",
+  "synonyms": [
+   "kiddie",
+   "munchkin",
+   "tater tot"
+  ],
+  "note": "This affectionate yet mildly cheeky term paints a mental picture of toddlers darting around the floor."
+ },
+ "salty": {
+  "equivalent": "salty",
+  "synonyms": [
+   "butt hurt",
+   "pressed",
+   "bitter",
+   "upset"
+  ],
+  "note": "Frequently used in gaming and sports culture when someone loses a match and gets overly dramatic about it."
+ },
+ "sanger": {
+  "equivalent": "sub",
+  "literal": "submarine sandwich",
+  "synonyms": [
+   "hoagie",
+   "grinder",
+   "hero",
+   "sandwich"
+  ],
+  "note": "Regional US terms for a sandwich vary wildly, with 'sub' or 'hoagie' being among the most widespread."
+ },
+ "scran": {
+  "equivalent": "chow",
+  "literal": "food or a meal",
+  "synonyms": [
+   "feed",
+   "grub",
+   "bite"
+  ],
+  "note": "Americans commonly use 'chow' or 'grub' when talking about grabbing a casual meal."
+ },
+ "screw-up": {
+  "equivalent": "mess up",
+  "synonyms": [
+   "botch",
+   "blow it",
+   "drop the ball"
+  ],
+  "note": "Everyday American for making a mistake."
+ },
+ "sending-me": {
+  "equivalent": "sending me",
+  "synonyms": [
+   "dead",
+   "rolling",
+   "dying"
+  ],
+  "note": "Exaggerated slang used to express extreme amusement."
+ },
+ "servo": {
+  "equivalent": "gas station",
+  "synonyms": [
+   "convenience store",
+   "service station",
+   "the Wawa"
+  ],
+  "note": "Americans say 'gas station'; regional chains like Wawa or Sheetz are slang names."
+ },
+ "shady": {
+  "equivalent": "sketchy",
+  "literal": "suspicious or untrustworthy",
+  "synonyms": [
+   "fishy",
+   "sus",
+   "shady-looking"
+  ],
+  "note": "If a situation feels unsafe or dishonest, it is definitely giving off suspicious vibes."
+ },
+ "shambles": {
+  "equivalent": "clusterfuck",
+  "literal": "a total mess",
+  "synonyms": [
+   "hot mess",
+   "trainwreck",
+   "disaster area"
+  ],
+  "note": "Calling something a 'hot mess' or 'trainwreck' captures that chaotic American vibe."
+ },
+ "shattered": {
+  "equivalent": "beat",
+  "literal": "completely exhausted",
+  "synonyms": [
+   "exhausted",
+   "fried",
+   "spent"
+  ],
+  "note": "Saying you are completely 'beat' or 'fried' is the go-to way to express total fatigue."
+ },
+ "shell-be-right": {
+  "equivalent": "it'll buff out",
+  "literal": "minor damage can be easily fixed or ignored",
+  "synonyms": [
+   "no worries",
+   "it is what it is",
+   "no biggie",
+   "all good"
+  ],
+  "note": "This casual dismissal of minor problems captures the same breezy optimism as the original Australian phrase."
+ },
+ "shook": {
+  "equivalent": "shook",
+  "synonyms": [
+   "mind-blown",
+   "speechless",
+   "stunned"
+  ],
+  "note": "Expresses being profoundly surprised, startled, or emotionally rattled."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "chat",
+  "literal": "to converse idly",
+  "synonyms": [
+   "chitchat",
+   "jaw",
+   "gossip"
+  ],
+  "note": "Evokes a relaxed, porch-sitting atmosphere of talking about nothing in particular."
+ },
+ "shout": {
+  "equivalent": "my treat",
+  "literal": "I am paying for this",
+  "synonyms": [
+   "on me",
+   "got this",
+   "picking up the tab"
+  ],
+  "note": "Americans usually say 'my treat' or 'I've got this' rather than 'shout' when paying for someone else."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "bummed",
+  "synonyms": [
+   "gutted",
+   "bummed out",
+   "disappointed",
+   "crushed"
+  ],
+  "note": "Being 'bummed out' is a casual everyday way to express major disappointment."
+ },
+ "side-quest": {
+  "equivalent": "side quest",
+  "synonyms": [
+   "detour",
+   "rabbit hole",
+   "tangent"
+  ],
+  "note": "A playful gaming metaphor for getting distracted by an unexpected and irrelevant task."
+ },
+ "situationship": {
+  "equivalent": "situationship",
+  "synonyms": [
+   "thing",
+   "talking phase",
+   "friends with benefits"
+  ],
+  "note": "Captures the ambiguous gray area between being single and being in a committed relationship."
+ },
+ "sketchy": {
+  "equivalent": "sketchy",
+  "literal": "suspicious or potentially unsafe",
+  "synonyms": [
+   "shady",
+   "sus",
+   "fishy"
+  ],
+  "note": "A ubiquitous term for anyone or anything that feels untrustworthy or dangerous."
+ },
+ "skint": {
+  "equivalent": "broke",
+  "literal": "having no money",
+  "synonyms": [
+   "strapped",
+   "penny-less",
+   "flat broke",
+   "empty-handed"
+  ],
+  "note": "While Brits say skint, Americans universally use broke or strapped for cash."
+ },
+ "skive": {
+  "equivalent": "hooky",
+  "synonyms": [
+   "cut class",
+   "play hooky",
+   "truant",
+   "slacker"
+  ],
+  "note": "Americans usually say 'play hooky' or 'cut class' when skipping school or work."
+ },
+ "slam-dunk": {
+  "equivalent": "sure thing",
+  "literal": "guaranteed success",
+  "synonyms": [
+   "shoe-in",
+   "lock",
+   "piece of cake"
+  ],
+  "note": "Borrowed from basketball, it describes any victory or achievement that feels completely guaranteed."
+ },
+ "slay": {
+  "equivalent": "slay",
+  "synonyms": [
+   "crush it",
+   "go off",
+   "eat it up"
+  ],
+  "note": "Celebrates exceptional confidence, performance, or style in American popular culture."
+ },
+ "smoko": {
+  "equivalent": "coffee break",
+  "synonyms": [
+   "smoke break",
+   "breather",
+   "15-minute break"
+  ],
+  "note": "American workers take a 'coffee break' or 'fifteen'."
+ },
+ "snag": {
+  "equivalent": "hot dog",
+  "synonyms": [
+   "brat",
+   "wiener",
+   "frank"
+  ],
+  "note": "Americans grill hot dogs and brats at cookouts."
+ },
+ "snail-mail": {
+  "equivalent": "snail mail",
+  "literal": "traditional postal service",
+  "synonyms": [
+   "paper mail",
+   "regular mail",
+   "post office"
+  ],
+  "note": "Often used nostalgically or jokingly to contrast with instant digital communication."
+ },
+ "sods-law": {
+  "equivalent": "Murphy's Law",
+  "literal": "things go wrong when they can",
+  "synonyms": [
+   "bad timing",
+   "worst-case scenario",
+   "bad break"
+  ],
+  "note": "Americans rely on 'Murphy's Law' to describe when fate decides to ruin your plans."
+ },
+ "sorted": {
+  "equivalent": "handled",
+  "synonyms": [
+   "taken care of",
+   "all set",
+   "squared away"
+  ],
+  "note": "Americans typically say handled or all set where British speakers use sorted."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "monkey wrench",
+  "synonyms": [
+   "wrench",
+   "glitch",
+   "snag",
+   "hitch"
+  ],
+  "note": "The standard American idiom is to 'throw a monkey wrench' into someone's plans."
+ },
+ "spill-the-tea": {
+  "equivalent": "spill the tea",
+  "literal": "to share gossip",
+  "synonyms": [
+   "dish",
+   "drop the tea",
+   "gossip",
+   "spread the dirt"
+  ],
+  "note": "This phrase remains a staple of casual American conversation, popularized largely by internet and drag culture."
+ },
+ "spit-the-dummy": {
+  "equivalent": "throw a fit",
+  "literal": "lose temper",
+  "synonyms": [
+   "flip out",
+   "lose it",
+   "have a cow",
+   "freak out"
+  ],
+  "note": "Overreacting or throwing a sudden tantrum is commonly called 'flipping out' or 'throwing a fit' in the US."
+ },
+ "spitballing": {
+  "equivalent": "spitballing",
+  "literal": "brainstorming rough ideas",
+  "synonyms": [
+   "brainstorming",
+   "throwing things at the wall",
+   "ideating"
+  ],
+  "note": "A popular corporate and creative slang term for casual, uncommitted brainstorming."
+ },
+ "splash-out": {
+  "equivalent": "splurge",
+  "literal": "spend freely on a treat",
+  "synonyms": [
+   "treat oneself",
+   "break the bank",
+   "drop some cash"
+  ],
+  "note": "To 'splurge' on something nice is a very common American way to describe a luxury purchase."
+ },
+ "stan": {
+  "equivalent": "stan",
+  "synonyms": [
+   "ride or die",
+   "root for",
+   "fanboy",
+   "fangirl"
+  ],
+  "note": "Derived from the Eminem song of the same name, it has evolved from an obsessive fan to general passionate support."
+ },
+ "stoked": {
+  "equivalent": "pumped",
+  "literal": "excited and eager",
+  "synonyms": [
+   "hyped",
+   "stoked",
+   "psyched",
+   "stoked up"
+  ],
+  "note": "Americans frequently use pumped to express high energy and enthusiasm for an upcoming event."
+ },
+ "strewth": {
+  "equivalent": "holy cow",
+  "literal": "an exclamation of surprise",
+  "synonyms": [
+   "holy moly",
+   "yikes",
+   "damn"
+  ],
+  "note": "Strewth is strictly British and Commonwealth slang and is virtually never heard in the US."
+ },
+ "strop": {
+  "equivalent": "snit",
+  "literal": "a fit of bad temper",
+  "synonyms": [
+   "mood",
+   "tantrum",
+   "huff"
+  ],
+  "note": "Saying someone is 'in a snit' or throwing a 'tantrum' describes this kind of moody behavior."
+ },
+ "stubby": {
+  "equivalent": "beer bottle",
+  "literal": "a short glass bottle of beer",
+  "synonyms": [
+   "cold one",
+   "brewski",
+   "bottle"
+  ],
+  "note": "Americans usually just ask for a bottle or a cold one, as stubby isn't standard US beer terminology."
+ },
+ "sunnies": {
+  "equivalent": "shades",
+  "literal": "sunglasses",
+  "synonyms": [
+   "sunglasses",
+   "glares",
+   "ray-bans"
+  ],
+  "note": "Americans universally shorten sunglasses to 'shades' in everyday banter."
+ },
+ "sus": {
+  "equivalent": "sus",
+  "literal": "suspicious or questionable",
+  "synonyms": [
+   "sketchy",
+   "shady",
+   "fishy",
+   "questionable"
+  ],
+  "note": "Shortened from suspicious, this term is widely used across all age groups to flag untrustworthy behavior."
+ },
+ "swamped": {
+  "equivalent": "buried",
+  "literal": "overwhelmed with work",
+  "synonyms": [
+   "slammed",
+   "snowed under",
+   "up to my eyeballs"
+  ],
+  "note": "When your to-do list is miles long, you are definitely feeling the weight of being overloaded."
+ },
+ "sweet": {
+  "equivalent": "sweet",
+  "literal": "great or pleasing",
+  "synonyms": [
+   "awesome",
+   "cool",
+   "sick",
+   "rad"
+  ],
+  "note": "A versatile interjection of approval widely used across generations."
+ },
+ "swot": {
+  "equivalent": "nerd",
+  "literal": "studious person",
+  "synonyms": [
+   "keener",
+   "gunner",
+   "bookworm"
+  ],
+  "note": "While 'nerd' can be affectionate, Americans also use 'bookworm' or say someone is 'cramming'."
+ },
+ "ta": {
+  "equivalent": "thanks",
+  "literal": "thank you",
+  "synonyms": [
+   "thx",
+   "appreciate it",
+   "much obliged"
+  ],
+  "note": "A simple 'thanks' or 'preciate it' serves as the casual everyday equivalent."
+ },
+ "take-a-hike": {
+  "equivalent": "get lost",
+  "literal": "go away",
+  "synonyms": [
+   "beat it",
+   "buzz off",
+   "hit the road"
+  ],
+  "note": "An old-school dismissive phrase that tells someone bluntly to get out of your face."
+ },
+ "take-the-biscuit": {
+  "equivalent": "take the cake",
+  "synonyms": [
+   "beat all",
+   "crowned",
+   "surpass"
+  ],
+  "note": "To 'take the cake' is the classic American expression for something that is exceptionally surprising or outrageous."
+ },
+ "take-the-l": {
+  "equivalent": "take the L",
+  "synonyms": [
+   "hold the L",
+   "own it",
+   "accept defeat"
+  ],
+  "note": "Commonly used in gaming and everyday arguments to acknowledge a loss gracefully or mockingly."
+ },
+ "taking-the-mick": {
+  "equivalent": "pulling someone's leg",
+  "literal": "teasing playfully",
+  "synonyms": [
+   "messing with",
+   "giving someone a hard time",
+   "teasing",
+   "joking around"
+  ],
+  "note": "Instead of the British expression, Americans usually say pulling someone's leg or messing with them."
+ },
+ "telly": {
+  "equivalent": "TV",
+  "literal": "television",
+  "synonyms": [
+   "tube",
+   "boob tube",
+   "idiot box"
+  ],
+  "note": "Americans almost exclusively say 'TV' or occasionally refer to it as the 'tube'."
+ },
+ "tenner": {
+  "equivalent": "ten bucks",
+  "synonyms": [
+   "a ten",
+   "ten spot",
+   "Hamilton"
+  ],
+  "note": "A ten-dollar bill shows Alexander Hamilton, so some say 'a Hamilton'."
+ },
+ "the-bomb": {
+  "equivalent": "the bomb",
+  "literal": "extremely good",
+  "synonyms": [
+   "fire",
+   "lit",
+   "top-tier",
+   "goat"
+  ],
+  "note": "Though originating as 90s slang, it remains instantly recognizable for retro flair."
+ },
+ "the-full-monty": {
+  "equivalent": "the whole nine yards",
+  "synonyms": [
+   "the works",
+   "all the bells and whistles",
+   "soup to nuts",
+   "lock stock and barrel"
+  ],
+  "note": "Using 'the whole nine yards' means getting or doing the absolute maximum possible."
+ },
+ "the-ick": {
+  "equivalent": "the ick",
+  "synonyms": [
+   "turn-off",
+   "revulsion",
+   "cringe"
+  ],
+  "note": "Popularized on TikTok to describe that sudden, inexplicable loss of romantic interest."
+ },
+ "the-lurgy": {
+  "equivalent": "bug",
+  "synonyms": [
+   "crud",
+   "sniffles",
+   "head cold",
+   "funk"
+  ],
+  "note": "Americans commonly refer to any passing seasonal illness simply as a bug or the crud."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "the whole nine yards",
+  "literal": "everything possible or available",
+  "synonyms": [
+   "the whole shebang",
+   "lock, stock, and barrel",
+   "hook, line, and sinker"
+  ],
+  "note": "A common hyperbolic idiom used to emphasize completeness."
+ },
+ "thongs": {
+  "equivalent": "flip-flops",
+  "literal": "rubber sandals",
+  "synonyms": [
+   "sandals",
+   "slides",
+   "zories"
+  ],
+  "note": "Because 'thong' refers to a type of underwear in American English, rubber beach sandals are strictly called 'flip-flops'."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "flip out",
+  "synonyms": [
+   "throw a fit",
+   "lose it",
+   "freak out",
+   "blow a gasket"
+  ],
+  "note": "Flipping out covers any sudden, disproportionate outburst of anger or frustration."
+ },
+ "tickety-boo": {
+  "equivalent": "dandy",
+  "synonyms": [
+   "hunky-dory",
+   "peachy",
+   "solid",
+   "copacetic"
+  ],
+  "note": "Terms like 'hunky-dory' and 'peachy' give off a distinctly retro or easygoing American vibe."
+ },
+ "tl-dr": {
+  "equivalent": "TL;DR",
+  "literal": "Too long; didn't read",
+  "synonyms": [
+   "sum up",
+   "bottom line",
+   "in short"
+  ],
+  "note": "Essential internet shorthand used either to demand brevity or to provide a quick summary."
+ },
+ "touch-grass": {
+  "equivalent": "touch grass",
+  "literal": "step away from the internet",
+  "synonyms": [
+   "get offline",
+   "log off",
+   "go outside",
+   "get some fresh air"
+  ],
+  "note": "It is a lighthearted command used primarily online to tell someone they are too absorbed in digital drama."
+ },
+ "trackies": {
+  "equivalent": "sweatpants",
+  "literal": "casual pants for exercise or lounging",
+  "synonyms": [
+   "sweats",
+   "joggers",
+   "track pants"
+  ],
+  "note": "Most Americans say sweats or joggers depending on the style and fit."
+ },
+ "tradie": {
+  "equivalent": "blue-collar worker",
+  "literal": "tradesperson",
+  "synonyms": [
+   "handyman",
+   "contractor",
+   "worker",
+   "mechanic"
+  ],
+  "note": "Americans usually specify the exact trade or broadly group them as 'blue-collar workers' or 'contractors'."
+ },
+ "twee": {
+  "equivalent": "cutesy",
+  "literal": "excessively cute",
+  "synonyms": [
+   "saccharine",
+   "corny",
+   "schmaltzy"
+  ],
+  "note": "Calling something 'cutesy' or 'corny' captures that eye-rolling annoyance at excessive sweetness."
+ },
+ "twenty-four-seven": {
+  "equivalent": "24/7",
+  "synonyms": [
+   "around the clock",
+   "all day every day",
+   "constantly"
+  ],
+  "note": "A staple of modern hustle culture and casual conversation for non-stop availability or action."
+ },
+ "understood-the-assignment": {
+  "equivalent": "understood the assignment",
+  "synonyms": [
+   "nailed it completely",
+   "delivered",
+   "did not disappoint"
+  ],
+  "note": "Used to praise someone who completely grasped what was expected and executed it with perfection."
+ },
+ "ute": {
+  "equivalent": "pickup truck",
+  "literal": "truck with an enclosed cab and an open bed",
+  "synonyms": [
+   "pickup",
+   "truck",
+   "rig"
+  ],
+  "note": "While pickup trucks are everywhere in the US, the term ute is rarely used outside of Australia."
+ },
+ "vibe-check": {
+  "equivalent": "vibe check",
+  "literal": "assess the mood",
+  "synonyms": [
+   "energy read",
+   "mood check",
+   "atmosphere check",
+   "vibe assessment"
+  ],
+  "note": "Originally internet slang, this has entered everyday speech as a playful way to gauge social dynamics."
+ },
+ "vibes": {
+  "equivalent": "vibes",
+  "synonyms": [
+   "energy",
+   "aura",
+   "mood"
+  ],
+  "note": "Ubiquitous in American English for describing the intangible emotional atmosphere of a place or person."
+ },
+ "waffle": {
+  "equivalent": "ramble",
+  "synonyms": [
+   "blather",
+   "yammer",
+   "go on and on"
+  ],
+  "note": "Americans 'ramble' or 'go on and on'."
+ },
+ "wally": {
+  "equivalent": "doofus",
+  "literal": "a foolish person",
+  "synonyms": [
+   "goofball",
+   "dingbat",
+   "clutz"
+  ],
+  "note": "Words like 'doofus' or 'goofball' describe a harmlessly silly person in American slang."
+ },
+ "wangle": {
+  "equivalent": "finagle",
+  "literal": "obtain by trickery or cleverness",
+  "synonyms": [
+   "scam",
+   "work",
+   "swing"
+  ],
+  "note": "To 'finagle' something means to cleverly maneuver your way into getting what you want."
+ },
+ "whatever": {
+  "equivalent": "whatever",
+  "synonyms": [
+   "meh",
+   "so what",
+   "idc",
+   "as if"
+  ],
+  "note": "Often delivered with a shrug to signal total apathy or polite dismissal of an argument."
+ },
+ "wind-someone-up": {
+  "equivalent": "mess with",
+  "literal": "to tease or bother",
+  "synonyms": [
+   "pull someone's leg",
+   "give someone a hard time",
+   "bust chops"
+  ],
+  "note": "Americans commonly use 'mess with' or 'bust chops' to describe playful teasing or minor provocation."
+ },
+ "wingman": {
+  "equivalent": "wingman",
+  "literal": "supportive companion",
+  "synonyms": [
+   "hype man",
+   "sidekick",
+   "partner in crime"
+  ],
+  "note": "A staple of social and dating culture referring to a loyal helper in social settings."
+ },
+ "wiped-out": {
+  "equivalent": "wiped out",
+  "literal": "exhausted or fallen",
+  "synonyms": [
+   "pooped",
+   "zonked",
+   "spent",
+   "dead tired"
+  ],
+  "note": "Equally common for describing extreme fatigue or a dramatic physical tumble."
+ },
+ "wonky": {
+  "equivalent": "out of whack",
+  "literal": "not working properly or crooked",
+  "synonyms": [
+   "screwy",
+   "skewed",
+   "glitchy"
+  ],
+  "note": "Describing something as 'out of whack' or 'screwy' is classic American slang for wonky mechanics."
+ },
+ "woop-woop": {
+  "equivalent": "the middle of nowhere",
+  "synonyms": [
+   "the boonies",
+   "the sticks",
+   "Podunk"
+  ],
+  "note": "'The boonies' and 'Podunk' mean a remote small place."
+ },
+ "yall": {
+  "equivalent": "y'all",
+  "literal": "you all",
+  "synonyms": [
+   "you guys",
+   "folks",
+   "you'ns"
+  ],
+  "note": "Originally a Southern American staple, this pronoun has become universally accepted across the United States."
+ },
+ "yeah-nah": {
+  "equivalent": "yeah no",
+  "literal": "polite refusal phrase",
+  "synonyms": [
+   "yeah no for sure",
+   "nah",
+   "yeah sort of"
+  ],
+  "note": "The versatile conversational filler 'yeah no' is widely used in the US to gently temper a disagreement."
+ }
+}

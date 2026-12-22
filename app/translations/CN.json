@@ -1,0 +1,3342 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "烂大街",
+  "literal": "làn dà jiē (rotting in the street)",
+  "synonyms": [
+   "满大街都是",
+   "多如牛毛",
+   "一抓一大把",
+   "不值钱"
+  ],
+  "note": "Used to describe fashion, trends, or goods that have become so ubiquitously common that they lose their appeal."
+ },
+ "a-doddle": {
+  "equivalent": "小菜一碟",
+  "literal": "xiǎocài yī dié (a small side dish)",
+  "synonyms": [
+   "毛毛雨",
+   "张手就来",
+   "易如反掌"
+  ],
+  "note": "A very popular and lighthearted idiom expressing that an assignment or task requires trivial effort."
+ },
+ "ace": {
+  "equivalent": "拿捏",
+  "literal": "ná niē (to hold firmly in one's grip)",
+  "synonyms": [
+   "搞定",
+   "考爆了",
+   "稳过",
+   "完胜"
+  ],
+  "note": "Very trendy internet slang used to indicate that you mastered, handled, or crushed an exam or challenge with ease."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "光说不练",
+  "literal": "guāng shuō bù liàn (all talk and no practice)",
+  "synonyms": [
+   "耍嘴皮子",
+   "雷声大雨点小",
+   "吹牛不上税",
+   "口嗨"
+  ],
+  "note": "Often shortened to '口嗨' among younger netizens to describe someone who talks big online or offline without taking action."
+ },
+ "all-nighter": {
+  "equivalent": "通宵",
+  "literal": "tōng xiāo (through the whole night)",
+  "synonyms": [
+   "熬夜",
+   "刷夜",
+   "开夜车",
+   "彻夜"
+  ],
+  "note": "Commonly used by students and white-collar workers facing looming deadlines or heavy workloads."
+ },
+ "ankle-biter": {
+  "equivalent": "小屁孩",
+  "literal": "xiǎopìhái (little butt kid)",
+  "synonyms": [
+   "小不点",
+   "小豆丁",
+   "小崽子"
+  ],
+  "note": "Commonly used by adults to describe rambunctious young kids with affectionate exasperation."
+ },
+ "arvo": {
+  "equivalent": "下午",
+  "literal": "xiàwǔ (under noon / afternoon)",
+  "synonyms": [
+   "下半天",
+   "晌午",
+   "过午",
+   "晏昼"
+  ],
+  "note": "Standard Mandarin has no distinct informal abbreviation for afternoon comparable to Aussie slang, so speakers simply use the common term 下午 or regional forms like 晌午."
+ },
+ "ate": {
+  "equivalent": "杀疯了",
+  "literal": "shā fēng le (went crazy killing)",
+  "synonyms": [
+   "绝了",
+   "炸场",
+   "封神"
+  ],
+  "note": "Commonly used on Chinese social media to praise someone whose performance, outfit, or charisma utterly dominates."
+ },
+ "aura": {
+  "equivalent": "气场",
+  "literal": "qì chǎng (field of qi / presence)",
+  "synonyms": [
+   "逼格",
+   "排面",
+   "范儿"
+  ],
+  "note": "While '气场' captures presence and charisma, '逼格' or '排面' are widely used online to quantify coolness and status akin to 'aura points'."
+ },
+ "avo": {
+  "equivalent": "牛油果",
+  "literal": "niú yóu guǒ (butter fruit)",
+  "synonyms": [
+   "酪梨",
+   "鳄梨",
+   "森林黄油"
+  ],
+  "note": "Unlike English-speaking café culture, Mandarin rarely abbreviates it, sticking strictly to the foodie-favorite term 牛油果."
+ },
+ "bail": {
+  "equivalent": "放鸽子",
+  "literal": "fàng gēzi (release pigeons / stand someone up)",
+  "synonyms": [
+   "溜了",
+   "先撤",
+   "爽约",
+   "跑路"
+  ],
+  "note": "'放鸽子' is specifically for breaking plans last minute, while '先撤' or '溜了' is used for suddenly dipping out of an event."
+ },
+ "ballpark-figure": {
+  "equivalent": "大概数",
+  "literal": "dàgài shù (approximate number)",
+  "synonyms": [
+   "估算",
+   "大差不差",
+   "八九不离十",
+   "毛估估"
+  ],
+  "note": "Used in casual business or planning chats to indicate an estimate that is accurate enough for rough planning."
+ },
+ "banter": {
+  "equivalent": "互怼",
+  "literal": "hù duǐ (mutually jab/attack playfully)",
+  "synonyms": [
+   "斗嘴",
+   "打趣",
+   "扯淡",
+   "拌嘴"
+  ],
+  "note": "Commonly used among close friends or online to describe friendly, humorous verbal sparring without real malice."
+ },
+ "barbie": {
+  "equivalent": "撸串儿",
+  "literal": "lū chuàn r (to strip skewers / eat barbecue skewers)",
+  "synonyms": [
+   "烤肉",
+   "野炊",
+   "烧烤摊",
+   "大排档"
+  ],
+  "note": "The definitive Chinese cultural equivalent of casual social grilling and gathering with friends over hot embers."
+ },
+ "bare": {
+  "equivalent": "贼",
+  "literal": "zéi (thief / colloquially: exceedingly/super)",
+  "synonyms": [
+   "巨",
+   "老",
+   "超多",
+   "死贵"
+  ],
+  "note": "Northern colloquialism that became ubiquitous online as an intensive meaning 'extremely' or 'a ton of'."
+ },
+ "basic": {
+  "equivalent": "烂大街",
+  "literal": "làn dà jiē (rotting in the streets / overly ubiquitous)",
+  "synonyms": [
+   "跟风狗",
+   "网红标配",
+   "俗气",
+   "千篇一律"
+  ],
+  "note": "Describes fashion, tastes, or trends that are unoriginal and adopted without personal taste simply because everyone else does it."
+ },
+ "beat": {
+  "equivalent": "累趴了",
+  "literal": "lèipāle (tired to the point of sprawling flat)",
+  "synonyms": [
+   "累成狗",
+   "虚脱了",
+   "筋疲力尽"
+  ],
+  "note": "Exaggerates extreme fatigue, perfectly capturing the feeling of collapsing onto a bed after an exhausting day."
+ },
+ "bet": {
+  "equivalent": "妥了",
+  "literal": "tuǒ le (settled / all good)",
+  "synonyms": [
+   "稳了",
+   "好嘞",
+   "没毛病",
+   "成"
+  ],
+  "note": "Extremely common in casual conversation and texting across northern and mainstream Mandarin to briskly signal agreement or that a plan is a done deal."
+ },
+ "bevvy": {
+  "equivalent": "整两口",
+  "literal": "zhěng liǎng kǒu (take a couple of mouthfuls/drinks)",
+  "synonyms": [
+   "喝小酒",
+   "小酌",
+   "整点儿",
+   "吹两瓶"
+  ],
+  "note": "A relaxed, inviting everyday slang phrase for gathering to drink beer or alcohol together."
+ },
+ "big-whoop": {
+  "equivalent": "有什么了不起",
+  "literal": "yǒu shénme liǎobuqǐ (what's so great about it)",
+  "synonyms": [
+   "多大点事儿",
+   "切",
+   "就这"
+  ],
+  "note": "Often paired with an dismissive tone or the interjection '切' to downplay someone's boast."
+ },
+ "bikkie": {
+  "equivalent": "小饼干",
+  "literal": "xiǎo bǐng gān (little biscuit)",
+  "synonyms": [
+   "曲奇",
+   "干粮",
+   "零嘴",
+   "点心"
+  ],
+  "note": "Adding '小' conveys the cute, casual diminutive tone typical of the Australian suffix."
+ },
+ "bite-the-bullet": {
+  "equivalent": "硬着头皮",
+  "literal": "yìng zhe tóupí (stiffening one's scalp)",
+  "synonyms": [
+   "咬紧牙关",
+   "豁出去了",
+   "顶上去",
+   "硬撑"
+  ],
+  "note": "A very vivid, standard colloquial idiom that captures the sensation of bracing oneself to face a daunting or unpleasant task."
+ },
+ "bits-and-bobs": {
+  "equivalent": "零碎",
+  "literal": "líng suì (odds and ends)",
+  "synonyms": [
+   "七七八八",
+   "零七八碎",
+   "琐事",
+   "鸡毛蒜皮"
+  ],
+  "note": "Evokes small household miscellaneous articles or trivial little chores waiting to be done."
+ },
+ "blimey": {
+  "equivalent": "好家伙",
+  "literal": "hǎo jiā huo (good fellow / what a thing)",
+  "synonyms": [
+   "哎呀妈呀",
+   "我的天",
+   "乖乖",
+   "我滴个天"
+  ],
+  "note": "A classic, harmless exclamation of surprise or mild shock widely popularized in northern speech and viral internet culture."
+ },
+ "bloke": {
+  "equivalent": "哥们儿",
+  "literal": "gēmenr (brothers / mate)",
+  "synonyms": [
+   "老哥",
+   "小伙子",
+   "大兄弟",
+   "汉子"
+  ],
+  "note": "A quintessentially casual, friendly term referring to any regular fellow or guy, common in Northern and everyday Mandarin."
+ },
+ "bludger": {
+  "equivalent": "摸鱼怪",
+  "literal": "mōyúguài ('slacking-off monster')",
+  "synonyms": [
+   "偷懒精",
+   "吃白食的",
+   "寄生虫",
+   "混子"
+  ],
+  "note": "Playfully derived from the popular workplace buzzword '摸鱼' (catching fish, meaning slacking on the job)."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "齐活",
+  "literal": "qíhuó; the work is complete and neat",
+  "synonyms": [
+   "搞定",
+   "妥了",
+   "完事",
+   "这不就成了"
+  ],
+  "note": "A classic Beijing-origin colloquialism widely understood across northern China to mean everything is neatly wrapped up in a snap."
+ },
+ "bodge": {
+  "equivalent": "对付",
+  "literal": "duì fu (to make do / patch roughly)",
+  "synonyms": [
+   "糊弄",
+   "瞎搞",
+   "将就",
+   "凑合"
+  ],
+  "note": "Conveys a sense of cutting corners or patching something together just barely enough to pass."
+ },
+ "bonkers": {
+  "equivalent": "离大谱",
+  "literal": "lí dà pǔ (far away from the sheet music / completely outrageous)",
+  "synonyms": [
+   "邪乎",
+   "荒谬绝伦",
+   "疯批",
+   "离谱到家"
+  ],
+  "note": "Modern internet slang for anything so ridiculous, absurd, or bizarre that it defies common sense."
+ },
+ "bottle-o": {
+  "equivalent": "烟酒店",
+  "literal": "yān jiǔ diàn (cigarettes and alcohol shop)",
+  "synonyms": [
+   "酒水行",
+   "酒行",
+   "小卖部",
+   "便利店"
+  ],
+  "note": "The omnipresent street-corner merchant in Chinese towns and cities specializing in drinks, spirits, and tobacco."
+ },
+ "bougie": {
+  "equivalent": "小资",
+  "literal": "xiǎozī (petite bourgeoisie)",
+  "synonyms": [
+   "装阔",
+   "轻奢",
+   "凡尔赛",
+   "阔气"
+  ],
+  "note": "Carries a slightly playful, teasing nuance toward middle-class aspirational tastes, coffee-shop lifestyles, and vanity."
+ },
+ "brain-rot": {
+  "equivalent": "大脑降级",
+  "literal": "dà nǎo jiàng jí (brain degradation / downgrade)",
+  "synonyms": [
+   "电子榨菜中毒",
+   "被奶头乐毒害",
+   "脑子瓦特了",
+   "降智"
+  ],
+  "note": "'降智' (intelligence-reducing) is commonly applied to addictive, mindless viral content or the resulting grogginess."
+ },
+ "break-a-leg": {
+  "equivalent": "加油",
+  "literal": "jiāyóu (add oil / refuel)",
+  "synonyms": [
+   "冲鸭",
+   "稳住",
+   "看好你",
+   "一战成名"
+  ],
+  "note": "Chinese theatrical culture lacks an exact superstitious equivalent wishing misfortune, so lively general encouragements like 加油 or internet slang 冲鸭 are standard."
+ },
+ "brekkie": {
+  "equivalent": "早点",
+  "literal": "zǎo diǎn (morning refreshment)",
+  "synonyms": [
+   "早饭",
+   "过早",
+   "早茶",
+   "早餐"
+  ],
+  "note": "'早点' is the quintessential northern colloquial term for a casual morning meal grabbed on the go."
+ },
+ "brew": {
+  "equivalent": "整碗茶",
+  "literal": "zhěng wǎn chá (make a bowl/cup of tea)",
+  "synonyms": [
+   "泡杯茶",
+   "沏壶茶",
+   "喝茶",
+   "整杯水"
+  ],
+  "note": "Reflects the habitual, everyday domestic comfort of making a strong, straightforward cup of tea."
+ },
+ "broke": {
+  "equivalent": "穷成狗",
+  "literal": "qióng chéng gǒu; poor as a dog",
+  "synonyms": [
+   "吃土",
+   "囊中羞涩",
+   "钱包空空",
+   "手头紧"
+  ],
+  "note": "A highly popular self-deprecating expression among young people and students to exaggerate having zero spending money."
+ },
+ "brolly": {
+  "equivalent": "伞头",
+  "literal": "sǎn tou (little umbrella)",
+  "synonyms": [
+   "雨伞",
+   "小伞",
+   "遮阳伞"
+  ],
+  "note": "Mandarin rarely uses diminutive nicknames for utility items, so people casually say '小伞' or simply '雨伞'."
+ },
+ "brownie-points": {
+  "equivalent": "好感度",
+  "literal": "hǎogǎndù (favorability rating)",
+  "synonyms": [
+   "印象分",
+   "表现分",
+   "加分项"
+  ],
+  "note": "Derives from dating simulators and video games to express invisible relationship credit earned with someone."
+ },
+ "buck": {
+  "equivalent": "块",
+  "literal": "kuài (piece / lump)",
+  "synonyms": [
+   "大洋",
+   "子儿",
+   "米",
+   "大洋钱"
+  ],
+  "note": "While '块' is the standard spoken measure word for yuan in daily transactions, modern netizens often humorously use '米' (rice) to talk about money without triggering platform filters."
+ },
+ "bucket-list": {
+  "equivalent": "愿望清单",
+  "literal": "yuànwàng qīngdān (wish list)",
+  "synonyms": [
+   "人生清单",
+   "必做清单",
+   "打卡清单"
+  ],
+  "note": "Widely used on social media platforms like Xiaohongshu to list aspirational travel spots or life milestones."
+ },
+ "bummed": {
+  "equivalent": "郁闷",
+  "literal": "yùmèn (gloomy, fed up)",
+  "synonyms": [
+   "心塞",
+   "丧",
+   "泄气"
+  ],
+  "note": "Everyday Chinese for feeling let down or down in the dumps."
+ },
+ "bummer": {
+  "equivalent": "真下头",
+  "literal": "zhēn xiàtóu ('truly mood-killing' or 'such a buzzkill')",
+  "synonyms": [
+   "扫兴",
+   "真倒霉",
+   "太扎心了",
+   "心塞"
+  ],
+  "note": "Widely popular among Gen Z in casual conversation, it captures the sudden deflation of excitement over a relatable disappointment."
+ },
+ "bussin": {
+  "equivalent": "绝绝子",
+  "literal": "juéjuézi (absolutely superb)",
+  "synonyms": [
+   "好吃到跺脚",
+   "香迷糊了",
+   "神仙美味",
+   "吹爆"
+  ],
+  "note": "Extremely popular in food blogging and Xiaohongshu posts to express exaggerated delight over delicious meals."
+ },
+ "butty": {
+  "equivalent": "肉夹馍",
+  "literal": "ròu jiā mó (meat clamped in flatbread)",
+  "synonyms": [
+   "夹馍",
+   "烧饼夹里脊",
+   "手抓饼",
+   "三明治"
+  ],
+  "note": "While Western cold-cut sandwiches exist, Chinese street food equivalents like hot flatbreads stuffed with braised meat or eggs capture the hearty comfort of a warm British butty."
+ },
+ "buzzkill": {
+  "equivalent": "扫兴鬼",
+  "literal": "sǎoxìngguǐ (mood-spoiling ghost)",
+  "synonyms": [
+   "煞风景",
+   "泼冷水的人",
+   "败兴"
+  ],
+  "note": "Used playfully or critically to describe someone who ruins an upbeat party atmosphere or shared excitement."
+ },
+ "call-shotgun": {
+  "equivalent": "坐副驾",
+  "literal": "zuò fùjià (sit co-pilot / front passenger seat)",
+  "synonyms": [
+   "抢副驾",
+   "占副驾",
+   "霸占副驾",
+   "抢前排"
+  ],
+  "note": "Chinese lacks an exact weapon-origin idiom, so people directly say '抢副驾' (claim the front passenger seat) to the same effect."
+ },
+ "cark-it": {
+  "equivalent": "报废",
+  "literal": "bàofèi ('scrapped/written off')",
+  "synonyms": [
+   "歇菜",
+   "玩完",
+   "挂了",
+   "罢工"
+  ],
+  "note": "Primarily means written off for machines, but frequently used humorously in slang to denote dropping dead."
+ },
+ "cash-cow": {
+  "equivalent": "摇钱树",
+  "literal": "yáo qián shù (money-shaking tree)",
+  "synonyms": [
+   "吸金利器",
+   "利润奶牛",
+   "金饭碗"
+  ],
+  "note": "A folkloric metaphor traditionally meaning a magical tree that drops coins when shaken, now standard for lucrative assets."
+ },
+ "caught-in-4k": {
+  "equivalent": "现场抓包",
+  "literal": "xiàn chǎng zhuā bāo (caught red-handed on the spot)",
+  "synonyms": [
+   "实锤",
+   "抓个正着",
+   "高清无码留证",
+   "现行"
+  ],
+  "note": "Netizens frequently use '实锤' (hard stone-hammered evidence) alongside '抓包' when indisputable screenshot or video proof is exposed."
+ },
+ "cheeky": {
+  "equivalent": "皮",
+  "literal": "pí (playful/naughty/rubbery)",
+  "synonyms": [
+   "皮一下",
+   "贼",
+   "欠儿",
+   "小调皮"
+  ],
+  "note": "Originally dialectal but now ubiquitous internet slang, 皮 describes someone delightfully mischievous or playfully provocative."
+ },
+ "cheerio": {
+  "equivalent": "拜拜",
+  "literal": "báibái (bye-bye)",
+  "synonyms": [
+   "回头见",
+   "撤了",
+   "慢走",
+   "回见"
+  ],
+  "note": "The loanword 拜拜 (or conversational 撤了 among peers) shares the cheerful, light, and informal departing vibe of cheerio."
+ },
+ "cheesed-off": {
+  "equivalent": "窝火",
+  "literal": "wōhuǒ; nestled/trapped fire",
+  "synonyms": [
+   "憋屈",
+   "心烦",
+   "郁闷",
+   "上火"
+  ],
+  "note": "Describes that simmering, stifled irritation or resentment when something continuously gets under your skin."
+ },
+ "cheesy": {
+  "equivalent": "土味",
+  "literal": "tǔ wèi (earthy/tacky flavor)",
+  "synonyms": [
+   "肉麻",
+   "油腻",
+   "狗血",
+   "俗气"
+  ],
+  "note": "Frequently applied to overly dramatic romance lines, corny jokes, or melodramatic tropes."
+ },
+ "chefs-kiss": {
+  "equivalent": "绝绝子",
+  "literal": "jué jué zi (absolute perfection / top-tier)",
+  "synonyms": [
+   "封神",
+   "神仙级",
+   "一绝",
+   "无可挑剔"
+  ],
+  "note": "Highly energetic internet slang used to express complete satisfaction or culinary and aesthetic perfection."
+ },
+ "cheugy": {
+  "equivalent": "土味",
+  "literal": "tǔ wèi ('earth taste' / rustic / tacky)",
+  "synonyms": [
+   "土得掉渣",
+   "年代感",
+   "老土",
+   "落伍"
+  ],
+  "note": "While '土味' often implies rustic gaudiness, in modern internet culture it is widely used to affectionately or playfully tease dated aesthetics and out-of-touch earnestness reminiscent of the 2010s."
+ },
+ "chill": {
+  "equivalent": "佛系",
+  "literal": "fóxì (Buddha-like)",
+  "synonyms": [
+   "淡定",
+   "摆烂",
+   "松弛感"
+  ],
+  "note": "While '佛系' captures a laid-back and unflappable lifestyle, younger crowds also use the buzzword '松弛感' for effortless ease."
+ },
+ "chill-out": {
+  "equivalent": "消消气",
+  "literal": "xiāo xiāo qì (let out the anger / cool down)",
+  "synonyms": [
+   "淡定",
+   "别激动",
+   "歇会儿",
+   "放轻松"
+  ],
+  "note": "When used playfully to tell someone to calm down, '淡定' (dàndìng) or '消消气' is very common, while '歇会儿' fits the 'unwind and take a break' aspect."
+ },
+ "chinwag": {
+  "equivalent": "唠嗑",
+  "literal": "làokē; to chat casually",
+  "synonyms": [
+   "侃大山",
+   "摆龙门阵",
+   "拉家常",
+   "闲聊"
+  ],
+  "note": "'唠嗑' is northern while '摆龙门阵' is Sichuanese, both perfectly evoking a long, comfy, gossipy chat among pals."
+ },
+ "chock-a-block": {
+  "equivalent": "人山人海",
+  "literal": "rén shān rén hǎi (people mountain people sea)",
+  "synonyms": [
+   "挤爆了",
+   "水泄不通",
+   "满满当当",
+   "塞得满满的"
+  ],
+  "note": "While '人山人海' focuses on massive human crowds, '挤爆了' and '满满当当' capture the sense of physical spaces packed to capacity."
+ },
+ "chockers": {
+  "equivalent": "挤爆了",
+  "literal": "jǐ bào le (crowded to explosion)",
+  "synonyms": [
+   "人山人海",
+   "水泄不通",
+   "塞得满满当当",
+   "扎堆"
+  ],
+  "note": "Hyperbolic colloquial term used constantly on social media and in speech for spaces packed tight with people."
+ },
+ "chook": {
+  "equivalent": "鸡崽子",
+  "literal": "jī zǎizi (chick / little chicken)",
+  "synonyms": [
+   "鸡肉",
+   "小鸡",
+   "鸡子"
+  ],
+  "note": "While '鸡' literally means chicken, standard Chinese mostly uses colloquial diminutives like '小鸡' or regional terms like '鸡子', though care is needed as '鸡' alone can carry vulgar double entendres."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "装病请假",
+  "literal": "zhuāngbìng qǐngjià ('fake sickness request leave')",
+  "synonyms": [
+   "泡病假",
+   "旷工",
+   "翘班",
+   "开溜"
+  ],
+  "note": "'泡病假' especially conveys the sly nuance of stretching out a fake sick leave to avoid work."
+ },
+ "chuffed": {
+  "equivalent": "美滋滋",
+  "literal": "měizīzī (sweetly satisfied and pleased)",
+  "synonyms": [
+   "乐开花",
+   "喜滋滋",
+   "爽翻了",
+   "心里美"
+  ],
+  "note": "美滋滋 captures that warm, inwardly contented, and smugly pleased feeling of a happy outcome."
+ },
+ "chump-change": {
+  "equivalent": "毛毛雨",
+  "literal": "máo mao yǔ (drizzle / tiny mist)",
+  "synonyms": [
+   "钢镚儿",
+   "碎银几两",
+   "塞牙缝都不够",
+   "小钱"
+  ],
+  "note": "Metaphorically treats an insignificant sum of money as negligible, like light drizzle."
+ },
+ "clap-back": {
+  "equivalent": "回怼",
+  "literal": "huí duì (to counter-thrust / retort back)",
+  "synonyms": [
+   "反呛",
+   "反戈一击",
+   "怼回去",
+   "漂亮反击"
+  ],
+  "note": "Extremely popular in Chinese social media and everyday speech, '回怼' captures both the sharpness and the satisfying counter-offensive nature of a verbal clapback."
+ },
+ "cool-beans": {
+  "equivalent": "妥了",
+  "literal": "tuǒle (settled/all good)",
+  "synonyms": [
+   "赞",
+   "好嘞",
+   "没毛病"
+  ],
+  "note": "A cheerful, informal way to acknowledge a good plan or signal smooth agreement."
+ },
+ "cop-out": {
+  "equivalent": "甩锅",
+  "literal": "shuǎi guō (to throw the wok)",
+  "synonyms": [
+   "撂挑子",
+   "找借口",
+   "逃避",
+   "退缩"
+  ],
+  "note": "Extremely common modern slang referring to evading duty or deflecting blame onto external factors."
+ },
+ "couch-potato": {
+  "equivalent": "沙发土豆",
+  "literal": "shā fā tǔ dòu (sofa potato)",
+  "synonyms": [
+   "宅男/宅女",
+   "葛优躺",
+   "家里蹲",
+   "躺平族"
+  ],
+  "note": "While '沙发土豆' is a direct and widely understood loan translation of 'couch potato', modern Chinese internet culture often humorously references the posture as '葛优躺' (Ge You slouching) or rolls it into broader '宅' (homebody) culture."
+ },
+ "cozzie": {
+  "equivalent": "泳衣",
+  "literal": "yǒngyī ('swimming clothes')",
+  "synonyms": [
+   "泳装",
+   "泳裤",
+   "比基尼"
+  ],
+  "note": "The standard colloquial umbrella term covering everything from trunks to one-pieces and bikinis."
+ },
+ "cracking": {
+  "equivalent": "绝了",
+  "literal": "jué le (severed / uniquely brilliant or superb)",
+  "synonyms": [
+   "给力",
+   "顶呱呱",
+   "牛气",
+   "棒呆了"
+  ],
+  "note": "High praise used in informal contexts to describe anything from breathtaking play to an extraordinarily tasty dish."
+ },
+ "cram": {
+  "equivalent": "临时抱佛脚",
+  "literal": "lín shí bào fó jiǎo (literally: to embrace Buddha's feet only at the last moment)",
+  "synonyms": [
+   "突击复习",
+   "恶补",
+   "狂补",
+   "开夜车"
+  ],
+  "note": "Extremely common among students, it carries a self-deprecating yet humorous tone about relying on frantic last-minute desperation instead of consistent preparation."
+ },
+ "crash": {
+  "equivalent": "倒头就睡",
+  "literal": "dǎotóu jiù shuì (fall head-first into sleep)",
+  "synonyms": [
+   "秒睡",
+   "借宿",
+   "瘫倒"
+  ],
+  "note": "Expresses instantly knocking out from exhaustion as soon as your head hits the pillow."
+ },
+ "cream-crackered": {
+  "equivalent": "累成狗",
+  "literal": "lèi chéng gǒu (tired as a dog)",
+  "synonyms": [
+   "累瘫了",
+   "筋疲力尽",
+   "整个人都不好了",
+   "电量耗尽"
+  ],
+  "note": "A hugely popular everyday colloquial expression across China used to complain about utter physical exhaustion after work or exercise."
+ },
+ "cringe": {
+  "equivalent": "尴尬",
+  "literal": "gāngà (awkward / embarrassed)",
+  "synonyms": [
+   "社死",
+   "抠出三室一厅",
+   "脚趾抠地",
+   "犯尴尬癌"
+  ],
+  "note": "Internet culture vividly expresses intense secondhand embarrassment with hyperbole like 脚趾抠地 (toes clawing the floor in embarrassment)."
+ },
+ "crook": {
+  "equivalent": "不舒服",
+  "literal": "bù shūfu ('not comfortable')",
+  "synonyms": [
+   "难受",
+   "身子发虚",
+   "闹毛病"
+  ],
+  "note": "Common everyday way to express feeling under the weather or physically off without specifying a diagnosis."
+ },
+ "crunch-time": {
+  "equivalent": "节骨眼",
+  "literal": "jié gǔ yǎn (the joint/critical socket)",
+  "synonyms": [
+   "关键时刻",
+   "冲刺阶段",
+   "火烧眉毛",
+   "最后关头"
+  ],
+  "note": "Refers to the most pivotal, high-pressure turning point right before an outcome is decided."
+ },
+ "cuppa": {
+  "equivalent": "茶水",
+  "literal": "chá shuǐ (tea water)",
+  "synonyms": [
+   "热茶",
+   "茶盏",
+   "碗茶",
+   "功夫茶"
+  ],
+  "note": "Warmly offering '来杯茶水' or '整点茶喝' conveys the classic Chinese ritual of hospitality and everyday comfort."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "开门见山",
+  "literal": "kāi mén jiàn shān (open the door and see the mountain)",
+  "synonyms": [
+   "直奔主题",
+   "有话直说",
+   "拣要紧的说",
+   "别绕弯子"
+  ],
+  "note": "Commonly used in both informal banter and professional settings to urge someone to drop the fluff."
+ },
+ "daggy": {
+  "equivalent": "土里土气",
+  "literal": "tǔ lǐ tǔ qì (earthy/unrefined inside and out)",
+  "synonyms": [
+   "老土",
+   "土味",
+   "土憨憨",
+   "憨里憨气"
+  ],
+  "note": "Can be mildly disparaging or affectionate, capturing that unfashionable yet endearing, dorky vibe."
+ },
+ "deadset": {
+  "equivalent": "真的假的",
+  "literal": "zhēn de jiǎ de (true or fake?)",
+  "synonyms": [
+   "确凿",
+   "千真万确",
+   "没跑了",
+   "讲真"
+  ],
+  "note": "Used as an exclamation of disbelief or emphasis matching the incredulous 'Deadset?!' tone."
+ },
+ "debbie-downer": {
+  "equivalent": "扫兴鬼",
+  "literal": "sǎoxìng guǐ (fun-spoiling ghost/person)",
+  "synonyms": [
+   "败兴者",
+   "煞风景的",
+   "泼冷水的"
+  ],
+  "note": "Used informally to call out someone who ruins high spirits or kills a cheerful mood with negativity."
+ },
+ "delulu": {
+  "equivalent": "白日做梦",
+  "literal": "báirì zuòmèng (daydreaming)",
+  "synonyms": [
+   "脑补过头",
+   "自我攻略",
+   "想太多"
+  ],
+  "note": "'自我攻略' is internet slang for convincing yourself a crush likes you back."
+ },
+ "devo": {
+  "equivalent": "破防了",
+  "literal": "pòfáng le ('defense breached')",
+  "synonyms": [
+   "心态崩了",
+   "难受死了",
+   "扎心了",
+   "郁闷坏了"
+  ],
+  "note": "Internet slang describing emotional devastation or having one's composure totally shattered by bad news."
+ },
+ "dibs": {
+  "equivalent": "占坑",
+  "literal": "zhàn kēng (to occupy the pit/spot)",
+  "synonyms": [
+   "我包了",
+   "先到先得",
+   "预定",
+   "霸位"
+  ],
+  "note": "Originated from booking seats or claiming space, widely used online and offline to claim rights to something first."
+ },
+ "diss": {
+  "equivalent": "怼",
+  "literal": "duì (to clash against / sharply retort)",
+  "synonyms": [
+   "呛",
+   "开撕",
+   "吐槽",
+   "踩"
+  ],
+  "note": "A colloquial character popularized online that captures everything from a sharp retort to a full-on public verbal takedown."
+ },
+ "dodgy": {
+  "equivalent": "不靠谱",
+  "literal": "bù kàopǔ (off the score / unreliable)",
+  "synonyms": [
+   "猫腻",
+   "水很深",
+   "可疑",
+   "水货"
+  ],
+  "note": "不靠谱 applies universally across mainland China to people, devices, services, or deals that seem shady or untrustworthy."
+ },
+ "dogs-dinner": {
+  "equivalent": "一团糟",
+  "literal": "yī tuán zāo (a ball of mess)",
+  "synonyms": [
+   "烂摊子",
+   "乌烟瘴气",
+   "稀巴烂",
+   "乱七八糟"
+  ],
+  "note": "Used informally to describe a shambolic situation, a botched DIY job, or a complete organizational failure."
+ },
+ "doomscrolling": {
+  "equivalent": "刷抑郁",
+  "literal": "shuā yìyù (scrolling oneself into depression)",
+  "synonyms": [
+   "病态刷屏",
+   "刷屏焦虑",
+   "无效刷屏",
+   "沉迷负面新闻"
+  ],
+  "note": "A modern netizen term capturing the compulsive, mood-ruining consumption of negative feeds on social media."
+ },
+ "doona": {
+  "equivalent": "被窝",
+  "literal": "bèi wō (quilt nest)",
+  "synonyms": [
+   "被子",
+   "棉被",
+   "大被",
+   "羽绒被"
+  ],
+  "note": "Refers warmly to the bed quilt setup, evoking comfort and sleep in daily speech."
+ },
+ "dope": {
+  "equivalent": "绝了",
+  "literal": "juéle (absolutely peerless)",
+  "synonyms": [
+   "牛逼",
+   "太顶了",
+   "带感"
+  ],
+  "note": "Trendy colloquial praise applied broadly to amazing music, style, or outstanding performances."
+ },
+ "drongo": {
+  "equivalent": "憨憨",
+  "literal": "hān hān (silly/goofy person)",
+  "synonyms": [
+   "铁憨憨",
+   "二百五",
+   "糊涂蛋",
+   "傻大个"
+  ],
+  "note": "A modern, relatively mild and friendly slang term for someone acting foolish or clumsy without being genuinely abusive."
+ },
+ "drop-the-ball": {
+  "equivalent": "掉链子",
+  "literal": "diào liàn zi (to drop the bike chain)",
+  "synonyms": [
+   "拉胯",
+   "翻车",
+   "搞砸了",
+   "掉包袱"
+  ],
+  "note": "Very widely used whenever someone falters or fails to deliver at a critical moment."
+ },
+ "dude": {
+  "equivalent": "哥们儿",
+  "literal": "gēmenr (brothers / bro)",
+  "synonyms": [
+   "老铁",
+   "兄弟",
+   "伙计"
+  ],
+  "note": "A standard warm address among male friends in northern China, similar to 'pal' or 'bro'."
+ },
+ "dumpster-fire": {
+  "equivalent": "烂摊子",
+  "literal": "làn tān zi (messy stall / disastrous situation)",
+  "synonyms": [
+   "车祸现场",
+   "翻车现场",
+   "一团糟",
+   "一塌糊涂"
+  ],
+  "note": "Commonly used in both personal and professional contexts to describe an uncontrollable mess or catastrophic failure."
+ },
+ "dunny": {
+  "equivalent": "茅坑",
+  "literal": "máokēng ('latrine pit')",
+  "synonyms": [
+   "茅房",
+   "洗手间",
+   "厕所",
+   "一号"
+  ],
+  "note": "Originally an outdoor pit toilet, now used casually or rustically to refer to any toilet."
+ },
+ "earbashing": {
+  "equivalent": "念紧箍咒",
+  "literal": "niàn jǐngūzhòu ('chanting the tight-headband curse')",
+  "synonyms": [
+   "唠叨",
+   "唐僧念经",
+   "轰炸耳朵",
+   "碎碎念"
+  ],
+  "note": "A witty cultural allusion to Journey to the West, describing relentless nag sessions or long lectures."
+ },
+ "easy-peasy": {
+  "equivalent": "小菜一碟",
+  "literal": "xiǎo cài yī dié (a small side dish)",
+  "synonyms": [
+   "易如反掌",
+   "洒洒水",
+   "毛毛雨",
+   "分分钟搞定"
+  ],
+  "note": "An ubiquitous informal idiom expressing that a task is trivially easy and poses no real challenge."
+ },
+ "ends": {
+  "equivalent": "地界",
+  "literal": "dì jie (territory / home turf)",
+  "synonyms": [
+   "地盘",
+   "地头",
+   "老巢",
+   "片区"
+  ],
+  "note": "Carries the local street flavor of one's familiar neighborhood where one feels settled and known."
+ },
+ "era": {
+  "equivalent": "时期",
+  "literal": "shí qī (period/phase)",
+  "synonyms": [
+   "阶段",
+   "模式",
+   "状态"
+  ],
+  "note": "Often paired playfully with specific internet buzzwords or states like '养老模式' (retirement mode) or '养生时期' (wellness phase) to describe personal life stages."
+ },
+ "esky": {
+  "equivalent": "保温箱",
+  "literal": "bǎo wēn xiāng (temperature-preserving box)",
+  "synonyms": [
+   "冷藏箱",
+   "冰桶",
+   "泡沫箱"
+  ],
+  "note": "Usually refers functionally to the insulated cool box taken along for road trips, picnics, or food deliveries."
+ },
+ "extra": {
+  "equivalent": "戏精",
+  "literal": "xì jīng (drama spirit/essence)",
+  "synonyms": [
+   "加戏",
+   "抓马",
+   "作妖",
+   "用力过猛"
+  ],
+  "note": "Used playfully or critically toward someone whose behaviour, emotions, or styling are unnecessarily over the top."
+ },
+ "faff-around": {
+  "equivalent": "磨蹭",
+  "literal": "móceng (to drag feet / rub slowly)",
+  "synonyms": [
+   "瞎折腾",
+   "摸鱼",
+   "拖拖拉拉",
+   "晃悠"
+  ],
+  "note": "磨蹭 specifically conveys time-wasting fuss and dawdling over simple matters."
+ },
+ "fair-dinkum": {
+  "equivalent": "真的假的",
+  "literal": "zhēn de jiǎ de (real or fake?)",
+  "synonyms": [
+   "保真",
+   "真材实料",
+   "绝无虚言",
+   "不忽悠"
+  ],
+  "note": "As a query testing authenticity or expressing disbelief, 真的假的 serves the exact everyday conversational purpose of 'fair dinkum?'"
+ },
+ "fair-go": {
+  "equivalent": "给条活路",
+  "literal": "gěi tiáo huólù; lit. 'give a path to survive'",
+  "synonyms": [
+   "通融一下",
+   "高抬贵手",
+   "行个方便",
+   "网开一面"
+  ],
+  "note": "Commonly used in everyday conversation, online banter, or workplace gripes when pleading for a fair break or urging someone to ease up and not be excessively harsh."
+ },
+ "fam": {
+  "equivalent": "家人们",
+  "literal": "jiā rén men (family members)",
+  "synonyms": [
+   "老铁",
+   "集美们",
+   "兄弟们"
+  ],
+  "note": "Originating from livestream culture, addressing your followers or close peer group as '家人们' has become standard casual internet slang."
+ },
+ "fender-bender": {
+  "equivalent": "轻微刮蹭",
+  "literal": "qīngwēi guācèng (slight scrape and bump)",
+  "synonyms": [
+   "小磕小碰",
+   "追尾",
+   "碰擦"
+  ],
+  "note": "The everyday driver's term for harmless parking-lot dings or low-speed bumper taps."
+ },
+ "finna": {
+  "equivalent": "这就去",
+  "literal": "zhè jiù qù (right this moment going to)",
+  "synonyms": [
+   "这就",
+   "马上要",
+   "准备搞"
+  ],
+  "note": "A punchy, immediate expression indicating that you are in the very process of embarking on an action."
+ },
+ "fit": {
+  "equivalent": "养眼",
+  "literal": "yǎng yǎn (nourishing to the eyes)",
+  "synonyms": [
+   "颜值爆表",
+   "盘儿亮",
+   "绝绝子",
+   "贼好看"
+  ],
+  "note": "Colloquial Chinese focuses heavily on aesthetics or facial appeal ('颜值') to express that someone is drop-dead gorgeous or sexually attractive."
+ },
+ "fixer-upper": {
+  "equivalent": "毛坯老破小",
+  "literal": "máo pī lǎo pò xiǎo (roughcast old, run-down, small apartment)",
+  "synonyms": [
+   "老破小",
+   "老旧危房",
+   "二手破房"
+  ],
+  "note": "Refers colloquially to cheap, aged, and neglected urban flats that require a complete overhaul before living in them."
+ },
+ "flake": {
+  "equivalent": "放鸽子",
+  "literal": "fàng gēzi (release pigeons)",
+  "synonyms": [
+   "爽约",
+   "咕咕",
+   "鸽了"
+  ],
+  "note": "The quintessential Chinese idiom for standing someone up or backing out of plans at the twelfth hour."
+ },
+ "flat-out": {
+  "equivalent": "忙得脚打后脑勺",
+  "literal": "máng de jiǎo dǎ hòunǎosháo (so busy that one's feet hit the back of one's head)",
+  "synonyms": [
+   "忙成狗",
+   "连轴转",
+   "忙得不可开交",
+   "脚不沾地"
+  ],
+  "note": "A vivid, folksy Northern idiom widely understood across China to humorously describe running around at breakneck speed with zero downtime."
+ },
+ "flex": {
+  "equivalent": "炫耀",
+  "literal": "xuànyào; to show off or shine",
+  "synonyms": [
+   "凡尔赛",
+   "秀一把",
+   "显摆",
+   "装逼"
+  ],
+  "note": "While '显摆' is classic vernacular, internet culture heavily uses '凡尔赛' (Versailles) to denote humblebragging or showing off."
+ },
+ "fomo": {
+  "equivalent": "错失恐惧",
+  "literal": "cuòshī kǒngjù (fear of missing out)",
+  "synonyms": [
+   "跟风焦虑",
+   "怕掉队",
+   "错过焦虑"
+  ],
+  "note": "Often invoked by young urbanites regarding viral food trends, pop-up events, and trending stock trades."
+ },
+ "footy": {
+  "equivalent": "踢球",
+  "literal": "tī qiú (kick ball)",
+  "synonyms": [
+   "踢大球",
+   "野球",
+   "踢一场",
+   "足球赛"
+  ],
+  "note": "In mainland China football predominantly means association football (soccer), referred to informally as simply 'kicking ball'."
+ },
+ "freak-out": {
+  "equivalent": "抓狂",
+  "literal": "zhuākuáng (scratching around crazy)",
+  "synonyms": [
+   "炸毛",
+   "崩了",
+   "吓破胆"
+  ],
+  "note": "Conveys humorous or dramatic loss of composure when overwhelmed, terrified, or deeply rattled."
+ },
+ "full-of-beans": {
+  "equivalent": "精神头儿足",
+  "literal": "jīng shen tóur zú (full of mental/physical energy)",
+  "synonyms": [
+   "生龙活虎",
+   "打鸡血",
+   "贼精神",
+   "活力满满"
+  ],
+  "note": "Often paired with the Beijing rhotacized ending to describe hyperactive kids or enthusiastic colleagues brimming with pep."
+ },
+ "gaff": {
+  "equivalent": "窝",
+  "literal": "wō (nest / lair)",
+  "synonyms": [
+   "狗窝",
+   "老巢",
+   "小窝",
+   "住所"
+  ],
+  "note": "Often combined self-deprecatingly as '狗窝' (doghouse/den) or warmly as '小窝' when inviting mates around to one's apartment."
+ },
+ "gatekeeping": {
+  "equivalent": "藏私",
+  "literal": "cáng sī (hiding private things)",
+  "synonyms": [
+   "不愿分享",
+   "吃独食",
+   "设门槛",
+   "不肯交出链接"
+  ],
+  "note": "Often seen on lifestyle platforms when someone refuses to disclose where they bought an item or which restaurant they visited."
+ },
+ "gday": {
+  "equivalent": "吃了吗",
+  "literal": "chī le ma (have you eaten?)",
+  "synonyms": [
+   "嗨",
+   "喂",
+   "早啊",
+   "溜达呢"
+  ],
+  "note": "The quintessential traditional greeting that functions identically to a casual 'how's it going' rather than a genuine inquiry about food."
+ },
+ "ghosting": {
+  "equivalent": "玩失踪",
+  "literal": "wán shīzōng (playing missing-in-action)",
+  "synonyms": [
+   "已读不回",
+   "断联",
+   "潜水",
+   "人间蒸发"
+  ],
+  "note": "玩失踪 is the quintessential Chinese colloquialism for abruptly cutting off all communication without warning."
+ },
+ "give-it-some-welly": {
+  "equivalent": "加把劲",
+  "literal": "jiā bǎ jìn (add a handful of strength)",
+  "synonyms": [
+   "使劲儿",
+   "踩死油门",
+   "卯足劲",
+   "加把火"
+  ],
+  "note": "A versatile rallying cry telling someone to exert more physical muscle, step harder on the gas pedal, or push harder at a task."
+ },
+ "glow-up": {
+  "equivalent": "逆袭",
+  "literal": "nìxí (counterattack / dramatic turnaround)",
+  "synonyms": [
+   "蜕变",
+   "大变样",
+   "颜值飞升"
+  ],
+  "note": "A classic internet concept describing an underdog who undergoes a remarkable visual, social, or personal transformation."
+ },
+ "gnarly": {
+  "equivalent": "炸裂",
+  "literal": "zhà liè (exploding/bursting apart)",
+  "synonyms": [
+   "绝了",
+   "离谱",
+   "碉堡了",
+   "硬核"
+  ],
+  "note": "A popular modern slang term expressing shock at something mind-blowing, shockingly cool, or outrageously intense."
+ },
+ "go-getter": {
+  "equivalent": "拼命三郎",
+  "literal": "pīnmìng sānláng (life-risking third brother, from Water Margin)",
+  "synonyms": [
+   "卷王",
+   "干将",
+   "奋斗批"
+  ],
+  "note": "Traditionally evokes fierce drive and tenacity, though modern workplace slang often compares such people to a '卷王' (king of hustle)."
+ },
+ "go-pear-shaped": {
+  "equivalent": "翻车",
+  "literal": "fānchē; overturned car",
+  "synonyms": [
+   "砸锅",
+   "搞砸了",
+   "泡汤",
+   "拉胯"
+  ],
+  "note": "'翻车' is the dominant modern metaphor whenever an anticipated plan, performance, or scheme completely derails."
+ },
+ "goat": {
+  "equivalent": "永远的神",
+  "literal": "yǒngyuǎn de shén (god forever; usually abbreviated as yyds)",
+  "synonyms": [
+   "天花板",
+   "封神",
+   "无可匹敌"
+  ],
+  "note": "Often shortened to the viral acronym 'yyds', this is the gold standard for hailing someone or something as peerless."
+ },
+ "gobby": {
+  "equivalent": "嘴碎",
+  "literal": "zuǐ suì (broken-mouthed / chatterbox)",
+  "synonyms": [
+   "话痨",
+   "嘴贱",
+   "耍嘴皮子",
+   "嘴欠"
+  ],
+  "note": "Carries an irritated nuance toward someone who won't stop mouthing off, gossiping, or making insolent remarks."
+ },
+ "gobsmacked": {
+  "equivalent": "惊呆了",
+  "literal": "jīng dāi le (surprised dumb / paralyzed with shock)",
+  "synonyms": [
+   "目瞪口呆",
+   "整个人傻了",
+   "原地懵掉",
+   "石化了"
+  ],
+  "note": "Conveys the literal physical reaction of standing frozen and speechlessly bewildered by unexpected news."
+ },
+ "gormless": {
+  "equivalent": "呆头呆脑",
+  "literal": "dāitóudàinǎo (vacant head vacant brain)",
+  "synonyms": [
+   "发懵",
+   "傻乎乎",
+   "愣头愣脑",
+   "缺心眼"
+  ],
+  "note": "Playfully mocks someone looking dazed, completely clueless, or spaced out without being outright offensive."
+ },
+ "grog": {
+  "equivalent": "马尿",
+  "literal": "mǎniào (lit. horse urine, slang for cheap beer or booze)",
+  "synonyms": [
+   "闷倒驴",
+   "黄汤",
+   "小酒",
+   "啤的"
+  ],
+  "note": "A humorous, self-deprecating Beijing-origin slang term often used affectionately for ordinary beer or cheap liquor among drinking buddies."
+ },
+ "grub": {
+  "equivalent": "口粮",
+  "literal": "kǒu liáng (rations / provisions)",
+  "synonyms": [
+   "伙食",
+   "吃食",
+   "饭食",
+   "饲料"
+  ],
+  "note": "Historically meaning staple grains, urban youth often use it jokingly to refer to everyday sustenance or cheap meal options."
+ },
+ "gutted": {
+  "equivalent": "扎心了",
+  "literal": "zhā xīn le (the heart got pierced)",
+  "synonyms": [
+   "心都凉了",
+   "破防了",
+   "心痛",
+   "塞子"
+  ],
+  "note": "Modern colloquialism capturing that sharp, crushing ache of sudden disappointment or heartache."
+ },
+ "hang-out": {
+  "equivalent": "闲逛",
+  "literal": "xián guàng; idle stroll",
+  "synonyms": [
+   "溜达",
+   "瞎转",
+   "聚聚",
+   "打发时间"
+  ],
+  "note": "Commonly used for passing time casually with friends without any rigid plans."
+ },
+ "hangry": {
+  "equivalent": "饿出暴脾气",
+  "literal": "è chū bào píqì (famished into a fiery temper)",
+  "synonyms": [
+   "饿得抓狂",
+   "饿得急眼",
+   "饥肠火起",
+   "气急败坏"
+  ],
+  "note": "While Chinese does not have a single blended portmanteau for hangry, 饿得急眼 or 饿出暴脾气 conveys the exact irritable condition."
+ },
+ "hard-yakka": {
+  "equivalent": "苦力活",
+  "literal": "kǔlìhuó (lit. bitter strength work / hard labor)",
+  "synonyms": [
+   "重活儿",
+   "累活",
+   "牛马活",
+   "硬骨头"
+  ],
+  "note": "Used colloquially to describe demanding physical toil or any exhausting, grueling task."
+ },
+ "have-a-butchers": {
+  "equivalent": "瞅一眼",
+  "literal": "chǒu yī yǎn (look one eye)",
+  "synonyms": [
+   "瞄一眼",
+   "打个量",
+   "瞧瞧",
+   "探探头"
+  ],
+  "note": "A casual, everyday northern-flavored phrasing for taking a quick, informal glance at something."
+ },
+ "have-a-gander": {
+  "equivalent": "瞅一眼",
+  "literal": "chǒu yī yǎn (take a glance)",
+  "synonyms": [
+   "瞄一下",
+   "打量一番",
+   "瞧一瞧",
+   "看看热闹"
+  ],
+  "note": "Commonly used in Northern Mandarin when casually taking a quick, curious peek at something."
+ },
+ "head-scratcher": {
+  "equivalent": "让人摸不着头脑",
+  "literal": "ràng rén mō bu zháo tóu nǎo; make someone unable to touch their head",
+  "synonyms": [
+   "让人费解",
+   "犯迷糊",
+   "让人犯难",
+   "玄乎"
+  ],
+  "note": "A vivid colloquial phrase capturing the literal and figurative feeling of scratching one's head in bewilderment."
+ },
+ "heaps": {
+  "equivalent": "巨",
+  "literal": "jù (gigantic / immensely)",
+  "synonyms": [
+   "超级",
+   "超多",
+   "死贵",
+   "一大堆"
+  ],
+  "note": "Used as a colloquial prefix intensifier in Mandarin (e.g., 巨好 'heaps good', 巨多 'heaps of stuff') popular among young speakers."
+ },
+ "hella": {
+  "equivalent": "贼",
+  "literal": "zéi (thief / extremely)",
+  "synonyms": [
+   "超",
+   "倍儿",
+   "特",
+   "巨"
+  ],
+  "note": "'贼' and '巨' function as popular, punchy intensifiers across modern Chinese casual speech, meaning extraordinarily or very."
+ },
+ "hen-do": {
+  "equivalent": "单身派对",
+  "literal": "dān shēn pài duì (bachelor/bachelorette party)",
+  "synonyms": [
+   "告别单身趴",
+   "姐妹淘聚会",
+   "闺蜜局"
+  ],
+  "note": "While '单身派对' is neutral, female-only gatherings are often warmly referred to as a '闺蜜局'."
+ },
+ "high-key": {
+  "equivalent": "明目张胆",
+  "literal": "míngmùzhāngdǎn; with open eyes and displayed courage (brazenly)",
+  "synonyms": [
+   "大张旗鼓",
+   "高调",
+   "明晃晃",
+   "毫不掩饰"
+  ],
+  "note": "In modern online slang, '高调' (high-profile) or '毫不掩饰' captures the unapologetic, completely open intensity of high-key."
+ },
+ "hit-the-road": {
+  "equivalent": "出发",
+  "literal": "chū fā; set out",
+  "synonyms": [
+   "动身",
+   "启程",
+   "开拔",
+   "起驾"
+  ],
+  "note": "Often paired with casual qualifiers like '该出发了' or playful terms like '扯呼' among close peers when leaving."
+ },
+ "hit-the-sack": {
+  "equivalent": "倒头就睡",
+  "literal": "dào tóu jiù shuì (fall head-first into sleep)",
+  "synonyms": [
+   "见周公",
+   "睡大觉",
+   "歇了",
+   "挺尸"
+  ],
+  "note": "Commonly used when someone is completely drained and hits the pillow without hesitation."
+ },
+ "hit-up": {
+  "equivalent": "约一下",
+  "literal": "yuē yí xià (make an appointment/hangout)",
+  "synonyms": [
+   "微我",
+   "私信我",
+   "找我",
+   "勾搭一下"
+  ],
+  "note": "The default modern way to suggest contacting someone or making informal casual plans."
+ },
+ "hold-your-horses": {
+  "equivalent": "别急",
+  "literal": "bié jí; don't rush",
+  "synonyms": [
+   "稍等",
+   "先别慌",
+   "稳住",
+   "慢点儿"
+  ],
+  "note": "A friendly and ubiquitous way to tell someone to slow down and stay calm."
+ },
+ "hooroo": {
+  "equivalent": "回见",
+  "literal": "huíjiàn (lit. see you back / see you again)",
+  "synonyms": [
+   "拜拜",
+   "撤了",
+   "溜了",
+   "下回聊"
+  ],
+  "note": "A very common, breezy informal goodbye used when parting ways with friends or acquaintances."
+ },
+ "innit": {
+  "equivalent": "是吧",
+  "literal": "shì ba; is that so? / right?",
+  "synonyms": [
+   "对吧",
+   "可不",
+   "就是说啊",
+   "不是吗"
+  ],
+  "note": "Acts as the ubiquitous conversational tag seeking automatic validation at the end of a sentence."
+ },
+ "its-giving": {
+  "equivalent": "有……那味了",
+  "literal": "yǒu ... nà wèi le (has that flavor/vibe of ...)",
+  "synonyms": [
+   "满满的……感",
+   "拿捏了",
+   "一股……风"
+  ],
+  "note": "A flexible internet phrase used whenever a person, look, or situation perfectly channels a specific vibe or aesthetic."
+ },
+ "iykyk": {
+  "equivalent": "懂的都懂",
+  "literal": "dǒng de dōu dǒng (those who understand, understand)",
+  "synonyms": [
+   "心照不宣",
+   "内行看门道",
+   "老司机懂"
+  ],
+  "note": "A ubiquitous Chinese internet catchphrase often abbreviated as 'DDDD' to signal insider knowledge."
+ },
+ "jammy": {
+  "equivalent": "走狗屎运",
+  "literal": "zǒu gǒu shǐ yùn (stepping on dog poop luck)",
+  "synonyms": [
+   "捡大漏",
+   "踩了狗屎",
+   "撞大运",
+   "欧气爆棚"
+  ],
+  "note": "A humorous, earthy folk saying used when someone achieves an unexpectedly lucky windfall purely through bizarre good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "猫腻",
+  "literal": "māo nì (fishy cat business)",
+  "synonyms": [
+   "花招",
+   "搞鬼",
+   "猫腻儿",
+   "暗箱操作"
+  ],
+  "note": "Classic Beijing slang that has permeated standard Mandarin, denoting sly, shady tricks or underhanded dealings behind closed doors."
+ },
+ "jinx": {
+  "equivalent": "乌鸦嘴",
+  "literal": "wū yā zuǐ (crow mouth)",
+  "synonyms": [
+   "扫把星",
+   "毒奶",
+   "衰鬼"
+  ],
+  "note": "Usually refers to a person whose pessimistic words accidentally bring bad luck, or the act of calling out such bad omens."
+ },
+ "jonesing": {
+  "equivalent": "馋得慌",
+  "literal": "chán de huāng (panicky craving/hunger)",
+  "synonyms": [
+   "犯心瘾",
+   "馋虫上来了",
+   "想得抓心挠肝",
+   "嘴馋"
+  ],
+  "note": "Captures that intensely humorous, irresistible urge for bubble tea, hotpot, or coffee."
+ },
+ "kerfuffle": {
+  "equivalent": "瞎折腾",
+  "literal": "xiāzhēteng; blind tossing and turning",
+  "synonyms": [
+   "闹腾",
+   "小风波",
+   "鸡飞狗跳",
+   "幺蛾子"
+  ],
+  "note": "Conveys needless fuss, drama, or chaotic flapping over something relatively trivial."
+ },
+ "kick-back": {
+  "equivalent": "歇会儿",
+  "literal": "xiē huìr; rest a while",
+  "synonyms": [
+   "放松",
+   "偷闲",
+   "躺平",
+   "喘口气"
+  ],
+  "note": "Casual phrasing used when kicking off shoes and taking a breather after work or chores."
+ },
+ "kip": {
+  "equivalent": "眯一会儿",
+  "literal": "mī yīhuìr (narrow eyes for a while)",
+  "synonyms": [
+   "打盹儿",
+   "补觉",
+   "小憩",
+   "歇会儿"
+  ],
+  "note": "Widely used in everyday life, especially regarding quick workplace or afternoon power naps."
+ },
+ "knackered": {
+  "equivalent": "累瘫了",
+  "literal": "lèi tān le (paralyzed with exhaustion)",
+  "synonyms": [
+   "累成狗",
+   "虚脱了",
+   "快散架了",
+   "精疲力竭"
+  ],
+  "note": "Expresses being completely wiped out physically or mentally after intense work or exertion."
+ },
+ "knees-up": {
+  "equivalent": "嗨皮",
+  "literal": "hāipí (transliteration of 'happy', meaning to party hard)",
+  "synonyms": [
+   "狂欢",
+   "轰趴",
+   "聚会",
+   "嗨一下"
+  ],
+  "note": "Often used among young adults to indicate a lively, music-and-drinks social party or gathering."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "一鸣惊人",
+  "literal": "yī míng jīng rén; amaze the world with a single cry",
+  "synonyms": [
+   "杀疯了",
+   "大获全胜",
+   "大放异彩",
+   "牛出天际"
+  ],
+  "note": "Modern internet slang like '杀疯了' is widely used among youth to describe someone totally dominating a performance or task."
+ },
+ "knock-off": {
+  "equivalent": "下班",
+  "literal": "xià bān (descend from shift / finish work)",
+  "synonyms": [
+   "收工",
+   "打烊",
+   "溜号",
+   "告退"
+  ],
+  "note": "While '下班' is standard, calling out '收工！' (wrap up!) conveys the exact celebratory feeling of dropping tools at the end of the day."
+ },
+ "kudos": {
+  "equivalent": "点赞",
+  "literal": "diǎn zàn (to click 'like' / to give praise)",
+  "synonyms": [
+   "给力",
+   "大拇指",
+   "夸夸",
+   "好样的"
+  ],
+  "note": "Borrowed from social media UI, it is now universally used offline to award verbal praise and acknowledgment."
+ },
+ "lame": {
+  "equivalent": "拉胯",
+  "literal": "lā kuà; dropped crotch / falling apart",
+  "synonyms": [
+   "太差劲",
+   "逊爆了",
+   "没劲",
+   "拉倒"
+  ],
+  "note": "'拉胯' is ubiquitous contemporary slang for something that utterly underwhelms or fails to meet expectations."
+ },
+ "leg-it": {
+  "equivalent": "撒丫子",
+  "literal": "sāyāzi; let go of one's feet (sprint wildly)",
+  "synonyms": [
+   "脚底抹油",
+   "开溜",
+   "狂奔",
+   "溜了溜了"
+  ],
+  "note": "Vivid northern slang that captures bursting into a sudden, frantic sprint to escape or hurry."
+ },
+ "legit": {
+  "equivalent": "靠谱",
+  "literal": "kào pǔ (fitting the score / reliable and genuine)",
+  "synonyms": [
+   "地道",
+   "正宗",
+   "硬核",
+   "没毛病"
+  ],
+  "note": "A versatile northern-origin term widely used across China for anything authentic, trustworthy, or surprisingly high-quality."
+ },
+ "let-him-cook": {
+  "equivalent": "让他秀",
+  "literal": "ràng tā xiù (let him show off / perform)",
+  "synonyms": [
+   "让他发挥",
+   "看他操作",
+   "别打扰他施法",
+   "给大佬让路"
+  ],
+  "note": "Derived from gaming culture, used to tell spectators to step back and let someone demonstrate their skills."
+ },
+ "lit": {
+  "equivalent": "燃炸了",
+  "literal": "rán zhà le (burned and exploded)",
+  "synonyms": [
+   "嗨翻天",
+   "超嗨",
+   "炸裂",
+   "爆棚"
+  ],
+  "note": "Used primarily to describe concerts, festivals, or high-energy night parties full of excitement."
+ },
+ "loaded": {
+  "equivalent": "土豪",
+  "literal": "tǔ háo; local tyrant/rich person",
+  "synonyms": [
+   "大款",
+   "富得流油",
+   "不差钱",
+   "家底厚"
+  ],
+  "note": "'土豪' has become a standard, playful descriptor for someone with serious money to burn."
+ },
+ "loo": {
+  "equivalent": "茅房",
+  "literal": "máo fáng (thatched room/outhouse)",
+  "synonyms": [
+   "洗手间",
+   "厕所",
+   "一号",
+   "蹲坑"
+  ],
+  "note": "While '洗手间' is standard and polite, '茅房' serves as a homespun, colloquial equivalent to informal terms like loo."
+ },
+ "lost-the-plot": {
+  "equivalent": "发疯",
+  "literal": "fāfēng (going mad)",
+  "synonyms": [
+   "失去理智",
+   "脑子坏掉了",
+   "疯魔了"
+  ],
+  "note": "Said when someone starts acting completely irrationally."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "软柿子",
+  "literal": "ruǎn shìzi (soft persimmon)",
+  "synonyms": [
+   "好啃的骨头",
+   "顺手牵羊的事",
+   "好捡的便宜"
+  ],
+  "note": "While '软柿子' can refer to easy people to bully, it colloquializes the easiest pickings or least resistant tasks."
+ },
+ "low-key": {
+  "equivalent": "暗戳戳",
+  "literal": "àn chuōchuō (secretly / stealthily poking around)",
+  "synonyms": [
+   "偷偷地",
+   "悄咪咪",
+   "偷摸摸",
+   "暗地里"
+  ],
+  "note": "Captures the modern sense of subtly harboring a feeling, desire, or action without making a fuss."
+ },
+ "lush": {
+  "equivalent": "绝绝子",
+  "literal": "juéjuézi (absolutely superb / absolute perfection)",
+  "synonyms": [
+   "绝了",
+   "巴适",
+   "赞爆了",
+   "美滋滋"
+  ],
+  "note": "A highly trendy buzzword used widely across social media to describe anything remarkably pleasant, from food to looks."
+ },
+ "maccas": {
+  "equivalent": "金拱门",
+  "literal": "Jīngǒngmén (lit. Golden Arches)",
+  "synonyms": [
+   "麦记",
+   "麦当当",
+   "开封菜"
+  ],
+  "note": "Originally McDonald's registered business name in China, it immediately became a widely beloved ironic nickname among youth."
+ },
+ "main-character": {
+  "equivalent": "主角光环",
+  "literal": "zhǔjué guānghuán (protagonist halo / aura)",
+  "synonyms": [
+   "大女主",
+   "戏精",
+   "焦点"
+  ],
+  "note": "Refers to the feeling or playful self-indulgence of having plot armor and being the center of the universe."
+ },
+ "mardy": {
+  "equivalent": "闹别扭",
+  "literal": "nào bièniu; making awkwardness / throwing a fit",
+  "synonyms": [
+   "耍小脾气",
+   "使小性子",
+   "臭脸",
+   "作"
+  ],
+  "note": "Perfect for sullen, childish sulkiness or petulant grumpiness over minor grievances."
+ },
+ "mate": {
+  "equivalent": "哥们儿",
+  "literal": "gēmenr (brothers / bros)",
+  "synonyms": [
+   "兄弟",
+   "老铁",
+   "朋友",
+   "集美"
+  ],
+  "note": "Extremely common in northern China for close male pals or as a casual, friendly address to male strangers."
+ },
+ "mates-rates": {
+  "equivalent": "友情价",
+  "literal": "yǒuqíng jià ('friendship price')",
+  "synonyms": [
+   "熟人价",
+   "内部价",
+   "人情价"
+  ],
+  "note": "The standard informal term for offering or requesting a steep discount based on personal connection."
+ },
+ "mid": {
+  "equivalent": "就那样吧",
+  "literal": "jiù nàyàng ba (just so-so / underwhelming)",
+  "synonyms": [
+   "一般般",
+   "平平无奇",
+   "鸡肋",
+   "凑合"
+  ],
+  "note": "Conveys a lukewarm, slightly disappointed reaction to something that failed to live up to the hype."
+ },
+ "miffed": {
+  "equivalent": "犯膈应",
+  "literal": "fàn gèying (to feel mildly disgusted or uncomfortable)",
+  "synonyms": [
+   "心里堵",
+   "别扭",
+   "搓火",
+   "不大痛快"
+  ],
+  "note": "Captures that low-level, petulant irritation or slight offence caused by trivial annoyances."
+ },
+ "mint": {
+  "equivalent": "顶",
+  "literal": "dǐng (top / peak)",
+  "synonyms": [
+   "牛掰",
+   "给力",
+   "带劲",
+   "炸裂"
+  ],
+  "note": "Widely used by younger speakers to praise experiences, food, beats, or gear as top-tier."
+ },
+ "minted": {
+  "equivalent": "不差钱",
+  "literal": "bù chà qián; not lacking money",
+  "synonyms": [
+   "大款",
+   "家里有矿",
+   "土豪",
+   "肥得流油"
+  ],
+  "note": "'家里有矿' (having a mine at home) is the cheeky modern phrase for someone who seems obscenely wealthy."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "事后诸葛亮",
+  "literal": "shì hòu zhū gě liàng (a Zhuge Liang after the event)",
+  "synonyms": [
+   "放马后炮",
+   "事后聪明",
+   "马后炮",
+   "事后诸葛"
+  ],
+  "note": "Refers to legendary strategist Zhuge Liang to mock someone who suddenly knows all the answers only after the fact."
+ },
+ "mooch": {
+  "equivalent": "蹭饭",
+  "literal": "cèng fàn (to rub a meal / freeload food)",
+  "synonyms": [
+   "薅羊毛",
+   "占便宜",
+   "白嫖",
+   "蹭吃蹭喝"
+  ],
+  "note": "The verb '蹭' (cèng) is the quintessential colloquial root for getting free rides, meals, or Wi-Fi off others."
+ },
+ "moreish": {
+  "equivalent": "越吃越上头",
+  "literal": "yuè chī yuè shàngtóu (the more you eat, the more it goes to your head / gets addictive)",
+  "synonyms": [
+   "停不下来",
+   "贼上瘾",
+   "很下饭"
+  ],
+  "note": "The slang term '上头' (addictive/intoxicating) perfectly mirrors the compulsive urge to keep snacking."
+ },
+ "mozzie": {
+  "equivalent": "花蚊子",
+  "literal": "huāwénzi (lit. patterned mosquito / tiger mosquito)",
+  "synonyms": [
+   "吸血鬼",
+   "大蚊子",
+   "蚊蚋",
+   "小咬"
+  ],
+  "note": "Chinese speakers often refer to annoying, aggressive biting mosquitoes informally as 'patterned mosquitoes' or simply tease them as bloodsuckers."
+ },
+ "mug": {
+  "equivalent": "冤大头",
+  "literal": "yuāndàtóu (big unjust head / someone who spends money foolishly)",
+  "synonyms": [
+   "大冤种",
+   "韭菜",
+   "憨憨"
+  ],
+  "note": "'大冤种' is a massive internet buzzword for someone who repeatedly gets exploited or played for a fool."
+ },
+ "my-bad": {
+  "equivalent": "怪我",
+  "literal": "guài wǒ (blame me)",
+  "synonyms": [
+   "赖我",
+   "我的错",
+   "不好意思",
+   "抱歉抱歉"
+  ],
+  "note": "A very succinct, informal acknowledgment of a minor blunder between friends or colleagues."
+ },
+ "my-two-cents": {
+  "equivalent": "拙见",
+  "literal": "zhuōjiàn (my humble view)",
+  "synonyms": [
+   "个人浅见",
+   "一家之言",
+   "随口一说"
+  ],
+  "note": "Commonly used in online discussions and professional chat as a polite, self-effacing disclaimer before offering advice."
+ },
+ "naff": {
+  "equivalent": "土味",
+  "literal": "tǔwèi; earthy flavor / rustic and unstylish",
+  "synonyms": [
+   "土掉渣",
+   "俗气",
+   "掉价",
+   "拿不出手"
+  ],
+  "note": "'土味' has exploded into an entire internet aesthetic describing delightfully tacky, outdated, or embarrassingly uncool things."
+ },
+ "nerd-out": {
+  "equivalent": "狂热上头",
+  "literal": "kuáng rè shàng tóu; crazily passionate to the head",
+  "synonyms": [
+   "痴迷",
+   "钻牛角尖",
+   "死磕",
+   "狂挖细节"
+  ],
+  "note": "Conveys the intense, obsessive focus of diving deep into specialized lore or technical hobbies."
+ },
+ "nick": {
+  "equivalent": "顺",
+  "literal": "shùn (to take along smoothly / to swipe)",
+  "synonyms": [
+   "顺走",
+   "摸走",
+   "扒",
+   "捞走"
+  ],
+  "note": "Refers to surreptitiously pocketing or swiping small items when nobody is looking."
+ },
+ "nitty-gritty": {
+  "equivalent": "干货",
+  "literal": "gān huò (dry goods / practical substantive details)",
+  "synonyms": [
+   "要害",
+   "精髓",
+   "细枝末节",
+   "实质内容"
+  ],
+  "note": "Frequently used in business and internet slang to refer to actionable, fluff-free core information."
+ },
+ "no-biggie": {
+  "equivalent": "没事儿",
+  "literal": "méi shìr; no matter",
+  "synonyms": [
+   "小事一桩",
+   "算不得什么",
+   "不足挂齿",
+   "无所谓"
+  ],
+  "note": "The ultimate everyday reassurance across northern and central China, minimizing any trouble or favor."
+ },
+ "no-cap": {
+  "equivalent": "保真",
+  "literal": "bǎozhēn (guaranteed authentic / genuine)",
+  "synonyms": [
+   "没骗你",
+   "真不吹",
+   "不夸张",
+   "铁打的事实"
+  ],
+  "note": "Emphatically assures the listener that an unbelievable claim is one hundred percent true and unexaggerated."
+ },
+ "no-dramas": {
+  "equivalent": "没毛病",
+  "literal": "méi máobìng ('no flaws/issues')",
+  "synonyms": [
+   "没事儿",
+   "没问题",
+   "不叫事儿",
+   "小意思"
+  ],
+  "note": "A popular Northern-accented phrase expressing that everything is completely fine or effortless."
+ },
+ "no-worries": {
+  "equivalent": "小事儿",
+  "literal": "xiǎo shìr (a tiny matter)",
+  "synonyms": [
+   "没事儿",
+   "别客气",
+   "不算啥",
+   "多大点事"
+  ],
+  "note": "A warm, breezy casual dismissal of both apologies and expressions of gratitude."
+ },
+ "nosh": {
+  "equivalent": "整点吃的",
+  "literal": "zhěng diǎn chī de (fix/get some eats)",
+  "synonyms": [
+   "干饭",
+   "炫饭",
+   "整一顿",
+   "打牙祭"
+  ],
+  "note": "'干饭' (gānfàn) is widely popular among youth to playfully describe digging enthusiastically into a solid meal."
+ },
+ "npc": {
+  "equivalent": "路人甲",
+  "literal": "lùrén jiǎ (passer-by A)",
+  "synonyms": [
+   "人机",
+   "背景板",
+   "群演"
+  ],
+  "note": "Used for someone who seems to have no personality of their own; '人机' (bot) is current youth slang."
+ },
+ "on-the-fence": {
+  "equivalent": "纠结",
+  "literal": "jiūjié (entangled / conflicted)",
+  "synonyms": [
+   "拿不定主意",
+   "观望",
+   "摇摆不定"
+  ],
+  "note": "The quintessential modern Chinese term for being stuck in decision paralysis between two viable options."
+ },
+ "out-of-left-field": {
+  "equivalent": "冷不丁",
+  "literal": "lěng bu dīng (suddenly / when cold and unprepared)",
+  "synonyms": [
+   "冷不防",
+   "半路杀出个程咬金",
+   "冷门",
+   "没头没脑"
+  ],
+  "note": "A vivid northern colloquialism meaning something happened utterly without warning or context."
+ },
+ "out-of-whack": {
+  "equivalent": "出岔子",
+  "literal": "chū chà zi (to develop a side branch / to go wrong)",
+  "synonyms": [
+   "乱套了",
+   "不对劲",
+   "脱节",
+   "掉链子"
+  ],
+  "note": "A very common informal idiom to describe machines malfunctioning or plans slipping out of control."
+ },
+ "over-the-moon": {
+  "equivalent": "乐开花",
+  "literal": "lè kāi huā (joy blossoming like a flower)",
+  "synonyms": [
+   "乐坏了",
+   "喜上眉梢",
+   "美滋滋",
+   "爽翻天"
+  ],
+  "note": "Vividly paints an image of sudden, visible joy spreading across someone's face."
+ },
+ "pants": {
+  "equivalent": "拉胯",
+  "literal": "lākuà (pants slipping down / falling apart)",
+  "synonyms": [
+   "翻车",
+   "太拉了",
+   "稀烂",
+   "菜得抠脚"
+  ],
+  "note": "Originally dialectal, this term became huge online to describe anything that performs terribly or disappoints."
+ },
+ "parky": {
+  "equivalent": "贼冷",
+  "literal": "zéi lěng (thief-cold / intensely cold)",
+  "synonyms": [
+   "冻手冻脚",
+   "透心凉",
+   "冷飕飕",
+   "冻得慌"
+  ],
+  "note": "In Northern Mandarin, prefixing an adjective with '贼' (thief) is standard everyday slang for 'very'."
+ },
+ "peak": {
+  "equivalent": "点背",
+  "literal": "diǎn bèi (unlucky fortune / bad luck)",
+  "synonyms": [
+   "悲催",
+   "倒霉透顶",
+   "抓瞎",
+   "衰"
+  ],
+  "note": "Reflects the misfortune of experiencing awful luck or an unfortunate, awkward predicament."
+ },
+ "peckish": {
+  "equivalent": "嘴馋",
+  "literal": "zuǐchán; mouth is greedy/gluttonous",
+  "synonyms": [
+   "有点饿",
+   "想垫垫肚子",
+   "肚子有点空",
+   "想磨牙"
+  ],
+  "note": "Often phrased as having a '馋' (craving) rather than genuine starvation, meaning you just want a bite or snack."
+ },
+ "peeps": {
+  "equivalent": "小伙伴们",
+  "literal": "xiǎo huǒ bàn men (little partners)",
+  "synonyms": [
+   "老铁们",
+   "集美们",
+   "兄弟们",
+   "铁子"
+  ],
+  "note": "A widely adopted, affectionate modern colloquial term for one's peers, gang, or followers."
+ },
+ "peng": {
+  "equivalent": "绝美",
+  "literal": "jué měi (uniquely gorgeous)",
+  "synonyms": [
+   "顶",
+   "靓",
+   "正点",
+   "盘靓条顺"
+  ],
+  "note": "Youth slang frequently uses '顶' or '绝美' to praise an outstandingly attractive person or mouth-watering delicacy."
+ },
+ "periodt": {
+  "equivalent": "不接受反驳",
+  "literal": "bù jiē shòu fǎn bó (accepting no rebuttals)",
+  "synonyms": [
+   "绝无二话",
+   "毫无争议",
+   "锁死",
+   "没得跑"
+  ],
+  "note": "Placed at the end of hot takes, shipping opinions, or definitive statements to emphasize that the case is closed."
+ },
+ "pig-out": {
+  "equivalent": "暴饮暴食",
+  "literal": "bào yǐn bào shí; violent drinking and violent eating",
+  "synonyms": [
+   "大吃大喝",
+   "狂炫",
+   "开荤",
+   "猛造"
+  ],
+  "note": "Younger speakers often use '狂炫' or '猛造' as vivid slang for devouring enormous amounts of food."
+ },
+ "play-hooky": {
+  "equivalent": "翘课",
+  "literal": "qiào kè; lift class / skip class",
+  "synonyms": [
+   "逃学",
+   "旷课",
+   "溜号",
+   "摸鱼"
+  ],
+  "note": "'翘课' specifically targets skipping school, while '溜号' or '摸鱼' can extend to slacking off work."
+ },
+ "plonker": {
+  "equivalent": "二愣子",
+  "literal": "èrlèngzi (rash/clueless fool)",
+  "synonyms": [
+   "二百五",
+   "傻狍子",
+   "铁憨憨",
+   "活宝"
+  ],
+  "note": "An affectionate or mildly exasperated term for an unthinking, clumsy, or comical buffoon."
+ },
+ "proper": {
+  "equivalent": "地道",
+  "literal": "dìdao (authentic / genuine / pure)",
+  "synonyms": [
+   "正宗",
+   "杠杠的",
+   "倍儿",
+   "纯正"
+  ],
+  "note": "Used to denote genuine authenticity, while '倍儿' (bèir) captures the intensive 'properly/really' adverbial sense."
+ },
+ "pukka": {
+  "equivalent": "硬核",
+  "literal": "yìnghé (hardcore / rock-solid)",
+  "synonyms": [
+   "杠杠的",
+   "靠谱",
+   "正宗",
+   "倍儿棒"
+  ],
+  "note": "Implies undeniable reliability, premier quality, or authentic, no-nonsense craftsmanship."
+ },
+ "pumped": {
+  "equivalent": "打了鸡血",
+  "literal": "dǎ le jī xiě; injected with chicken blood",
+  "synonyms": [
+   "热血沸腾",
+   "嗨翻了",
+   "亢奋",
+   "劲头十足"
+  ],
+  "note": "A colorful cultural idiom describing someone intensely hyperactive, motivated, and full of raw energy."
+ },
+ "quid": {
+  "equivalent": "块",
+  "literal": "kuài (piece / lump, colloquial unit of currency)",
+  "synonyms": [
+   "大洋",
+   "子儿",
+   "个钱"
+  ],
+  "note": "The universal Chinese slang equivalent for a single basic unit of currency (RMB), exactly like 'buck' or 'quid'."
+ },
+ "quids-in": {
+  "equivalent": "赚大发了",
+  "literal": "zhuàn dà fā le (made a massive fortune / struck it big)",
+  "synonyms": [
+   "大赚一笔",
+   "血赚",
+   "稳赚",
+   "捞到了"
+  ],
+  "note": "'血赚' (bloody profit) is lively gamer and online slang for securing a clear, disproportionate gain."
+ },
+ "rack-off": {
+  "equivalent": "边儿呆着去",
+  "literal": "biānr dāizhe qù (go stay at the edge/side)",
+  "synonyms": [
+   "去你的",
+   "一边去",
+   "少烦我"
+  ],
+  "note": "A colloquial northern brush-off equivalent to telling someone to get lost without being excessively profane."
+ },
+ "rain-check": {
+  "equivalent": "改天约",
+  "literal": "gǎitiān yuē (reschedule for another day)",
+  "synonyms": [
+   "下次一定",
+   "改日再聚",
+   "回头再约",
+   "下回见"
+  ],
+  "note": "A ubiquitous, polite way to decline an immediate invite while showing goodwill to hang out later, though context dictates whether it is a sincere promise or just social courtesy."
+ },
+ "rank": {
+  "equivalent": "恶心",
+  "literal": "ěxin (disgusting)",
+  "synonyms": [
+   "臭死了",
+   "恶心巴拉",
+   "想吐"
+  ],
+  "note": "Casual Chinese for something gross or foul; online people also type a retching sound."
+ },
+ "rapt": {
+  "equivalent": "乐开花",
+  "literal": "lè kāi huā (lit. to blossom with joy)",
+  "synonyms": [
+   "美滋滋",
+   "乐坏了",
+   "嗨翻了",
+   "爽翻天"
+  ],
+  "note": "Evokes someone grinning uncontrollably and completely thrilled with good fortune."
+ },
+ "ratio": {
+  "equivalent": "热评翻车",
+  "literal": "rè píng fān chē (top comments overturned/crashed)",
+  "synonyms": [
+   "评论区教做人",
+   "被狂喷",
+   "翻车现场",
+   "逆风输出"
+  ],
+  "note": "Describes when the comment section completely repudiates the original post or when a critical reply vastly outperforms it."
+ },
+ "receipts": {
+  "equivalent": "实锤",
+  "literal": "shí chuí (solid hammer)",
+  "synonyms": [
+   "上截图",
+   "放锤",
+   "铁证",
+   "证据链"
+  ],
+  "note": "Originating in entertainment gossip culture, this term denotes definitive proof or screenshots that crush any denial."
+ },
+ "reckon": {
+  "equivalent": "估摸",
+  "literal": "gūmo (estimate / surmise)",
+  "synonyms": [
+   "寻思",
+   "琢磨",
+   "依我看",
+   "打量"
+  ],
+  "note": "A distinctly colloquial, folksy verb used to offer a gut feeling, guess, or casual personal assessment."
+ },
+ "red-flag": {
+  "equivalent": "踩雷",
+  "literal": "cǎi léi (stepping on a landmine)",
+  "synonyms": [
+   "雷点",
+   "避雷",
+   "下头点",
+   "危险信号"
+  ],
+  "note": "Chinese netizens heavily use '雷' (mine) and '下头' (turn-off) to describe warning signs, toxic traits, or dealbreakers in dating."
+ },
+ "rellie": {
+  "equivalent": "亲戚",
+  "literal": "qīnqi (lit. relatives)",
+  "synonyms": [
+   "七大姑八大姨",
+   "自家人",
+   "老家亲戚",
+   "家里人"
+  ],
+  "note": "The idiom 'seven big aunts and eight grand aunts' is the classic humorous catch-all for the extended family network."
+ },
+ "rent-free": {
+  "equivalent": "被洗脑了",
+  "literal": "bèi xǐnǎo le (brainwashed / taken over mentally)",
+  "synonyms": [
+   "魔音灌耳",
+   "挥之不去",
+   "单曲循环"
+  ],
+  "note": "Used playfully when a catchy tune, viral quote, or embarrassing memory cannot be evicted from one's mind."
+ },
+ "ride-or-die": {
+  "equivalent": "过命之交",
+  "literal": "guò mìng zhī jiāo (a friendship tested by death)",
+  "synonyms": [
+   "铁哥们",
+   "死党",
+   "老铁",
+   "生死之交"
+  ],
+  "note": "Carries deep emotional weight for someone who would stick by you through life and death."
+ },
+ "rip-off": {
+  "equivalent": "坑人",
+  "literal": "kēng rén; pit someone",
+  "synonyms": [
+   "宰客",
+   "智商税",
+   "冤大头",
+   "山寨货"
+  ],
+  "note": "'宰客' is used specifically for overcharging tourists or customers, while '坑人' covers both scams and overpriced goods."
+ },
+ "ripper": {
+  "equivalent": "牛掰",
+  "literal": "niúbāi (lit. awesome / badass)",
+  "synonyms": [
+   "绝了",
+   "给力",
+   "顶呱呱",
+   "神了"
+  ],
+  "note": "A ubiquitous colloquial exclamation expressing hearty admiration for something top-notch or impressive."
+ },
+ "rizz": {
+  "equivalent": "孔雀开屏",
+  "literal": "kǒngquè kāipíng (peacock spreading its feathers / flaunting charisma)",
+  "synonyms": [
+   "撩人技巧",
+   "很有苏感",
+   "魅力拉满"
+  ],
+  "note": "Refers playfully to laying on magnetic charisma or actively exhibiting romantic charm to allure someone."
+ },
+ "rug-rat": {
+  "equivalent": "小崽子",
+  "literal": "xiǎo zǎi zi (little whelp/cub)",
+  "synonyms": [
+   "小皮猴",
+   "小神兽",
+   "小不点",
+   "熊孩子"
+  ],
+  "note": "An informal and slightly cheeky pet name for little children, ranging from endearing to mildly exasperated."
+ },
+ "salty": {
+  "equivalent": "破防",
+  "literal": "pòfáng; broken defense (emotional breakdown/tilt)",
+  "synonyms": [
+   "酸了",
+   "吃柠檬",
+   "气急败坏",
+   "炸毛"
+  ],
+  "note": "If bitter with jealousy use '酸了' (sour), but if visibly tilted, upset, or irritated after losing, '破防' is the ultimate gaming/internet equivalent."
+ },
+ "sanger": {
+  "equivalent": "三明治",
+  "literal": "sān míng zhì (phonetic transliteration of sandwich)",
+  "synonyms": [
+   "肉夹馍",
+   "夹馍",
+   "潜艇堡",
+   "大饼夹一切"
+  ],
+  "note": "While Western-style sandwiches are universally called '三明治', locals often humorously or affectionately equate quick grab-and-go wrapped carb meals to traditional street staples like '肉夹馍' or '大饼夹一切'."
+ },
+ "scran": {
+  "equivalent": "硬菜",
+  "literal": "yìng cài (stiff/solid dish)",
+  "synonyms": [
+   "好吃的",
+   "干饭",
+   "伙食",
+   "大餐"
+  ],
+  "note": "Refers to satisfying, substantial food or hearty main courses that form a proper filling meal."
+ },
+ "screw-up": {
+  "equivalent": "搞砸",
+  "literal": "gǎo zá (to make smashed / to botch)",
+  "synonyms": [
+   "弄砸了",
+   "翻车",
+   "玩脱了",
+   "办砸"
+  ],
+  "note": "The standard everyday colloquial verb for ruining an opportunity or making a huge blunder."
+ },
+ "sending-me": {
+  "equivalent": "笑发财了",
+  "literal": "xiào fā cái le (laughing so hard I got rich)",
+  "synonyms": [
+   "笑裂了",
+   "笑吐了",
+   "笑到头掉",
+   "乐死我了"
+  ],
+  "note": "A hugely popular hyperbolic expression among Gen Z on Weibo and Xiaohongshu when something is overwhelmingly hilarious."
+ },
+ "servo": {
+  "equivalent": "加油站便利店",
+  "literal": "jiāyóuzhàn biànlìdiàn (gas station convenience store)",
+  "synonyms": [
+   "易捷",
+   "昆仑好客",
+   "油站小卖部"
+  ],
+  "note": "While Mandarin speakers typically refer directly to the petrol station (加油站) or specific nationwide chain brands inside them, these colloquial terms capture both refueling and buying quick snacks on the go."
+ },
+ "shady": {
+  "equivalent": "有猫腻",
+  "literal": "yǒu māo nì (to have cat trickery / fishy)",
+  "synonyms": [
+   "见不得人",
+   "有鬼",
+   "阴阳怪气",
+   "不地道"
+  ],
+  "note": "Describes situations, deals, or people that look fishy, underhanded, or deceptively indirect."
+ },
+ "shambles": {
+  "equivalent": "烂摊子",
+  "literal": "làn tān zi (messy stall / rotten vendor stand)",
+  "synonyms": [
+   "一团糟",
+   "翻车",
+   "稀巴烂",
+   "乱成一锅粥"
+  ],
+  "note": "Widely used to describe a completely disorganized, chaotic situation or botched event."
+ },
+ "shattered": {
+  "equivalent": "累瘫了",
+  "literal": "lèi tān le (tired to the point of being paralyzed)",
+  "synonyms": [
+   "累成狗",
+   "虚脱",
+   "精疲力尽",
+   "掏空了"
+  ],
+  "note": "Common everyday hyperbole to express being utterly drained physically or mentally."
+ },
+ "shell-be-right": {
+  "equivalent": "没事儿",
+  "literal": "méi shìr; lit. 'it's nothing' / 'no problem'",
+  "synonyms": [
+   "稳了",
+   "大差不差",
+   "妥了",
+   "小问题"
+  ],
+  "note": "Commonly tossed out with an airy hand-wave to dismiss minor hiccups and signal that everything will naturally pan out fine without overthinking it."
+ },
+ "shook": {
+  "equivalent": "整个人裂开",
+  "literal": "zhěng gè rén liè kāi (entire person split open)",
+  "synonyms": [
+   "惊掉下巴",
+   "麻了",
+   "破防了",
+   "瞳孔地震"
+  ],
+  "note": "Expresses immense psychological shock, astonishment, or disbelief at sudden news or crazy events."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "唠嗑",
+  "literal": "lào kē; chat casually",
+  "synonyms": [
+   "侃大山",
+   "扯淡",
+   "吹牛",
+   "闲聊"
+  ],
+  "note": "Regional staples like '唠嗑' (Northeast) and '侃大山' (Beijing) perfectly mirror shooting the breeze without an agenda."
+ },
+ "shout": {
+  "equivalent": "请客",
+  "literal": "qǐngkè (invite guest)",
+  "synonyms": [
+   "买单",
+   "做东",
+   "包圆儿"
+  ],
+  "note": "Saying '今天我请' (Today it's my treat) is the standard and widely embraced way to announce you're paying the bill."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "透心凉",
+  "literal": "tòu xīn liáng (chilled to the very heart)",
+  "synonyms": [
+   "蔫了",
+   "大失所望",
+   "心凉了半截",
+   "破防了"
+  ],
+  "note": "Captures the freezing sensation of utter defeat or deflation, commonly used after sports upsets or dashed hopes."
+ },
+ "side-quest": {
+  "equivalent": "触发支线任务",
+  "literal": "chùfā zhīxiàn rènwù (triggered a side quest)",
+  "synonyms": [
+   "支线剧情",
+   "插曲",
+   "跑偏了",
+   "意外插曲"
+  ],
+  "note": "Borrowed straight from gaming culture, young people use this to describe funny, surreal, or unplanned real-life detours."
+ },
+ "situationship": {
+  "equivalent": "暧昧期",
+  "literal": "àimèi qī (ambiguous period)",
+  "synonyms": [
+   "剧场恋人",
+   "友达以上恋人未满",
+   "非典型恋爱"
+  ],
+  "note": "While '暧昧期' usually denotes the early pre-dating stage, it is routinely used today to describe uncommitted, undefined romantic bonds."
+ },
+ "sketchy": {
+  "equivalent": "不靠谱",
+  "literal": "bù kào pǔ (off the sheet music / unreliable)",
+  "synonyms": [
+   "邪乎",
+   "看着悬",
+   "猫腻多",
+   "贼眉鼠眼"
+  ],
+  "note": "A versatile everyday phrase for anything that feels untrustworthy, dubious, or unsafe."
+ },
+ "skint": {
+  "equivalent": "兜比脸干净",
+  "literal": "dōu bǐ liǎn gān jìng (pockets cleaner than one's face)",
+  "synonyms": [
+   "吃土",
+   "囊中羞涩",
+   "手头紧",
+   "光蛋"
+  ],
+  "note": "A humorous visual phrase often invoked when jokingly lamenting being completely broke right before payday."
+ },
+ "skive": {
+  "equivalent": "翘班",
+  "literal": "qiào bān (to lift/skip work)",
+  "synonyms": [
+   "旷工",
+   "摸鱼",
+   "溜号",
+   "翘课"
+  ],
+  "note": "Commonly used by office workers for ditching duty, while '翘课' specifically targets skipping school."
+ },
+ "slam-dunk": {
+  "equivalent": "稳赢",
+  "literal": "wěn yíng (steady win)",
+  "synonyms": [
+   "十拿九稳",
+   "板上钉钉",
+   "稳了",
+   "妥妥的"
+  ],
+  "note": "Used as shorthand when a positive outcome or easy victory is practically guaranteed."
+ },
+ "slay": {
+  "equivalent": "杀疯了",
+  "literal": "shā fēng le (gone on a killing frenzy)",
+  "synonyms": [
+   "全场通杀",
+   "绝了",
+   "炸场",
+   "太飒了"
+  ],
+  "note": "Borrowing from multiplayer gaming, this celebrates someone totally dominating an aesthetic, stage, or outfit."
+ },
+ "smoko": {
+  "equivalent": "摸鱼时间",
+  "literal": "mōyú shíjiān (lit. catching fish time / slacking off time)",
+  "synonyms": [
+   "抽根烟",
+   "歇口气的功夫",
+   "放风",
+   "茶歇"
+  ],
+  "note": "While '摸鱼' implies sneaking in slacking, modern office and manual workers alike use it to fondly describe regular quick breathers."
+ },
+ "snag": {
+  "equivalent": "烤肠",
+  "literal": "kǎocháng (lit. grilled/roasted sausage)",
+  "synonyms": [
+   "香肠",
+   "热狗肠",
+   "红肠",
+   "腊肠"
+  ],
+  "note": "Street-side or convenience-store grilled sausages on sticks are a nostalgic staple across urban China, much like sausage sizzles."
+ },
+ "snail-mail": {
+  "equivalent": "慢递",
+  "literal": "màn dì (slow delivery)",
+  "synonyms": [
+   "平邮",
+   "传统信件",
+   "纸质信件"
+  ],
+  "note": "Coined in contrast to fast digital communication like email and instant messaging."
+ },
+ "sods-law": {
+  "equivalent": "墨菲定律",
+  "literal": "mò fēi dìng lǜ (Murphy's Law)",
+  "synonyms": [
+   "怕什么来什么",
+   "倒霉透顶",
+   "冤家路窄",
+   "邪门"
+  ],
+  "note": "While 'Murphy's Law' is the standard concept, everyday speech often expresses this with '怕什么来什么'."
+ },
+ "sorted": {
+  "equivalent": "搞定",
+  "literal": "gǎodìng (done and settled)",
+  "synonyms": [
+   "妥了",
+   "摆平",
+   "齐活",
+   "整明白了"
+  ],
+  "note": "A crisp, satisfying declaration that a problem or arrangement has been completely wrapped up."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "搅屎棍",
+  "literal": "jiǎo shǐ gùn (dung-stirring stick / troublemaker)",
+  "synonyms": [
+   "绊脚石",
+   "半路杀出个程咬金",
+   "绊子",
+   "搅局者"
+  ],
+  "note": "Refers colloquially and somewhat crudely to a meddlesome person who ruins an otherwise smooth situation."
+ },
+ "spill-the-tea": {
+  "equivalent": "爆料",
+  "literal": "bào liào (to explode material / reveal inside news)",
+  "synonyms": [
+   "吃瓜",
+   "扒皮",
+   "揭老底",
+   "吐黑料"
+  ],
+  "note": "Extremely prevalent across Chinese social media and everyday chatter when revealing spicy gossip or hidden facts."
+ },
+ "spit-the-dummy": {
+  "equivalent": "撂挑子",
+  "literal": "liào tiāozi (lit. drop the carrying pole)",
+  "synonyms": [
+   "耍小孩子脾气",
+   "炸毛",
+   "翻脸",
+   "发飙"
+  ],
+  "note": "Expresses abruptly throwing a tantrum or abandoning duty in petty anger."
+ },
+ "spitballing": {
+  "equivalent": "头脑风暴",
+  "literal": "tóu nǎo fēng bào (brainstorming)",
+  "synonyms": [
+   "瞎琢磨",
+   "随便扯扯",
+   "开脑洞",
+   "胡思乱想"
+  ],
+  "note": "While '头脑风暴' covers formal creative sessions, colloquial speech often favors '随便扯扯' or '开脑洞'."
+ },
+ "splash-out": {
+  "equivalent": "大出血",
+  "literal": "dà chū xiě (massive bleeding / hemorrhage)",
+  "synonyms": [
+   "破费",
+   "挥霍",
+   "下血本",
+   "剁手"
+  ],
+  "note": "Used playfully when spending a significant amount of money to treat oneself or others."
+ },
+ "stan": {
+  "equivalent": "粉",
+  "literal": "fěn; powder/noodle (phonetic for fan)",
+  "synonyms": [
+   "死忠粉",
+   "狂热粉",
+   "粉上",
+   "入坑"
+  ],
+  "note": "Used as a verb, '粉' or '粉上' captures the enthusiastic dedication of adopting a favorite idol or creator."
+ },
+ "stoked": {
+  "equivalent": "嗨翻了",
+  "literal": "hāi fān le (high flipped over / extremely thrilled)",
+  "synonyms": [
+   "爽翻了",
+   "爽上天",
+   "乐开花",
+   "激动到飞起"
+  ],
+  "note": "Used informally among young people to capture peak excitement or euphoria after a victory or fun event."
+ },
+ "strewth": {
+  "equivalent": "我的天呐",
+  "literal": "wǒ de tiān na ('my heavens')",
+  "synonyms": [
+   "哎呀妈呀",
+   "天哪",
+   "我靠",
+   "神了"
+  ],
+  "note": "A universally recognized, dramatic exclamation expressing genuine shock, surprise, or exasperation."
+ },
+ "strop": {
+  "equivalent": "闹别扭",
+  "literal": "nào biè niu (making an awkward/awkward tantrum)",
+  "synonyms": [
+   "耍小脾气",
+   "赌气",
+   "摆臭脸",
+   "甩脸子"
+  ],
+  "note": "Captures the petty sulking, irritation, and giving of the cold shoulder characteristic of being in a strop."
+ },
+ "stubby": {
+  "equivalent": "小矮炮",
+  "literal": "xiǎo'ǎipào ('little short cannon')",
+  "synonyms": [
+   "小瓶啤酒",
+   "矮胖瓶",
+   "小支啤酒"
+  ],
+  "note": "Humorous colloquial name for squat, short-necked beer bottles commonly served in street eateries and bars."
+ },
+ "sunnies": {
+  "equivalent": "墨镜",
+  "literal": "mòjìng (lit. ink glasses)",
+  "synonyms": [
+   "太阳镜",
+   "蛤蟆镜",
+   "遮阳镜"
+  ],
+  "note": "The standard colloquial word for dark sunglasses across all Mandarin-speaking regions."
+ },
+ "sus": {
+  "equivalent": "有猫腻",
+  "literal": "yǒu māo nì (there are cat tricks / something fishy going on)",
+  "synonyms": [
+   "不对劲",
+   "有鬼",
+   "可疑",
+   "有蹊跷"
+  ],
+  "note": "A very common colloquial expression indicating that someone's behavior or a situation smells fishy."
+ },
+ "swamped": {
+  "equivalent": "忙成狗",
+  "literal": "máng chéng gǒu (busy like a dog)",
+  "synonyms": [
+   "忙到飞起",
+   "焦头烂额",
+   "抽不开身",
+   "忙得不可开交"
+  ],
+  "note": "A popular self-deprecating hyperbolic expression used by young urban professionals to describe being drowning in work."
+ },
+ "sweet": {
+  "equivalent": "赞",
+  "literal": "zàn (to praise/great)",
+  "synonyms": [
+   "棒",
+   "绝了",
+   "太好了",
+   "给力"
+  ],
+  "note": "Used as an enthusiastic exclamation to react to great news or good fortune."
+ },
+ "swot": {
+  "equivalent": "做题家",
+  "literal": "zuò tí jiā (problem-solver / test-taking specialist)",
+  "synonyms": [
+   "学霸",
+   "书呆子",
+   "卷王",
+   "苦读生"
+  ],
+  "note": "Depending on context, it conveys intense studying and test preparation, ranging from admiring to lightly mocking."
+ },
+ "ta": {
+  "equivalent": "谢啦",
+  "literal": "xiè la (thanks [casual particle])",
+  "synonyms": [
+   "多谢",
+   "谢了",
+   "有劳",
+   "谢咯"
+  ],
+  "note": "A very relaxed, breezy expression of gratitude among peers, matching the casual vibe of 'ta'."
+ },
+ "take-a-hike": {
+  "equivalent": "边儿去",
+  "literal": "biān er qù (go to the side / get out of the way)",
+  "synonyms": [
+   "滚蛋",
+   "靠边站",
+   "去你的",
+   "走开"
+  ],
+  "note": "A classic northern dismissal that ranges from playful banter among friends to an aggressive brush-off."
+ },
+ "take-the-biscuit": {
+  "equivalent": "绝了",
+  "literal": "jué le (unmatched / reached the limit)",
+  "synonyms": [
+   "真有你的",
+   "离谱",
+   "叹为观止",
+   "逆天"
+  ],
+  "note": "Frequently uttered with an exasperated sigh or head-shake when an occurrence exceeds ordinary bounds of absurdity."
+ },
+ "take-the-l": {
+  "equivalent": "认栽",
+  "literal": "rèn zāi (to acknowledge a fall/setback)",
+  "synonyms": [
+   "吃瘪",
+   "甘拜下风",
+   "翻车认倒霉",
+   "服输"
+  ],
+  "note": "Expresses begrudging or pragmatic acceptance of an embarrassing failure or defeat without making further excuses."
+ },
+ "taking-the-mick": {
+  "equivalent": "拿人开涮",
+  "literal": "ná rén kāi shuàn (to rinse someone in boiling water / tease someone)",
+  "synonyms": [
+   "寻开心",
+   "逗人玩",
+   "找乐子",
+   "拿人打趣"
+  ],
+  "note": "Often used in northern dialects and mainstream colloquial speech when someone is pulling your leg or making a joke at your expense."
+ },
+ "telly": {
+  "equivalent": "电视机",
+  "literal": "diàn shì jī (television machine)",
+  "synonyms": [
+   "电视",
+   "大屏幕",
+   "小荧幕"
+  ],
+  "note": "In conversational Mandarin, the clipped form '电视' is universally used for both the device and broadcasts."
+ },
+ "tenner": {
+  "equivalent": "十块钱",
+  "literal": "shí kuài qián (ten pieces of money)",
+  "synonyms": [
+   "十块",
+   "一张十块",
+   "大团结"
+  ],
+  "note": "'块' is the standard informal counter for currency units in China, equivalent to saying 'tenner' or 'ten quid'."
+ },
+ "the-bomb": {
+  "equivalent": "绝了",
+  "literal": "jué le (absolutely extraordinary/unsurpassed)",
+  "synonyms": [
+   "牛逼",
+   "神了",
+   "顶呱呱",
+   "顶流"
+  ],
+  "note": "A highly colloquial, versatile exclamation expressing that something is mind-blowingly good."
+ },
+ "the-full-monty": {
+  "equivalent": "全套",
+  "literal": "quán tào (complete set)",
+  "synonyms": [
+   "顶配",
+   "拉满",
+   "大满贯",
+   "全包"
+  ],
+  "note": "Modern youth frequently use '拉满' (pushed to the maximum) to convey pulling out all the stops or getting every possible add-on."
+ },
+ "the-ick": {
+  "equivalent": "下头",
+  "literal": "xiàtóu (cooling of the buzz/excitement)",
+  "synonyms": [
+   "被劝退",
+   "瞬间萎了",
+   "胃口全无"
+  ],
+  "note": "The exact cultural counterpart to 'the ick', describing an instant, sharp loss of romantic interest caused by an awkward quirk."
+ },
+ "the-lurgy": {
+  "equivalent": "小毛病",
+  "literal": "xiǎo máobìng (small problem/illness)",
+  "synonyms": [
+   "闹毛病",
+   "受凉",
+   "抱恙",
+   "不舒服"
+  ],
+  "note": "Used colloquially to refer to vague, non-serious ailments like a cold or bug making the rounds."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "全套",
+  "literal": "quán tào (the entire set)",
+  "synonyms": [
+   "一应俱全",
+   "统统包揽",
+   "彻彻底底",
+   "全活儿"
+  ],
+  "note": "Used colloquially to indicate that not a single piece, service, or detail was left out."
+ },
+ "thongs": {
+  "equivalent": "人字拖",
+  "literal": "rénzìtuō (rén-shaped slippers)",
+  "synonyms": [
+   "夹脚拖",
+   "拖鞋",
+   "沙滩拖"
+  ],
+  "note": "Named after the character for 'person' because the strap mirrors its Y shape."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "耍小脾气",
+  "literal": "shuǎ xiǎopíqì (play out a small temper)",
+  "synonyms": [
+   "闹别扭",
+   "发飙",
+   "炸毛",
+   "撂挑子"
+  ],
+  "note": "Captures the sudden, childish fit of anger or irritation over trivial matters, similar to '炸毛' (bristling up)."
+ },
+ "tickety-boo": {
+  "equivalent": "妥当",
+  "literal": "tuǒ dang (proper / all set)",
+  "synonyms": [
+   "妥妥的",
+   "稳当",
+   "齐活",
+   "没毛病"
+  ],
+  "note": "'妥妥的' is modern internet slang expressing that everything is completely under control and fine."
+ },
+ "tl-dr": {
+  "equivalent": "省流",
+  "literal": "shěng liú (save mobile data)",
+  "synonyms": [
+   "太长不看",
+   "划重点",
+   "一句话总结",
+   "省流助手"
+  ],
+  "note": "Commonly appended before brief bullet-point summaries in social media comments to help users skip long rants or articles."
+ },
+ "touch-grass": {
+  "equivalent": "回现实生活",
+  "literal": "huí xiàn shí shēng huó (return to real life)",
+  "synonyms": [
+   "出门走走",
+   "少冲点浪",
+   "别魔怔了",
+   "接接地气"
+  ],
+  "note": "Online commentators use expressions like '别魔怔了' or '少冲点浪' to tell netizens they are way too obsessed with web arguments."
+ },
+ "trackies": {
+  "equivalent": "卫裤",
+  "literal": "wèikù ('fleece/sweat pants')",
+  "synonyms": [
+   "运动裤",
+   "慢跑裤",
+   "棉毛裤"
+  ],
+  "note": "Refers generically to casual jogger-style sweatpants popular for lounging and streetwear."
+ },
+ "tradie": {
+  "equivalent": "师傅",
+  "literal": "shīfu (lit. master / skilled craftsman)",
+  "synonyms": [
+   "手艺人",
+   "装修师傅",
+   "工长",
+   "水电工"
+  ],
+  "note": "A respectful, everyday address universally used to call or speak of blue-collar skilled tradespeople like plumbers and electricians."
+ },
+ "twee": {
+  "equivalent": "做作",
+  "literal": "zuò zuo (pretentious / artificial)",
+  "synonyms": [
+   "矫情",
+   "卖萌过头",
+   "茶里茶气",
+   "腻歪"
+  ],
+  "note": "Describes something trying way too hard to be adorable or delicate in a cloying, irritating fashion."
+ },
+ "twenty-four-seven": {
+  "equivalent": "连轴转",
+  "literal": "liánzhóuzhuàn (axle turning continuously)",
+  "synonyms": [
+   "全天候",
+   "没日没夜",
+   "时刻不停"
+  ],
+  "note": "Evokes round-the-clock activity and is often used to describe grueling work schedules or nonstop demands."
+ },
+ "understood-the-assignment": {
+  "equivalent": "满分作答",
+  "literal": "mǎnfēn zuòdá (full-marks answer)",
+  "synonyms": [
+   "交出满分答卷",
+   "狠狠拿捏",
+   "标准答案",
+   "教科书级别"
+  ],
+  "note": "Frequently applied to red-carpet outfits, creative tasks, or responses that flawlessly match the prompt or theme."
+ },
+ "ute": {
+  "equivalent": "皮卡",
+  "literal": "píkǎ (loanword from 'pickup')",
+  "synonyms": [
+   "皮卡车",
+   "小货卡",
+   "轻卡"
+  ],
+  "note": "Used universally in China for passenger pickup trucks, which are seeing growing lifestyle appeal beyond pure utility."
+ },
+ "vibe-check": {
+  "equivalent": "测测气场",
+  "literal": "cè cè qì chǎng (test the aura / energy field)",
+  "synonyms": [
+   "看氛围",
+   "对对电波",
+   "看眼色",
+   "查查状态"
+  ],
+  "note": "Younger demographics use '气场' or '看氛围' to quickly gauge how a group feels or whether someone's mood matches the room."
+ },
+ "vibes": {
+  "equivalent": "氛围感",
+  "literal": "fènwéigǎn (sense of atmosphere/mood)",
+  "synonyms": [
+   "调调",
+   "感觉",
+   "气场"
+  ],
+  "note": "Extremely fashionable in aesthetics and lifestyle blogging to praise the mood, lighting, or overall energy of a space or outfit."
+ },
+ "waffle": {
+  "equivalent": "扯淡",
+  "literal": "chě dàn (pull eggs / talk nonsense)",
+  "synonyms": [
+   "废话连篇",
+   "瞎扯",
+   "水字数",
+   "唠叨"
+  ],
+  "note": "Refers to rambling endlessly without saying anything meaningful or getting to the core topic."
+ },
+ "wally": {
+  "equivalent": "憨憨",
+  "literal": "hān hān (simple-minded / goofy person)",
+  "synonyms": [
+   "笨蛋",
+   "大傻子",
+   "缺心眼",
+   "二愣子"
+  ],
+  "note": "A mild, affectionate insult for someone who did something foolish or silly without being malicious."
+ },
+ "wangle": {
+  "equivalent": "搞到手",
+  "literal": "gǎo dào shǒu (manage to get into hand)",
+  "synonyms": [
+   "套路来",
+   "蒙混过关",
+   "抠出来",
+   "钻空子"
+  ],
+  "note": "Highlights using crafty methods, connections, or persuasive trickery to secure an outcome."
+ },
+ "whatever": {
+  "equivalent": "随便吧",
+  "literal": "suíbiàn ba (as you please / whatever)",
+  "synonyms": [
+   "爱咋咋地",
+   "无所谓",
+   "算了吧"
+  ],
+  "note": "Can range from mild indifference to passive-aggressive dismissal depending on the sharpness of delivery."
+ },
+ "wind-someone-up": {
+  "equivalent": "逗人玩儿",
+  "literal": "dòu rén wánr (tease someone for fun)",
+  "synonyms": [
+   "忽悠",
+   "开涮",
+   "搞心态",
+   "拿人寻开心"
+  ],
+  "note": "Widely used to describe playful teasing or intentionally stirring someone up to provoke a reaction."
+ },
+ "wingman": {
+  "equivalent": "僚机",
+  "literal": "liáojī (wing aircraft)",
+  "synonyms": [
+   "助攻",
+   "红娘",
+   "牵线人",
+   "好搭档"
+  ],
+  "note": "Directly borrows the military aviation metaphor to describe a friend helping someone flirt or date."
+ },
+ "wiped-out": {
+  "equivalent": "累瘫了",
+  "literal": "lèi tān le (tired to the point of paralysis)",
+  "synonyms": [
+   "累成狗",
+   "精疲力竭",
+   "虚脱了",
+   "干废了"
+  ],
+  "note": "Exaggerates physical exhaustion in vivid everyday conversation."
+ },
+ "wonky": {
+  "equivalent": "歪歪扭扭",
+  "literal": "wāi wāi niǔ niǔ (crooked and twisted)",
+  "synonyms": [
+   "不太对劲",
+   "卡壳",
+   "七扭八歪",
+   "不稳当"
+  ],
+  "note": "Expresses that an object is askew, off-balance, or that a system is acting glitchy and unstable."
+ },
+ "woop-woop": {
+  "equivalent": "山沟沟",
+  "literal": "shāngōugōu ('remote mountain ravine')",
+  "synonyms": [
+   "鸟不拉屎的地方",
+   "大荒地",
+   "犄角旮旯"
+  ],
+  "note": "'鸟不拉屎的地方' (a place where even birds don't poop) is the most colorful, direct cultural match for Woop Woop."
+ },
+ "yall": {
+  "equivalent": "大家伙儿",
+  "literal": "dà jiā huǒ r (the whole big group)",
+  "synonyms": [
+   "你们各位",
+   "大伙儿",
+   "诸位",
+   "你们几个"
+  ],
+  "note": "Warm, inclusive, and grounded, especially popular in northern Mandarin to rally a group of people."
+ },
+ "yeah-nah": {
+  "equivalent": "算了吧",
+  "literal": "suàn le ba (lit. let it be / forget about it)",
+  "synonyms": [
+   "还是别了",
+   "那倒没有",
+   "可拉倒吧",
+   "要不还是算了"
+  ],
+  "note": "Serves as an indirect, softening way to decline an idea or proposal after brief polite consideration."
+ }
+}

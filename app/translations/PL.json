@@ -1,0 +1,3328 @@
+{
+ "a-dime-a-dozen": {
+  "equivalent": "na pęczki",
+  "literal": "by the bunch",
+  "synonyms": [
+   "na kopy",
+   "jak psów",
+   "na pęczki tego",
+   "na wagę"
+  ],
+  "note": "The idiom 'mieć czegoś na pęczki' implies an item is so overwhelmingly abundant that it lacks any special value."
+ },
+ "a-doddle": {
+  "equivalent": "bułka z masłem",
+  "literal": "bread roll with butter",
+  "synonyms": [
+   "kaszkasz z mlekiem",
+   "pestka",
+   "pikuś",
+   "łatwizna"
+  ],
+  "note": "A very common food-based idiom expressing that an assignment or task is utterly trivial."
+ },
+ "ace": {
+  "equivalent": "rozpykać",
+  "literal": "to crack open / dispatch effortlessly",
+  "synonyms": [
+   "roznieść",
+   "zmieść",
+   "zdać na blachę",
+   "ogarnąć"
+  ],
+  "note": "Used informally to describe completely acing an exam, challenge, or game without breaking a sweat."
+ },
+ "all-mouth-and-no-trousers": {
+  "equivalent": "mocny w gębie",
+  "literal": "strong in the mouth",
+  "synonyms": [
+   "kozak w necie",
+   "dużo gada mało robi",
+   "szczekacz",
+   "cwaniak"
+  ],
+  "note": "Used to describe someone who boasts aggressively or talks big but fails to back it up with actions."
+ },
+ "all-nighter": {
+  "equivalent": "nocka",
+  "literal": "a night shift / all-night session",
+  "synonyms": [
+   "zarwana nocka",
+   "całonocka",
+   "zarywanie nocy"
+  ],
+  "note": "Very standard student and worker slang, most frequently heard in the phrase 'zarwać nockę' (to pull an all-nighter)."
+ },
+ "ankle-biter": {
+  "equivalent": "brzdąc",
+  "literal": "little tot / toddler",
+  "synonyms": [
+   "bąbel",
+   "kajtek",
+   "maluch",
+   "pędrak"
+  ],
+  "note": "Commonly used by adults to fondly refer to small, noisy toddlers running around."
+ },
+ "arvo": {
+  "equivalent": "popołudnie",
+  "literal": "afternoon (Polish lacks a single-word slang clipping, so casual diminutives or 'po południu' are standard)",
+  "synonyms": [
+   "południe",
+   "druga połowa dnia",
+   "popołudniowa pora"
+  ],
+  "note": "Polish doesn't have a direct clipped slang equivalent for afternoon, so speakers rely on informal phrasing like 'dziś po południu' or 'pod wieczór'."
+ },
+ "ate": {
+  "equivalent": "pozamiatał",
+  "literal": "swept the floor",
+  "synonyms": [
+   "zrobił robotę",
+   "dał czadu",
+   "rozwalił system"
+  ],
+  "note": "Polish youth slang for nailing a look or performance completely."
+ },
+ "aura": {
+  "equivalent": "aura",
+  "literal": "aura",
+  "synonyms": [
+   "charyzma",
+   "vibe",
+   "klasa",
+   "klima"
+  ],
+  "note": "Directly borrowed into modern Polish internet slang, frequently used with numeric gains or losses ('+1000 do aury')."
+ },
+ "avo": {
+  "equivalent": "awokadko",
+  "literal": "little avocado",
+  "synonyms": [
+   "awo",
+   "zielona gruszka",
+   "smaczliwka"
+  ],
+  "note": "While 'awokado' is standard, diminutives like 'awokadko' or the urban borrowing 'awo' mirror the casual café vibe."
+ },
+ "bail": {
+  "equivalent": "zmyć się",
+  "literal": "to wash oneself away",
+  "synonyms": [
+   "ulotnić się",
+   "dać dyla",
+   "spasować",
+   "wymiksować się"
+  ],
+  "note": "Used both for slipping away unnoticed from a gathering and dropping out of plans last-minute."
+ },
+ "ballpark-figure": {
+  "equivalent": "na oko",
+  "literal": "by the eye",
+  "synonyms": [
+   "mniej więcej",
+   "orientacyjnie",
+   "rząd wielkości",
+   "z grubsza"
+  ],
+  "note": "Used constantly in casual business or daily talk to signify an estimated, non-binding calculation."
+ },
+ "banter": {
+  "equivalent": "docinki",
+  "literal": "little cuts / snide jabs",
+  "synonyms": [
+   "przekomarzanie się",
+   "podśmiewajki",
+   "heheszki",
+   "szydera"
+  ],
+  "note": "Refers to lighthearted, mutual teasing among friends where no serious offense is intended."
+ },
+ "barbie": {
+  "equivalent": "grillik",
+  "literal": "little barbecue",
+  "synonyms": [
+   "grill",
+   "kiełbaska z ogniska",
+   "majówka"
+  ],
+  "note": "Barbecuing is practically a national pastime in Poland, affectionately softened with the diminutive 'grillik'."
+ },
+ "bare": {
+  "equivalent": "w opór",
+  "literal": "to the limit",
+  "synonyms": [
+   "mega",
+   "od groma",
+   "full"
+  ],
+  "note": "Youth slang for 'loads of' or 'really', as in 'ludzi było w opór'."
+ },
+ "basic": {
+  "equivalent": "typowy",
+  "literal": "typical",
+  "synonyms": [
+   "przeciętny",
+   "normikowy",
+   "oklepany",
+   "bez szału"
+  ],
+  "note": "While Gen Z often directly uses 'basic' or the internet-derived 'normicki', Polish colloquially relies on 'typowy' or phrases like 'zwykły do bólu' to dismiss something as mainstream and lacking originality."
+ },
+ "beat": {
+  "equivalent": "dętka",
+  "literal": "inner tube (deflated tire)",
+  "synonyms": [
+   "wykończony",
+   "padnięty",
+   "zajechany",
+   "zjechany"
+  ],
+  "note": "Describing oneself as 'jestem dętka' vividly implies being completely drained of energy."
+ },
+ "bet": {
+  "equivalent": "klepnięte",
+  "literal": "patted down / sealed",
+  "synonyms": [
+   "jasne",
+   "ogarnięte",
+   "zaklepane",
+   "pewka"
+  ],
+  "note": "Short, snappy acknowledgment in chats confirming that a plan or deal is locked in."
+ },
+ "bevvy": {
+  "equivalent": "browarek",
+  "literal": "little beer",
+  "synonyms": [
+   "browar",
+   "piwko",
+   "napitek",
+   "procenty"
+  ],
+  "note": "'Browarek' or 'piwko' are the affectionate, ubiquitous casual Polish staples for having a social drink with mates."
+ },
+ "big-whoop": {
+  "equivalent": "wielkie mi halo",
+  "literal": "big halo to me",
+  "synonyms": [
+   "też coś",
+   "wielka mi rzecz",
+   "żadna rewelacja"
+  ],
+  "note": "Uttered with an eye-roll to dismiss someone's brag or seemingly exaggerated news."
+ },
+ "bikkie": {
+  "equivalent": "ciasteczko",
+  "literal": "little cake / cookie",
+  "synonyms": [
+   "herbatniczek",
+   "sucharek",
+   "chrupek"
+  ],
+  "note": "Affectionate diminutives are heavily favored in Polish for sweet snack treats."
+ },
+ "bite-the-bullet": {
+  "equivalent": "zacisnąć zęby",
+  "literal": "to clench one's teeth",
+  "synonyms": [
+   "przełknąć gorzką pigułkę",
+   "wziąć się w garść",
+   "przemóc się",
+   "stawić czoła"
+  ],
+  "note": "Widely used across all registers to describe enduring a necessary hardship or overcoming hesitation."
+ },
+ "bits-and-bobs": {
+  "equivalent": "pierdoły",
+  "literal": "little nonsense things",
+  "synonyms": [
+   "graciarnia",
+   "drobiazgi",
+   "pierdółki",
+   "szpargały"
+  ],
+  "note": "'Pierdoły' or 'pierdółki' captures both random small knick-knacks and minor, trifling errands."
+ },
+ "blimey": {
+  "equivalent": "o rety",
+  "literal": "oh dear / good grief",
+  "synonyms": [
+   "o kurczę",
+   "jasny gwint",
+   "matko boska",
+   "rany boskie"
+  ],
+  "note": "A safe, inoffensive exclamation of surprise suitable in polite company where vulgarities are frowned upon."
+ },
+ "bloke": {
+  "equivalent": "facet",
+  "literal": "guy / bloke",
+  "synonyms": [
+   "gość",
+   "koleś",
+   "typ",
+   "ziomek"
+  ],
+  "note": "The standard, informal term for any regular adult male across Polish everyday conversation."
+ },
+ "bludger": {
+  "equivalent": "obibok",
+  "literal": "one who beats/slaps around (idler)",
+  "synonyms": [
+   "leń",
+   "nierób",
+   "bumelant",
+   "darmozjad"
+  ],
+  "note": "A classic everyday slight applied to someone visibly dodging effort or freeloading off others."
+ },
+ "bobs-your-uncle": {
+  "equivalent": "i po krzyku",
+  "literal": "and after the scream",
+  "synonyms": [
+   "i z głowy",
+   "i po sprawie",
+   "i gotowe",
+   "i cześć"
+  ],
+  "note": "Exclaimed to show that a task has been completed swiftly and requires no further effort."
+ },
+ "bodge": {
+  "equivalent": "odwalić fuszerkę",
+  "literal": "to pull off shoddy work",
+  "synonyms": [
+   "spartaczyć",
+   "zrobić na odczep się",
+   "odwalić manianę",
+   "zdrutować"
+  ],
+  "note": "Refers to botching a task or doing a slapdash repair job, with 'zdrutować' implying fixing something roughly with wire or tape."
+ },
+ "bonkers": {
+  "equivalent": "ze świra",
+  "literal": "from craziness",
+  "synonyms": [
+   "porąbany",
+   "odjechany",
+   "szurnięty",
+   "kopnięty"
+  ],
+  "note": "Used playfully to describe wild, slightly unhinged situations, high prices, or eccentric behavior."
+ },
+ "bottle-o": {
+  "equivalent": "monopolowy",
+  "literal": "monopoly shop (referring to historical state alcohol monopolies)",
+  "synonyms": [
+   "monopol",
+   "nocny",
+   "alkoholiada",
+   "sklep z procentami"
+  ],
+  "note": "'Sklep monopolowy' or simply 'monopol' is the universal everyday term for an off-license or liquor store in Poland."
+ },
+ "bougie": {
+  "equivalent": "burżuj",
+  "literal": "bourgeois / rich person",
+  "synonyms": [
+   "pański",
+   "nowobogacki",
+   "bogatobogaty",
+   "lansiarski"
+  ],
+  "note": "Teasingly highlights someone displaying posh or unnecessarily fancy and luxurious tastes."
+ },
+ "brain-rot": {
+  "equivalent": "zlasowanie mózgu",
+  "literal": "brain liquefaction / turned into slaked lime",
+  "synonyms": [
+   "sieczka z mózgu",
+   "brainrot",
+   "zryty beret",
+   "mózgotrzep"
+  ],
+  "note": "Traditionally expressed as having one's brain 'zlasowany', though young internet users frequently use the loanword 'brainrot'."
+ },
+ "break-a-leg": {
+  "equivalent": "połamania nóg",
+  "literal": "breaking of legs",
+  "synonyms": [
+   "złam kark",
+   "trzymam kciuki",
+   "powodzenia"
+  ],
+  "note": "Standard superstitious theatrical and exam wish, traditionally met with the retort 'nie dziękuję' (I don't thank you) to avoid bad luck."
+ },
+ "brekkie": {
+  "equivalent": "śniadanko",
+  "literal": "little breakfast",
+  "synonyms": [
+   "szama",
+   "poranna szama",
+   "śniadanie mistrzów"
+  ],
+  "note": "The diminutive 'śniadanko' is the standard affectionate term for breakfast among friends and family."
+ },
+ "brew": {
+  "equivalent": "herbatka",
+  "literal": "little tea",
+  "synonyms": [
+   "herbata",
+   "czaj",
+   "siekiera",
+   "ciepła herbatka"
+  ],
+  "note": "'Czaj' specifically refers to very strong brewed tea, closely capturing the hearty working-class British sense of a 'brew'."
+ },
+ "broke": {
+  "equivalent": "spłukany",
+  "literal": "rinsed out",
+  "synonyms": [
+   "goły",
+   "bez grosza",
+   "pod kreską",
+   "wyczyszczony"
+  ],
+  "note": "Expresses a temporary state of having zero cash, especially near the end of the month."
+ },
+ "brolly": {
+  "equivalent": "parasolka",
+  "literal": "little umbrella",
+  "synonyms": [
+   "deszczochron",
+   "parasol",
+   "parasolnik"
+  ],
+  "note": "The diminutive 'parasolka' is universally used in everyday speech to soften and shorten the concept."
+ },
+ "brownie-points": {
+  "equivalent": "plusiki",
+  "literal": "little pluses",
+  "synonyms": [
+   "punkty u szefa",
+   "oczko wyżej",
+   "chody"
+  ],
+  "note": "Usually framed as 'łapać plusiki' (gathering little plus marks) to humorously denote pandering for favor."
+ },
+ "buck": {
+  "equivalent": "zyla",
+  "literal": "diminutive of złoty",
+  "synonyms": [
+   "złocisz",
+   "zeta",
+   "baks",
+   "koło"
+  ],
+  "note": "Poles use 'zyla' or 'złocisz' for the local currency (złoty), while adopting 'baks' specifically when talking about US dollars."
+ },
+ "bucket-list": {
+  "equivalent": "lista rzeczy do zrobienia przed śmiercią",
+  "literal": "list of things to do before death",
+  "synonyms": [
+   "życiowa lista",
+   "marzenia do odhaczenia",
+   "lista marzeń"
+  ],
+  "note": "While borrowed directly as 'bucket lista' by youth, 'lista marzeń' is the more standard conversational equivalent."
+ },
+ "bummed": {
+  "equivalent": "przybity",
+  "literal": "nailed down / depressed",
+  "synonyms": [
+   "zdołowany",
+   "rozczarowany",
+   "nie w sosie",
+   "zmulony"
+  ],
+  "note": "'Zdołowany' specifically captures the feeling of being dragged down into a mental rut or disappointment."
+ },
+ "bummer": {
+  "equivalent": "lipa",
+  "literal": "linden tree (slang for faux/dud)",
+  "synonyms": [
+   "kicha",
+   "niefart",
+   "klops",
+   "kasztan"
+  ],
+  "note": "An everyday, highly versatile exclamation for any mildly disappointing outcome or broken plan."
+ },
+ "bussin": {
+  "equivalent": "sztos",
+  "literal": "hit / smash",
+  "synonyms": [
+   "niebo w gębie",
+   "kocur",
+   "petarda",
+   "mega"
+  ],
+  "note": "Widely used by younger Poles as an exclamation for anything exceptionally good, particularly delicious meals or viral food items."
+ },
+ "butty": {
+  "equivalent": "szama",
+  "literal": "chow / grub (used for simple, hearty food like sandwiches)",
+  "synonyms": [
+   "kanapa",
+   "pajda",
+   "buła"
+  ],
+  "note": "While 'kanapa' specifically refers to a sandwich, words like 'pajda' (a thick slice of bread) or 'buła' capture the chunky, unpretentious feel of a British butty."
+ },
+ "buzzkill": {
+  "equivalent": "psujzabawa",
+  "literal": "fun-spoiler",
+  "synonyms": [
+   "smutas",
+   "maruda",
+   "zamulacz"
+  ],
+  "note": "Often directed at someone whose negative attitude or complaints ruin an otherwise upbeat party."
+ },
+ "call-shotgun": {
+  "equivalent": "zaklepuję przód",
+  "literal": "I reserve the front",
+  "synonyms": [
+   "biorę przód",
+   "zaklepane z przodu",
+   "pierwszy przy kierowcy"
+  ],
+  "note": "The most standard Polish way to verbally claim the front passenger seat before getting into a car."
+ },
+ "cark-it": {
+  "equivalent": "wykitować",
+  "literal": "to kick the bucket",
+  "synonyms": [
+   "przekręcić się",
+   "paść",
+   "wyzionąć ducha",
+   "wysiąść"
+  ],
+  "note": "'Wykitować' works colloquially for people dying, while 'paść' or 'wysiąść' fits appliances and cars packing it in."
+ },
+ "cash-cow": {
+  "equivalent": "dojna krowa",
+  "literal": "milch cow",
+  "synonyms": [
+   "żyła złota",
+   "kura znosząca złote jajka",
+   "maszynka do robienia kasy"
+  ],
+  "note": "A direct and widespread colloquial metaphor used in both everyday banter and business contexts."
+ },
+ "caught-in-4k": {
+  "equivalent": "złapany na gorącym uczynku",
+  "literal": "caught in the hot act",
+  "synonyms": [
+   "złapany na gorącym",
+   "przyłapany",
+   "spalony",
+   "przypał na kamerze"
+  ],
+  "note": "While Gen Z often transliterates 'złapany w 4K', the traditional idiom 'złapany na gorącym uczynku' remains the most natural everyday Polish equivalent."
+ },
+ "cheeky": {
+  "equivalent": "bezelny",
+  "literal": "brazen/impudent (used playfully as 'milutko bezczelny')",
+  "synonyms": [
+   "zadziorny",
+   "figlarny",
+   "cwany",
+   "szelmowski"
+  ],
+  "note": "While 'bezczelny' can be genuinely negative, in warm contexts it captures affectionate impudence; for food/drinks, Poles often say 'małe co nieco'."
+ },
+ "cheerio": {
+  "equivalent": "nara",
+  "literal": "short for 'na razie' (for now)",
+  "synonyms": [
+   "narazie",
+   "cześć",
+   "trzymaj się",
+   "strzałeczka"
+  ],
+  "note": "'Nara' or 'na razie' is the ultimate casual, breezy Polish parting phrase among friends and acquaintances."
+ },
+ "cheesed-off": {
+  "equivalent": "wkurzony",
+  "literal": "angered / pissed off",
+  "synonyms": [
+   "poirytowany",
+   "zrezygnowany",
+   "zniecierpliwiony",
+   "rozdrażniony"
+  ],
+  "note": "A standard informal term covering states of frustration, annoyance, and being fed up with a situation."
+ },
+ "cheesy": {
+  "equivalent": "obciachowy",
+  "literal": "cringe-worthy / embarrassing",
+  "synonyms": [
+   "kiczowaty",
+   "żenujący",
+   "tandetny",
+   "przaśny"
+  ],
+  "note": "'Kiczowaty' covers aesthetic bad taste, while 'obciachowy' touches on social embarrassment and uncoolness."
+ },
+ "chefs-kiss": {
+  "equivalent": "palce lizać",
+  "literal": "lick one's fingers",
+  "synonyms": [
+   "poezja",
+   "majstersztyk",
+   "cud, miód",
+   "złoto"
+  ],
+  "note": "An iconic culinary idiom universally applied to anything executed with sheer perfection."
+ },
+ "cheugy": {
+  "equivalent": "obciachowe",
+  "literal": "cringey / embarrassing",
+  "synonyms": [
+   "dziaderskie",
+   "passe",
+   "żenujące",
+   "niemodne"
+  ],
+  "note": "Youth slang frequently pairs 'dziaderskie' (boomer-ish) with millennial aesthetics that try slightly too hard."
+ },
+ "chill": {
+  "equivalent": "wyluzowany",
+  "literal": "loosened up",
+  "synonyms": [
+   "spokojny",
+   "na luzie",
+   "zrelaksowany"
+  ],
+  "note": "Can be used as an adjective or paired with the verb 'wyluzować' (to chill out)."
+ },
+ "chill-out": {
+  "equivalent": "wyluzować",
+  "literal": "to loosen up",
+  "synonyms": [
+   "odpiąć wrotki",
+   "wrzucić na luz",
+   "zresetować się",
+   "odczulić"
+  ],
+  "note": "Used both as an invitation to rest ('idę wyluzować') and as an imperative to stop stressing ('wyluzuj')."
+ },
+ "chinwag": {
+  "equivalent": "pogaduchy",
+  "literal": "little chats",
+  "synonyms": [
+   "ploteczki",
+   "nawijka",
+   "gadka szmatka",
+   "nawijanie"
+  ],
+  "note": "A cozy, informal term denoting an easygoing, gossip-filled catch-up among friends."
+ },
+ "chock-a-block": {
+  "equivalent": "nabity po brzegi",
+  "literal": "filled up to the brim",
+  "synonyms": [
+   "wypchany po kokardę",
+   "zapchany",
+   "zatłoczony na maksa",
+   "pełny po korek"
+  ],
+  "note": "Describes vehicles, venues, or spaces packed so tightly that no one else can fit."
+ },
+ "chockers": {
+  "equivalent": "nabity po brzegi",
+  "literal": "packed to the brims",
+  "synonyms": [
+   "pełno pod korek",
+   "ludzi jak mrówków",
+   "zapchany",
+   "ścisk jak w puszce sardynek"
+  ],
+  "note": "Evokes a vivid image of a space packed completely full of people or objects."
+ },
+ "chook": {
+  "equivalent": "kurak",
+  "literal": "rooster / fowl",
+  "synonyms": [
+   "kurczak",
+   "kurka",
+   "drobiowe"
+  ],
+  "note": "'Kurak' is a colloquial, slightly rustic noun used for both the bird and chicken meat on the table."
+ },
+ "chuck-a-sickie": {
+  "equivalent": "wziąć lewe l4",
+  "literal": "to take a fake/shady L4 (medical leave slip)",
+  "synonyms": [
+   "urwać się",
+   "iść na chorobowe",
+   "iść na lewiznę",
+   "wagarować"
+  ],
+  "note": "'L4' refers to the standard Polish sick leave certificate, and doing so 'na lewo' implies playing hooky from work."
+ },
+ "chuffed": {
+  "equivalent": "wniebowzięty",
+  "literal": "taken up to heaven",
+  "synonyms": [
+   "uchachany",
+   "happy",
+   "zadowolony jak pies z dwoma ogonami",
+   "rozanielony"
+  ],
+  "note": "Captures cheerful, beaming satisfaction when something works out better than expected."
+ },
+ "chump-change": {
+  "equivalent": "grosze",
+  "literal": "groschen / pennies",
+  "synonyms": [
+   "drobne",
+   "psie pieniądze",
+   "jałmużna"
+  ],
+  "note": "'Psie pieniądze' (dog's money) specifically emphasizes insulting, pitiful pay or negligible sums."
+ },
+ "clap-back": {
+  "equivalent": "zgasić",
+  "literal": "to extinguish",
+  "synonyms": [
+   "odgryźć się",
+   "odbić piłeczkę",
+   "zaorać",
+   "zripostować"
+  ],
+  "note": "Used metaphorically to describe shutting someone down completely with a sharp, well-aimed retort."
+ },
+ "cool-beans": {
+  "equivalent": "gites",
+  "literal": "good / neat (from Git slang)",
+  "synonyms": [
+   "klawo",
+   "elegancko",
+   "gitara"
+  ],
+  "note": "Carries a slightly retro, cheerful, and lighthearted tone akin to 'cool beans'."
+ },
+ "cop-out": {
+  "equivalent": "wymówka",
+  "literal": "an excuse",
+  "synonyms": [
+   "tania wymówka",
+   "pójście na łatwiznę",
+   "wykręt",
+   "rejterada"
+  ],
+  "note": "The verbal equivalent is often 'iść na łatwiznę' (taking the easy way out) or 'wykręcać się' (wriggling out of it)."
+ },
+ "couch-potato": {
+  "equivalent": "kanapowiec",
+  "literal": "sofa-dweller",
+  "synonyms": [
+   "leniwiec",
+   "domator",
+   "zastały",
+   "piecuch"
+  ],
+  "note": "A gentle, half-humorous term for someone glued to the couch instead of venturing outside."
+ },
+ "cozzie": {
+  "equivalent": "strój kąpielowy",
+  "literal": "bathing outfit",
+  "synonyms": [
+   "kąpielówki",
+   "kostium",
+   "bikini"
+  ],
+  "note": "'Kąpielówki' specifically denotes men's swim trunks, while 'kostium' or 'strój' serves as the general colloquial term for women's swimwear."
+ },
+ "cracking": {
+  "equivalent": "klasa",
+  "literal": "class",
+  "synonyms": [
+   "sztos",
+   "w dechę",
+   "zajebisty",
+   "pierwsza klasa"
+  ],
+  "note": "'Sztos' is modern slang for peak quality, while 'klasa' or 'w dechę' give a classic, approachable thumbs-up."
+ },
+ "cram": {
+  "equivalent": "wkuwać",
+  "literal": "to forge into / to hammer in",
+  "synonyms": [
+   "kuć",
+   "zakuwać",
+   "ryć",
+   "pompować wiedzę"
+  ],
+  "note": "The quintessential Polish university slang for frantic, brute-force memorization right before an exam."
+ },
+ "crash": {
+  "equivalent": "kimnąć",
+  "literal": "to nap / doze",
+  "synonyms": [
+   "kimać",
+   "przyciąć komara",
+   "kraszować",
+   "zlegnąć"
+  ],
+  "note": "Can refer both to collapsing into bed from exhaustion and crashing on a friend's couch."
+ },
+ "cream-crackered": {
+  "equivalent": "dętka",
+  "literal": "inner tube (as in flat tire)",
+  "synonyms": [
+   "padnięty",
+   "zajechany",
+   "wypluty",
+   "zarżnięty"
+  ],
+  "note": "Saying 'jestem dętka' vividly communicates utter exhaustion, similar to being completely deflated."
+ },
+ "cringe": {
+  "equivalent": "żenada",
+  "literal": "embarrassment / cringe",
+  "synonyms": [
+   "krindż",
+   "ciary żenady",
+   "siara",
+   "obciach"
+  ],
+  "note": "Both the native 'żenada' and the polonized loanword 'krindż' dominate everyday descriptions of secondhand embarrassment."
+ },
+ "crook": {
+  "equivalent": "rozłożony",
+  "literal": "spread out / laid flat",
+  "synonyms": [
+   "zaniemógł",
+   "połamany",
+   "chory",
+   "niedomagający"
+  ],
+  "note": "Commonly used when someone is knocked out by a cold or flu, meaning they are flat out in bed."
+ },
+ "crunch-time": {
+  "equivalent": "gorący okres",
+  "literal": "hot period",
+  "synonyms": [
+   "sądny dzień",
+   "czas próby",
+   "młyn",
+   "urwanie głowy"
+  ],
+  "note": "In corporate and startup settings, the English loanword 'crunch' is also frequently used alongside 'młyn' (mill/hectic bustle)."
+ },
+ "cuppa": {
+  "equivalent": "herbatka",
+  "literal": "little tea",
+  "synonyms": [
+   "herbatka z prądem",
+   "ciepła herba",
+   "kawka",
+   "kubek herbaty"
+  ],
+  "note": "Tea is culturally beloved in Poland; diminutives like 'herbatka' carry deep comfort and domestic warmth."
+ },
+ "cut-to-the-chase": {
+  "equivalent": "przejść do sedna",
+  "literal": "to cross over to the essence",
+  "synonyms": [
+   "do brzegu",
+   "przejść do rzeczy",
+   "bez owijania w bawełnę",
+   "krótka piłka"
+  ],
+  "note": "Frequently used as the imperative 'do brzegu!' (literally 'to the shore!') to urge someone rambling to wrap it up."
+ },
+ "daggy": {
+  "equivalent": "obciachowy",
+  "literal": "embarrassing / tacky",
+  "synonyms": [
+   "dziadowski",
+   "niemodny",
+   "kciukowy",
+   "przypałowy"
+  ],
+  "note": "Used to describe outfits or styles that are uncool, dated, or dorky, sometimes with endearment."
+ },
+ "deadset": {
+  "equivalent": "bez kitu",
+  "literal": "without putty",
+  "synonyms": [
+   "serio",
+   "naprawdę",
+   "bez ściemy",
+   "słowo daję"
+  ],
+  "note": "A very popular casual idiom used to emphasize honesty or express genuine disbelief."
+ },
+ "debbie-downer": {
+  "equivalent": "maruda",
+  "literal": "grumbler / complainer",
+  "synonyms": [
+   "smerf maruda",
+   "smutas",
+   "psujek zabawy",
+   "zrzęda"
+  ],
+  "note": "Calling someone 'Smerf Maruda' (Grouchy Smurf) is a ubiquitous cultural jab at perpetual mood-killers."
+ },
+ "delulu": {
+  "equivalent": "odklejony",
+  "literal": "unglued",
+  "synonyms": [
+   "odklejka",
+   "w swoim świecie",
+   "buja w obłokach"
+  ],
+  "note": "Current Polish slang for someone detached from reality, often about a crush."
+ },
+ "devo": {
+  "equivalent": "załamany",
+  "literal": "broken down / crushed",
+  "synonyms": [
+   "zdruzgotany",
+   "rozbity",
+   "zdołowany"
+  ],
+  "note": "Expresses being profoundly upset or demoralized after bad news or a personal disappointment."
+ },
+ "dibs": {
+  "equivalent": "zaklepane",
+  "literal": "tapped/hammered in",
+  "synonyms": [
+   "zaklepuję",
+   "moje",
+   "rezerwuję",
+   "pierwszy"
+  ],
+  "note": "Exclaimed verb-style as 'zaklepuję!' or as the participle 'zaklepane!' to declare immediate claim on something."
+ },
+ "diss": {
+  "equivalent": "pocisk",
+  "literal": "a projectile / missile",
+  "synonyms": [
+   "zjazd",
+   "dogryzka",
+   "wrzutka",
+   "diss"
+  ],
+  "note": "While 'diss' is universal among youth via hip-hop, 'pocisnąć komuś' (to shoot a verbal missile at someone) is the organic colloquial equivalent."
+ },
+ "dodgy": {
+  "equivalent": "podejrzany",
+  "literal": "suspicious",
+  "synonyms": [
+   "lewy",
+   "szemrany",
+   "trefny",
+   "lipny"
+  ],
+  "note": "'Szemrany' fits shady people or deals, while 'lewy' or 'lipny' works best for poor quality or counterfeit goods."
+ },
+ "dogs-dinner": {
+  "equivalent": "burdel",
+  "literal": "brothel (very commonly used for a complete mess)",
+  "synonyms": [
+   "kaszana",
+   "kicha",
+   "groch z kapustą",
+   "bałagan"
+  ],
+  "note": "While 'burdel' denotes complete chaos or poor execution, 'kaszana' is a milder, food-based slang equivalent for a botched job."
+ },
+ "doomscrolling": {
+  "equivalent": "dumskroling",
+  "literal": "borrowed directly into Polish phonetics and spelling",
+  "synonyms": [
+   "scrollowanie dołujących wiadomości",
+   "karmnienie się złem",
+   "toksyczne scrollowanie"
+  ],
+  "note": "Commonly used in Polish media and internet culture directly as 'doomscrolling' or adapted as 'dumskroling'."
+ },
+ "doona": {
+  "equivalent": "kołderka",
+  "literal": "little duvet",
+  "synonyms": [
+   "kołdra",
+   "pierzyna",
+   "puchówka"
+  ],
+  "note": "A cozy everyday diminutive for a quilt or duvet on the bed."
+ },
+ "dope": {
+  "equivalent": "sztos",
+  "literal": "a hit / jackpot",
+  "synonyms": [
+   "kozak",
+   "mega",
+   "petarda",
+   "klasa"
+  ],
+  "note": "Widely popular among Polish youth to describe anything exceptionally cool, stylish, or high quality."
+ },
+ "drongo": {
+  "equivalent": "gamoń",
+  "literal": "gawker / simpleton",
+  "synonyms": [
+   "ciamajda",
+   "ofiara losu",
+   "baran",
+   "nieogar"
+  ],
+  "note": "A mild, harmless insult for someone who is acting clumsy, dense, or foolish."
+ },
+ "drop-the-ball": {
+  "equivalent": "dać ciała",
+  "literal": "to give body",
+  "synonyms": [
+   "zawalić",
+   "spaprać",
+   "dać plamę",
+   "zepsuć sprawę"
+  ],
+  "note": "A very frequent colloquial expression meaning to fail a responsibility or thoroughly mess up."
+ },
+ "dude": {
+  "equivalent": "ziomek",
+  "literal": "compatriot / fellow countryman",
+  "synonyms": [
+   "mordo",
+   "gość",
+   "koleś",
+   "byku"
+  ],
+  "note": "A versatile term that works equally well as a term of address or to refer to a third-party guy."
+ },
+ "dumpster-fire": {
+  "equivalent": "totalna katastrofa",
+  "literal": "total disaster",
+  "synonyms": [
+   "sajgon",
+   "dramat",
+   "masakra"
+  ],
+  "note": "Everyday Polish for a situation that has gone completely wrong."
+ },
+ "dunny": {
+  "equivalent": "kibel",
+  "literal": "toilet bucket / loo",
+  "synonyms": [
+   "sławojka",
+   "wychodek",
+   "klozet",
+   "tron"
+  ],
+  "note": "'Wychodek' or 'sławojka' matches the rustic outhouse vibe perfectly, while 'kibel' is the ubiquitous colloquial word for toilet."
+ },
+ "earbashing": {
+  "equivalent": "trucie d*py",
+  "literal": "poisoning one's backside",
+  "synonyms": [
+   "nawijanie",
+   "kazanie",
+   "suszarka",
+   "morały"
+  ],
+  "note": "Describes tedious, incessant nagging or rambling chatter that exhausts the listener."
+ },
+ "easy-peasy": {
+  "equivalent": "bułka z masłem",
+  "literal": "bread roll with butter",
+  "synonyms": [
+   "prościzna",
+   "małe piwo",
+   "kaszka z mlekiem"
+  ],
+  "note": "A classic everyday idiom taught from childhood to describe any effortless task."
+ },
+ "ends": {
+  "equivalent": "dzielnia",
+  "literal": "neighbourhood (slang diminutive)",
+  "synonyms": [
+   "rewir",
+   "rejon",
+   "okolica",
+   "kwadrat"
+  ],
+  "note": "A classic streetwear and hip-hop term derived from 'dzielnica', denoting one's local turf or home neighbourhood."
+ },
+ "era": {
+  "equivalent": "faza",
+  "literal": "phase",
+  "synonyms": [
+   "etap",
+   "zajawka",
+   "wkrętka",
+   "okres"
+  ],
+  "note": "Commonly used in Polish to describe an intense, temporary fixation or personal phase in expressions like 'mam teraz fazę na...'."
+ },
+ "esky": {
+  "equivalent": "lodówka turystyczna",
+  "literal": "tourist refrigerator",
+  "synonyms": [
+   "chłodziarka",
+   "lodówka przenośna",
+   "termotorba"
+  ],
+  "note": "The standard colloquial term for a portable cooler used for picnics, beach trips, or road trips."
+ },
+ "extra": {
+  "equivalent": "odklejony",
+  "literal": "unglued / detached",
+  "synonyms": [
+   "przerysowany",
+   "nadmiarowy",
+   "teatralny",
+   "przegięty"
+  ],
+  "note": "While 'ekstra' in Polish historically means 'great', calling someone's behavior excessive or dramatic is commonly described via terms like 'przegięty' (over the top) or 'odklejony' (detached from reality/acting wildly out of proportion)."
+ },
+ "faff-around": {
+  "equivalent": "opierdalać się",
+  "literal": "to slack off (mildly vulgar)",
+  "synonyms": [
+   "obijać się",
+   "marudzić",
+   "guzdrać się",
+   "marnować czas"
+  ],
+  "note": "If a milder tone is needed, 'guzdrać się' (dithering/moving slowly) or 'obijać się' (goofing off) are standard everyday choices."
+ },
+ "fair-dinkum": {
+  "equivalent": "na serio",
+  "literal": "for real",
+  "synonyms": [
+   "serio",
+   "bez kitu",
+   "autentycznie",
+   "naprawdę"
+  ],
+  "note": "'Bez kitu' is an authentic youth/informal idiom expressing that something is genuine or asking if someone is for real."
+ },
+ "fair-go": {
+  "equivalent": "równa szansa",
+  "literal": "equal chance",
+  "synonyms": [
+   "uczciwe podejście",
+   "taryfa ulgowa",
+   "czysta gra",
+   "sprawiedliwe traktowanie"
+  ],
+  "note": "Often used in the phrase 'dać komuś szansę' to plead for fairness or an honest shot without prejudice."
+ },
+ "fam": {
+  "equivalent": "ekipa",
+  "literal": "crew / team",
+  "synonyms": [
+   "ziomki",
+   "mordeczki",
+   "ziomy",
+   "brygada"
+  ],
+  "note": "When addressing a peer directly, terms like 'mordo' or 'ziomek' are typically used, while 'ekipa' or 'ziomki' covers the collective group."
+ },
+ "fender-bender": {
+  "equivalent": "stłuczka",
+  "literal": "minor smash",
+  "synonyms": [
+   "obcierka",
+   "dzwon",
+   "kolizja"
+  ],
+  "note": "The universal Polish colloquialism for a non-fatal, low-speed traffic accident with cosmetic damage."
+ },
+ "finna": {
+  "equivalent": "zaraz będę",
+  "literal": "right away I will be",
+  "synonyms": [
+   "mam zamiar",
+   "właśnie idę",
+   "zaraz lecę",
+   "szykuję się do"
+  ],
+  "note": "Polish lacks an exact contracted future-tense slang marker, so immediate-future verbs like 'zaraz lecę' are standard."
+ },
+ "fit": {
+  "equivalent": "ciacho",
+  "literal": "cake / cookie",
+  "synonyms": [
+   "laska",
+   "niezła sztuka",
+   "petarda",
+   "dobra dupa"
+  ],
+  "note": "'Ciacho' is usually applied to an attractive man, whereas 'laska' or 'petarda' is typically used for a striking woman."
+ },
+ "fixer-upper": {
+  "equivalent": "do remontu",
+  "literal": "for renovation",
+  "synonyms": [
+   "ruina",
+   "nora",
+   "skarbonka bez dna",
+   "rudera"
+  ],
+  "note": "Real estate listings standardly say 'do generalnego remontu', while colloquial speech often dubs an extreme fixer-upper a 'ruina' or 'skarbonka bez dna'."
+ },
+ "flake": {
+  "equivalent": "wystawić",
+  "literal": "to set out / expose",
+  "synonyms": [
+   "olać",
+   "wywinąć orła",
+   "zlać kogoś"
+  ],
+  "note": "The idiom 'wystawić kogoś' means to ditch or leave someone hanging, often right at the meeting time."
+ },
+ "flat-out": {
+  "equivalent": "na pełnych obrotach",
+  "literal": "at full revs",
+  "synonyms": [
+   "w amoku",
+   "na wariackich papierach",
+   "zapieprzać",
+   "non stop"
+  ],
+  "note": "Commonly evokes engines running at maximum output to describe relentless, intense busyness."
+ },
+ "flex": {
+  "equivalent": "szpanować",
+  "literal": "to show off / flaunt",
+  "synonyms": [
+   "wozić się",
+   "prężyć muskuły",
+   "chwalić się",
+   "lansować się"
+  ],
+  "note": "Widely used across generations, while younger Poles also directly adapt the English verb as 'flexować się'."
+ },
+ "fomo": {
+  "equivalent": "FOMO",
+  "literal": "acronym kept in English",
+  "synonyms": [
+   "lęk przed wykluczeniem",
+   "strach, że coś mnie omija",
+   "strach przed pominięciem"
+  ],
+  "note": "Pronounced phonetically as 'fomo' by younger Poles and used in everyday social media discussions."
+ },
+ "footy": {
+  "equivalent": "haratać w gałę",
+  "literal": "to kick the ball / branch",
+  "synonyms": [
+   "gała",
+   "piłeczka",
+   "noga",
+   "kopana"
+  ],
+  "note": "'Gała' and 'haratać w gałę' are classic Polish slang terms for playing casual football (soccer)."
+ },
+ "freak-out": {
+  "equivalent": "schizować",
+  "literal": "to act paranoid / frantic",
+  "synonyms": [
+   "panikować",
+   "wariować",
+   "dostawać szału"
+  ],
+  "note": "Heavily used in youth slang to describe sudden panic, intense anxiety, or overreacting."
+ },
+ "full-of-beans": {
+  "equivalent": "nosi kogoś",
+  "literal": "something carries someone",
+  "synonyms": [
+   "mieć powera",
+   "mieć motorek w tyłku",
+   "rozpiera go energia"
+  ],
+  "note": "Commonly said of hyperactive children or unusually energetic adults who simply cannot sit still."
+ },
+ "gaff": {
+  "equivalent": "chata",
+  "literal": "cottage / hut",
+  "synonyms": [
+   "kwadrat",
+   "nora",
+   "miejscówka"
+  ],
+  "note": "'Chata' is the most ubiquitous youth and everyday slang word for someone's house or apartment."
+ },
+ "gatekeeping": {
+  "equivalent": "gatekeepować",
+  "literal": "to gatekeep (loanword adapted into Polish verb morphology)",
+  "synonyms": [
+   "chomikować",
+   "trzymać dla siebie",
+   "zamykać się w kółku wzajemnej adoracji",
+   "strzec tajemnicy"
+  ],
+  "note": "While the polonized borrowing 'gatekeepować' dominates youth culture and the Polish internet, traditional colloquial verbs like 'chomikować' capture the aspect of hoarding information or good finds."
+ },
+ "gday": {
+  "equivalent": "siemanko",
+  "literal": "short for 'how are you'",
+  "synonyms": [
+   "siema",
+   "strzałeczka",
+   "cześć",
+   "siemasz"
+  ],
+  "note": "The quintessential informal, friendly greeting exchanged between mates in Poland."
+ },
+ "ghosting": {
+  "equivalent": "ghosting",
+  "literal": "borrowed directly as an uninflected or inflected noun",
+  "synonyms": [
+   "zlanie kogoś",
+   "urwanie kontaktu",
+   "ulotnienie się",
+   "zniknięcie"
+  ],
+  "note": "Very widely adopted in modern Polish dating culture, often verbalized as 'zghostować kogoś' or 'olać'."
+ },
+ "give-it-some-welly": {
+  "equivalent": "dać do pieca",
+  "literal": "to give into the stove",
+  "synonyms": [
+   "wcisnąć gaz do dechy",
+   "przycisnąć",
+   "przywalić"
+  ],
+  "note": "Both 'dać do pieca' and 'gaz do dechy' capture the idea of adding substantial physical throttle or intense effort."
+ },
+ "glow-up": {
+  "equivalent": "glow-up",
+  "literal": "English loanword",
+  "synonyms": [
+   "metamorfoza",
+   "przemiana",
+   "rozkwit"
+  ],
+  "note": "Younger Poles use 'glow-up' directly, whereas 'metamorfoza' serves as the widespread colloquial Polish term."
+ },
+ "gnarly": {
+  "equivalent": "grubo",
+  "literal": "thickly/fatly",
+  "synonyms": [
+   "ostro",
+   "masakra",
+   "sztos",
+   "hardkor"
+  ],
+  "note": "Just like 'gnarly', 'grubo' or 'masakra' can denote something shockingly intense, either awesomely epic or wildly chaotic and messed up."
+ },
+ "go-getter": {
+  "equivalent": "przebojowy",
+  "literal": "breakthrough / smashing",
+  "synonyms": [
+   "zaradny",
+   "obrotny",
+   "człowiek orkiestra"
+  ],
+  "note": "Commonly used to describe dynamic individuals with high initiative who get results."
+ },
+ "go-pear-shaped": {
+  "equivalent": "wziąć w łeb",
+  "literal": "to take a blow to the head",
+  "synonyms": [
+   "posypać się",
+   "pójść nie tak",
+   "lec w gruzach",
+   "spalić na panewce"
+  ],
+  "note": "Applied specifically to plans, schedules, or expectations that collapse unexpectedly."
+ },
+ "goat": {
+  "equivalent": "kot",
+  "literal": "cat (slang for someone exceptionally skilled)",
+  "synonyms": [
+   "kozak",
+   "mistrz",
+   "szef",
+   "GOAT"
+  ],
+  "note": "Calling someone 'kot' or 'kozak' implies they are unfazed, elite, and remarkably good at what they do."
+ },
+ "gobby": {
+  "equivalent": "pyskaty",
+  "literal": "having a big muzzle/snout",
+  "synonyms": [
+   "wyszczekany",
+   "niewyparzona gęba",
+   "szczekający"
+  ],
+  "note": "'Pyskaty' specifically suggests rude, impudent backtalk, much like the British 'gobby'."
+ },
+ "gobsmacked": {
+  "equivalent": "zszokowany",
+  "literal": "shocked",
+  "synonyms": [
+   "opadła mi szczęka",
+   "zatkało mnie",
+   "wbity w fotel",
+   "zamurowało mnie"
+  ],
+  "note": "'Zamurowało mnie' (I was turned to stone/bricked up) perfectly conveys being rendered completely speechless by shock."
+ },
+ "gormless": {
+  "equivalent": "ogarnięty jak kilo gwoździ",
+  "literal": "as clued-in as a kilo of nails",
+  "synonyms": [
+   "rozkojarzony",
+   "przymulony",
+   "ciapowaty",
+   "zagubiony"
+  ],
+  "note": "Used playfully or critically to describe someone staring blankly or lacking practical sense."
+ },
+ "grog": {
+  "equivalent": "browar",
+  "literal": "brewery",
+  "synonyms": [
+   "piwko",
+   "alko",
+   "procenty",
+   "napitki"
+  ],
+  "note": "While 'alko' refers to alcohol in general, 'browar' specifically highlights beer, matching the Aussie tendency to mean cold brews by 'grog'."
+ },
+ "grub": {
+  "equivalent": "szama",
+  "literal": "chow",
+  "synonyms": [
+   "żarcie",
+   "pasza",
+   "papu"
+  ],
+  "note": "'Szama' and 'żarcie' are the primary informal terms for hearty everyday food and eating."
+ },
+ "gutted": {
+  "equivalent": "załamany",
+  "literal": "broken down",
+  "synonyms": [
+   "zdołowany",
+   "rozbity",
+   "zmiażdżony",
+   "zrezygnowany"
+  ],
+  "note": "Reflects deep personal deflation and utter disappointment without sounding overly dramatic or clinical."
+ },
+ "hang-out": {
+  "equivalent": "spędzać czas ze znajomymi / kisić się",
+  "literal": "to pickle oneself (for lounging indoors) or simply chilling",
+  "synonyms": [
+   "chillować",
+   "kisić się",
+   "posiedzieć",
+   "zamulać"
+  ],
+  "note": "While 'chillować' is common among youth, 'kisić się' carries a humorous nuance of lazily hanging around inside without doing much."
+ },
+ "hangry": {
+  "equivalent": "głodny i zły",
+  "literal": "hungry and angry",
+  "synonyms": [
+   "wściekły z głodu",
+   "zgłodniały i wkurzony",
+   "hangry"
+  ],
+  "note": "Polish usually renders this descriptive state phraseologically, though younger speakers simply use the loanword 'hangry'."
+ },
+ "hard-yakka": {
+  "equivalent": "harówa",
+  "literal": "drudgery / hard toil",
+  "synonyms": [
+   "tyra",
+   "zapierdol",
+   "orka",
+   "zasuw"
+  ],
+  "note": "Commonly used to describe backbreaking physical labour or a grueling shift at work."
+ },
+ "have-a-butchers": {
+  "equivalent": "rzucić okiem",
+  "literal": "to throw an eye",
+  "synonyms": [
+   "zerknąć",
+   "obczaić",
+   "zapodać żurawia",
+   "rzucić gałą"
+  ],
+  "note": "Widely used informally to suggest taking a quick, casual glance at something."
+ },
+ "have-a-gander": {
+  "equivalent": "rzucić okiem",
+  "literal": "to throw an eye",
+  "synonyms": [
+   "obczaić",
+   "zerknąć",
+   "looknąć"
+  ],
+  "note": "'Rzucić okiem' is a staple idiom, while 'obczaić' is widely used modern slang for checking something out."
+ },
+ "head-scratcher": {
+  "equivalent": "zagwostka",
+  "literal": "a small knot or tricky puzzle",
+  "synonyms": [
+   "łamigłówka",
+   "orzech do zgryzienia",
+   "rebus",
+   "czarna magia"
+  ],
+  "note": "Commonly used colloquially (often misspelled as 'zagwozdka') to describe any perplexing problem or confusing situation."
+ },
+ "heaps": {
+  "equivalent": "od groma",
+  "literal": "by the thunderclap / tons",
+  "synonyms": [
+   "w opór",
+   "od cholery",
+   "mnóstwo",
+   "pełno"
+  ],
+  "note": "'Od groma' and 'w opór' are ubiquitous colloquial intensifiers meaning a massive amount or degree."
+ },
+ "hella": {
+  "equivalent": "mega",
+  "literal": "mega / huge",
+  "synonyms": [
+   "w chuj",
+   "w opór",
+   "strasznie",
+   "fest"
+  ],
+  "note": "Extremely versatile prefix and adverb used to dramatically emphasize adjectives or quantities."
+ },
+ "hen-do": {
+  "equivalent": "wieczór panieński",
+  "literal": "maiden evening",
+  "synonyms": [
+   "panieński",
+   "babska impreza",
+   "wypad panieński"
+  ],
+  "note": "The standard and universal Polish colloquial term for a pre-wedding celebration for the bride and her female friends."
+ },
+ "high-key": {
+  "equivalent": "w opór",
+  "literal": "to the limit / to the max",
+  "synonyms": [
+   "mega",
+   "na maksa",
+   "bez dwóch zdań",
+   "jawnie"
+  ],
+  "note": "Used as an intensifier to emphasize that an opinion or feeling is completely obvious, intense, and unfiltered."
+ },
+ "hit-the-road": {
+  "equivalent": "zbierać się",
+  "literal": "to gather oneself",
+  "synonyms": [
+   "spadać",
+   "zwijać manatki",
+   "ruszać w trasę",
+   "ulotnić się"
+  ],
+  "note": "Used as a friendly announcement that it's time to get going or leave a gathering."
+ },
+ "hit-the-sack": {
+  "equivalent": "iść w kimono",
+  "literal": "to go into a kimono",
+  "synonyms": [
+   "uderzyć w kime",
+   "iść w pióra",
+   "iść w lulki",
+   "walić w kime"
+  ],
+  "note": "A very popular informal idiom referring to hitting the bed and falling asleep quickly."
+ },
+ "hit-up": {
+  "equivalent": "odezwać się do",
+  "literal": "to speak up to",
+  "synonyms": [
+   "napisać do",
+   "uderzyć do",
+   "zgadać się z",
+   "puścić sygnał"
+  ],
+  "note": "'Uderzyć do kogoś' is the literal and slang mirror of 'to hit someone up' via message or in person."
+ },
+ "hold-your-horses": {
+  "equivalent": "wstrzymaj konie",
+  "literal": "hold your horses",
+  "synonyms": [
+   "spokojnie",
+   "hamuj piętami",
+   "chwila moment",
+   "wrzuć na luz"
+  ],
+  "note": "'Wstrzymaj konie' is widely understood and used colloquially, though 'hamuj piętami' adds a punchier, slightly cheekier edge."
+ },
+ "hooroo": {
+  "equivalent": "nara",
+  "literal": "short for 'na razie' (for now)",
+  "synonyms": [
+   "narka",
+   "siemanko",
+   "elo",
+   "pa"
+  ],
+  "note": "A very common casual, friendly send-off among peers."
+ },
+ "innit": {
+  "equivalent": "nie?",
+  "literal": "no?",
+  "synonyms": [
+   "co nie?",
+   "prawda?",
+   "no nie?",
+   "nieprawdaż?"
+  ],
+  "note": "Tacked onto the end of nearly any conversational sentence in casual Polish to seek immediate confirmation."
+ },
+ "its-giving": {
+  "equivalent": "zalatuje",
+  "literal": "it smells of / it gives off the scent of",
+  "synonyms": [
+   "bije od tego",
+   "trąci",
+   "czuć tu",
+   "pachnie mi to"
+  ],
+  "note": "While Gen Z in Poland often simply uses the loanword 'to daje' or the direct English phrase, 'zalatuje' (followed by genitive or 'klimatem') is the most natural native colloquial expression for capturing a specific vibe or aura."
+ },
+ "iykyk": {
+  "equivalent": "kto wie, ten wie",
+  "literal": "who knows, that one knows",
+  "synonyms": [
+   "kumaci wiedzą",
+   "wtajemniczeni wiedzą",
+   "sami swoi wiedzą"
+  ],
+  "note": "Often shortened to 'KWTI' in text, though writing out the full phrase is much more widespread."
+ },
+ "jammy": {
+  "equivalent": "fuksiarz",
+  "literal": "lucky person",
+  "synonyms": [
+   "szczęściarz",
+   "czepia się go fart",
+   "urodzony w czepku"
+  ],
+  "note": "A 'fuksiarz' is someone who continually gets undeserved strokes of sheer good fortune."
+ },
+ "jiggery-pokery": {
+  "equivalent": "mataczenie",
+  "literal": "manipulating / obfuscating",
+  "synonyms": [
+   "krętactwo",
+   "machlojki",
+   "kombinacje",
+   "szwindel"
+  ],
+  "note": "'Machlojki' and 'kombinacje' perfectly express suspicious, semi-illicit maneuvering and underhand tricks."
+ },
+ "jinx": {
+  "equivalent": "zapeszyć",
+  "literal": "to jinx / bring bad luck by talking",
+  "synonyms": [
+   "urok",
+   "pechowiec",
+   "zły okiem",
+   "przynosić pecha"
+  ],
+  "note": "When two people say the same word simultaneously, Poles often shout 'Moje na wierzchu!' or jokingly knock on unpainted wood to avoid a jinx."
+ },
+ "jonesing": {
+  "equivalent": "mieć ciśnienie",
+  "literal": "to have pressure",
+  "synonyms": [
+   "mieć fazę na",
+   "mieć smaka",
+   "mieć parcie",
+   "nosi mnie"
+  ],
+  "note": "'Mieć ciśnienie na coś' colloquially conveys an intense, nagging craving or urgency for food, coffee, or an activity."
+ },
+ "kerfuffle": {
+  "equivalent": "raban",
+  "literal": "ruckus / clamor",
+  "synonyms": [
+   "afera",
+   "zamieszanie",
+   "kram",
+   "kołomyja"
+  ],
+  "note": "Refers to a noisy commotion or exaggerated fuss, often created over something relatively trivial."
+ },
+ "kick-back": {
+  "equivalent": "odpalić czila",
+  "literal": "to fire up the chill",
+  "synonyms": [
+   "wrzucić na luz",
+   "zresetować się",
+   "odpocząć",
+   "wyczilować"
+  ],
+  "note": "Captures the effortless, low-key act of unwinding after a stressful day."
+ },
+ "kip": {
+  "equivalent": "kima",
+  "literal": "slumber / snooze",
+  "synonyms": [
+   "drzemka",
+   "krochmal",
+   "kimać",
+   "przyciąć komara"
+  ],
+  "note": "Both 'kima' (noun) and 'kimać' (verb) are common youth-and-casual terms for taking a short rest or nap."
+ },
+ "knackered": {
+  "equivalent": "zajechany",
+  "literal": "overdriven / worn out like an engine",
+  "synonyms": [
+   "padnięty",
+   "dętka",
+   "zjechany",
+   "wypluty"
+  ],
+  "note": "Can refer both to someone utterly drained of energy and colloquially to a broken or worn-out object."
+ },
+ "knees-up": {
+  "equivalent": "popijawa",
+  "literal": "a drinking session",
+  "synonyms": [
+   "imprezka",
+   "melanż",
+   "balanga",
+   "biba"
+  ],
+  "note": "Refers to a lively, boozy social gathering or party where drinks and loud fun are central."
+ },
+ "knock-it-out-of-the-park": {
+  "equivalent": "rozbić bank",
+  "literal": "to break the bank",
+  "synonyms": [
+   "pozamiatać",
+   "dać czadu",
+   "zrobić furorę",
+   "rozpalić do czerwoności"
+  ],
+  "note": "'Pozamiatać' (literally 'to sweep up') is especially popular among younger speakers to describe a performance that leaves zero competition."
+ },
+ "knock-off": {
+  "equivalent": "fajrant",
+  "literal": "end of work shift (from German 'Feierabend')",
+  "synonyms": [
+   "zwijać się",
+   "zamykać kram",
+   "kończyć szychtę"
+  ],
+  "note": "Calling out 'fajrant!' or saying 'robić fajrant' is the classic cultural marker for clocking out and going home."
+ },
+ "kudos": {
+  "equivalent": "szacun",
+  "literal": "respect (short for 'szacunek')",
+  "synonyms": [
+   "brawa",
+   "respekt",
+   "chapeau bas",
+   "pokłon"
+  ],
+  "note": "'Szacun' is the classic informal way to give credit, closely mirroring youth-friendly respect or props."
+ },
+ "lame": {
+  "equivalent": "słabe",
+  "literal": "weak",
+  "synonyms": [
+   "obciachowe",
+   "żałosne",
+   "drewniane",
+   "kiepskie"
+  ],
+  "note": "Calling something 'słabe' or 'obciachowe' is the standard way to dismiss it as uncool, disappointing, or cringe-inducing."
+ },
+ "leg-it": {
+  "equivalent": "dawać dyla",
+  "literal": "to give the dodge / bolt",
+  "synonyms": [
+   "brać nogi za pas",
+   "zrywać się",
+   "wiać",
+   "spieprzać"
+  ],
+  "note": "Captures the urgency of running away swiftly from a place, whether fleeing danger or running to catch a bus."
+ },
+ "legit": {
+  "equivalent": "legitny",
+  "literal": "legitimate / authentic",
+  "synonyms": [
+   "prawilny",
+   "git",
+   "konkretny",
+   "na serio"
+  ],
+  "note": "Borrowed straight from English into youth slang, 'legitny' describes something genuine, cool, or totally above-board."
+ },
+ "let-him-cook": {
+  "equivalent": "daj mu gotować",
+  "literal": "let him cook",
+  "synonyms": [
+   "daj mu działać",
+   "nie przeszkadzaj mu",
+   "pozwól mu robić swoje"
+  ],
+  "note": "A direct calque widely adopted by younger Polish netizens and gamers on TikTok and Discord."
+ },
+ "lit": {
+  "equivalent": "ogień",
+  "literal": "fire",
+  "synonyms": [
+   "sztos",
+   "petarda",
+   "grubo",
+   "rozpiździel"
+  ],
+  "note": "Used enthusiastically by younger Poles to describe high-energy parties, concerts, or events where the vibe is unmatched."
+ },
+ "loaded": {
+  "equivalent": "nadziany",
+  "literal": "stuffed (like a pastry or poultry)",
+  "synonyms": [
+   "przy forsie",
+   "bogaty jak Krezus",
+   "śpi na forsie",
+   "dziany"
+  ],
+  "note": "A very vivid and classic slang term for someone who has excessive amounts of cash."
+ },
+ "loo": {
+  "equivalent": "kibelek",
+  "literal": "little bucket / toilet",
+  "synonyms": [
+   "kibel",
+   "tron",
+   "świątynia dumania",
+   "ustęp"
+  ],
+  "note": "A colloquial, slightly cheeky diminutive that is casual without being overly vulgar."
+ },
+ "lost-the-plot": {
+  "equivalent": "odkleić się",
+  "literal": "to become unglued / detached",
+  "synonyms": [
+   "zgłupieć",
+   "stracić głowę",
+   "dostać świra",
+   "odpłynąć"
+  ],
+  "note": "'Odkleić się' (or being 'odklejony') is hugely popular current slang for someone losing their grip on reality or common sense."
+ },
+ "low-hanging-fruit": {
+  "equivalent": "łatwy łup",
+  "literal": "easy prey / easy catch",
+  "synonyms": [
+   "bułka z masłem",
+   "łatwizna",
+   "darmowe punkty"
+  ],
+  "note": "While 'nisko wiszące owoce' is occasionally used in corporate jargon, 'łatwy łup' or 'łatwizna' captures the natural colloquial tone."
+ },
+ "low-key": {
+  "equivalent": "po cichu",
+  "literal": "quietly",
+  "synonyms": [
+   "trochę",
+   "w sumie",
+   "po kryjomu"
+  ],
+  "note": "Captures the sense of harboring a mild, understated, or slightly secret feeling or opinion."
+ },
+ "lush": {
+  "equivalent": "miodzio",
+  "literal": "little honey",
+  "synonyms": [
+   "bajka",
+   "cud-miód",
+   "klasa",
+   "sztos"
+  ],
+  "note": "Used playfully to describe something delightful, visually appealing, or delicious."
+ },
+ "maccas": {
+  "equivalent": "mak",
+  "literal": "poppy seed (also diminutive for McDonald's)",
+  "synonyms": [
+   "makdonald",
+   "makuś",
+   "złote łuki"
+  ],
+  "note": "Almost universally spelled 'Mak' and capitalized or lowercase in casual speech."
+ },
+ "main-character": {
+  "equivalent": "główny bohater",
+  "literal": "main character",
+  "synonyms": [
+   "gwiazda wieczoru",
+   "pępek świata",
+   "pan i władca"
+  ],
+  "note": "Adopted literally in youth slang ('syndrom głównego bohatera') to mock self-absorbed or dramatic behavior."
+ },
+ "mardy": {
+  "equivalent": "naburmuszony",
+  "literal": "pouted / puffed up",
+  "synonyms": [
+   "fochasty",
+   "skwaszony",
+   "marudny",
+   "nadęty"
+  ],
+  "note": "Describes someone acting sulky, pouty, or irritable without a serious, mature reason."
+ },
+ "mate": {
+  "equivalent": "ziomek",
+  "literal": "earthman/homie",
+  "synonyms": [
+   "mordo",
+   "byku",
+   "ziom",
+   "koleżka"
+  ],
+  "note": "Common casual address for a friend or even an unfamiliar peer in informal urban contexts."
+ },
+ "mates-rates": {
+  "equivalent": "cena po znajomości",
+  "literal": "price by acquaintance/connection",
+  "synonyms": [
+   "po kosztach",
+   "ze zniżką dla swoich",
+   "rabat po znajomości"
+  ],
+  "note": "A deeply ingrained cultural concept referring to preferential pricing obtained through personal networks."
+ },
+ "mid": {
+  "equivalent": "średniak",
+  "literal": "a mediocre thing / average one",
+  "synonyms": [
+   "bez szału",
+   "taki se",
+   "przeciętniak",
+   "lipa"
+  ],
+  "note": "'Średniak' or 'bez szału' perfectly conveys that underwhelming, completely average vibe."
+ },
+ "miffed": {
+  "equivalent": "skwaszony",
+  "literal": "soured",
+  "synonyms": [
+   "nabzdyczony",
+   "fuknięty",
+   "nadąsany",
+   "zgorszony"
+  ],
+  "note": "Conveys a visible, petty irritation or poutiness rather than explosive anger."
+ },
+ "mint": {
+  "equivalent": "sztos",
+  "literal": "hit/stroke",
+  "synonyms": [
+   "petarda",
+   "kozak",
+   "klasa",
+   "prima sort"
+  ],
+  "note": "High-praise slang applied enthusiastically to movies, gear, outfits, or experiences."
+ },
+ "minted": {
+  "equivalent": "dziany",
+  "literal": "lined / endowed with cash",
+  "synonyms": [
+   "napakowany kasą",
+   "nadziany",
+   "bogaty jak Krezus",
+   "śpi na forsie"
+  ],
+  "note": "Classic conversational slang for an individual who is visibly or famously rolling in money."
+ },
+ "monday-morning-quarterback": {
+  "equivalent": "mądry Polak po szkodzie",
+  "literal": "a Pole is wise after the damage",
+  "synonyms": [
+   "generał po bitwie",
+   "mądrala po fakcie",
+   "mądry po szkodzie"
+  ],
+  "note": "Draws on a classic Polish proverb to mock people who act like experts once the result is already decided."
+ },
+ "mooch": {
+  "equivalent": "sępić",
+  "literal": "to vulture",
+  "synonyms": [
+   "żebrać",
+   "pasożytować",
+   "żerować",
+   "ciągnąć z kogoś"
+  ],
+  "note": "The verb comes from 'sęp' (vulture), and a habitual moocher is affectionately or annoyedly called a 'sęp'."
+ },
+ "moreish": {
+  "equivalent": "wciągające",
+  "literal": "drawing in",
+  "synonyms": [
+   "nie do oderwania",
+   "uzależniające",
+   "idzie jak woda",
+   "pożerające"
+  ],
+  "note": "Commonly said of snacks like crisps or seeds that make you eat non-stop once started."
+ },
+ "mozzie": {
+  "equivalent": "komar",
+  "literal": "mosquito",
+  "synonyms": [
+   "komarek",
+   "bzyk",
+   "krwiopijca"
+  ],
+  "note": "Polish doesn't have a distinct colloquial slang term beyond playful augmentatives or diminutives like 'krwiopijca' (bloodsucker)."
+ },
+ "mug": {
+  "equivalent": "frajer",
+  "literal": "sucker/loser",
+  "synonyms": [
+   "jeleń",
+   "naiwniak",
+   "łoś",
+   "frajerzyna"
+  ],
+  "note": "A very standard colloquial put-down for someone easily duped or exploited."
+ },
+ "my-bad": {
+  "equivalent": "mój błąd",
+  "literal": "my mistake",
+  "synonyms": [
+   "moja wina",
+   "sorka",
+   "moja skucha",
+   "przepraszam"
+  ],
+  "note": "Directly translated yet widely naturalized among younger Poles as a quick, breezy acknowledgment of error."
+ },
+ "my-two-cents": {
+  "equivalent": "moje trzy grosze",
+  "literal": "my three groschen",
+  "synonyms": [
+   "moje zdanie",
+   "skromna opinia",
+   "trzy grosze"
+  ],
+  "note": "Most commonly heard as the verbal idiom 'dorzucić swoje trzy grosze' (to throw in one's three groschen)."
+ },
+ "naff": {
+  "equivalent": "obciachowy",
+  "literal": "embarrassing / tacky",
+  "synonyms": [
+   "kiczowaty",
+   "wiochowy",
+   "słaby",
+   "żenujący"
+  ],
+  "note": "Used to describe anything outdated, distasteful, or uncool that causes secondhand embarrassment."
+ },
+ "nerd-out": {
+  "equivalent": "zgeekować się",
+  "literal": "to geek oneself out",
+  "synonyms": [
+   "zajawiać się",
+   "nakręcać się",
+   "przynudzać o pasji",
+   "wkręcić się"
+  ],
+  "note": "A modern loan-blend used to describe passionately obsessing or talking at length about a niche interest."
+ },
+ "nick": {
+  "equivalent": "podwędzić",
+  "literal": "to smoke slightly",
+  "synonyms": [
+   "zwędzić",
+   "zakosić",
+   "dmuchnąć",
+   "buchnąć"
+  ],
+  "note": "Mild colloquial verb for pinching or swiping something without grave malice."
+ },
+ "nitty-gritty": {
+  "equivalent": "konkrety",
+  "literal": "concrete specifics",
+  "synonyms": [
+   "sedno sprawy",
+   "mięso",
+   "szczegóły",
+   "clou programu"
+  ],
+  "note": "Getting down to the nitty-gritty is often phrased as 'przejdźmy do konkretów' or looking for the substantive 'mięso' (meat)."
+ },
+ "no-biggie": {
+  "equivalent": "żaden problem",
+  "literal": "no problem",
+  "synonyms": [
+   "luzik",
+   "spoko",
+   "nie ma sprawy",
+   "małe piwo"
+  ],
+  "note": "'Luzik' and 'spoko' are the ultimate laid-back responses to dismiss any gratitude or concern."
+ },
+ "no-cap": {
+  "equivalent": "bez kitu",
+  "literal": "without putty",
+  "synonyms": [
+   "serio",
+   "naprawdę",
+   "bez ściemy",
+   "słowo daję"
+  ],
+  "note": "A staple of Polish colloquial speech used to emphasize complete truthfulness and lack of exaggeration."
+ },
+ "no-dramas": {
+  "equivalent": "nie ma sprawy",
+  "literal": "there is no matter",
+  "synonyms": [
+   "luzik",
+   "spoko",
+   "żaden problem",
+   "nie ma za co"
+  ],
+  "note": "'Spoko' and 'nie ma sprawy' are the definitive laid-back, universal ways to say 'no worries' in Polish."
+ },
+ "no-worries": {
+  "equivalent": "nie ma sprawy",
+  "literal": "there is no matter",
+  "synonyms": [
+   "spoko",
+   "luzik",
+   "nie ma problemu",
+   "nie ma za co"
+  ],
+  "note": "The most standard, relaxed, friendly way to brush off a minor inconvenience or say 'you're welcome'."
+ },
+ "nosh": {
+  "equivalent": "szama",
+  "literal": "eats/grub",
+  "synonyms": [
+   "wyżerka",
+   "jadło",
+   "żarcie",
+   "koryto"
+  ],
+  "note": "Extremely widespread informal Polish noun for food, snacks, or a hearty meal."
+ },
+ "npc": {
+  "equivalent": "statysta",
+  "literal": "extra (film)",
+  "synonyms": [
+   "tło",
+   "NPC",
+   "szara myszka"
+  ],
+  "note": "Used for someone who seems to have no personality or thoughts of their own; Gen Z also just says 'NPC'."
+ },
+ "on-the-fence": {
+  "equivalent": "rozdarty",
+  "literal": "torn",
+  "synonyms": [
+   "w kropce",
+   "na rozdrożu",
+   "niezdecydowany",
+   "między młotem a kowadłem"
+  ],
+  "note": "Used colloquially when torn between two distinct decisions or conflicting options."
+ },
+ "out-of-left-field": {
+  "equivalent": "z czapy",
+  "literal": "from the cap",
+  "synonyms": [
+   "od czapy",
+   "z dupy",
+   "z nikąd",
+   "jak filip z konopi"
+  ],
+  "note": "'Z czapy' is extremely common casual slang for something completely random, nonsensical, or out of nowhere."
+ },
+ "out-of-whack": {
+  "equivalent": "rozregulowany",
+  "literal": "unregulated / thrown out of adjustment",
+  "synonyms": [
+   "rozstrojony",
+   "nie halo",
+   "pokręcony",
+   "rozsypany"
+  ],
+  "note": "For systems or states that are 'out of whack', Poles frequently say that something is 'nie halo' or simply malfunctioning."
+ },
+ "over-the-moon": {
+  "equivalent": "w siódmym niebie",
+  "literal": "in the seventh heaven",
+  "synonyms": [
+   "wniebowzięty",
+   "skakać z radości",
+   "uchachany",
+   "jarać się"
+  ],
+  "note": "A very common colloquial expression indicating intense delight or euphoria."
+ },
+ "pants": {
+  "equivalent": "do bani",
+  "literal": "into the bulb/pot",
+  "synonyms": [
+   "do kitu",
+   "lipa",
+   "kaszan",
+   "dziadostwo"
+  ],
+  "note": "Mild, polite colloquialism expressing that something is useless, crummy, or failed completely."
+ },
+ "parky": {
+  "equivalent": "pizgawica",
+  "literal": "a blasting wind/cold",
+  "synonyms": [
+   "piździ",
+   "chłodnica",
+   "lodownia",
+   "zimnica"
+  ],
+  "note": "Captures biting, chilly, uncomfortable weather, often accompanied by nasty wind."
+ },
+ "peak": {
+  "equivalent": "lipa",
+  "literal": "linden tree (slang for rubbish/unfortunate)",
+  "synonyms": [
+   "przypał",
+   "masakra",
+   "niefart",
+   "klapa"
+  ],
+  "note": "'Lipa' is an everyday mild slang term for an unfortunate, unfair, or frustratingly bad outcome."
+ },
+ "peckish": {
+  "equivalent": "mały głód",
+  "literal": "small hunger",
+  "synonyms": [
+   "ssanie w żołądku",
+   "chęć na małe co nieco",
+   "apetyt na przekąskę"
+  ],
+  "note": "Popularized partly by Danone snack adverts, this captures a craving for a light bite rather than a full meal."
+ },
+ "peeps": {
+  "equivalent": "ziomki",
+  "literal": "homies / mates",
+  "synonyms": [
+   "ekipa",
+   "ludzie",
+   "ziomy",
+   "mordeczki"
+  ],
+  "note": "'Ziomki' or 'ekipa' represents one's inner circle of friends or crew in casual Polish slang."
+ },
+ "peng": {
+  "equivalent": "sztos",
+  "literal": "a hit / masterpiece",
+  "synonyms": [
+   "petarda",
+   "ciacho",
+   "ogień",
+   "mega"
+  ],
+  "note": "Youth slang versatile enough to describe both a stunningly attractive person and exceptionally high-quality food or gear."
+ },
+ "periodt": {
+  "equivalent": "i kropka",
+  "literal": "and period / full stop",
+  "synonyms": [
+   "koniec tematu",
+   "i tyle",
+   "bez dyskusji",
+   "basta"
+  ],
+  "note": "The definitive, emphatic way to shut down any further debate or second-guessing in spoken Polish."
+ },
+ "pig-out": {
+  "equivalent": "obżerać się",
+  "literal": "to gorge oneself",
+  "synonyms": [
+   "napychać się",
+   "zjeść jak bąk",
+   "wcinać pod korek",
+   "opychać się"
+  ],
+  "note": "Used affectionately or guiltily when stuffing oneself full of delicious food until bursting."
+ },
+ "play-hooky": {
+  "equivalent": "iść na wagary",
+  "literal": "to go on truancy",
+  "synonyms": [
+   "wagarować",
+   "urwać się",
+   "dać dyla",
+   "zerwać się ze szkoły"
+  ],
+  "note": "A deeply rooted cultural idiom in Poland, celebrated formally each year on the first day of spring (Dzień Wagarowicza)."
+ },
+ "plonker": {
+  "equivalent": "gamoń",
+  "literal": "clumsy fool",
+  "synonyms": [
+   "ciamajda",
+   "baran",
+   "bałwan",
+   "jełop"
+  ],
+  "note": "Affectionately irritated label for someone acting silly, clumsy, or thoughtless."
+ },
+ "proper": {
+  "equivalent": "konkretny",
+  "literal": "concrete/tangible",
+  "synonyms": [
+   "prawilny",
+   "z krwi i kości",
+   "z prawdziwego zdarzenia",
+   "pełną gębą"
+  ],
+  "note": "Used to describe something substantial, legitimate, authentic, and done without cutting corners."
+ },
+ "pukka": {
+  "equivalent": "pierwsza klasa",
+  "literal": "first class",
+  "synonyms": [
+   "elegancki",
+   "glanc",
+   "cacy",
+   "git"
+  ],
+  "note": "Suggests genuine top-notch craftsmanship, high standard, or legitimacy."
+ },
+ "pumped": {
+  "equivalent": "nakręcony",
+  "literal": "wound up (like a clockwork toy)",
+  "synonyms": [
+   "zjarany",
+   "podekscytowany",
+   "naładowany",
+   "napalony"
+  ],
+  "note": "'Nakręcony' describes intense excitement, adrenaline, and eagerness to tackle an event."
+ },
+ "quid": {
+  "equivalent": "zeta",
+  "literal": "from the letter Z (złoty)",
+  "synonyms": [
+   "złocisz",
+   "zyla",
+   "koło"
+  ],
+  "note": "A widely used slang term for a single Polish złoty, equivalent to a 'quid' or a 'buck'."
+ },
+ "quids-in": {
+  "equivalent": "do przodu",
+  "literal": "forward",
+  "synonyms": [
+   "na plusie",
+   "zarobiony",
+   "obłowiony",
+   "ustawiony"
+  ],
+  "note": "Frequently used as 'być do przodu' to indicate gaining a clear financial or tactical advantage."
+ },
+ "rack-off": {
+  "equivalent": "spadaj",
+  "literal": "fall off",
+  "synonyms": [
+   "odczep się",
+   "spływaj",
+   "zjeżdżaj",
+   "bujaj się"
+  ],
+  "note": "A blunt but common dismissal among peers that is informal without being deeply vulgar."
+ },
+ "rain-check": {
+  "equivalent": "innym razem",
+  "literal": "another time",
+  "synonyms": [
+   "odłóżmy to",
+   "zgadamy się później",
+   "przełóżmy to",
+   "nie ucieknie"
+  ],
+  "note": "Unlike English, Polish lacks an exact idiomatic voucher term, so 'innym razem' politely shelves plans without awkwardness."
+ },
+ "rank": {
+  "equivalent": "obrzydliwy",
+  "literal": "disgusting",
+  "synonyms": [
+   "obrzydlistwo",
+   "ohyda",
+   "syf",
+   "zarzygać się idzie"
+  ],
+  "note": "Expresses strong visceral repulsion towards foul smells, grimy spots, or spoiled food."
+ },
+ "rapt": {
+  "equivalent": "wniebowzięty",
+  "literal": "taken up to heaven",
+  "synonyms": [
+   "zachwycony",
+   "uchachany",
+   "happy",
+   "podjarany"
+  ],
+  "note": "Expresses being completely overjoyed or thrilled about good news."
+ },
+ "ratio": {
+  "equivalent": "zaorać",
+  "literal": "to plough over",
+  "synonyms": [
+   "zgasić",
+   "zmiażdżyć",
+   "ratio"
+  ],
+  "note": "Online slang for crushing someone in an argument; Polish Twitter also just says 'ratio'."
+ },
+ "receipts": {
+  "equivalent": "kwity",
+  "literal": "receipts / documents / chits",
+  "synonyms": [
+   "skriny",
+   "dowody",
+   "papiery",
+   "haki"
+  ],
+  "note": "Originally referring to formal paperwork, 'kwity' is now widely used in youth and online culture to mean incriminating evidence or screenshots proving someone lied or messed up."
+ },
+ "reckon": {
+  "equivalent": "kminić",
+  "literal": "to figure / ponder / deduce",
+  "synonyms": [
+   "stawiać",
+   "myśleć",
+   "ogarniać",
+   "uważać"
+  ],
+  "note": "A casual verb meaning to think, suppose, or turn something over in your head."
+ },
+ "red-flag": {
+  "equivalent": "czerwona flaga",
+  "literal": "red flag",
+  "synonyms": [
+   "lampka ostrzegawcza",
+   "przypał",
+   "sygnał alarmowy"
+  ],
+  "note": "Widely adopted directly from English among Polish youth and on social media, often alongside the native 'lampka ostrzegawcza'."
+ },
+ "rellie": {
+  "equivalent": "rodzinka",
+  "literal": "little family",
+  "synonyms": [
+   "swoi",
+   "krewni",
+   "bliscy"
+  ],
+  "note": "Diminutive form of 'rodzina' used affectionately to refer to relatives."
+ },
+ "rent-free": {
+  "equivalent": "siedzieć w głowie",
+  "literal": "to sit in one's head",
+  "synonyms": [
+   "nie dawać spokoju",
+   "chodzić po głowie",
+   "wiercić dziurę w brzuchu"
+  ],
+  "note": "Widely used to describe a tune, meme, or embarrassing thought you cannot stop obsessing over."
+ },
+ "ride-or-die": {
+  "equivalent": "ziomek na śmierć i życie",
+  "literal": "homie for death and life",
+  "synonyms": [
+   "bratnia dusza",
+   "przyjaciel od serca",
+   "swój człowiek",
+   "wierny kumpel"
+  ],
+  "note": "Captures the sense of unflinching, steadfast loyalty in both youth slang and broader colloquial speech."
+ },
+ "rip-off": {
+  "equivalent": "zdzierstwo",
+  "literal": "skinning / tearing off",
+  "synonyms": [
+   "rozbój w biały dzień",
+   "zdzieranie kasy",
+   "przebitka",
+   "ściema"
+  ],
+  "note": "A blunt, expressive noun used whenever prices are outrageously inflated or a purchase feels like pure theft."
+ },
+ "ripper": {
+  "equivalent": "sztos",
+  "literal": "hit / masterstroke",
+  "synonyms": [
+   "bomba",
+   "petarda",
+   "klasa",
+   "kozak"
+  ],
+  "note": "A hugely popular piece of modern Polish slang denoting something extraordinarily good or epic."
+ },
+ "rizz": {
+  "equivalent": "bajerka",
+  "literal": "smooth-talking ability",
+  "synonyms": [
+   "podryw",
+   "gadka",
+   "bajer",
+   "urok"
+  ],
+  "note": "Originally referring to deceptive charm or chat-up lines, 'mieć dobrą bajerkę' closely mirrors natural flirtatious charisma."
+ },
+ "rug-rat": {
+  "equivalent": "bąbel",
+  "literal": "bubble / blister (affectionate for a toddler)",
+  "synonyms": [
+   "brzdąc",
+   "maluch",
+   "berbeć",
+   "pędrak"
+  ],
+  "note": "'Bąbel' and 'brzdąc' are playful, common terms for toddlers who are underfoot."
+ },
+ "salty": {
+  "equivalent": "mieć ból dupy",
+  "literal": "to have a butt ache",
+  "synonyms": [
+   "spięty",
+   "fochować",
+   "mieć focha",
+   "piec kogoś"
+  ],
+  "note": "While mildly vulgar, this phrase is the ubiquitous informal equivalent for being unreasonably bitter or touchy over a loss."
+ },
+ "sanger": {
+  "equivalent": "kanapka",
+  "literal": "sandwich (diminutive)",
+  "synonyms": [
+   "szama",
+   "pajda",
+   "buła",
+   "sandwicz"
+  ],
+  "note": "While 'kanapka' is standard, words like 'pajda' or 'buła' capture the chunky, casual snack vibe in Poland."
+ },
+ "scran": {
+  "equivalent": "szamka",
+  "literal": "chow / grub",
+  "synonyms": [
+   "żarcie",
+   "pasza",
+   "wyżerka",
+   "jadło"
+  ],
+  "note": "A very popular and casual youth term used for any kind of tasty, satisfying food."
+ },
+ "screw-up": {
+  "equivalent": "dać ciała",
+  "literal": "to give body (to mess up badly)",
+  "synonyms": [
+   "zawalić",
+   "nawalić",
+   "dać plamę",
+   "zepsuć"
+  ],
+  "note": "'Dać ciała' or 'dać plamę' are the most common non-vulgar idioms for blowing an opportunity or messing up."
+ },
+ "sending-me": {
+  "equivalent": "nie wytrzymam",
+  "literal": "I won't endure / hold it together",
+  "synonyms": [
+   "płaczę ze śmiechu",
+   "poskładało mnie",
+   "padłem",
+   "rozwaliło mnie"
+  ],
+  "note": "Colloquially used when something is overwhelmingly hilarious, similar to dying of laughter."
+ },
+ "servo": {
+  "equivalent": "cepeen",
+  "literal": "CPN (historic Polish petrol station chain)",
+  "synonyms": [
+   "stacja",
+   "stacyjka",
+   "orlenik",
+   "baza paliw"
+  ],
+  "note": "Although the CPN brand vanished decades ago, Poles universally use 'cepeen' as affectionate shorthand for any petrol station."
+ },
+ "shady": {
+  "equivalent": "ślizgi",
+  "literal": "slippery",
+  "synonyms": [
+   "podejrzany",
+   "lewy",
+   "mętny",
+   "niepewny"
+  ],
+  "note": "Things that look shady or illicit are often described as 'lewy' (left) or 'mętny' (murky)."
+ },
+ "shambles": {
+  "equivalent": "burdel",
+  "literal": "brothel (used colloquially for total mess)",
+  "synonyms": [
+   "bajzel",
+   "kocioł",
+   "masakra",
+   "syf"
+  ],
+  "note": "Although literally vulgar, 'burdel' and 'bajzel' are the most common everyday ways to describe total disorganisation or chaos."
+ },
+ "shattered": {
+  "equivalent": "zajechany",
+  "literal": "overdriven / ridden hard",
+  "synonyms": [
+   "dętka",
+   "wykończony",
+   "padnięty",
+   "zmasakrowany"
+  ],
+  "note": "Conveys feeling completely physically ruined, as if exhausted from relentless hard labour or stress."
+ },
+ "shell-be-right": {
+  "equivalent": "jakoś to będzie",
+  "literal": "somehow it will be",
+  "synonyms": [
+   "będzie dobrze",
+   "spoko luz",
+   "nie ma spiny",
+   "samo się ułoży"
+  ],
+  "note": "A deeply cultural Polish philosophical mantra embodying passive optimism in the face of inevitable chaos."
+ },
+ "shook": {
+  "equivalent": "w szoku",
+  "literal": "in shock",
+  "synonyms": [
+   "zszokowany",
+   "zbity z tropu",
+   "kopara opada",
+   "zatkany"
+  ],
+  "note": "Commonly used in everyday Polish and texting to express complete disbelief, sudden astonishment, or emotional bewilderment."
+ },
+ "shoot-the-breeze": {
+  "equivalent": "gawędzić o duszach",
+  "literal": "to chat about souls / small things",
+  "synonyms": [
+   "nawijać",
+   "gadać o głupotach",
+   "paplać",
+   "pogadać o niczym"
+  ],
+  "note": "'Gadać o głupotach' (talking about silly things) is the most frequent conversational everyday equivalent for chewing the fat."
+ },
+ "shout": {
+  "equivalent": "stawiać",
+  "literal": "to place / to stand a drink",
+  "synonyms": [
+   "fundować",
+   "sponsorować",
+   "kolejka na mój koszt"
+  ],
+  "note": "The standard phrase 'ja stawiam' is the exact cultural counterpart to 'my shout'."
+ },
+ "sick-as-a-parrot": {
+  "equivalent": "załamany",
+  "literal": "broken down",
+  "synonyms": [
+   "rozczarowany",
+   "zdołowany",
+   "mieć doła",
+   "zgaszony jak pet"
+  ],
+  "note": "Captures the heavy disappointment and deflated spirit following an upset, defeat, or missed opportunity."
+ },
+ "side-quest": {
+  "equivalent": "misja poboczna",
+  "literal": "side mission",
+  "synonyms": [
+   "quest poboczny",
+   "skok w bok",
+   "odskocznia",
+   "dodatkowa akcja"
+  ],
+  "note": "Widely popularized through gaming culture, younger Poles directly use 'misja poboczna' to describe spontaneous, absurd, or distracting real-life errands and micro-adventures."
+ },
+ "situationship": {
+  "equivalent": "niby-związek",
+  "literal": "sort-of relationship",
+  "synonyms": [
+   "to skomplikowane",
+   "relacja bez zobowiązań",
+   "coś pomiędzy"
+  ],
+  "note": "A romantic set-up that is more than friendship but never made official."
+ },
+ "sketchy": {
+  "equivalent": "podejrzany",
+  "literal": "suspicious",
+  "synonyms": [
+   "przypałowy",
+   "śliski",
+   "lewy",
+   "niepewny"
+  ],
+  "note": "'Śliski' (slippery) and 'przypałowy' (awkward/risky) perfectly nail the dual senses of untrustworthy and unsafe."
+ },
+ "skint": {
+  "equivalent": "spłukany",
+  "literal": "rinsed out",
+  "synonyms": [
+   "goły",
+   "bez grosza",
+   "w dołku finansowym",
+   "wyczyszczony"
+  ],
+  "note": "The quintessential Polish way to admit you have zero cash left before the next paycheck."
+ },
+ "skive": {
+  "equivalent": "wagarować",
+  "literal": "to play truant",
+  "synonyms": [
+   "urywać się",
+   "migać się",
+   "obijać się",
+   "lecieć w kulki"
+  ],
+  "note": "Commonly used for skipping school, while 'migać się' or 'obijać się' are preferred when slacking off at work."
+ },
+ "slam-dunk": {
+  "equivalent": "pewniak",
+  "literal": "a sure thing",
+  "synonyms": [
+   "murowany sukces",
+   "formalność",
+   "bułka z masłem",
+   "łatwizna"
+  ],
+  "note": "'Pewniak' refers to a guaranteed winner, while an effortless accomplishment is often a 'bułka z masłem' (bread and butter)."
+ },
+ "slay": {
+  "equivalent": "robić robotę",
+  "literal": "to do the job",
+  "synonyms": [
+   "wymiatać",
+   "rozwalać system",
+   "dawać czadu"
+  ],
+  "note": "Said when someone looks or performs amazingly, e.g. 'ta stylówka robi robotę'."
+ },
+ "smoko": {
+  "equivalent": "fajrant na dymka",
+  "literal": "smoke break",
+  "synonyms": [
+   "dymek",
+   "przerwa na szluga",
+   "fajka",
+   "chwila oddechu"
+  ],
+  "note": "'Przerwa na szluga' explicitly means a cigarette break, which matches the working-class origins of 'smoko'."
+ },
+ "snag": {
+  "equivalent": "kiełba",
+  "literal": "short for sausage (kiełbasa)",
+  "synonyms": [
+   "kiełbaska",
+   "gięta",
+   "śląska"
+  ],
+  "note": "'Gięta' (the bent one) specifically evokes the classic cheap, curved sausage grilled over a campfire or barbecue."
+ },
+ "snail-mail": {
+  "equivalent": "tradycyjna poczta",
+  "literal": "traditional post",
+  "synonyms": [
+   "poczta ślimacza",
+   "papierowa poczta",
+   "zwykła poczta"
+  ],
+  "note": "While 'poczta ślimacza' is a recognized calque, Poles usually refer to physical letters simply as 'poczta tradycyjna' or 'papierowa'."
+ },
+ "sods-law": {
+  "equivalent": "prawo Murphy'ego",
+  "literal": "Murphy's law",
+  "synonyms": [
+   "złośliwość rzeczy martwych",
+   "niefart",
+   "prawo serii"
+  ],
+  "note": "'Prawo Murphy'ego' is universal, while 'złośliwość rzeczy martwych' (the spite of inanimate objects) is a deeply Polish idiom for things malfunctioning at the worst time."
+ },
+ "sorted": {
+  "equivalent": "załatwione",
+  "literal": "handled / settled",
+  "synonyms": [
+   "ogarnięte",
+   "z głowy",
+   "klepnięte"
+  ],
+  "note": "Delivers an immediate, satisfying sense that a problem has been efficiently resolved and put to rest."
+ },
+ "spanner-in-the-works": {
+  "equivalent": "kij w szprychy",
+  "literal": "a stick in the spokes",
+  "synonyms": [
+   "kłoda pod nogi",
+   "zgrzyt",
+   "zamuła",
+   "przeszkoda"
+  ],
+  "note": "Most often used in the verbal phrase 'wkładać kij w szprychy' to describe sabotaging or disrupting a plan."
+ },
+ "spill-the-tea": {
+  "equivalent": "sprzedać ploty",
+  "literal": "to sell the gossip",
+  "synonyms": [
+   "sypać faktami",
+   "wyłożyć kawę na ławę",
+   "poplotkować",
+   "nawijać"
+  ],
+  "note": "Commonly used in informal conversation when demanding juicy details or latest news among friends."
+ },
+ "spit-the-dummy": {
+  "equivalent": "strzelić focha",
+  "literal": "to shoot a sulk",
+  "synonyms": [
+   "rzucić fochem",
+   "zagotować się",
+   "dostać histerii"
+  ],
+  "note": "Captures the childish, petulant nature of suddenly throwing a tantrum over something trivial."
+ },
+ "spitballing": {
+  "equivalent": "burza mózgów",
+  "literal": "brainstorm",
+  "synonyms": [
+   "rzucanie pomysłami",
+   "kminienie",
+   "głośne myślenie",
+   "luźne gadanie"
+  ],
+  "note": "'Kminienie' or 'rzucanie pomysłami na luźno' conveys the informal vibe of tossing ideas around without commitment."
+ },
+ "splash-out": {
+  "equivalent": "szarpnąć się",
+  "literal": "to jerk/pull oneself (financially)",
+  "synonyms": [
+   "wykosztować się",
+   "rzucić groszem",
+   "zaszaleć",
+   "sypnąć kasą"
+  ],
+  "note": "Used when spending noticeably more than usual on an indulgence or treat."
+ },
+ "stan": {
+  "equivalent": "hajpować",
+  "literal": "to hype up",
+  "synonyms": [
+   "fanować",
+   "jarać się",
+   "kibicować",
+   "ubóstwiać"
+  ],
+  "note": "Poles commonly express deep fandom using 'jarać się czymś' or anglicisms like 'hajpować' and 'stannować'."
+ },
+ "stoked": {
+  "equivalent": "zajarany",
+  "literal": "fired up / ignited",
+  "synonyms": [
+   "napalony",
+   "podjarany",
+   "podekscytowany",
+   "wkręcony"
+  ],
+  "note": "Very common youth slang describing someone passionately thrilled or hyped about a plan or hobby."
+ },
+ "strewth": {
+  "equivalent": "o jasny gwint",
+  "literal": "oh bright screw thread",
+  "synonyms": [
+   "o kurczę",
+   "matko boska",
+   "o rany",
+   "ja cię kręcę"
+  ],
+  "note": "A mild, expressive traditional exclamation conveying surprise or exasperation without being strictly vulgar."
+ },
+ "strop": {
+  "equivalent": "foch",
+  "literal": "a sulk / huff",
+  "synonyms": [
+   "dąsy",
+   "humory",
+   "strzelanie fochów"
+  ],
+  "note": "Used universally in phrases like 'strzelić focha' (to throw a strop) to describe dramatic sulking."
+ },
+ "stubby": {
+  "equivalent": "bączek",
+  "literal": "little spinning top / bumblebee",
+  "synonyms": [
+   "małe piwo",
+   "butelczyna",
+   "buteleczka"
+  ],
+  "note": "Traditionally describes short, squat 330 ml glass beer bottles characteristic of Polish breweries."
+ },
+ "sunnies": {
+  "equivalent": "bryle",
+  "literal": "glasses / spectacles",
+  "synonyms": [
+   "ciemne bryle",
+   "patrzałki",
+   "okularki"
+  ],
+  "note": "'Bryle' is colloquial for glasses; paired with 'przeciwsłoneczne' or used in context, it neatly corresponds to 'sunnies'."
+ },
+ "sus": {
+  "equivalent": "podejrzany typ",
+  "literal": "suspicious guy / character",
+  "synonyms": [
+   "śliski",
+   "coś tu nie gra",
+   "lipny",
+   "podejrzana sprawa"
+  ],
+  "note": "While Gen Z directly uses 'sus', native Polish speakers frequently say that someone or something is 'śliski' or 'coś tu śmierdzi'."
+ },
+ "swamped": {
+  "equivalent": "zawalony robotą",
+  "literal": "buried under work",
+  "synonyms": [
+   "utopiony w pracy",
+   "zarobiony",
+   "nie mieć w co rąk włożyć",
+   "zakopany"
+  ],
+  "note": "'Zawalony' literally means crushed or buried by rubble, nicely conveying drowning in tasks."
+ },
+ "sweet": {
+  "equivalent": "fajnie",
+  "literal": "cool / nicely",
+  "synonyms": [
+   "super",
+   "git",
+   "mega",
+   "ekstra"
+  ],
+  "note": "Used as a common, enthusiastic exclamation to approve of a plan or acknowledge good news."
+ },
+ "swot": {
+  "equivalent": "kujon",
+  "literal": "one who crams/forges",
+  "synonyms": [
+   "kujot",
+   "mól książkowy",
+   "kombajn",
+   "prymus"
+  ],
+  "note": "A classic schoolyard and university term for someone who studies relentlessly, often slightly teasing."
+ },
+ "ta": {
+  "equivalent": "dzięki",
+  "literal": "thanks",
+  "synonyms": [
+   "dziękówka",
+   "dziękówa",
+   "senks"
+  ],
+  "note": "The default quick and friendly contraction of 'dziękuję' among friends and colleagues."
+ },
+ "take-a-hike": {
+  "equivalent": "spadaj",
+  "literal": "fall off",
+  "synonyms": [
+   "spływaj",
+   "zmiataj",
+   "odczep się",
+   "bujaj się"
+  ],
+  "note": "'Spadaj' and 'spływaj' are direct, dismissive colloquial imperatives without crossing into hardcore profanity."
+ },
+ "take-the-biscuit": {
+  "equivalent": "przechodzić ludzkie pojęcie",
+  "literal": "to surpass human understanding",
+  "synonyms": [
+   "przeginać pałę",
+   "przebijać wszystko",
+   "szczyt wszystkiego",
+   "przegięcie"
+  ],
+  "note": "Used when an action or situation crosses the line of acceptability or is astonishingly insolent."
+ },
+ "take-the-l": {
+  "equivalent": "wziąć to na klatę",
+  "literal": "to take it on the chest",
+  "synonyms": [
+   "łyknąć porażkę",
+   "przełknąć pigułkę",
+   "zaliczyć wtopę"
+  ],
+  "note": "Captures the nuance of accepting an unavoidable hit, embarrassing mistake, or defeat with dignity."
+ },
+ "taking-the-mick": {
+  "equivalent": "robić sobie jaja",
+  "literal": "making eggs for oneself",
+  "synonyms": [
+   "robić w konia",
+   "drzeć łacha",
+   "lecieć w kulki",
+   "śmieszkować"
+  ],
+  "note": "A staple informal expression ranging from lighthearted teasing to calling out someone taking advantage of you."
+ },
+ "telly": {
+  "equivalent": "telewizor",
+  "literal": "television",
+  "synonyms": [
+   "pudło",
+   "telepatrzydło",
+   "szkiełko",
+   "odbiornik"
+  ],
+  "note": "Calling the set 'pudło' (box) or 'szkiełko' (little glass) provides the affectionate colloquial touch heard at home."
+ },
+ "tenner": {
+  "equivalent": "dycha",
+  "literal": "a ten",
+  "synonyms": [
+   "dziesiątka",
+   "dychacz",
+   "dyszka"
+  ],
+  "note": "Standard currency slang across Poland for a ten-złoty banknote or coin."
+ },
+ "the-bomb": {
+  "equivalent": "bomba",
+  "literal": "a bomb",
+  "synonyms": [
+   "petarda",
+   "sztos",
+   "ogień"
+  ],
+  "note": "'Petarda' (firecracker) and 'sztos' are exceptionally popular contemporary slang words for describing something outstanding."
+ },
+ "the-full-monty": {
+  "equivalent": "na całego",
+  "literal": "to the whole extent",
+  "synonyms": [
+   "pełen wypas",
+   "na grubo",
+   "po całości",
+   "ful opcja"
+  ],
+  "note": "'Pełen wypas' emphasizes having every single luxury feature or item included, while 'na grubo' means going all-out."
+ },
+ "the-ick": {
+  "equivalent": "odrzut",
+  "literal": "recoil / sudden revulsion",
+  "synonyms": [
+   "niesmak",
+   "odkochanie w sekundę",
+   "antypatia"
+  ],
+  "note": "'Mieć odrzut' captures the gut-level feeling of sudden revulsion that completely turns you off someone."
+ },
+ "the-lurgy": {
+  "equivalent": "zaraza",
+  "literal": "the plague / pestilence",
+  "synonyms": [
+   "choróbsko",
+   "bakcyl",
+   "przeziębionko"
+  ],
+  "note": "Often used semi-humorously to describe a seasonal bug or cold circulating in an office or classroom."
+ },
+ "the-whole-nine-yards": {
+  "equivalent": "cały pakiet",
+  "literal": "the whole package",
+  "synonyms": [
+   "pełen wypas",
+   "wszystko od A do Z",
+   "cały majdan",
+   "na całego"
+  ],
+  "note": "'Pełen wypas' specifically adds a modern slang flavor of having every extra feature included."
+ },
+ "thongs": {
+  "equivalent": "japonki",
+  "literal": "Japanese (women's plural/shoes)",
+  "synonyms": [
+   "klapki",
+   "klapki japonki",
+   "laczki"
+  ],
+  "note": "The standard and casual Polish term for flip-flops specifically featuring the toe-thong strap."
+ },
+ "throw-a-wobbly": {
+  "equivalent": "strzelić focha",
+  "literal": "to shoot a pout/tantrum",
+  "synonyms": [
+   "dostać szału",
+   "rzucić focha",
+   "zrobić scenę",
+   "odstawić szopkę"
+  ],
+  "note": "Specifically implies dramatic sulking or throwing an irrational, petty tantrum over a minor matter."
+ },
+ "tickety-boo": {
+  "equivalent": "gra gitara",
+  "literal": "the guitar plays",
+  "synonyms": [
+   "wszystko gra",
+   "gra i buczy",
+   "w porząsiu",
+   "jest git"
+  ],
+  "note": "A cheerful, informal phrase used to confirm that everything is fine and proceeding without a hitch."
+ },
+ "tl-dr": {
+  "equivalent": "w skrócie",
+  "literal": "in brief / in a nutshell",
+  "synonyms": [
+   "TL;DR",
+   "dla leniwych",
+   "krótka piłka",
+   "streszczenie"
+  ],
+  "note": "While the English acronym 'TL;DR' is heavily used on Polish forums and social media, 'w skrócie' and 'dla leniwych' ('for the lazy') are the most authentic colloquial phrasing to prefix a summary."
+ },
+ "touch-grass": {
+  "equivalent": "wyjdź do ludzi",
+  "literal": "go out to people",
+  "synonyms": [
+   "odklej się od kompa",
+   "dotknij trawy",
+   "przewietrz się",
+   "wróć do rzeczywistości"
+  ],
+  "note": "'Dotknij trawy' is a popular direct loanword online, while 'wyjdź do ludzi' is the traditional real-world analogue."
+ },
+ "trackies": {
+  "equivalent": "dresy",
+  "literal": "tracksuits / sweatpants",
+  "synonyms": [
+   "dresiki",
+   "portki dresowe",
+   "dresiaki"
+  ],
+  "note": "Extremely common in everyday Polish, associated both with comfort at home and streetwear subcultures."
+ },
+ "tradie": {
+  "equivalent": "fachowiec",
+  "literal": "specialist / tradesman",
+  "synonyms": [
+   "majster",
+   "złota rączka",
+   "robol",
+   "budowlaniec"
+  ],
+  "note": "'Majster' carries the archetypal friendly respect for a skilled handyman, plumber, or builder."
+ },
+ "twee": {
+  "equivalent": "słodko-pierdzący",
+  "literal": "sweet-farting",
+  "synonyms": [
+   "przesłodzony",
+   "cukierkowy",
+   "ckliwy",
+   "kiczowaty"
+  ],
+  "note": "A vivid and colloquial insult aimed at aesthetics, media, or decor that are cloyingly sentimental."
+ },
+ "twenty-four-seven": {
+  "equivalent": "na okrągło",
+  "literal": "round and round",
+  "synonyms": [
+   "non stop",
+   "dzień i noc",
+   "na okrągłaka",
+   "okrągłą dobę"
+  ],
+  "note": "Emphasizes relentless, uninterrupted repetition without any breaks."
+ },
+ "understood-the-assignment": {
+  "equivalent": "zrobił to jak trzeba",
+  "literal": "did it as needed",
+  "synonyms": [
+   "dowiózł temat",
+   "ogarnął na sto procent",
+   "pozamiatał",
+   "dał czadu"
+  ],
+  "note": "While Gen Z in Poland often simply uses the calque 'zrozumiał/a zadanie', expressive native idioms like 'dowiózł temat' (corporate/youth) or 'pozamiatał' (swept the floor with excellence) capture the exact nuance of effortlessly crushing expectations."
+ },
+ "ute": {
+  "equivalent": "pikup",
+  "literal": "pickup truck",
+  "synonyms": [
+   "paka",
+   "samochód z paką",
+   "dostawczak"
+  ],
+  "note": "While 'pikup' refers specifically to American-style pickups, 'paka' highlights the open cargo bed typical of a ute."
+ },
+ "vibe-check": {
+  "equivalent": "obadać klimat",
+  "literal": "to check out the atmosphere",
+  "synonyms": [
+   "zbadać grunt",
+   "wyczuć atmosferę",
+   "obczaić temat",
+   "zobaczyć co w trawie piszczy"
+  ],
+  "note": "Youth heavily use borrowed 'vibe check', but 'obadać klimat' captures the same assessment of emotional tone."
+ },
+ "vibes": {
+  "equivalent": "klimat",
+  "literal": "climate / mood",
+  "synonyms": [
+   "wibe",
+   "aura",
+   "atmosfera",
+   "nastrój"
+  ],
+  "note": "'Mieć dobry klimat' or 'robić klimat' is the classic Polish way to describe great atmosphere and good energy."
+ },
+ "waffle": {
+  "equivalent": "lać wodę",
+  "literal": "to pour water",
+  "synonyms": [
+   "nawijać makaron na uszy",
+   "ględzić",
+   "mleć ozorem",
+   "pitolić"
+  ],
+  "note": "The standard expression used when someone talks endless fluff without saying anything substantial."
+ },
+ "wally": {
+  "equivalent": "ciamajda",
+  "literal": "clumsy / bumbling person",
+  "synonyms": [
+   "oferma",
+   "gamoń",
+   "niedojda",
+   "fajtłapa"
+  ],
+  "note": "An affectionate yet exasperated way to refer to someone acting silly, foolish, or clumsy."
+ },
+ "wangle": {
+  "equivalent": "załatwić",
+  "literal": "to arrange / settle",
+  "synonyms": [
+   "ogarnąć",
+   "wychodzić",
+   "zakręcić się za czymś",
+   "skombinować"
+  ],
+  "note": "A cornerstone concept in Polish culture describing getting things done through resourcefulness, networking, or informal shortcuts."
+ },
+ "whatever": {
+  "equivalent": "wszystko jedno",
+  "literal": "all one / all the same",
+  "synonyms": [
+   "lata mi to",
+   "wali mnie to",
+   "jeden pies",
+   "obojętne"
+  ],
+  "note": "Phrases like 'lata mi to' or 'wali mnie to' carry a strongly dismissive, casual attitude."
+ },
+ "wind-someone-up": {
+  "equivalent": "wkręcać kogoś",
+  "literal": "to screw someone in",
+  "synonyms": [
+   "robić kogoś w konia",
+   "puszczać w trąbę",
+   "podpuszczać kogoś",
+   "brać kogoś pod włos"
+  ],
+  "note": "Extremely common among youth and adults alike for pranking or teasing someone with a straight face."
+ },
+ "wingman": {
+  "equivalent": "skrzydłowy",
+  "literal": "winger / wingman",
+  "synonyms": [
+   "pomocnik",
+   "przyboczny",
+   "kompan"
+  ],
+  "note": "Borrowed straight from military terminology and American pop culture, commonly used by younger demographics."
+ },
+ "wiped-out": {
+  "equivalent": "zajechany",
+  "literal": "overdriven / ridden to exhaustion",
+  "synonyms": [
+   "padnięty",
+   "wykończony",
+   "zjechany",
+   "dętka"
+  ],
+  "note": "Informal and expressive term often used after a brutal workday or intense physical exertion."
+ },
+ "wonky": {
+  "equivalent": "krzywy",
+  "literal": "crooked",
+  "synonyms": [
+   "rozklekotany",
+   "koślawy",
+   "chwiejny",
+   "felerne"
+  ],
+  "note": "'Krzywy' covers things off-kilter, while 'rozklekotany' perfectly matches wonky, rickety items on the verge of falling apart."
+ },
+ "woop-woop": {
+  "equivalent": "zadupie",
+  "literal": "behind-the-ass place",
+  "synonyms": [
+   "głucha prowincja",
+   "Kozia Wólka",
+   "Paciorkowce",
+   "koniec świata"
+  ],
+  "note": "Slightly crude but widespread everyday slang for an isolated, backwater place far from urban life."
+ },
+ "yall": {
+  "equivalent": "wy wszyscy",
+  "literal": "you all",
+  "synonyms": [
+   "ludziska",
+   "wiara",
+   "ekipa",
+   "kochani"
+  ],
+  "note": "Since Polish grammar already distinguishes singular 'ty' from plural 'wy', collective slang terms like 'ludziska' or 'ekipa' serve as warm plural vocatives."
+ },
+ "yeah-nah": {
+  "equivalent": "no nie",
+  "literal": "well no / yeah no",
+  "synonyms": [
+   "niby tak, ale nie",
+   "no raczej nie",
+   "raczej nie"
+  ],
+  "note": "Functions exactly like 'yeah nah', where 'no' validates hearing the person before turning into a polite refusal."
+ }
+}
